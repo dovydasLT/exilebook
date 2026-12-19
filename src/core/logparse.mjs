@@ -1,0 +1,34 @@
+// Turns one line of the game's Client.txt into an event the app cares about.
+// The log is the only thing read from the game: no memory, no process access.
+
+const HEAD = /^(\d{4}\/\d\d\/\d\d \d\d:\d\d:\d\d) \d+ \w+ \[(?:INFO|DEBUG|WARN|CRIT) Client \d+\] /;
+// System messages start with ": " right after the header; chat starts with #, $, @, % or &.
+const LEVEL = /^: (.+?) \(([A-Za-z][A-Za-z ]*)\) is now level (\d+)$/;
+const AREA = /^Generating level (\d+) area "([^"]+)" with seed \d+$/;
+const SCENE = /^\[SCENE\] Set Source \[(.+)\]$/;
+
+/**
+ * @param {string} line
+ * @returns {null
+ *   | {type:'level', name:string, cls:string, level:number, time:string}
+ *   | {type:'area', code:string, areaLevel:number, time:string}
+ *   | {type:'scene', name:string, time:string}}
+ */
+export function parseLogLine(line) {
+  if (typeof line !== 'string') return null;
+  const head = HEAD.exec(line);
+  if (!head) return null;
+  const time = head[1];
+  const body = line.slice(head[0].length).trimEnd();
+
+  let m = LEVEL.exec(body);
+  if (m) return { type: 'level', name: m[1], cls: m[2], level: Number(m[3]), time };
+
+  m = AREA.exec(body);
+  if (m) return { type: 'area', code: m[2], areaLevel: Number(m[1]), time };
+
+  m = SCENE.exec(body);
+  if (m && !/^\(.*\)$/.test(m[1])) return { type: 'scene', name: m[1], time };
+
+  return null;
+}
