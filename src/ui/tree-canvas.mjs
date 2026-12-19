@@ -1,7 +1,8 @@
 // The passive tree as the game draws it – its own icons, frames and class painting – that you can pan and zoom,
 // with the build's route on top: gold is taken, green is still to take.
 
-import { html, useEffect, useMemo, useRef, useState, KIND_LT } from './lib.mjs';
+import { t } from '../core/i18n.mjs';
+import { html, useEffect, useMemo, useRef, useState, kindName } from './lib.mjs';
 import { resolveNode } from '../core/treegraph.mjs';
 import { ASSETS, NodeBadge, nodeSprites } from './art.mjs';
 
@@ -10,7 +11,7 @@ const RADIUS = { small: 40, attribute: 40, notable: 62, keystone: 90, jewel: 62,
 const SPRITE_FROM_PX = 6; // below this on-screen radius a node is a plain dot
 const INK = {
   idleEdge: '#33312d', idleNode: '#4a4740', idleNotable: '#7d776b',
-  taken: '#d2aa55', route: '#5ec4ae', routeDim: '#2f6b5f', bone: '#ece7db', stone: '#101113', ash: '#8b9099',
+  taken: '#d2aa55', route: '#5ec4ae', routeDim: '#2f6b5f', bone: '#ece7db', stone: '#101113', ash: '#8b9099', rust: '#d8674f',
 };
 
 // Sprite sheets are loaded once and shared by every canvas.
@@ -35,7 +36,7 @@ const sheet = (file) => (sheets.get(file)?.ready ? sheets.get(file).img : null);
  * @param {string|null} p.island  ascendancy id, or null for the main tree
  * @param {string} p.startNode
  * @param {string[]} p.route      every node of the build, in order
- * @param {number} p.takenCount   how many of them are shown as already taken
+ * @param {string[]} p.takenIds   points shown as taken; those outside the route are ringed in rust
  * @param {string|null} [p.nextId] the character's next point
  * @param {string|null} [p.focusId] centre on this node when it changes
  * @param {(id: string) => void} [p.onPick]
@@ -43,7 +44,7 @@ const sheet = (file) => (sheets.get(file)?.ready ? sheets.get(file).img : null);
  * @param {string|null} [p.ascId] ascendancy whose painting sits in the middle of the main tree
  * @param {string[]|null} [p.nearIds] the part of the route the character is at; shown first instead of the whole route
  */
-export function TreeCanvas({ tree, className, island = null, startNode, route, takenCount, nextId = null, focusId = null, onPick, art = null, ascId = null, nearIds = null }) {
+export function TreeCanvas({ tree, className, island = null, startNode, route, takenIds, nextId = null, focusId = null, onPick, pickHint = '', art = null, ascId = null, nearIds = null }) {
   const treeArt = art?.tree ?? null;
   const classArt = treeArt?.classArt?.[className] ?? null;
   const wrapRef = useRef(null);
@@ -91,7 +92,7 @@ export function TreeCanvas({ tree, className, island = null, startNode, route, t
   }, [treeArt, classArt]);
 
   const order = useMemo(() => new Map(route.map((id, i) => [id, i + 1])), [route]);
-  const taken = useMemo(() => new Set([startNode, ...route.slice(0, takenCount)]), [route, takenCount, startNode]);
+  const taken = useMemo(() => new Set([startNode, ...takenIds]), [takenIds, startNode]);
   const onRoute = useMemo(() => new Set([startNode, ...route]), [route, startNode]);
 
   const fit = (ids) => {
@@ -261,6 +262,7 @@ export function TreeCanvas({ tree, className, island = null, startNode, route, t
       ctx.lineWidth = px(2);
       ctx.stroke();
     };
+    for (const id of takenIds) if (!onRoute.has(id)) ring(id, INK.rust, 2);
     if (nextId) { ring(nextId, INK.route, 4); ring(nextId, 'rgba(94, 196, 174, 0.35)', 9); }
     if (hover) ring(hover.id, INK.bone, 3);
     ctx.restore();
@@ -356,19 +358,19 @@ export function TreeCanvas({ tree, className, island = null, startNode, route, t
       <canvas ref=${canvasRef} class=${onPick ? 'tree-canvas is-editable' : 'tree-canvas'}
         onWheel=${onWheel} onPointerDown=${onDown} onPointerMove=${onMove} onPointerUp=${onUp} onPointerLeave=${() => !drag.current && setHover(null)} />
       <div class="tree-tools">
-        ${nearIds?.length > 0 && html`<button class="btn btn-quiet" onClick=${() => fit(nearIds)}>Kur aš dabar</button>`}
-        ${route.length > 0 && html`<button class="btn btn-quiet" onClick=${() => fit([startNode, ...route])}>Visas kelias</button>`}
-        <button class="btn btn-quiet" onClick=${() => fit(null)}>${island ? 'Visa ascendancy' : 'Visas medis'}</button>
+        ${nearIds?.length > 0 && html`<button class="btn btn-quiet" onClick=${() => fit(nearIds)}>${t('Kur aš dabar')}</button>`}
+        ${route.length > 0 && html`<button class="btn btn-quiet" onClick=${() => fit([startNode, ...route])}>${t('Visas kelias')}</button>`}
+        <button class="btn btn-quiet" onClick=${() => fit(null)}>${island ? t('Visa ascendancy') : t('Visas medis')}</button>
       </div>
-      <div class="tree-key"><span><i />paimta</span><span><i class="k-next" />dar paimti</span></div>
-      <p class="tree-hint">Ratukas – artinti. Tempk – stumdyti.${onPick ? ' Spausk tašką – pridėti arba nuimti.' : ''}</p>
+      <div class="tree-key"><span><i />${t('paimta')}</span><span><i class="k-next" />${t('dar paimti')}</span>${takenIds.some((id) => !onRoute.has(id)) && html`<span><i class="k-extra" />${t('ne pagal build\'ą')}</span>`}</div>
+      <p class="tree-hint">${t('Ratukas – artinti. Tempk – stumdyti.')}${onPick ? ` ${pickHint}` : ''}</p>
       ${tip && html`
         <div class="tip" style=${{ left: `${Math.min(hover.x + 16, wrapW - 300)}px`, top: `${hover.y + 16}px` }}>
           <div class="tip-head">
             <${NodeBadge} art=${art} node=${tip} state=${taken.has(tip.id) ? 'done' : onRoute.has(tip.id) ? 'next' : 'todo'} size=${tip.kind === 'small' || tip.kind === 'attribute' ? 40 : 52} />
             <div>
               <div class="tip-name">${tip.name || '—'}</div>
-              <div class="tip-kind">${KIND_LT[tip.kind] ?? tip.kind}${tip.option ? ', pasirinkimas' : ''}${tipNum ? `, ${tipNum}-as kelio taškas` : ''}</div>
+              <div class="tip-kind">${kindName(tip.kind)}${tip.option ? `, ${t('pasirinkimas')}` : ''}${tipNum ? `, ${t('kelio taškas nr. {0}', tipNum)}` : ''}</div>
             </div>
           </div>
           ${tip.stats.map((s) => html`<div class="tip-stat">${s}</div>`)}

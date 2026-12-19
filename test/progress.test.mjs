@@ -45,7 +45,7 @@ const build = {
     { fromLevel: 14, toLevel: 100, title: 'Perforate', skills: [{ gem: 'Perforate', supports: ['Rage I', 'Brutality I'] }, { gem: 'Sword Slash', supports: [] }], gear: [] },
   ],
 };
-const who = (over = {}) => ({ name: 'Warp', cls: 'Duelist', level: 5, passiveIndex: 1, doneRewards: [], ...over });
+const who = (over = {}) => ({ name: 'Warp', cls: 'Duelist', level: 5, taken: ['a'], doneRewards: [], ...over });
 
 test('counts what is done and what is left on every track', () => {
   const p = progressFor(build, who({ doneRewards: ['r1'], gems: ['Sword Slash'], ascDone: 1, visited: ['G1_1', 'G1_2'] }), data, 'G1_2');
@@ -59,6 +59,13 @@ test('counts what is done and what is left on every track', () => {
   assert.deepEqual([p.gems.done, p.gems.total], [1, 2]);
   assert.deepEqual(p.zones.byAct.map((a) => [a.act, a.visited, a.total]), [[1, 2, 3], [2, 0, 1]]);
   assert.equal(p.stageIndex, 0);
+});
+
+test('points spent outside the build are listed apart and do not count as progress', () => {
+  const p = progressFor(build, who({ taken: ['c', 'zz'] }), { ...data, tree: { ...tree, nodes: { ...tree.nodes, zz: { id: 'zz', name: 'Bow Damage', kind: 'small', stats: [], out: [] } } } }, null);
+  assert.deepEqual([p.passives.done, p.passives.next[0].id, p.passives.next[0].n], [1, 'a', 1]);
+  assert.deepEqual(p.passives.extra.map((x) => x.name), ['Bow Damage']);
+  assert.deepEqual([p.passives.budget, p.passives.free], [4, 2]);
 });
 
 test('a gem is ticked per socket: the same support under two skills is two ticks', () => {
@@ -80,7 +87,7 @@ test('a skill the character is too low for is listed but not asked for yet', () 
 });
 
 test('the to-do list starts with this zone, then points, then gems, and flags rewards left behind', () => {
-  const p = progressFor(build, who({ level: 16, passiveIndex: 1, doneRewards: [] }), data, 'G2_1');
+  const p = progressFor(build, who({ level: 16, doneRewards: [] }), data, 'G2_1');
   const kinds = p.next.map((n) => n.type);
   assert.equal(kinds[0], 'reward');
   assert.equal(p.next[0].reward.id, 'r3');

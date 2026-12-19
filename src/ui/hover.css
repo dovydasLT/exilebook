@@ -1,0 +1,22 @@
+/* The hover card, shared by the main window and the overlay. */
+.hc { position: fixed; z-index: 40; width: 372px; max-height: calc(100vh - 16px); overflow: hidden; padding: 14px 16px; border-radius: 12px; pointer-events: none;
+  background: #0e0f11; color: #ebe6da; box-shadow: inset 0 0 0 1px #2f3238, 0 18px 48px rgba(0, 0, 0, 0.6); font-size: 13px; line-height: 1.45; text-shadow: none; }
+.hc p, .hc dl, .hc dd { margin: 0; }
+.hc-head { display: flex; gap: 14px; align-items: center; }
+.hc-name { font: 650 18px/1.2 var(--display); letter-spacing: -0.01em; }
+.hc-kind { color: #9297a0; font-size: 12.5px; }
+.hc .hc-facts { display: grid; gap: 2px; margin-top: 8px; }
+.hc-fact { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 8px; }
+.hc-fact dt { color: #9297a0; }
+.hc-fact dd { font-weight: 600; }
+.hc .hc-desc { margin-top: 10px; color: #c9ccd1; }
+.hc-set { margin-top: 10px; padding-top: 9px; border-top: 1px solid rgba(255, 255, 255, 0.08); }
+.hc-set-head { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 2px; }
+.hc-set-head b { font-weight: 600; }
+.hc-set-head span { color: var(--gilt); font-weight: 600; white-space: nowrap; }
+.hc-line { color: #a9c4ee; }
+.hc .hc-warn { margin-top: 10px; color: #f0a893; }
+.hc .hc-foot { margin-top: 10px; color: #7d828b; font-size: 12px; }
+.hc-item { display: flex; gap: 16px; align-items: flex-start; }
+.hc-item > div { flex: 1; min-width: 0; }
+.hc-item .hc-fact { grid-template-columns: 96px minmax(0, 1fr); }

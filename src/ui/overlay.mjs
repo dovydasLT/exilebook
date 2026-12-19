@@ -1,35 +1,43 @@
 // Overlay window: one small panel over the game. What to do in this zone, the next points, the skills for now.
 // It shows the same character state as the main window: a tick here appears there at once, and the other way round.
 
+import { localise, setLang, t } from '../core/i18n.mjs';
+import { hover, HoverLayer } from './hover.mjs';
 import { html, render, useEffect, useMemo, useState, cx } from './lib.mjs';
 import { adviceFor } from '../core/advice.mjs';
 import { progressFor, toggleGem, gemKey } from '../core/progress.mjs';
 import { normaliseBuild } from '../core/build.mjs';
-import { pickBuildId, toggleReward } from '../core/player.mjs';
+import { fitToCharacter } from '../core/planner.mjs';
+import { pickBuildId, stepTaken, toggleReward } from '../core/player.mjs';
 import { ClassArt, NodeBadge, GemIcon, ItemIcon, Meter } from './art.mjs';
 import { weaponNow } from './views/progress.mjs';
 
 const api = window.api;
 
 function Overlay() {
-  const [data, setData] = useState(null);
-  const [builds, setBuilds] = useState([]);
+  const [raw, setRaw] = useState(null);
+  const [rawBuilds, setBuilds] = useState([]);
   const [state, setState] = useState(null);
 
   useEffect(() => {
-    const loadBuilds = () => api.listBuilds().then((l) => setBuilds(l.builds.map(normaliseBuild)));
-    Promise.all([api.data(), api.getState()]).then(([d, s]) => { setData(d); setState(s); });
+    const loadBuilds = () => api.listBuilds().then((l) => setBuilds(l.builds));
+    Promise.all([api.data(), api.getState()]).then(([d, s]) => { setRaw(d); setState(s); });
     loadBuilds();
     const offState = api.on('state', setState);
     const offBuilds = api.on('builds', loadBuilds);
     return () => { offState(); offBuilds(); };
   }, []);
 
+  const lang = state?.lang;
+  setLang(lang);
+  const data = useMemo(() => raw && { ...raw, campaign: localise(raw.campaign, lang) }, [raw, lang]);
+  const builds = useMemo(() => rawBuilds.map((b) => normaliseBuild(localise(b, lang))), [rawBuilds, lang]);
+
   const character = state?.activeCharacter ? { name: state.activeCharacter, ...state.characters[state.activeCharacter] } : null;
   const build = useMemo(() => {
     const id = character ? pickBuildId(character, builds) : null;
-    return builds.find((b) => b.id === id) ?? null;
-  }, [builds, character?.cls, character?.buildId]);
+    return fitToCharacter(builds.find((b) => b.id === id), character, data?.tree) ?? null;
+  }, [builds, data, character?.cls, character?.buildId, character?.taken]);
 
   if (!data || !state) return null;
   const { overlay, hotkeys, player } = state;
@@ -40,15 +48,16 @@ function Overlay() {
       style=${{ background: `rgba(13, 14, 16, ${overlay.opacity})`, transform: `scale(${overlay.scale})` }}>
       ${body}
       <p class="foot">${live
-        ? `Pelė įjungta. ${hotkeys.toggleMouse} – grįžti į žaidimą.`
-        : `${hotkeys.nextPassive} – paėmiau tašką. ${hotkeys.toggleMouse} – pelė. ${hotkeys.toggleOverlay} – slėpti.`}</p>
-    </div>`;
+        ? t('Pelė įjungta. {0} – grįžti į žaidimą.', hotkeys.toggleMouse)
+        : t('{0} – pelė. {1} – slėpti.', hotkeys.toggleMouse, hotkeys.toggleOverlay)}</p>
+    </div>
+    ${live && html`<${HoverLayer} data=${data} level=${character?.level ?? 1} />`}`;
 
   if (!state.logFound && !character) {
-    return frame(html`<p class="who-name">Žurnalas nerastas</p><p class="sub">Atidaryk Exilebook nustatymus ir parink žaidimo failą logs\\Client.txt.</p>`);
+    return frame(html`<p class="who-name">${t('Žurnalas nerastas')}</p><p class="sub">${t('Atidaryk Exilebook nustatymus ir parink žaidimo failą logs\\Client.txt.')}</p>`);
   }
   if (!character) {
-    return frame(html`<p class="who-name">Laukiu veikėjo</p><p class="sub">Kai tik pakelsi lygį, čia atsiras tavo build'o patarimai.</p>`);
+    return frame(html`<p class="who-name">${t('Laukiu veikėjo')}</p><p class="sub">${t('Kai tik pakelsi lygį, čia atsiras tavo build\'o patarimai.')}</p>`);
   }
 
   const zone = player.areaName ?? data.areas[player.areaCode]?.name ?? null;
@@ -61,18 +70,18 @@ function Overlay() {
     </div>
     ${meter}`;
 
-  const me = { cls: character.cls, level: character.level, areaCode: player.areaCode, passiveIndex: character.passiveIndex, doneRewards: character.doneRewards };
+  const me = { cls: character.cls, level: character.level, areaCode: player.areaCode, taken: character.taken, doneRewards: character.doneRewards };
   const advice = adviceFor(build, me, data);
   if (advice.noBuild) {
-    return frame(html`${who(null)}<div class="block"><p>Klasei ${character.cls} build'o nėra.</p><p class="sub">Sukurk jį Exilebook lange – overlay kitų klasių build'ų nerodo.</p></div>`);
+    return frame(html`${who(null)}<div class="block"><p>${t('{0} build\'o nėra', character.cls)}</p><p class="sub">${t('Sukurk jį Exilebook lange – overlay kitų klasių build\'ų nerodo.')}</p></div>`);
   }
   const progress = progressFor(build, character, data, player.areaCode);
 
   const tick = (reward) => {
     const next = toggleReward(character, reward);
-    api.patchCharacter(character.name, { doneRewards: next.doneRewards, passiveIndex: next.passiveIndex });
+    api.patchCharacter(character.name, { doneRewards: next.doneRewards });
   };
-  const step = (d) => api.patchCharacter(character.name, { passiveIndex: Math.max(0, character.passiveIndex + d) });
+  const step = (d) => api.patchCharacter(character.name, { taken: stepTaken(character, build.passives, d) });
   const tickGem = (key) => api.patchCharacter(character.name, { gems: toggleGem(character, key).gems });
   const { stage, nextPassives, rewardsHere, rewardsMissedSoFar, areaNote, newGems } = advice;
   const gem = (name) => data.gems.find((g) => g.name === name);
@@ -89,26 +98,26 @@ function Overlay() {
     ${who(html`
       <div class="tally">
         <${Meter} done=${progress.passives.done} total=${progress.passives.total} />
-        <span>${progress.passives.done} / ${progress.passives.total} taškų</span>
+        <span>${t('{0} / {1} taškų', progress.passives.done, progress.passives.total)}</span>
       </div>`)}
 
     ${(rewardsHere.length > 0 || areaNote) && html`
       <div class="block here">
-        <h2>Šioje zonoje</h2>
+        <h2>${t('Šioje zonoje')}</h2>
         ${rewardsHere.map((r) => html`
           <div class="reward" key=${r.id}>
-            ${live && html`<input type="checkbox" onChange=${() => tick(r)} aria-label="Padaryta" />`}
-            <div><div class="gain">${r.reward}${choice(r) ? `, rinkis ${choice(r)}` : ''}</div><div class="how">${r.what}</div></div>
+            ${live && html`<input type="checkbox" onChange=${() => tick(r)} aria-label=${t('Padaryta')} />`}
+            <div><div class="gain">${r.reward}${choice(r) ? `, ${t('rinkis {0}', choice(r))}` : ''}</div><div class="how">${r.what}</div></div>
           </div>`)}
         ${areaNote && html`<p class="note">${areaNote}</p>`}
       </div>`}
 
     <div class="block">
-      <h2>Kitas taškas <span>liko ${advice.passivesLeft}</span></h2>
+      <h2>${t('Kitas taškas')} <span>${progress.passives.extra.length > 0 ? t('liko {0}, ne pagal build\'ą {1}', advice.passivesLeft, progress.passives.extra.length) : t('liko {0}', advice.passivesLeft)}</span></h2>
       ${!first
-        ? html`<p class="sub">Visi build'o taškai paimti.</p>`
+        ? html`<p class="sub">${t('Visi build\'o taškai paimti.')}</p>`
         : html`
-          <div class="pt-first">
+          <div class="pt-first" ...${hover('node', { node: first, state: 'next' })}>
             <${NodeBadge} art=${art} node=${first} state="next" size=${first.kind === 'small' || first.kind === 'attribute' ? 36 : 44} />
             <div><div class="pt-name">${String(first.name).trim()}</div>
               ${first.stats.slice(0, 2).map((s) => html`<div class="sub">${s}</div>`)}</div>
@@ -119,34 +128,34 @@ function Overlay() {
                 <span class="n">${p.n}</span><${NodeBadge} art=${art} node=${p} state="todo" size=${20} /><span>${String(p.name).trim()}</span></li>`)}
           </ul>`}`}
       ${live && html`<p class="acts">
-        <button class="btn" onClick=${() => step(-1)}>Atgal</button><button class="btn btn-do" onClick=${() => step(1)}>Paėmiau</button></p>`}
+        <button class="btn" onClick=${() => step(-1)}>${t('Atgal')}</button><button class="btn btn-do" onClick=${() => step(1)}>${t('Paėmiau')}</button></p>`}
     </div>
 
     ${stage && html`
       <div class="block">
-        <h2>Skill'ai dabar <span>${progress.gems.done} / ${progress.gems.total} gem'ų turiu</span></h2>
+        <h2>${t('Skill\'ai dabar')} <span>${t('turiu {0} iš {1}', progress.gems.done, progress.gems.total)}</span></h2>
         ${usable.map((s) => html`
-          <div class=${cx('sk', owned.has(gemKey(s.gem)) && 'is-have')} key=${s.gem}>
+          <div class=${cx('sk', owned.has(gemKey(s.gem)) && 'is-have')} key=${s.gem} ...${hover('gem', { name: s.gem })}>
             ${live
-              ? html`<input type="checkbox" checked=${owned.has(gemKey(s.gem))} onChange=${() => tickGem(gemKey(s.gem))} aria-label=${`${s.gem} – turiu`} />`
+              ? html`<input type="checkbox" checked=${owned.has(gemKey(s.gem))} onChange=${() => tickGem(gemKey(s.gem))} aria-label=${`${s.gem} – ${t('Turiu')}`} />`
               : null}
             <${GemIcon} art=${art} gem=${gem(s.gem)} name=${s.gem} size=${26} />
-            <div><b>${s.gem}</b>${newGems.includes(s.gem) && !owned.has(gemKey(s.gem)) && html`<span class="new">nauja</span>`}
+            <div><b>${s.gem}</b>${newGems.includes(s.gem) && !owned.has(gemKey(s.gem)) && html`<span class="new">${t('nauja')}</span>`}
               ${s.supports.length > 0 && html`<div class="sub">${s.supports.join(', ')}</div>`}</div>
           </div>`)}
-        ${later.length > 0 && html`<p class="sub" style=${{ marginTop: '4px' }}>Netrukus: ${later.map((s) => `${s.gem} (${from(s)} lygis)`).join(', ')}</p>`}
+        ${later.length > 0 && html`<p class="sub" style=${{ marginTop: '4px' }}>${t('Netrukus')}: ${later.map((s) => `${s.gem} (${t('{0} lygis', from(s))})`).join(', ')}</p>`}
       </div>`}
 
     ${weapon && html`
-      <div class="block wpn">
+      <div class="block wpn" ...${hover('item', { item: weapon.now, cls: weapon.cls, next: weapon.next })}>
         <${ItemIcon} item=${weapon.now} box=${44} />
-        <div><h2>Ginklo bazė</h2><div><b>${weapon.now.name}</b></div>
-          ${weapon.next && html`<div class="sub">Kita: ${weapon.next.name} nuo ${weapon.next.level} lygio</div>`}</div>
+        <div><h2>${t('Ginklo bazė')}</h2><div><b>${weapon.now.name}</b></div>
+          ${weapon.next && html`<div class="sub">${t('Kita bazė')}: ${weapon.next.name}, ${t('nuo {0} lygio', weapon.next.level)}</div>`}</div>
       </div>`}
 
     ${rewardsMissedSoFar.length > 0 && html`
       <div class="block">
-        <p class="missed">Palikta atlygių: ${rewardsMissedSoFar.length}</p>
+        <p class="missed">${t('Palikta atlygių: {0}', rewardsMissedSoFar.length)}</p>
         <p class="sub">${rewardsMissedSoFar.slice(0, 3).map((r) => `${r.reward} (${r.area})`).join('; ')}${rewardsMissedSoFar.length > 3 ? '…' : ''}</p>
       </div>`}
   `);

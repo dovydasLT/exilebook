@@ -20,30 +20,9 @@ export function applyEvent(player, event) {
 
 /**
  * Run a list of events (e.g. the tail of the log at start-up).
- * @returns {{player: ReturnType<typeof emptyPlayer>, seen: Record<string, {cls: string, level: number}>}}
+ * @returns {ReturnType<typeof emptyPlayer>}
  */
-export function replay(events) {
-  let player = emptyPlayer();
-  const seen = {};
-  for (const e of events) {
-    player = applyEvent(player, e);
-    if (e.type === 'level') seen[e.name] = { cls: e.cls, level: e.level };
-  }
-  return { player, seen };
-}
-
-/**
- * Saved progress of one character after seeing it at `now.level`.
- * The passive pointer moves forward by the levels gained since last time and never backwards,
- * so reading the same log lines again changes nothing.
- */
-export function updateCharacter(saved, now) {
-  if (!saved || saved.cls !== now.cls) {
-    return { cls: now.cls, level: now.level, buildId: null, passiveIndex: Math.max(0, now.level - 1), doneRewards: [] };
-  }
-  if (now.level <= saved.level) return saved;
-  return { ...saved, level: now.level, passiveIndex: saved.passiveIndex + (now.level - saved.level) };
-}
+export const replay = (events) => events.reduce(applyEvent, emptyPlayer());
 
 /** The build this character should use: its own choice if still valid, else the first of its class. */
 export function pickBuildId(character, builds) {
@@ -53,16 +32,35 @@ export function pickBuildId(character, builds) {
   return sameClass[0]?.id ?? null;
 }
 
-/**
- * Mark a campaign reward done / not done for a character.
- * A reward that grants passive points moves the passive pointer with it.
- */
+/** Mark a campaign reward done / not done for a character. */
 export function toggleReward(character, reward) {
-  const done = character.doneRewards.includes(reward.id);
-  const points = reward.kind === 'passive' ? reward.points ?? 0 : 0;
-  return {
-    ...character,
-    doneRewards: done ? character.doneRewards.filter((id) => id !== reward.id) : [...character.doneRewards, reward.id],
-    passiveIndex: Math.max(0, character.passiveIndex + (done ? -points : points)),
-  };
+  const have = character.doneRewards ?? [];
+  return { ...character, doneRewards: have.includes(reward.id) ? have.filter((id) => id !== reward.id) : [...have, reward.id] };
+}
+
+/** Where a character stands on a build's route, from the points it really has. */
+export function routeState(route, taken = []) {
+  const have = new Set(taken);
+  return { done: route.filter((id) => have.has(id)), next: route.filter((id) => !have.has(id)) };
+}
+
+/** Mark one point taken, or not taken. Any point, in any order: the player may have spent it differently from the build. */
+export function toggleTaken(character, id) {
+  const taken = character.taken ?? [];
+  return taken.includes(id) ? taken.filter((x) => x !== id) : [...taken, id];
+}
+
+/** One step along the route: +1 takes the next point of the build, -1 gives the furthest one back. */
+export function stepTaken(character, route, delta) {
+  const taken = character.taken ?? [];
+  const { done, next } = routeState(route, taken);
+  if (delta > 0) return next.length ? [...taken, next[0]] : taken;
+  return done.length ? taken.filter((x) => x !== done.at(-1)) : taken;
+}
+
+/** Passive points a character has to spend: one per level after the first, plus what quests gave. */
+export function pointBudget(character, campaign) {
+  const ticked = new Set(character.doneRewards ?? []);
+  const fromTicks = campaign.rewards.filter((r) => r.kind === 'passive' && ticked.has(r.id)).reduce((n, r) => n + (r.points ?? 0), 0);
+  return Math.max(0, character.level - 1) + Math.max(character.questPoints ?? 0, fromTicks);
 }

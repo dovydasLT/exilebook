@@ -12,8 +12,11 @@ export const DEFAULT_SETTINGS = {
     toggleMouse: 'Alt+M',
   },
   overlay: { visible: true, corner: 'top-left', scale: 1, opacity: 0.92 },
-  characters: {}, // name -> { cls, level, buildId, passiveIndex, doneRewards, gems, ascDone, visited }
+  characters: {}, // name -> { cls, level, buildId, taken, questPoints, doneRewards, gems, ascDone, visited }
   activeCharacter: null,
+  lang: 'lt',
+  logAt: null, // time of the last log line already counted; null = read the whole log again
+  logWho: null, // who that line belonged to
   seenFullscreenHint: false,
 };
 
@@ -88,6 +91,11 @@ export function createStore(dir) {
       };
       writeJson(settingsPath, next);
       return next;
+    },
+    removeCharacter(name) {
+      const cur = getSettings();
+      const { [name]: _, ...characters } = cur.characters;
+      writeJson(settingsPath, { ...cur, characters, activeCharacter: cur.activeCharacter === name ? Object.keys(characters)[0] ?? null : cur.activeCharacter });
     },
     listBuilds,
     saveBuild,

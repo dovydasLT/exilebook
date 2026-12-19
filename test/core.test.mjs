@@ -116,13 +116,13 @@ test('stageForLevel picks by range and falls back to the nearest stage', () => {
 });
 
 test('adviceFor says there is no build for another class', () => {
-  const state = { cls: 'Shadow', level: 5, areaCode: 'G1_14', passiveIndex: 0, doneRewards: [] };
+  const state = { cls: 'Shadow', level: 5, areaCode: 'G1_14', doneRewards: [] };
   assert.deepEqual(adviceFor(build(), state, data), { noBuild: true });
   assert.deepEqual(adviceFor(null, state, data), { noBuild: true });
 });
 
 test('adviceFor lists the reward in this zone, the ones left behind and the next passives', () => {
-  const state = { cls: 'Duelist', level: 14, areaCode: 'G1_14', passiveIndex: 1, doneRewards: [] };
+  const state = { cls: 'Duelist', level: 14, areaCode: 'G1_14', taken: ['a'], doneRewards: [] };
   const a = adviceFor(build(), state, data);
   assert.deepEqual(a.rewardsHere.map((r) => r.id), ['a1-candlemass']);
   assert.deepEqual(a.rewardsMissedSoFar.map((r) => r.id), ['a1-beira']);
@@ -132,7 +132,7 @@ test('adviceFor lists the reward in this zone, the ones left behind and the next
 });
 
 test('adviceFor hides rewards already marked done and flags gems new in this stage', () => {
-  const state = { cls: 'Duelist', level: 22, areaCode: 'G1_14', passiveIndex: 0, doneRewards: ['a1-beira', 'a1-candlemass'] };
+  const state = { cls: 'Duelist', level: 22, areaCode: 'G1_14', doneRewards: ['a1-beira', 'a1-candlemass'] };
   const a = adviceFor(build(), state, data);
   assert.deepEqual(a.rewardsHere, []);
   assert.deepEqual(a.rewardsMissedSoFar, []);
@@ -140,7 +140,7 @@ test('adviceFor hides rewards already marked done and flags gems new in this sta
 });
 
 test('adviceFor works when the zone is unknown', () => {
-  const state = { cls: 'Duelist', level: 3, areaCode: 'Mystery_1', passiveIndex: 0, doneRewards: [] };
+  const state = { cls: 'Duelist', level: 3, areaCode: 'Mystery_1', doneRewards: [] };
   const a = adviceFor(build(), state, data);
   assert.deepEqual(a.rewardsHere, []);
   assert.deepEqual(a.rewardsMissedSoFar, []);

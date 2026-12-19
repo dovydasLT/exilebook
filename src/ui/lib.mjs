@@ -3,6 +3,8 @@ export {
   h, html, render, useState, useEffect, useLayoutEffect, useRef, useMemo, useCallback,
 } from '../../node_modules/htm/preact/standalone.module.js';
 
+import { t } from '../core/i18n.mjs';
+
 /** Join class names, skipping falsy ones. */
 export const cx = (...names) => names.filter(Boolean).join(' ');
 
@@ -13,9 +15,7 @@ export function gemColour(gem) {
   return attr.length ? 'mix' : 'none';
 }
 
-export const KIND_LT = {
-  small: 'mažas', attribute: 'attribute', notable: 'notable', keystone: 'keystone', jewel: 'jewel lizdas', start: 'pradžia', ascStart: 'pradžia',
-};
+export const kindName = (kind) => ({ small: t('mažas'), jewel: t('jewel lizdas'), start: t('pradžia'), ascStart: t('pradžia') })[kind] ?? kind;
 
 /** Campaign zones only (no hideouts, maps or test areas), in the order they are played. */
 export function campaignAreas(areas) {

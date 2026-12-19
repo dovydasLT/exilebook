@@ -346,7 +346,6 @@ input[type="checkbox"]:disabled { opacity: 0.4; cursor: default; }
 .opts { margin-top: 6px; display: grid; gap: 3px; }
 .opt { display: flex; gap: 8px; align-items: baseline; font-size: 13.5px; color: var(--ash); }
 .opt.is-pick { color: var(--vellum); }
-.opt.is-pick::after { content: "šiam build'ui"; color: var(--verd); font-size: 12px; margin-left: 4px; }
 .todo li { padding: 5px 0 5px 16px; position: relative; color: #c5c9cf; max-width: 80ch; }
 .todo li::before { content: ""; position: absolute; left: 0; top: 0.85em; width: 6px; height: 2px; background: var(--hair); }
 .anote { display: grid; grid-template-columns: 220px minmax(0, 1fr) auto; gap: 12px; padding: 8px 0; border-top: 1px solid var(--hair-soft); align-items: start; }
@@ -397,3 +396,36 @@ input[type="checkbox"]:disabled { opacity: 0.4; cursor: default; }
 .mark { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; font: 600 17px/1 var(--num); color: var(--gilt); box-shadow: inset 0 0 0 1.5px var(--gilt); }
 .mark-spirit { color: var(--int); box-shadow: inset 0 0 0 1.5px var(--int); }
 .mark-late { color: var(--rust); box-shadow: inset 0 0 0 1.5px var(--rust); }
+
+/* ── variants ───────────────────────────────────────── */
+.variants { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 16px; margin-top: 20px; }
+.variant { display: flex; flex-direction: column; gap: 14px; background: var(--slab); border-radius: var(--r-l); box-shadow: inset 0 0 0 1px var(--hair-soft); padding: 18px 20px; }
+.variant.is-mine { box-shadow: inset 0 0 0 1.5px var(--gilt); }
+.variant-head { display: flex; gap: 14px; align-items: center; }
+.variant h2 { font: 650 18px/1.2 var(--display); letter-spacing: -0.01em; }
+.variant-gems { display: flex; gap: 8px; }
+.scores { display: grid; gap: 5px; }
+.score { display: grid; grid-template-columns: 112px 1fr; align-items: center; font-size: 13px; color: var(--ash); }
+.score-bar { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; max-width: 190px; }
+.score-bar i { height: 5px; border-radius: 3px; background: var(--lift); }
+.score-bar i.is-on { background: var(--gilt); }
+.variant-boss { font-size: 13.5px; }
+.variant-boss b { font-weight: 600; }
+.variant-boss p { color: #c5c9cf; }
+.variant-fit { color: var(--ash); font-size: 13px; }
+.variant-acts { display: flex; gap: 8px; align-items: center; margin-top: auto; }
+
+/* ── points: taken, refunded, outside the build ─────── */
+.route-acts { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+.route-note { font-size: 13px; color: var(--ash); margin-top: 8px; }
+.route-extra { padding: 4px 0 8px; border-bottom: 1px solid var(--hair-soft); margin-bottom: 6px; }
+.route-extra h3 { font: 600 13px/1.3 var(--body); color: var(--rust); padding: 6px 8px; }
+.rrow { display: grid; grid-template-columns: minmax(0, 1fr) 22px; align-items: center; padding-right: 6px; }
+.tree-key .k-extra { border-top: 2px solid var(--rust); }
+.opt-pick { color: var(--verd); font-size: 12px; }
+.brand .lang { float: right; margin-top: -5px; letter-spacing: 0; }
+.lang { display: flex; border: 1px solid var(--hair); border-radius: var(--r-s); overflow: hidden; flex: none; }
+.lang button { background: none; border: 0; font-family: var(--body); line-height: 1.3; padding: 4px 8px; cursor: pointer; color: var(--ash); font-size: 12.5px; }
+.lang button.is-on { background: var(--lift); color: var(--vellum); font-weight: 600; }
+.skill-pic, .gear-pic { cursor: help; border-radius: 10px; display: inline-block; }
+.credit a { color: var(--ash); cursor: pointer; text-decoration: underline; text-underline-offset: 2px; word-break: break-all; }

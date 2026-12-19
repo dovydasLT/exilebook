@@ -1,103 +1,634 @@
 {
-  "gameVersion": "1.0.0",
-  "checkedOn": "2026-12-19",
-  "note": "Sudaryta iš 1.0 šaltinių (poe2db, Maxroll, Mobalytics, games.gg, oficialūs patch notes). Eilutės su verified:false šaltiniuose nesutampa.",
-  "acts": [
-    { "act": 1, "title": "Act 1 – Ogham", "town": "Clearfell Encampment", "levelFrom": 1, "levelTo": 15, "boss": "Count Geonor" },
-    { "act": 2, "title": "Act 2 – Vastiri", "town": "The Ardura Caravan", "levelFrom": 16, "levelTo": 31, "boss": "Jamanra" },
-    { "act": 3, "title": "Act 3 – Utzaal", "town": "Ziggurat Encampment", "levelFrom": 33, "levelTo": 45, "boss": "Doryani" },
-    { "act": 4, "title": "Act 4 – Ngamakanui", "town": "Kingsmarch", "levelFrom": 46, "levelTo": 53, "boss": "Tavakai" },
-    { "act": 5, "title": "Act 5 – Oriath", "town": "The Hideaway", "levelFrom": 54, "levelTo": 60, "boss": "Lumerius, the Saviour" },
-    { "act": 6, "title": "Act 6 – The Beast", "town": "All That Remains", "levelFrom": 61, "levelTo": 64, "boss": "The Beast" }
-  ],
-  "rewards": [
-    { "id": "a1-beira", "act": 1, "area": "Clearfell", "areaCode": "G1_2", "kind": "resist", "verified": true,
-      "what": "Nukauk neprivalomą bosą Beira of the Rotten Pack ir panaudok iškritusią Head of the Winter Wolf.", "reward": "+10% to Cold Resistance" },
-    { "id": "a1-crowbell", "act": 1, "area": "Hunting Grounds", "areaCode": "G1_11", "kind": "passive", "points": 2, "verified": true,
-      "what": "Nukauk neprivalomą bosą The Crowbell ir panaudok knygą.", "reward": "+2 Weapon Set Passive Skill Points" },
-    { "id": "a1-king-in-the-mists", "act": 1, "area": "Freythorn", "areaCode": "G1_12", "kind": "spirit", "verified": true,
-      "what": "Neprivaloma zona. Užbaik Ritual altorius, kad pasirodytų The King in the Mists, nukauk jį ir panaudok Gembloom Skull. Pirmą kartą dar duoda Uncut Spirit Gem.", "reward": "+30 to Spirit" },
-    { "id": "a1-lost-lute", "act": 1, "area": "Ogham Farmlands", "areaCode": "G1_13_1", "kind": "passive", "points": 2, "verified": true,
-      "what": "Užduotis The Lost Lute: rask Una's Lute jos namuose šioje zonoje, grąžink Unai mieste ir panaudok Book of Specialisation.", "reward": "+2 Weapon Set Passive Skill Points" },
-    { "id": "a1-candlemass", "act": 1, "area": "Ogham Manor", "areaCode": "G1_15", "kind": "life", "verified": true,
-      "what": "Paspausk Psalm of Madness, kad pažadintum Candlemass, the Living Rite, nukauk jį ir panaudok Candlemass' Essence.", "reward": "+20 to maximum Life" },
-
-    { "id": "a2-kabala", "act": 2, "area": "Keth", "areaCode": "G2_4_1", "kind": "passive", "points": 2, "verified": true,
-      "what": "Nukauk neprivalomą bosą Kabala, Constrictor Queen ir panaudok knygą.", "reward": "+2 Weapon Set Passive Skill Points" },
-    { "id": "a2-relic-altar", "act": 2, "area": "Valley of the Titans", "areaCode": "G2_6", "kind": "choice", "verified": true,
-      "what": "Padėk abi klanų relikvijas ant altoriaus. Kabala Clan Relic krenta iš priešų Keth zonoje, Sun Clan Relic – The Bone Pits. Pasirinkimą galima pakeisti prie altoriaus bet kada.", "reward": "+1 Charm Slot ir vienas iš:",
-      "options": ["30% increased Charm Charges gained", "30% increased Charm Effect Duration"] },
-    { "id": "a2-final-letter", "act": 2, "area": "Deshar", "areaCode": "G2_8", "kind": "passive", "points": 2, "verified": true,
-      "what": "Užduotis Tradition's Toll: paimk Final Letter nuo lavono prie bokšto papėdės (Fallen Dekhara), atiduok Shambrin karavane ir panaudok knygą. Vien pereiti zoną neužtenka.", "reward": "+2 Weapon Set Passive Skill Points" },
-    { "id": "a2-garukhan-shrine", "act": 2, "area": "The Spires of Deshar", "areaCode": "G2_9_2", "kind": "resist", "verified": true,
-      "what": "Rask ir paspausk Sisters of Garukhan šventyklą. Kovos nėra – lengva praeiti pro šalį.", "reward": "+10% to Lightning Resistance" },
-
-    { "id": "a3-silverfist", "act": 3, "area": "Jungle Ruins", "areaCode": "G3_3", "kind": "passive", "points": 2, "verified": true,
-      "what": "Nukauk neprivalomą bosą Mighty Silverfist ir panaudok knygą.", "reward": "+2 Weapon Set Passive Skill Points" },
-    { "id": "a3-venom-draught", "act": 3, "area": "The Venom Crypts", "areaCode": "G3_4", "kind": "choice", "verified": true,
-      "what": "Užduotis The Slithering Dead: neprivaloma zona, įėjimas iš Jungle Ruins. Paimk nuodus nuo lavono kriptose ir nunešk Servi mieste. Pasirinkimo vėliau pakeisti negalima.", "reward": "Vienas iš:",
-      "options": ["25% increased Stun Threshold", "30% increased Elemental Ailment Threshold", "25% increased Mana Regeneration Rate"] },
-    { "id": "a3-blackjaw", "act": 3, "area": "Jiquani's Machinarium", "areaCode": "G3_6_1", "kind": "resist", "verified": true,
-      "what": "Nunešk Small Soul Core prie Stone Altar, kad atsidarytų kelias pas neprivalomą bosą Blackjaw, the Remnant. Nukauk jį ir panaudok The Flame Core.", "reward": "+10% to Fire Resistance" },
-    { "id": "a3-ignagduk", "act": 3, "area": "The Azak Bog", "areaCode": "G3_7", "kind": "spirit", "verified": true,
-      "what": "Neprivaloma zona už The Matlan Waterways. Nukauk Ignagduk, the Bog Witch ir panaudok Gemrot Skull. Pirmą kartą dar duoda Uncut Spirit Gem.", "reward": "+30 to Spirit" },
-    { "id": "a3-blood-sacrifice", "act": 3, "area": "Aggorat", "areaCode": "G3_16", "kind": "passive", "points": 2, "verified": true,
-      "what": "Gauk Sacrificial Heart (krenta iš stambių Vaal priešų Utzaal arba Aggorat zonose), padėk ant Blood Sacrifice altoriaus Aggorat zonoje ir paspausk.", "reward": "+2 Weapon Set Passive Skill Points" },
-
-    { "id": "a4-blind-beast", "act": 4, "area": "Isle of Kin", "areaCode": "G4_1_1", "kind": "other", "verified": false,
-      "what": "Neprivalomas bosas The Blind Beast (Primal Arena). Tikrai duoda Blank Greater Rune. Dalis svetainių dar mini Sulphite Potion su +10% Lightning Resistance, bet patikimi šaltiniai jo nerodo – po kovos pažiūrėk į inventorių.", "reward": "Blank Greater Rune (gal ir +10% to Lightning Resistance – nepatvirtinta)" },
-    { "id": "a4-dark-mists", "act": 4, "area": "Journey's End", "areaCode": "G4_2_2", "kind": "passive", "points": 2, "verified": true,
-      "what": "Užduotis Dark Mists (prasideda Kedge Bay): įveik Captain Hartlin, aktyvuok Karui totemus, kad pasirodytų Omniphobia, Fear Manifest, nukauk, pranešk Tujen ir panaudok Mist-shrouded Tome.", "reward": "+2 Weapon Set Passive Skill Points" },
-    { "id": "a4-tribal-medicine", "act": 4, "area": "Whakapanu Island", "areaCode": "G4_3_1", "kind": "choice", "verified": true,
-      "what": "Užduotis Tribal Medicine: nukauk The Great White One ir nunešk Shark Fin pas Kaimana (Ngakanu arba Karui laive Kingsmarch). Pasirinkimo pakeisti negalima.", "reward": "Vienas iš:",
-      "options": ["Kaom's Lesson: 30% increased Global Armour, Evasion and Energy Shield", "Rakiata's Lesson: +15% of Armour also applies to Elemental Damage; Deflection Rating equal to 12% of Evasion Rating; 12% faster start of Energy Shield Recharge"] },
-    { "id": "a4-silent-hall", "act": 4, "area": "Eye of Hinekora", "areaCode": "G4_4_1", "kind": "other", "verified": true,
-      "what": "Atiduok pagarbą Silent Hall (Navali's Rest).", "reward": "5% increased maximum Mana" },
-    { "id": "a4-tawhoa", "act": 4, "area": "Halls of the Dead", "areaCode": "G4_4_2", "kind": "choice", "verified": true,
-      "what": "Tawhoa's Test – šoninis takas, lengva praleisti. Užbaik ir pasirink tatuiruotę.", "reward": "Vienas iš:", "options": ["+5 to Dexterity", "+5% to Lightning Resistance"] },
-    { "id": "a4-tasalio", "act": 4, "area": "Halls of the Dead", "areaCode": "G4_4_2", "kind": "choice", "verified": true,
-      "what": "Tasalio's Test. Užbaik ir pasirink tatuiruotę.", "reward": "Vienas iš:", "options": ["+5 to Intelligence", "+5% to Cold Resistance"] },
-    { "id": "a4-ngamahu", "act": 4, "area": "Halls of the Dead", "areaCode": "G4_4_2", "kind": "choice", "verified": true,
-      "what": "Ngamahu's Test. Užbaik ir pasirink tatuiruotę.", "reward": "Vienas iš:", "options": ["+5 to Strength", "+5% to Fire Resistance"] },
-    { "id": "a4-yama", "act": 4, "area": "Trial of the Ancestors", "areaCode": "G4_4_3", "kind": "passive", "points": 2, "verified": true,
-      "what": "Pasiekiama per Halls of the Dead. Nukauk Yama the White, paimk Silver Coin, pakalbėk su Hinekora/Navali ir panaudok Tattoo of Hinekora.", "reward": "+2 Weapon Set Passive Skill Points" },
-    { "id": "a4-goddess-of-justice", "act": 4, "area": "Abandoned Prison", "areaCode": "G4_5_1", "kind": "choice", "verified": true,
-      "what": "Rask Goddess of Justice statulą užrakintoje koplyčioje (reikia Chapel Key iš tos pačios zonos) ir pasirink. Vėliau galima pakeisti.", "reward": "Vienas iš:",
-      "options": ["30% increased Life Recovery from Flasks", "30% increased Mana Recovery from Flasks"] },
-
-    { "id": "a5-cisterns", "act": 5, "area": "The Cisterns", "areaCode": "G5_3_1", "kind": "life", "verified": true,
-      "what": "Užduotis Restoring the Supply (duoda Elwynian mieste): rask Waterwheel, sunaikink jį blokuojančius Roach Nests, grįžk pas Elwynian ir išgerk Mysterious Vial.", "reward": "5% increased maximum Life" },
-    { "id": "a5-thrax", "act": 5, "area": "The Grand Arena", "areaCode": "G5_6", "kind": "passive", "points": 2, "verified": true,
-      "what": "Užduotis Dear Veronica: šoninė zona, įėjimas iš Plaza of Patrons. Nukauk Thrax, Cyclops of Trarthus, paimk Veronica, grįžk į The Hideaway ir panaudok Book of Specialisation.", "reward": "+2 Weapon Set Passive Skill Points" },
-    { "id": "a5-blighted-crypt", "act": 5, "area": "Blighted Crypt", "areaCode": "G5_8_2", "kind": "spirit", "verified": true,
-      "what": "Užduotis The Blighted: šoninė zona, įėjimas iš The Hallowed Tombs. Sunaikink Heart of the Blight, nukauk Blighted Revulsion ir panaudok Gemcrust Skull.", "reward": "+40 to Spirit" },
-    { "id": "a5-armando", "act": 5, "area": "Den of Pleasure", "areaCode": "G5_4", "kind": "passive", "points": 2, "verified": true,
-      "what": "Užduotis Pleasure and Pain: šoninė zona, įėjimas iš Fallen Estates arba (greičiau) iš The Undercroft. Nukauk Armando, the Showman ir panaudok knygą.", "reward": "+2 Weapon Set Passive Skill Points" },
-
-    { "id": "a6-oriana", "act": 6, "area": "Oriana's Dream", "areaCode": "G6_5", "kind": "passive", "points": 2, "verified": true,
-      "what": "Pagrindinis kelias, praleisti neįmanoma. Išvalyk Asala's, Doryani's ir Tavakai's Dream, tada nukauk Oriana, the Fractured. Panaudok knygą arba patikrink medį, jei taškai duoti iškart.", "reward": "+2 Weapon Set Passive Skill Points" },
-    { "id": "a6-the-beast", "act": 6, "area": "Nexus of Nightmare", "areaCode": "G6_6_2", "kind": "passive", "points": 2, "verified": true,
-      "what": "Nukauk The Beast, sek užduotį į The Ziggurat Refuge ir pakalbėk su Doryani. Šaltiniai nesutaria, ar knyga iškrenta iš boso skrynios, ar ją duoda Doryani – patikrink abu.", "reward": "+2 Weapon Set Passive Skill Points" }
-  ],
-  "steps": [
-    { "act": 1, "text": "Pirmas Uncut Skill Gem – atlygis pasiekus Clearfell. Gem'ai pjaunami iš karto per gem'ų langą, jokio stalo nereikia." },
-    { "act": 1, "text": "Pirmi Uncut Support Gem'ai: The Devourer (Mud Burrow, neprivaloma), užduotys Sorrow Among Stones ir The Mad Wolf of Ogham." },
-    { "act": 1, "text": "Pirmas Uncut Spirit Gem – iš The King in the Mists (Freythorn). Be jo +30 Spirit nėra kur panaudoti." },
-    { "act": 1, "text": "Salvaging Bench: užduotis Finding the Forge – rask Renly's Smithing Tools Ogham Village zonoje ir grąžink Renly." },
-    { "act": 1, "text": "Pasirinkimai: Ominous Altars (Freythorn) duoda Ruby, Sapphire arba Topaz Charm; Blank Runes – Lesser Rune pasirinktinai." },
-    { "act": 2, "text": "Ascendancy 1 (taškai 1–2): nukauk Balbala, the Traitor (Traitor's Passage, už užantspauduotų durų), gauk Balbala's Barya ir pereik Trial of the Sekhemas. Čia pasirenki ascendancy klasę." },
-    { "act": 2, "text": "Uncut Spirit Gem: auksinė skrynia The Lost City zonoje; dar vienas iš pirmo Rattlecage, the Earthbreaker nužudymo." },
-    { "act": 2, "text": "The Hooded One mieste: nemokamas identifikavimas, pasyvų grąžinimas už auksą, o nuo 1.0 – ir supjauto gem'o keitimas atgal į uncut." },
-    { "act": 3, "text": "Ascendancy 2 (taškai 3–4): nukauk Xyclucian, the Chimera (Chimeral Wetlands), gauk Chimeral Inscribed Ultimatum ir panaudok jį The Temple of Chaos toje pačioje zonoje (Trial of Chaos)." },
-    { "act": 3, "text": "Reforging Bench (1.0 pavadinta Forgemaster's Workbench): nukauk Mektul, the Forgemaster (The Molten Vault, neprivaloma, per The Drowned City) ir pakalbėk su Oswald." },
-    { "act": 3, "text": "Sandswept Marsh: paspausk krepšį prie Orok Campfire – garantuotas Lesser Jeweller's Orb." },
-    { "act": 4, "text": "Ascendancy bandymo šiame akte nėra. Salas galima eiti bet kokia tvarka; Ngakanu ir Arastas verta palikti pabaigai." },
-    { "act": 4, "text": "Pasirinkimai: Shrike Island – žiedas (Ruby/Sapphire/Topaz/Amethyst); Abandoned Prison – amuletas (Amber/Jade/Lapis); Blank Greater Rune iš The Blind Beast." },
-    { "act": 4, "text": "Runeforging: surink keturias žemėlapio dalis (Whakapanu Island, Shrike Island, Isle of Kin, Kedge Bay) ir užbaik The Runeseeker Plunder's Point zonoje." },
-    { "act": 5, "text": "Visi keturi šio akto nuolatiniai atlygiai yra šoninėse zonose – pagrindinė užduotis į jas neveda. Padaryk juos prieš Lumerius, the Saviour." },
-    { "act": 5, "text": "Pagrindinė užduotis Pinned Down leidžia pasirinkti batus." },
-    { "act": 6, "text": "Trys sapnų zonos (Asala, Doryani, Tavakai) bet kokia tvarka, tada Oriana's Dream, Domain of the Beast ir Nexus of Nightmare." },
-    { "act": 6, "text": "Po The Beast: pakalbėk su Doryani ir keliauk į The Ziggurat Refuge – ten paskutiniai 2 taškai ir Atlas." },
-    { "act": 6, "text": "Ascendancy 3 (taškai 5–6): Djinn Barya 60+ lygio su 3 aukštais arba Inscribed Ultimatum 75+ lygio su 10 raundų. Ascendancy 4 (taškai 7–8): Barya 75+ su 4 aukštais ir Zarokh, arba 10 raundų + trys Fate fragmentai ir Trialmaster." }
-  ]
+ "gameVersion": "1.0.0",
+ "checkedOn": "2026-12-19",
+ "note": "Sudaryta iš 1.0 šaltinių (poe2db, Maxroll, Mobalytics, games.gg, oficialūs patch notes). Eilutės su verified:false šaltiniuose nesutampa.",
+ "acts": [
+  {
+   "act": 1,
+   "title": "Act 1 – Ogham",
+   "town": "Clearfell Encampment",
+   "levelFrom": 1,
+   "levelTo": 15,
+   "boss": "Count Geonor"
+  },
+  {
+   "act": 2,
+   "title": "Act 2 – Vastiri",
+   "town": "The Ardura Caravan",
+   "levelFrom": 16,
+   "levelTo": 31,
+   "boss": "Jamanra"
+  },
+  {
+   "act": 3,
+   "title": "Act 3 – Utzaal",
+   "town": "Ziggurat Encampment",
+   "levelFrom": 33,
+   "levelTo": 45,
+   "boss": "Doryani"
+  },
+  {
+   "act": 4,
+   "title": "Act 4 – Ngamakanui",
+   "town": "Kingsmarch",
+   "levelFrom": 46,
+   "levelTo": 53,
+   "boss": "Tavakai"
+  },
+  {
+   "act": 5,
+   "title": "Act 5 – Oriath",
+   "town": "The Hideaway",
+   "levelFrom": 54,
+   "levelTo": 60,
+   "boss": "Lumerius, the Saviour"
+  },
+  {
+   "act": 6,
+   "title": "Act 6 – The Beast",
+   "town": "All That Remains",
+   "levelFrom": 61,
+   "levelTo": 64,
+   "boss": "The Beast"
+  }
+ ],
+ "rewards": [
+  {
+   "id": "a1-beira",
+   "act": 1,
+   "area": "Clearfell",
+   "areaCode": "G1_2",
+   "kind": "resist",
+   "verified": true,
+   "what": {
+    "lt": "Nukauk neprivalomą bosą Beira of the Rotten Pack ir panaudok iškritusią Head of the Winter Wolf.",
+    "en": "Kill the optional boss Beira of the Rotten Pack and use the Head of the Winter Wolf it drops."
+   },
+   "reward": "+10% to Cold Resistance"
+  },
+  {
+   "id": "a1-crowbell",
+   "act": 1,
+   "area": "Hunting Grounds",
+   "areaCode": "G1_11",
+   "kind": "passive",
+   "points": 2,
+   "verified": true,
+   "what": {
+    "lt": "Nukauk neprivalomą bosą The Crowbell ir panaudok knygą.",
+    "en": "Kill the optional boss The Crowbell and use the book."
+   },
+   "reward": "+2 Weapon Set Passive Skill Points"
+  },
+  {
+   "id": "a1-king-in-the-mists",
+   "act": 1,
+   "area": "Freythorn",
+   "areaCode": "G1_12",
+   "kind": "spirit",
+   "verified": true,
+   "what": {
+    "lt": "Neprivaloma zona. Užbaik Ritual altorius, kad pasirodytų The King in the Mists, nukauk jį ir panaudok Gembloom Skull. Pirmą kartą dar duoda Uncut Spirit Gem.",
+    "en": "Optional zone. Finish the Ritual altars so The King in the Mists appears, kill him and use the Gembloom Skull. The first kill also gives an Uncut Spirit Gem."
+   },
+   "reward": "+30 to Spirit"
+  },
+  {
+   "id": "a1-lost-lute",
+   "act": 1,
+   "area": "Ogham Farmlands",
+   "areaCode": "G1_13_1",
+   "kind": "passive",
+   "points": 2,
+   "verified": true,
+   "what": {
+    "lt": "Užduotis The Lost Lute: rask Una's Lute jos namuose šioje zonoje, grąžink Unai mieste ir panaudok Book of Specialisation.",
+    "en": "Quest The Lost Lute: find Una's Lute in her house in this zone, bring it to Una in town and use the Book of Specialisation."
+   },
+   "reward": "+2 Weapon Set Passive Skill Points"
+  },
+  {
+   "id": "a1-candlemass",
+   "act": 1,
+   "area": "Ogham Manor",
+   "areaCode": "G1_15",
+   "kind": "life",
+   "verified": true,
+   "what": {
+    "lt": "Paspausk Psalm of Madness, kad pažadintum Candlemass, the Living Rite, nukauk jį ir panaudok Candlemass' Essence.",
+    "en": "Click the Psalm of Madness to wake Candlemass, the Living Rite, kill it and use Candlemass' Essence."
+   },
+   "reward": "+20 to maximum Life"
+  },
+  {
+   "id": "a2-kabala",
+   "act": 2,
+   "area": "Keth",
+   "areaCode": "G2_4_1",
+   "kind": "passive",
+   "points": 2,
+   "verified": true,
+   "what": {
+    "lt": "Nukauk neprivalomą bosą Kabala, Constrictor Queen ir panaudok knygą.",
+    "en": "Kill the optional boss Kabala, Constrictor Queen and use the book."
+   },
+   "reward": "+2 Weapon Set Passive Skill Points"
+  },
+  {
+   "id": "a2-relic-altar",
+   "act": 2,
+   "area": "Valley of the Titans",
+   "areaCode": "G2_6",
+   "kind": "choice",
+   "verified": true,
+   "what": {
+    "lt": "Padėk abi klanų relikvijas ant altoriaus. Kabala Clan Relic krenta iš priešų Keth zonoje, Sun Clan Relic – The Bone Pits. Pasirinkimą galima pakeisti prie altoriaus bet kada.",
+    "en": "Place both clan relics on the altar. Kabala Clan Relic drops from enemies in Keth, Sun Clan Relic in The Bone Pits. You can change the choice at the altar at any time."
+   },
+   "reward": {
+    "lt": "+1 Charm Slot ir vienas iš:",
+    "en": "+1 Charm Slot and one of:"
+   },
+   "options": [
+    "30% increased Charm Charges gained",
+    "30% increased Charm Effect Duration"
+   ]
+  },
+  {
+   "id": "a2-final-letter",
+   "act": 2,
+   "area": "Deshar",
+   "areaCode": "G2_8",
+   "kind": "passive",
+   "points": 2,
+   "verified": true,
+   "what": {
+    "lt": "Užduotis Tradition's Toll: paimk Final Letter nuo lavono prie bokšto papėdės (Fallen Dekhara), atiduok Shambrin karavane ir panaudok knygą. Vien pereiti zoną neužtenka.",
+    "en": "Quest Tradition's Toll: take the Final Letter from the body at the foot of the tower (Fallen Dekhara), give it to Shambrin in the caravan and use the book. Walking through the zone is not enough."
+   },
+   "reward": "+2 Weapon Set Passive Skill Points"
+  },
+  {
+   "id": "a2-garukhan-shrine",
+   "act": 2,
+   "area": "The Spires of Deshar",
+   "areaCode": "G2_9_2",
+   "kind": "resist",
+   "verified": true,
+   "what": {
+    "lt": "Rask ir paspausk Sisters of Garukhan šventyklą. Kovos nėra – lengva praeiti pro šalį.",
+    "en": "Find and click the Sisters of Garukhan shrine. There is no fight, so it is easy to walk past."
+   },
+   "reward": "+10% to Lightning Resistance"
+  },
+  {
+   "id": "a3-silverfist",
+   "act": 3,
+   "area": "Jungle Ruins",
+   "areaCode": "G3_3",
+   "kind": "passive",
+   "points": 2,
+   "verified": true,
+   "what": {
+    "lt": "Nukauk neprivalomą bosą Mighty Silverfist ir panaudok knygą.",
+    "en": "Kill the optional boss Mighty Silverfist and use the book."
+   },
+   "reward": "+2 Weapon Set Passive Skill Points"
+  },
+  {
+   "id": "a3-venom-draught",
+   "act": 3,
+   "area": "The Venom Crypts",
+   "areaCode": "G3_4",
+   "kind": "choice",
+   "verified": true,
+   "what": {
+    "lt": "Užduotis The Slithering Dead: neprivaloma zona, įėjimas iš Jungle Ruins. Paimk nuodus nuo lavono kriptose ir nunešk Servi mieste. Pasirinkimo vėliau pakeisti negalima.",
+    "en": "Quest The Slithering Dead: optional zone, entrance from Jungle Ruins. Take the venom from the body in the crypts and bring it to Servi in town. The choice cannot be changed later."
+   },
+   "reward": {
+    "lt": "Vienas iš:",
+    "en": "One of:"
+   },
+   "options": [
+    "25% increased Stun Threshold",
+    "30% increased Elemental Ailment Threshold",
+    "25% increased Mana Regeneration Rate"
+   ]
+  },
+  {
+   "id": "a3-blackjaw",
+   "act": 3,
+   "area": "Jiquani's Machinarium",
+   "areaCode": "G3_6_1",
+   "kind": "resist",
+   "verified": true,
+   "what": {
+    "lt": "Nunešk Small Soul Core prie Stone Altar, kad atsidarytų kelias pas neprivalomą bosą Blackjaw, the Remnant. Nukauk jį ir panaudok The Flame Core.",
+    "en": "Bring a Small Soul Core to the Stone Altar to open the way to the optional boss Blackjaw, the Remnant. Kill it and use The Flame Core."
+   },
+   "reward": "+10% to Fire Resistance"
+  },
+  {
+   "id": "a3-ignagduk",
+   "act": 3,
+   "area": "The Azak Bog",
+   "areaCode": "G3_7",
+   "kind": "spirit",
+   "verified": true,
+   "what": {
+    "lt": "Neprivaloma zona už The Matlan Waterways. Nukauk Ignagduk, the Bog Witch ir panaudok Gemrot Skull. Pirmą kartą dar duoda Uncut Spirit Gem.",
+    "en": "Optional zone beyond The Matlan Waterways. Kill Ignagduk, the Bog Witch and use the Gemrot Skull. The first kill also gives an Uncut Spirit Gem."
+   },
+   "reward": "+30 to Spirit"
+  },
+  {
+   "id": "a3-blood-sacrifice",
+   "act": 3,
+   "area": "Aggorat",
+   "areaCode": "G3_16",
+   "kind": "passive",
+   "points": 2,
+   "verified": true,
+   "what": {
+    "lt": "Gauk Sacrificial Heart (krenta iš stambių Vaal priešų Utzaal arba Aggorat zonose), padėk ant Blood Sacrifice altoriaus Aggorat zonoje ir paspausk.",
+    "en": "Get a Sacrificial Heart (drops from large Vaal enemies in Utzaal or Aggorat), place it on the Blood Sacrifice altar in Aggorat and click it."
+   },
+   "reward": "+2 Weapon Set Passive Skill Points"
+  },
+  {
+   "id": "a4-blind-beast",
+   "act": 4,
+   "area": "Isle of Kin",
+   "areaCode": "G4_1_1",
+   "kind": "other",
+   "verified": false,
+   "what": {
+    "lt": "Neprivalomas bosas The Blind Beast (Primal Arena). Tikrai duoda Blank Greater Rune. Dalis svetainių dar mini Sulphite Potion su +10% Lightning Resistance, bet patikimi šaltiniai jo nerodo – po kovos pažiūrėk į inventorių.",
+    "en": "Optional boss The Blind Beast (Primal Arena). It certainly gives a Blank Greater Rune. Some sites also mention a Sulphite Potion with +10% Lightning Resistance, but reliable sources do not show it: check your inventory after the fight."
+   },
+   "reward": {
+    "lt": "Blank Greater Rune (gal ir +10% to Lightning Resistance – nepatvirtinta)",
+    "en": "Blank Greater Rune (maybe +10% to Lightning Resistance too, unconfirmed)"
+   }
+  },
+  {
+   "id": "a4-dark-mists",
+   "act": 4,
+   "area": "Journey's End",
+   "areaCode": "G4_2_2",
+   "kind": "passive",
+   "points": 2,
+   "verified": true,
+   "what": {
+    "lt": "Užduotis Dark Mists (prasideda Kedge Bay): įveik Captain Hartlin, aktyvuok Karui totemus, kad pasirodytų Omniphobia, Fear Manifest, nukauk, pranešk Tujen ir panaudok Mist-shrouded Tome.",
+    "en": "Quest Dark Mists (starts in Kedge Bay): defeat Captain Hartlin, activate the Karui totems so Omniphobia, Fear Manifest appears, kill it, tell Tujen and use the Mist-shrouded Tome."
+   },
+   "reward": "+2 Weapon Set Passive Skill Points"
+  },
+  {
+   "id": "a4-tribal-medicine",
+   "act": 4,
+   "area": "Whakapanu Island",
+   "areaCode": "G4_3_1",
+   "kind": "choice",
+   "verified": true,
+   "what": {
+    "lt": "Užduotis Tribal Medicine: nukauk The Great White One ir nunešk Shark Fin pas Kaimana (Ngakanu arba Karui laive Kingsmarch). Pasirinkimo pakeisti negalima.",
+    "en": "Quest Tribal Medicine: kill The Great White One and bring the Shark Fin to Kaimana (Ngakanu, or the Karui ship in Kingsmarch). The choice cannot be changed."
+   },
+   "reward": {
+    "lt": "Vienas iš:",
+    "en": "One of:"
+   },
+   "options": [
+    "Kaom's Lesson: 30% increased Global Armour, Evasion and Energy Shield",
+    "Rakiata's Lesson: +15% of Armour also applies to Elemental Damage; Deflection Rating equal to 12% of Evasion Rating; 12% faster start of Energy Shield Recharge"
+   ]
+  },
+  {
+   "id": "a4-silent-hall",
+   "act": 4,
+   "area": "Eye of Hinekora",
+   "areaCode": "G4_4_1",
+   "kind": "other",
+   "verified": true,
+   "what": {
+    "lt": "Atiduok pagarbą Silent Hall (Navali's Rest).",
+    "en": "Pay your respects at the Silent Hall (Navali's Rest)."
+   },
+   "reward": "5% increased maximum Mana"
+  },
+  {
+   "id": "a4-tawhoa",
+   "act": 4,
+   "area": "Halls of the Dead",
+   "areaCode": "G4_4_2",
+   "kind": "choice",
+   "verified": true,
+   "what": {
+    "lt": "Tawhoa's Test – šoninis takas, lengva praleisti. Užbaik ir pasirink tatuiruotę.",
+    "en": "Tawhoa's Test: a side path that is easy to miss. Finish it and pick a tattoo."
+   },
+   "reward": {
+    "lt": "Vienas iš:",
+    "en": "One of:"
+   },
+   "options": [
+    "+5 to Dexterity",
+    "+5% to Lightning Resistance"
+   ]
+  },
+  {
+   "id": "a4-tasalio",
+   "act": 4,
+   "area": "Halls of the Dead",
+   "areaCode": "G4_4_2",
+   "kind": "choice",
+   "verified": true,
+   "what": {
+    "lt": "Tasalio's Test. Užbaik ir pasirink tatuiruotę.",
+    "en": "Tasalio's Test. Finish it and pick a tattoo."
+   },
+   "reward": {
+    "lt": "Vienas iš:",
+    "en": "One of:"
+   },
+   "options": [
+    "+5 to Intelligence",
+    "+5% to Cold Resistance"
+   ]
+  },
+  {
+   "id": "a4-ngamahu",
+   "act": 4,
+   "area": "Halls of the Dead",
+   "areaCode": "G4_4_2",
+   "kind": "choice",
+   "verified": true,
+   "what": {
+    "lt": "Ngamahu's Test. Užbaik ir pasirink tatuiruotę.",
+    "en": "Ngamahu's Test. Finish it and pick a tattoo."
+   },
+   "reward": {
+    "lt": "Vienas iš:",
+    "en": "One of:"
+   },
+   "options": [
+    "+5 to Strength",
+    "+5% to Fire Resistance"
+   ]
+  },
+  {
+   "id": "a4-yama",
+   "act": 4,
+   "area": "Trial of the Ancestors",
+   "areaCode": "G4_4_3",
+   "kind": "passive",
+   "points": 2,
+   "verified": true,
+   "what": {
+    "lt": "Pasiekiama per Halls of the Dead. Nukauk Yama the White, paimk Silver Coin, pakalbėk su Hinekora/Navali ir panaudok Tattoo of Hinekora.",
+    "en": "Reached through Halls of the Dead. Kill Yama the White, take the Silver Coin, talk to Hinekora/Navali and use the Tattoo of Hinekora."
+   },
+   "reward": "+2 Weapon Set Passive Skill Points"
+  },
+  {
+   "id": "a4-goddess-of-justice",
+   "act": 4,
+   "area": "Abandoned Prison",
+   "areaCode": "G4_5_1",
+   "kind": "choice",
+   "verified": true,
+   "what": {
+    "lt": "Rask Goddess of Justice statulą užrakintoje koplyčioje (reikia Chapel Key iš tos pačios zonos) ir pasirink. Vėliau galima pakeisti.",
+    "en": "Find the Goddess of Justice statue in the locked chapel (needs the Chapel Key from the same zone) and choose. You can change it later."
+   },
+   "reward": {
+    "lt": "Vienas iš:",
+    "en": "One of:"
+   },
+   "options": [
+    "30% increased Life Recovery from Flasks",
+    "30% increased Mana Recovery from Flasks"
+   ]
+  },
+  {
+   "id": "a5-cisterns",
+   "act": 5,
+   "area": "The Cisterns",
+   "areaCode": "G5_3_1",
+   "kind": "life",
+   "verified": true,
+   "what": {
+    "lt": "Užduotis Restoring the Supply (duoda Elwynian mieste): rask Waterwheel, sunaikink jį blokuojančius Roach Nests, grįžk pas Elwynian ir išgerk Mysterious Vial.",
+    "en": "Quest Restoring the Supply (from Elwynian in town): find the Waterwheel, destroy the Roach Nests blocking it, return to Elwynian and drink the Mysterious Vial."
+   },
+   "reward": "5% increased maximum Life"
+  },
+  {
+   "id": "a5-thrax",
+   "act": 5,
+   "area": "The Grand Arena",
+   "areaCode": "G5_6",
+   "kind": "passive",
+   "points": 2,
+   "verified": true,
+   "what": {
+    "lt": "Užduotis Dear Veronica: šoninė zona, įėjimas iš Plaza of Patrons. Nukauk Thrax, Cyclops of Trarthus, paimk Veronica, grįžk į The Hideaway ir panaudok Book of Specialisation.",
+    "en": "Quest Dear Veronica: side zone, entrance from Plaza of Patrons. Kill Thrax, Cyclops of Trarthus, take Veronica, return to The Hideaway and use the Book of Specialisation."
+   },
+   "reward": "+2 Weapon Set Passive Skill Points"
+  },
+  {
+   "id": "a5-blighted-crypt",
+   "act": 5,
+   "area": "Blighted Crypt",
+   "areaCode": "G5_8_2",
+   "kind": "spirit",
+   "verified": true,
+   "what": {
+    "lt": "Užduotis The Blighted: šoninė zona, įėjimas iš The Hallowed Tombs. Sunaikink Heart of the Blight, nukauk Blighted Revulsion ir panaudok Gemcrust Skull.",
+    "en": "Quest The Blighted: side zone, entrance from The Hallowed Tombs. Destroy the Heart of the Blight, kill the Blighted Revulsion and use the Gemcrust Skull."
+   },
+   "reward": "+40 to Spirit"
+  },
+  {
+   "id": "a5-armando",
+   "act": 5,
+   "area": "Den of Pleasure",
+   "areaCode": "G5_4",
+   "kind": "passive",
+   "points": 2,
+   "verified": true,
+   "what": {
+    "lt": "Užduotis Pleasure and Pain: šoninė zona, įėjimas iš Fallen Estates arba (greičiau) iš The Undercroft. Nukauk Armando, the Showman ir panaudok knygą.",
+    "en": "Quest Pleasure and Pain: side zone, entrance from Fallen Estates or (faster) The Undercroft. Kill Armando, the Showman and use the book."
+   },
+   "reward": "+2 Weapon Set Passive Skill Points"
+  },
+  {
+   "id": "a6-oriana",
+   "act": 6,
+   "area": "Oriana's Dream",
+   "areaCode": "G6_5",
+   "kind": "passive",
+   "points": 2,
+   "verified": true,
+   "what": {
+    "lt": "Pagrindinis kelias, praleisti neįmanoma. Išvalyk Asala's, Doryani's ir Tavakai's Dream, tada nukauk Oriana, the Fractured. Panaudok knygą arba patikrink medį, jei taškai duoti iškart.",
+    "en": "Main path, cannot be missed. Clear Asala's, Doryani's and Tavakai's Dream, then kill Oriana, the Fractured. Use the book, or check the tree in case the points were given at once."
+   },
+   "reward": "+2 Weapon Set Passive Skill Points"
+  },
+  {
+   "id": "a6-the-beast",
+   "act": 6,
+   "area": "Nexus of Nightmare",
+   "areaCode": "G6_6_2",
+   "kind": "passive",
+   "points": 2,
+   "verified": true,
+   "what": {
+    "lt": "Nukauk The Beast, sek užduotį į The Ziggurat Refuge ir pakalbėk su Doryani. Šaltiniai nesutaria, ar knyga iškrenta iš boso skrynios, ar ją duoda Doryani – patikrink abu.",
+    "en": "Kill The Beast, follow the quest to The Ziggurat Refuge and talk to Doryani. Sources disagree on whether the book drops from the boss's chest or comes from Doryani: check both."
+   },
+   "reward": "+2 Weapon Set Passive Skill Points"
+  }
+ ],
+ "steps": [
+  {
+   "act": 1,
+   "text": {
+    "lt": "Pirmas Uncut Skill Gem – atlygis pasiekus Clearfell. Gem'ai pjaunami iš karto per gem'ų langą, jokio stalo nereikia.",
+    "en": "First Uncut Skill Gem: the reward for reaching Clearfell. Gems are cut straight from the gem window, no bench needed."
+   }
+  },
+  {
+   "act": 1,
+   "text": {
+    "lt": "Pirmi Uncut Support Gem'ai: The Devourer (Mud Burrow, neprivaloma), užduotys Sorrow Among Stones ir The Mad Wolf of Ogham.",
+    "en": "First Uncut Support Gems: The Devourer (Mud Burrow, optional), and the quests Sorrow Among Stones and The Mad Wolf of Ogham."
+   }
+  },
+  {
+   "act": 1,
+   "text": {
+    "lt": "Pirmas Uncut Spirit Gem – iš The King in the Mists (Freythorn). Be jo +30 Spirit nėra kur panaudoti.",
+    "en": "First Uncut Spirit Gem: from The King in the Mists (Freythorn). Without it there is nothing to spend the +30 Spirit on."
+   }
+  },
+  {
+   "act": 1,
+   "text": {
+    "lt": "Salvaging Bench: užduotis Finding the Forge – rask Renly's Smithing Tools Ogham Village zonoje ir grąžink Renly.",
+    "en": "Salvaging Bench: quest Finding the Forge. Find Renly's Smithing Tools in Ogham Village and return them to Renly."
+   }
+  },
+  {
+   "act": 1,
+   "text": {
+    "lt": "Pasirinkimai: Ominous Altars (Freythorn) duoda Ruby, Sapphire arba Topaz Charm; Blank Runes – Lesser Rune pasirinktinai.",
+    "en": "Choices: Ominous Altars (Freythorn) give a Ruby, Sapphire or Topaz Charm; Blank Runes give a Lesser Rune of your choice."
+   }
+  },
+  {
+   "act": 2,
+   "text": {
+    "lt": "Ascendancy 1 (taškai 1–2): nukauk Balbala, the Traitor (Traitor's Passage, už užantspauduotų durų), gauk Balbala's Barya ir pereik Trial of the Sekhemas. Čia pasirenki ascendancy klasę.",
+    "en": "Ascendancy 1 (points 1–2): kill Balbala, the Traitor (Traitor's Passage, behind the sealed door), get Balbala's Barya and finish the Trial of the Sekhemas. This is where you choose your ascendancy."
+   }
+  },
+  {
+   "act": 2,
+   "text": {
+    "lt": "Uncut Spirit Gem: auksinė skrynia The Lost City zonoje; dar vienas iš pirmo Rattlecage, the Earthbreaker nužudymo.",
+    "en": "Uncut Spirit Gem: a golden chest in The Lost City; another from the first kill of Rattlecage, the Earthbreaker."
+   }
+  },
+  {
+   "act": 2,
+   "text": {
+    "lt": "The Hooded One mieste: nemokamas identifikavimas, pasyvų grąžinimas už auksą, o nuo 1.0 – ir supjauto gem'o keitimas atgal į uncut.",
+    "en": "The Hooded One in town: free identification, passive refunds for gold and, since 1.0, turning a cut gem back into an uncut one."
+   }
+  },
+  {
+   "act": 3,
+   "text": {
+    "lt": "Ascendancy 2 (taškai 3–4): nukauk Xyclucian, the Chimera (Chimeral Wetlands), gauk Chimeral Inscribed Ultimatum ir panaudok jį The Temple of Chaos toje pačioje zonoje (Trial of Chaos).",
+    "en": "Ascendancy 2 (points 3–4): kill Xyclucian, the Chimera (Chimeral Wetlands), get the Chimeral Inscribed Ultimatum and use it at The Temple of Chaos in the same zone (Trial of Chaos)."
+   }
+  },
+  {
+   "act": 3,
+   "text": {
+    "lt": "Reforging Bench (1.0 pavadinta Forgemaster's Workbench): nukauk Mektul, the Forgemaster (The Molten Vault, neprivaloma, per The Drowned City) ir pakalbėk su Oswald.",
+    "en": "Reforging Bench (called Forgemaster's Workbench in 1.0): kill Mektul, the Forgemaster (The Molten Vault, optional, through The Drowned City) and talk to Oswald."
+   }
+  },
+  {
+   "act": 3,
+   "text": {
+    "lt": "Sandswept Marsh: paspausk krepšį prie Orok Campfire – garantuotas Lesser Jeweller's Orb.",
+    "en": "Sandswept Marsh: click the basket at the Orok Campfire for a guaranteed Lesser Jeweller's Orb."
+   }
+  },
+  {
+   "act": 4,
+   "text": {
+    "lt": "Ascendancy bandymo šiame akte nėra. Salas galima eiti bet kokia tvarka; Ngakanu ir Arastas verta palikti pabaigai.",
+    "en": "There is no ascendancy trial in this act. The islands can be done in any order; leave Ngakanu and Arastas for last."
+   }
+  },
+  {
+   "act": 4,
+   "text": {
+    "lt": "Pasirinkimai: Shrike Island – žiedas (Ruby/Sapphire/Topaz/Amethyst); Abandoned Prison – amuletas (Amber/Jade/Lapis); Blank Greater Rune iš The Blind Beast.",
+    "en": "Choices: Shrike Island gives a ring (Ruby/Sapphire/Topaz/Amethyst); Abandoned Prison an amulet (Amber/Jade/Lapis); a Blank Greater Rune from The Blind Beast."
+   }
+  },
+  {
+   "act": 4,
+   "text": {
+    "lt": "Runeforging: surink keturias žemėlapio dalis (Whakapanu Island, Shrike Island, Isle of Kin, Kedge Bay) ir užbaik The Runeseeker Plunder's Point zonoje.",
+    "en": "Runeforging: collect the four map pieces (Whakapanu Island, Shrike Island, Isle of Kin, Kedge Bay) and finish The Runeseeker in Plunder's Point."
+   }
+  },
+  {
+   "act": 5,
+   "text": {
+    "lt": "Visi keturi šio akto nuolatiniai atlygiai yra šoninėse zonose – pagrindinė užduotis į jas neveda. Padaryk juos prieš Lumerius, the Saviour.",
+    "en": "All four permanent rewards of this act are in side zones the main quest never sends you to. Do them before Lumerius, the Saviour."
+   }
+  },
+  {
+   "act": 5,
+   "text": {
+    "lt": "Pagrindinė užduotis Pinned Down leidžia pasirinkti batus.",
+    "en": "The main quest Pinned Down lets you choose boots."
+   }
+  },
+  {
+   "act": 6,
+   "text": {
+    "lt": "Trys sapnų zonos (Asala, Doryani, Tavakai) bet kokia tvarka, tada Oriana's Dream, Domain of the Beast ir Nexus of Nightmare.",
+    "en": "The three dream zones (Asala, Doryani, Tavakai) in any order, then Oriana's Dream, Domain of the Beast and Nexus of Nightmare."
+   }
+  },
+  {
+   "act": 6,
+   "text": {
+    "lt": "Po The Beast: pakalbėk su Doryani ir keliauk į The Ziggurat Refuge – ten paskutiniai 2 taškai ir Atlas.",
+    "en": "After The Beast: talk to Doryani and travel to The Ziggurat Refuge for the last 2 points and the Atlas."
+   }
+  },
+  {
+   "act": 6,
+   "text": {
+    "lt": "Ascendancy 3 (taškai 5–6): Djinn Barya 60+ lygio su 3 aukštais arba Inscribed Ultimatum 75+ lygio su 10 raundų. Ascendancy 4 (taškai 7–8): Barya 75+ su 4 aukštais ir Zarokh, arba 10 raundų + trys Fate fragmentai ir Trialmaster.",
+    "en": "Ascendancy 3 (points 5–6): a level 60+ Djinn Barya with 3 floors, or a level 75+ Inscribed Ultimatum with 10 rounds. Ascendancy 4 (points 7–8): a level 75+ Barya with 4 floors and Zarokh, or 10 rounds plus the three Fate fragments and the Trialmaster."
+   }
+  }
+ ]
 }

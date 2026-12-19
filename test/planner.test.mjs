@@ -92,3 +92,17 @@ test('a point that cannot be reached, or would go over the limit, changes nothin
   assert.deepEqual(over.ids, ['a']);
   assert.match(over.message, /2/);
 });
+
+import { fitToCharacter } from '../src/core/planner.mjs';
+
+test('connecting points are dropped for a character that got there by another road, in an order that can be taken', () => {
+  const node = (id, kind, out) => ({ id, name: id, kind, stats: [], out });
+  const forked = {
+    classes: [{ name: 'Duelist', startNode: 's', overrides: {}, ascendancies: [] }], overrides: {},
+    nodes: Object.fromEntries([node('s', 'start', ['p', 'q']), node('p', 'attribute', ['big']), node('q', 'small', ['big']), node('big', 'notable', ['r']), node('r', 'attribute', ['end']), node('end', 'notable', [])].map((n) => [n.id, n])),
+  };
+  const b = { class: 'Duelist', passives: ['p', 'big', 'r', 'end'] };
+  assert.equal(fitToCharacter(b, { cls: 'Duelist', taken: [] }, forked), b);
+  assert.deepEqual(fitToCharacter(b, { cls: 'Duelist', taken: ['q', 'big'] }, forked).passives, ['big', 'r', 'end'], 'r is still the only way to end');
+  assert.equal(fitToCharacter(b, { cls: 'Shadow', taken: ['q'] }, forked), b);
+});

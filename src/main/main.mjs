@@ -5,8 +5,10 @@ import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseLogLine } from '../core/logparse.mjs';
-import { applyEvent, emptyPlayer, replay, updateCharacter } from '../core/player.mjs';
-import { noteVisit } from '../core/progress.mjs';
+import { applyEvent, emptyPlayer, pickBuildId, replay, stepTaken } from '../core/player.mjs';
+import { freshCharacter, mergeFromLog, passiveKeys, reassign, startTracking, trackEvent } from '../core/track.mjs';
+import { fitToCharacter } from '../core/planner.mjs';
+import { setLang, t } from '../core/i18n.mjs';
 import { findLogPath, readTailLines, tailFile } from './logtail.mjs';
 import { createStore } from './store.mjs';
 
@@ -26,6 +28,8 @@ let data;
 let mainWin = null;
 let overlayWin = null;
 let stopTail = () => {};
+let tracking = startTracking(); // who the log lines belong to
+let logContext = null;
 
 /** Everything the windows need to know; rebuilt and pushed on every change. */
 const live = {
@@ -47,6 +51,7 @@ function snapshot() {
     characters: s.characters,
     hotkeys: s.hotkeys,
     overlay: s.overlay,
+    lang: s.lang,
     seenFullscreenHint: s.seenFullscreenHint,
     buildsDir: store.buildsDir,
   };
@@ -56,23 +61,21 @@ function broadcast(channel = 'state', payload = snapshot()) {
   for (const w of [mainWin, overlayWin]) if (w && !w.isDestroyed()) w.webContents.send(channel, payload);
 }
 
-function onLogEvent(event, { activate = true } = {}) {
+const WHOLE_LOG = 80_000_000; // bytes; a busy league stays well under this
+
+const logEvents = (bytes) => readTailLines(live.logPath, bytes).map(parseLogLine).filter(Boolean);
+
+/** Put tracked progress on disk. Characters are always re-read first, so a tick made in a window is never lost. */
+function saveTracking(event, extra = {}) {
+  store.setSettings({ characters: tracking.characters, logAt: event?.time ?? store.getSettings().logAt, logWho: tracking.who, ...extra });
+}
+
+function onLogEvent(event) {
   live.player = applyEvent(live.player, event);
   live.syncedAt = Date.now();
-  const s = store.getSettings();
-  if (event.type === 'area') {
-    // The log does not say who entered a zone: it is whoever levelled last, else the character picked in the app.
-    const name = live.player.name ?? s.activeCharacter;
-    const c = s.characters[name];
-    const seen = c && noteVisit(c, event.code, data.areas);
-    if (seen && seen !== c) store.setSettings({ characters: { [name]: seen } });
-    return;
-  }
-  if (event.type !== 'level') return;
-  const next = updateCharacter(s.characters[event.name], { cls: event.cls, level: event.level });
-  const patch = { characters: { [event.name]: next } };
-  if (activate) patch.activeCharacter = event.name; // a live level-up is certainly the character being played
-  store.setSettings(patch);
+  tracking = trackEvent({ ...tracking, characters: store.getSettings().characters }, event, logContext);
+  // A live level-up is certainly the character being played.
+  saveTracking(event, event.type === 'level' ? { activeCharacter: event.name } : {});
 }
 
 function startLog() {
@@ -83,21 +86,22 @@ function startLog() {
   live.player = emptyPlayer();
   if (!live.logFound) return;
 
-  const events = readTailLines(live.logPath).map(parseLogLine).filter(Boolean);
-  const { player, seen } = replay(events);
-  live.player = player;
-  const characters = {};
-  for (const [name, now] of Object.entries(seen)) characters[name] = updateCharacter(s.characters[name], now);
-  // Zones walked before the app was opened; lines before the first level-up belong to nobody we can name.
-  let walker = null;
-  for (const e of events) {
-    if (e.type === 'level') walker = e.name;
-    else if (e.type === 'area' && walker && characters[walker]) characters[walker] = noteVisit(characters[walker], e.code, data.areas);
+  const events = logEvents(WHOLE_LOG);
+  live.player = replay(events);
+  if (s.logAt) {
+    // Only what happened while the app was closed; everything before is already counted (and maybe corrected by hand).
+    const before = events.filter((e) => e.time <= s.logAt);
+    tracking = startTracking(s.characters, { who: s.logWho, areaCode: replay(before).areaCode });
+    tracking = events.filter((e) => e.time > s.logAt).reduce((st, e) => trackEvent(st, e, logContext), tracking);
+  } else {
+    tracking = events.reduce((st, e) => trackEvent(st, e, logContext), startTracking());
+    const characters = {};
+    for (const [name, fresh] of Object.entries(tracking.characters)) characters[name] = mergeFromLog(s.characters[name], fresh);
+    tracking = { ...tracking, characters: { ...s.characters, ...characters } };
   }
   live.syncedAt = Date.now();
-  const patch = { characters };
-  if (!s.activeCharacter || !({ ...s.characters, ...characters })[s.activeCharacter]) patch.activeCharacter = player.name;
-  store.setSettings(patch);
+  const active = s.activeCharacter && tracking.characters[s.activeCharacter] && s.logAt ? s.activeCharacter : live.player.name;
+  saveTracking(events.at(-1), { activeCharacter: active ?? s.activeCharacter });
 
   stopTail = tailFile(live.logPath, (line) => {
     const event = parseLogLine(line);
@@ -105,6 +109,22 @@ function startLog() {
     onLogEvent(event);
     broadcast();
   });
+}
+
+/** Undo every hand-made change to one character's points: take them from the log again. */
+function rereadPoints(name) {
+  const c = store.getSettings().characters[name];
+  if (!c || !live.logFound) return false;
+  const fresh = logEvents(WHOLE_LOG).reduce((st, e) => trackEvent(st, e, logContext), startTracking()).characters[name];
+  if (!fresh || fresh.cls !== c.cls) return false;
+  patchOne(name, { taken: fresh.taken, questPoints: fresh.questPoints, ascDone: fresh.ascDone });
+  return true;
+}
+
+function patchOne(name, patch) {
+  const c = store.getSettings().characters[name];
+  if (c) store.setSettings({ characters: { [name]: { ...c, ...patch } } });
+  broadcast();
 }
 
 function registerHotkeys() {
@@ -129,9 +149,9 @@ function registerHotkeys() {
 function movePassive(delta) {
   const s = store.getSettings();
   const c = s.characters[s.activeCharacter];
-  if (!c) return;
-  store.setSettings({ characters: { [s.activeCharacter]: { ...c, passiveIndex: Math.max(0, c.passiveIndex + delta) } } });
-  broadcast();
+  const { builds } = store.listBuilds();
+  const build = c && fitToCharacter(builds.find((b) => b.id === pickBuildId(c, builds)), c, data.tree);
+  if (build) patchOne(s.activeCharacter, { taken: stepTaken(c, build.passives ?? [], delta) });
 }
 
 function setOverlayVisible(visible) {
@@ -160,7 +180,7 @@ const webPreferences = { preload: join(ROOT, 'src', 'main', 'preload.cjs'), cont
 function createMainWindow() {
   mainWin = new BrowserWindow({
     width: 1540, height: 900, minWidth: 1100, minHeight: 700,
-    backgroundColor: '#100f0e', title: 'Exilebook', show: false, webPreferences,
+    backgroundColor: '#101113', title: 'Exilebook', icon: join(ROOT, 'build', 'icon.png'), show: false, webPreferences,
   });
   mainWin.loadFile(join(UI, 'index.html'));
   mainWin.once('ready-to-show', () => mainWin.show());
@@ -199,24 +219,30 @@ function registerIpc() {
     return store.listBuilds();
   });
   handle('builds:openFolder', () => shell.openPath(store.buildsDir));
-  handle('character:activate', (name) => { store.setSettings({ activeCharacter: name }); broadcast(); });
+  handle('character:activate', (name) => {
+    // Choosing who you play also settles whose the log lines since the last login are.
+    tracking = reassign({ ...tracking, characters: store.getSettings().characters }, name, logContext);
+    saveTracking(null, { activeCharacter: name });
+    broadcast();
+  });
+  handle('character:reread', (name) => rereadPoints(name));
+  handle('character:remove', (name) => { store.removeCharacter(name); broadcast(); });
   handle('character:patch', (name, patch) => {
     const c = store.getSettings().characters[name];
     if (!c) return;
     const clean = {};
     if (typeof patch.buildId === 'string' || patch.buildId === null) clean.buildId = patch.buildId;
-    if (Number.isInteger(patch.passiveIndex)) clean.passiveIndex = Math.max(0, patch.passiveIndex);
+    if (Array.isArray(patch.taken)) clean.taken = [...new Set(patch.taken.map(String))].filter((id) => data.tree.nodes[id]);
     if (Number.isInteger(patch.level)) clean.level = Math.min(100, Math.max(1, patch.level));
     if (Array.isArray(patch.doneRewards)) clean.doneRewards = patch.doneRewards.map(String);
     if (Array.isArray(patch.gems)) clean.gems = [...new Set(patch.gems.map(String))].slice(0, 400);
     if (Number.isInteger(patch.ascDone)) clean.ascDone = Math.min(8, Math.max(0, patch.ascDone));
-    store.setSettings({ characters: { [name]: { ...c, ...clean } } });
-    broadcast();
+    patchOne(name, clean);
   });
   handle('character:add', (name, cls) => {
     const clean = String(name ?? '').trim().slice(0, 40);
     if (!clean || !data.tree.classes.some((c) => c.name === cls)) return;
-    store.setSettings({ characters: { [clean]: updateCharacter(undefined, { cls, level: 1 }) }, activeCharacter: clean });
+    store.setSettings({ characters: { [clean]: freshCharacter(cls, 1) }, activeCharacter: clean });
     broadcast();
   });
   handle('settings:patch', (patch) => {
@@ -224,21 +250,23 @@ function registerIpc() {
     if (patch.hotkeys) allowed.hotkeys = patch.hotkeys;
     if (patch.overlay) allowed.overlay = patch.overlay;
     if ('seenFullscreenHint' in patch) allowed.seenFullscreenHint = Boolean(patch.seenFullscreenHint);
+    if (patch.lang === 'lt' || patch.lang === 'en') { allowed.lang = patch.lang; setLang(patch.lang); }
     store.setSettings(allowed);
     if (patch.hotkeys) registerHotkeys();
     broadcast();
   });
   handle('log:choose', async () => {
     const r = await dialog.showOpenDialog(mainWin, {
-      title: 'Parink Path of Exile 2 failą logs\\Client.txt',
+      title: t('Parink Path of Exile 2 failą logs\\Client.txt'),
       properties: ['openFile'], filters: [{ name: 'Client.txt', extensions: ['txt'] }],
     });
     if (r.canceled || !r.filePaths[0]) return;
-    store.setSettings({ logPath: r.filePaths[0] });
+    store.setSettings({ logPath: r.filePaths[0], logAt: null });
     startLog();
     broadcast();
   });
   handle('log:auto', () => { store.setSettings({ logPath: null }); startLog(); broadcast(); });
+  handle('link:open', (url) => { if (/^https:\/\//.test(String(url))) shell.openExternal(String(url)); });
   handle('overlay:setVisible', (v) => setOverlayVisible(Boolean(v)));
   handle('overlay:setMouse', (v) => setOverlayMouse(Boolean(v)));
   handle('clipboard:write', (text) => clipboard.writeText(String(text)));
@@ -273,6 +301,9 @@ async function devScreenshots() {
 // Pictures for checking the UI must not come out stale when another window covers ours.
 if (process.env.EXILEBOOK_SHOT_DIR) app.commandLine.appendSwitch('disable-features', 'CalculateNativeWinOcclusion');
 
+// A test profile is a separate app: it may run beside the player's own.
+if (process.env.EXILEBOOK_DIR) app.setPath('userData', process.env.EXILEBOOK_DIR);
+
 if (!app.requestSingleInstanceLock()) {
   app.quit();
 } else {
@@ -289,7 +320,10 @@ if (!app.requestSingleInstanceLock()) {
       areas: readData('areas', {}),
       campaign: readData('campaign', { acts: [], rewards: [], steps: [] }),
       art: readData('art', { tree: null, gems: {}, items: {} }),
+      skills: readData('skills', {}),
     };
+    logContext = { keys: passiveKeys(data.tree), tree: data.tree, areas: data.areas, campaign: data.campaign };
+    setLang(store.getSettings().lang);
     live.overlayVisible = store.getSettings().overlay.visible !== false;
     startLog();
     registerIpc();

@@ -1,6 +1,7 @@
 // The game's own pictures: where each one sits in its sprite sheet, and small components that show them.
 // Both windows and the tree canvas use this, so a passive looks the same everywhere.
 
+import { t } from '../core/i18n.mjs';
 import { html, cx, gemColour } from './lib.mjs';
 
 export const ASSETS = '../../assets/';
@@ -105,7 +106,7 @@ export function ItemIcon({ item, box = 64 }) {
 export function baseStats(item) {
   if (!item) return '';
   const parts = [];
-  if (item.dmg) parts.push(`${item.dmg[0]}–${item.dmg[1]} fizinė žala`, `${item.aps.toFixed(2)} smūgio per s`, `${item.crit}% crit`);
+  if (item.dmg) parts.push(t('{0}–{1} fizinė žala', item.dmg[0], item.dmg[1]), t('{0} smūgio per s', item.aps.toFixed(2)), `${item.crit}% crit`);
   if (item.armour) parts.push(`${item.armour} Armour`);
   if (item.evasion) parts.push(`${item.evasion} Evasion`);
   if (item.es) parts.push(`${item.es} Energy Shield`);

@@ -1,9 +1,10 @@
 // How far a character is along a build: what is done, what is left, and what to do next.
-// Levels, zones and the passive pointer come from the game log; gems, rewards and trials are ticked by the player.
+// Levels, zones and passive points come from the game log; gems, rewards and trials are ticked by the player.
 
 import { adviceFor } from './advice.mjs';
 import { gemsOfStage } from './build.mjs';
 import { resolveNode } from './treegraph.mjs';
+import { routeState, pointBudget } from './player.mjs';
 
 const NEXT_PASSIVES = 3;
 const NEXT_GEMS = 4;
@@ -27,24 +28,29 @@ export function noteVisit(character, areaCode, areas) {
 
 /**
  * @param {any|null} build
- * @param {{cls: string, level: number, passiveIndex: number, doneRewards: string[], gems?: string[], ascDone?: number, visited?: string[]}} character
+ * @param {{cls: string, level: number, taken?: string[], questPoints?: number, doneRewards: string[], gems?: string[], ascDone?: number, visited?: string[]}} character
  * @param {{tree: any, gems: any[], areas: Record<string, any>, campaign: any}} data
  * @param {string|null} areaCode  where the character is now
  */
 export function progressFor(build, character, data, areaCode) {
   if (!build || !character || build.class !== character.cls) return { noBuild: true };
-  const advice = adviceFor(build, { cls: character.cls, level: character.level, areaCode, passiveIndex: character.passiveIndex, doneRewards: character.doneRewards }, data);
+  const advice = adviceFor(build, { cls: character.cls, level: character.level, areaCode, taken: character.taken, doneRewards: character.doneRewards }, data);
   const { stage } = advice;
   const stages = build.stages ?? [];
   const stageIndex = Math.max(0, stages.indexOf(stage));
 
-  // passives
+  // passives: what the character really has against what the build asks for
+  const route = new Set(build.passives);
+  const taken = (character.taken ?? []).filter((id) => data.tree.nodes[id] && !data.tree.nodes[id].asc);
+  const { done: doneIds } = routeState(build.passives, taken);
+  const done = doneIds.length;
   const total = build.passives.length;
-  const done = Math.max(0, Math.min(character.passiveIndex ?? 0, total));
-  const nextPassives = build.passives.slice(done, done + NEXT_PASSIVES).map((id, i) => {
+  const nextPassives = advice.nextPassives.slice(0, NEXT_PASSIVES).map((n) => ({ ...n, name: String(n.name).trim() }));
+  const extra = taken.filter((id) => !route.has(id)).map((id) => {
     const node = resolveNode(data.tree, build.class, id);
-    return { n: done + i + 1, id, name: String(node?.name ?? id).trim(), kind: node?.kind ?? 'small', stats: node?.stats ?? [], icon: node?.icon };
+    return { id, name: String(node.name).trim(), kind: node.kind, icon: node.icon, stats: node.stats ?? [] };
   });
+  const budget = pointBudget(character, data.campaign);
 
   // gems of the current stage, one line per socket
   const gemByName = new Map(data.gems.map((g) => [g.name, g]));
@@ -98,7 +104,7 @@ export function progressFor(build, character, data, areaCode) {
   return {
     stage, stageIndex,
     areaNote: advice.areaNote,
-    passives: { done, total, next: nextPassives },
+    passives: { done, total, next: nextPassives, extra, taken: taken.length, budget, free: budget - taken.length },
     gems: { done: gemItems.filter((g) => g.have).length, total: gemItems.length, items: gemItems },
     rewards: { done: rewards.filter((r) => doneRewards.has(r.id)).length, total: rewards.length, byAct, here: advice.rewardsHere, missed: advice.rewardsMissedSoFar },
     zones: { byAct: zonesByAct },

@@ -1,7 +1,7 @@
 {
   "name": "exilebook",
-  "version": "0.1.0",
-  "description": "Path of Exile 2 build'ų kūrimo ir peržiūros programa su overlay",
+  "version": "0.2.0",
+  "description": "Path of Exile 2 build planner with an in-game overlay",
   "private": true,
   "type": "module",
   "main": "src/main/main.mjs",
@@ -9,13 +9,52 @@
     "start": "electron .",
     "test": "node --test test/",
     "data": "node tools/fetch-data.mjs",
-    "art": "node tools/fetch-art.mjs"
+    "art": "node tools/fetch-art.mjs",
+    "skills": "node tools/fetch-skills.mjs",
+    "builds": "node tools/make-build.mjs",
+    "exe": "electron-builder --win --publish never"
   },
   "dependencies": {
     "htm": "^3.1.1",
     "preact": "^10.24.0"
   },
   "devDependencies": {
-    "electron": "^33.0.0"
+    "electron": "^33.0.0",
+    "electron-builder": "^26.18.0"
+  },
+  "author": "Exilebook",
+  "build": {
+    "appId": "app.exilebook",
+    "productName": "Exilebook",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "src/**",
+      "data/*.json",
+      "assets/**",
+      "build/icon.png",
+      "builds/*.json",
+      "package.json",
+      "!node_modules/**/*.{md,map,d.ts}"
+    ],
+    "win": {
+      "target": [
+        "portable",
+        "nsis"
+      ],
+      "icon": "build/icon.ico",
+      "signAndEditExecutable": true
+    },
+    "portable": {
+      "artifactName": "Exilebook-portable.exe"
+    },
+    "nsis": {
+      "artifactName": "Exilebook-Setup.exe",
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": true
+    }
   }
 }

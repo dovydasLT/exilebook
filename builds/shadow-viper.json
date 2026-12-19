@@ -1,0 +1,1295 @@
+{
+  "id": "shadow-viper",
+  "name": "Viper Strike Poison – Assassin",
+  "class": "Shadow",
+  "ascendancy": "Assassin",
+  "checkedOn": "2026-12-20",
+  "revision": 1,
+  "style": "boss",
+  "ratings": {
+    "boss": 5,
+    "clear": 3,
+    "safety": 3,
+    "ease": 4,
+    "budget": 5
+  },
+  "bossNote": {
+    "lt": "Viper Strike suleidžia nuodus, Viper's Bite paverčia juos Necrotic Poison be limito, ir boso gyvybė tirpsta pati. Spud the King rodo T15 žemėlapio bosą, įveiktą trimis atakomis su durklais iš prekeivio, Barczi – Arbiter su pigia įranga; milijonai DPS yra pačių autorių skaičiai, nepriklausomai nepatikrinti.",
+    "en": "Viper Strike poisons the boss, Viper's Bite turns that into Necrotic Poison with no limit, and the life bar melts on its own. Spud the King shows a T15 map boss beaten with three attacks using vendor daggers, Barczi the Arbiter on cheap gear; the millions of DPS are the authors' own figures, not independently checked."
+  },
+  "summary": {
+    "lt": "Dūri iš Stealth, suleidi nuodus ir atsitrauki, kol jie dirba. Nuo 31 lygio bosams užtenka dviejų mygtukų: Viper Strike, tada Viper's Bite. Pigus ir aiškus build'as, tik žala ateina sekunde vėliau.",
+    "en": "Stab from Stealth, poison the target and step back while it works. From level 31 bosses need two buttons: Viper Strike, then Viper's Bite. A cheap and clear build, only the damage comes a second later."
+  },
+  "playstyle": [
+    {
+      "lt": "Shroud šalia būrio, ne į jį.",
+      "en": "Shroud next to the pack, not into it."
+    },
+    {
+      "lt": "Viper Strike iš Stealth: nušoki prie taikinio ir užnuodiji visus aplink.",
+      "en": "Viper Strike from Stealth: you dash to the target and poison everything around it."
+    },
+    {
+      "lt": "Eik prie kito būrio. Nuodai pabaigs patys, o nužudymas atstatys Shroud.",
+      "en": "Move on to the next pack. The poison finishes the job and the kill resets Shroud."
+    },
+    {
+      "lt": "Prieš didelį būrį pirma Whispers of the Damned: sujungia priešus ir neišduoda tavęs.",
+      "en": "Before a big pack use Whispers of the Damned first: it links the enemies and does not break Stealth."
+    },
+    {
+      "lt": "Bosai paprastai: Viper Strike, Viper's Bite ir vėl iš pradžių.",
+      "en": "Bosses, the simple way: Viper Strike, Viper's Bite, then start again."
+    },
+    {
+      "lt": "Bosai pilnai: Shroud tolyn nuo boso → Ethereal Knives iš Stealth → Whispers of the Damned → Viper Strike → Viper's Bite.",
+      "en": "Bosses, the full way: Shroud away from the boss → Ethereal Knives from Stealth → Whispers of the Damned → Viper Strike → Viper's Bite."
+    },
+    {
+      "lt": "Niekada nepradėk nuo Viper's Bite: jis tik paverčia jau suleistus nuodus.",
+      "en": "Never open with Viper's Bite: it only converts poison that is already there."
+    }
+  ],
+  "weakPoints": [
+    {
+      "lt": "Nuodams reikia laiko. Priešas dar gali smogti, kol miršta, todėl nestovėk vietoje.",
+      "en": "Poison needs time. An enemy can still hit you while it dies, so keep moving."
+    },
+    {
+      "lt": "Trapus pirmuose žemėlapiuose, kol neturi geros Evasion ir Energy Shield.",
+      "en": "Fragile in the first maps, until your Evasion and Energy Shield are good."
+    },
+    {
+      "lt": "Būrius valo vidutiniškai: po 1.0 Herald of Plague plinta silpniau. GGG žada tai pagerinti, bet dar neįdiegė.",
+      "en": "Average clear: since 1.0 Herald of Plague spreads less. GGG has promised to improve it, but the change is not live yet."
+    },
+    {
+      "lt": "Mana baigiasi greitai. Ieškok žiedo su mana leech.",
+      "en": "Mana runs out fast. Look for a ring with mana leech."
+    },
+    {
+      "lt": "Nuomonės skiriasi: Spud the King ir Barczi šį build'ą giria, o ARPG Meta Assassin vertina žemai – esą nuodai per ilgai kaupiasi.",
+      "en": "Opinions differ: Spud the King and Barczi praise this build, while ARPG Meta rates Assassin low and says the poison takes too long to ramp up."
+    },
+    {
+      "lt": "Cobra Lash veikimas keisis: GGG jį paverčia būrių valymo skill'u. 14–30 lygyje pasitikrink aprašymą žaidime.",
+      "en": "Cobra Lash will change: GGG is turning it into a clearing skill. At levels 14–30 check its text in game."
+    }
+  ],
+  "credits": [
+    {
+      "who": "Spud the King",
+      "what": {
+        "lt": "endgame build'as: bosų rotacija, Cospri's Will, pigūs durklai",
+        "en": "endgame build: boss rotation, Cospri's Will, cheap daggers"
+      },
+      "url": "https://www.youtube.com/watch?v=OG4cly3qYZE"
+    },
+    {
+      "who": "Kami Labs",
+      "what": {
+        "lt": "Spud the King etapai ir support'ai pagal aktus",
+        "en": "Spud the King's stages and supports by act"
+      },
+      "url": "https://kami-labs.fr/en/path-of-exile-2/builds-path-of-exile-2/build-ombre-poison-assassin-saison-1-0/"
+    },
+    {
+      "who": "ConquestCapped",
+      "what": {
+        "lt": "pasyvų ir ascendancy tvarka, kampanijos atlygiai, kainos",
+        "en": "passive and ascendancy order, campaign rewards, prices"
+      },
+      "url": "https://conquestcapped.com/guides/path-of-exile-2/viper-strike-assassin-build/"
+    },
+    {
+      "who": "Barczi POE2 / Game8",
+      "what": {
+        "lt": "pigi versija, nuodų ir gynybos pasyvai, Arbiter",
+        "en": "budget version, poison and defence passives, Arbiter"
+      },
+      "url": "https://game8.co/games/Path-of-Exile-2/archives/651103"
+    },
+    {
+      "who": "ARPG Meta",
+      "what": {
+        "lt": "priešinga nuomonė apie Assassin",
+        "en": "the opposite view on Assassin"
+      },
+      "url": "https://arpgmeta.com/poe-2-builds-tier-list"
+    },
+    {
+      "who": "PoExile",
+      "what": {
+        "lt": "GGG paskelbtų pakeitimų santrauka",
+        "en": "summary of the changes GGG announced"
+      },
+      "url": "https://poexile.com/news/2026-12-16-official-what-we-are-working-on/"
+    }
+  ],
+  "sourceNote": {
+    "lt": "Skill'ai paimti iš Spud the King build'o, medžio ir ascendancy kryptis – iš ConquestCapped ir Game8. Taškų kelią apskaičiavo ši programa, tekstai parašyti iš naujo, žaidime build'as netikrintas. Weapon Set taškai sudėti į bendrą eilę: tai 1 set'as, nuodų pusė.",
+    "en": "Skills come from the Spud the King build, the direction of the tree and ascendancy from ConquestCapped and Game8. This app computed the path, the texts were written from scratch, and the build has not been tested in game. Weapon Set points are folded into one line: that is set 1, the poison side."
+  },
+  "ascendancySteps": [
+    {
+      "node": "Prospero's Blade",
+      "choice": "",
+      "when": {
+        "lt": "Trial of the Sekhemas, Act 2",
+        "en": "Trial of the Sekhemas, Act 2"
+      },
+      "why": {
+        "lt": "Nuo šiol bosai meta Prospero's Coins. Ieškok skill'ų lygių, Magnitude of Ailments arba papildomo Poison.",
+        "en": "From now on bosses drop Prospero's Coins. Look for skill levels, Magnitude of Ailments or an extra Poison."
+      }
+    },
+    {
+      "node": "Reaper's Touch",
+      "choice": "",
+      "when": {
+        "lt": "Trial of Chaos, Act 3",
+        "en": "Trial of Chaos, Act 3"
+      },
+      "why": {
+        "lt": "15% daugiau žalos Rare ir Unique priešams, taigi ir bosams.",
+        "en": "15% more damage against Rare and Unique enemies, bosses included."
+      }
+    },
+    {
+      "node": "Into the Shadows",
+      "choice": "Elusive Shade",
+      "when": {
+        "lt": "Bandymas po kampanijos",
+        "en": "Trial after the campaign"
+      },
+      "why": {
+        "lt": "Gavęs smūgį pats dingsti į Stealth, o kol esi Stealth, Deflect'ini visus smūgius. Svarbiausia gynyba žemėlapiuose.",
+        "en": "When hit you slip into Stealth on your own, and in Stealth you Deflect every hit. The key defence in maps."
+      }
+    },
+    {
+      "node": "Soul Collector",
+      "choice": "",
+      "when": {
+        "lt": "Bandymas po kampanijos",
+        "en": "Trial after the campaign"
+      },
+      "why": {
+        "lt": "Pakeliui life ir mana už nužudymus, paskui – nužudymų serijos bonusai.",
+        "en": "Life and mana on kill on the way, then killstreak bonuses."
+      }
+    }
+  ],
+  "attributeRule": {
+    "lt": "Attribute taškuose imk Dexterity, o kai durklai ar gem'ai prašo Intelligence – ją. Strength tik tiek, kiek reikia Brutality. (Mano išvada, gidai tikslios taisyklės neduoda.)",
+    "en": "Take Dexterity on attribute points, and Intelligence when daggers or gems ask for it. Strength only as much as Brutality needs. (My conclusion, the guides give no exact rule.)"
+  },
+  "rewardChoices": {
+    "a2-relic-altar": 0,
+    "a3-venom-draught": 0,
+    "a4-tribal-medicine": 0,
+    "a4-tawhoa": 1,
+    "a4-tasalio": 1,
+    "a4-ngamahu": 1,
+    "a4-goddess-of-justice": 0
+  },
+  "areaNotes": {
+    "G1_5": {
+      "lt": "Ginklo pagerinimo atlygiuose rinkis durklą.",
+      "en": "Pick the dagger in the weapon upgrade rewards."
+    },
+    "G1_12": {
+      "lt": "The King in the Mists: +30 Spirit. Iškart įsijunk Jagged Edge. Charm atlygiui rinkis apsaugą nuo šalčio.",
+      "en": "The King in the Mists: +30 Spirit. Turn on Jagged Edge right away. Take the cold protection charm as the reward."
+    },
+    "G2_2": {
+      "lt": "Balbala čia duoda Barya – su ja Trial of the Sekhemas. Rinkis Assassin ir Prospero's Blade.",
+      "en": "Balbala gives you the Barya here, the key to the Trial of the Sekhemas. Choose Assassin and Prospero's Blade."
+    },
+    "G2_13": {
+      "lt": "Pirmas ascendancy: Damage against Unique Targets → Prospero's Blade.",
+      "en": "First ascendancy: Damage against Unique Targets → Prospero's Blade."
+    },
+    "G3_5": {
+      "lt": "Xyclucian duoda Ultimatum – su juo Trial of Chaos. Imk Critical Hits against Unique Targets → Reaper's Touch.",
+      "en": "Xyclucian drops the Ultimatum for the Trial of Chaos. Take Critical Hits against Unique Targets → Reaper's Touch."
+    },
+    "G3_7": {
+      "lt": "Ignagduk: +30 Spirit. Po to įsijunk Herald of Plague.",
+      "en": "Ignagduk: +30 Spirit. Turn on Herald of Plague after it."
+    },
+    "G3_10": {
+      "lt": "Antras ascendancy: Reaper's Touch.",
+      "en": "Second ascendancy: Reaper's Touch."
+    },
+    "G5_8_2": {
+      "lt": "The Blighted: +40 Spirit. Po to įsijunk Withering Presence.",
+      "en": "The Blighted: +40 Spirit. Turn on Withering Presence after it."
+    }
+  },
+  "stages": [
+    {
+      "fromLevel": 1,
+      "toLevel": 13,
+      "title": {
+        "lt": "Act 1: durk ir slėpkis",
+        "en": "Act 1: stab and hide"
+      },
+      "skills": [
+        {
+          "gem": "Viper Strike",
+          "supports": [
+            "Brutality I",
+            "Escalating Poison"
+          ],
+          "note": {
+            "lt": "Pagrindinis skill'as nuo pirmo lygio iki galo.",
+            "en": "Your main skill from level one to the end."
+          }
+        },
+        {
+          "gem": "Dagger Stab",
+          "supports": [
+            "Lightning Attunement",
+            "Innervate"
+          ],
+          "note": {
+            "lt": "Act 1 pavieniams priešams jis dar stipresnis už Viper Strike.",
+            "en": "In Act 1 it still beats Viper Strike on single enemies."
+          }
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Conceal",
+            "Volatile Shades"
+          ],
+          "note": {
+            "lt": "Judėjimas ir Stealth. Palieka Shade, kurį puola priešai.",
+            "en": "Movement and Stealth. Leaves a Shade for enemies to attack."
+          }
+        },
+        {
+          "gem": "Ethereal Knives",
+          "supports": [
+            "Brutality I",
+            "Rapid Attacks I"
+          ],
+          "note": {
+            "lt": "Mesk tik iš Stealth: uždeda Impale ir tavęs neišduoda.",
+            "en": "Throw only from Stealth: it applies Impales without giving you away."
+          }
+        },
+        {
+          "gem": "Jagged Edge",
+          "supports": [
+            "Prolonged Duration I"
+          ],
+          "note": {
+            "lt": "Nuolatinis, 30 Spirit. Reikia Freythorn atlygio.",
+            "en": "Persistent, 30 Spirit. Needs the Freythorn reward."
+          },
+          "fromLevel": 11
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Durklai",
+            "en": "Daggers"
+          },
+          "want": {
+            "lt": "Du durklai su kuo didesne fizine žala",
+            "en": "Two daggers with as much physical damage as you can find"
+          },
+          "note": {
+            "lt": "Antrą dėkis vos radęs: nuodija abu.",
+            "en": "Equip a second one as soon as you find it: both of them poison."
+          },
+          "item": "Dagger"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai, pirštinės",
+            "en": "Rings, gloves"
+          },
+          "want": {
+            "lt": "Pridėtinė fizinė žala atakoms",
+            "en": "Added physical damage to attacks"
+          },
+          "note": "",
+          "item": "Ring,Gloves:dex"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai",
+            "en": "Body armour"
+          },
+          "want": {
+            "lt": "Life ir atsparumai",
+            "en": "Life and resistances"
+          },
+          "note": {
+            "lt": "Bazė kol kas nesvarbi.",
+            "en": "The base does not matter yet."
+          },
+          "item": "Body Armour:dex"
+        }
+      ],
+      "notes": {
+        "lt": "Nuodų stiprumas priklauso nuo fizinės smūgio žalos. Ugnis, šaltis ir žaibas ant durklų nuodų nestiprina.",
+        "en": "Poison strength comes from the physical damage of the hit. Fire, cold and lightning on daggers do not make it stronger."
+      }
+    },
+    {
+      "fromLevel": 14,
+      "toLevel": 30,
+      "title": {
+        "lt": "Act 2: daugiau nuodų",
+        "en": "Act 2: more poison"
+      },
+      "skills": [
+        {
+          "gem": "Viper Strike",
+          "supports": [
+            "Brutality I",
+            "Escalating Poison",
+            "Deadly Poison I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Cobra Lash",
+          "supports": [
+            "Corrosion",
+            "Brutality I"
+          ],
+          "note": {
+            "lt": "Iš tolo, po Viper Strike: iki 31 lygio jis verčia nuodus Necrotic Poison.",
+            "en": "From range, after Viper Strike: until level 31 it turns poison into Necrotic Poison."
+          }
+        },
+        {
+          "gem": "Whispers of the Damned",
+          "supports": [],
+          "note": {
+            "lt": "Prieš didelį būrį. Stealth nenutraukia.",
+            "en": "Before a big pack. Does not break Stealth."
+          }
+        },
+        {
+          "gem": "Ethereal Knives",
+          "supports": [
+            "Brutality I",
+            "Rapid Attacks I"
+          ],
+          "note": {
+            "lt": "Bosams, iš Stealth.",
+            "en": "For bosses, from Stealth."
+          }
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Conceal",
+            "Volatile Shades"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Jagged Edge",
+          "supports": [
+            "Prolonged Duration I"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Durklai",
+            "en": "Daggers"
+          },
+          "want": {
+            "lt": "Du 16 lygio Skinning Knife su fizine žala",
+            "en": "Two level 16 Skinning Knives with physical damage"
+          },
+          "note": {
+            "lt": "„+1 to Level of all Melee Skills\" – pirmas pasirinkimas.",
+            "en": "\"+1 to Level of all Melee Skills\" comes first."
+          },
+          "item": "Dagger"
+        },
+        {
+          "slot": {
+            "lt": "Batai",
+            "en": "Boots"
+          },
+          "want": {
+            "lt": "15% Movement Speed",
+            "en": "15% Movement Speed"
+          },
+          "note": "",
+          "item": "Boots:dex"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai",
+            "en": "Rings"
+          },
+          "want": {
+            "lt": "Fizinė žala ir atsparumai",
+            "en": "Physical damage and resistances"
+          },
+          "note": "",
+          "item": "Ring"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai, šalmas",
+            "en": "Body armour, helmet"
+          },
+          "want": {
+            "lt": "Life ir atsparumai",
+            "en": "Life and resistances"
+          },
+          "note": {
+            "lt": "Prieš Jamanra susirink Lightning Resistance.",
+            "en": "Stack Lightning Resistance before Jamanra."
+          },
+          "item": "Body Armour:dex,Helmet:dex"
+        }
+      ],
+      "notes": {
+        "lt": "Trial of the Sekhemas: Assassin → Prospero's Blade.",
+        "en": "Trial of the Sekhemas: Assassin → Prospero's Blade."
+      }
+    },
+    {
+      "fromLevel": 31,
+      "toLevel": 45,
+      "title": {
+        "lt": "Act 3: Viper's Bite – bosai tirpsta",
+        "en": "Act 3: Viper's Bite, bosses melt"
+      },
+      "skills": [
+        {
+          "gem": "Viper Strike",
+          "supports": [
+            "Brutality I",
+            "Escalating Poison",
+            "Deadly Poison I"
+          ],
+          "note": {
+            "lt": "Visada pirmas.",
+            "en": "Always first."
+          }
+        },
+        {
+          "gem": "Viper's Bite",
+          "supports": [
+            "Brutality I",
+            "Corrosion",
+            "Swift Affliction II"
+          ],
+          "note": {
+            "lt": "Visada po Viper Strike. Pirmas 9 lygio gem'as – šitam.",
+            "en": "Always after Viper Strike. Your first level 9 gem goes here."
+          }
+        },
+        {
+          "gem": "Ethereal Knives",
+          "supports": [
+            "Retreat II",
+            "Rapid Attacks I",
+            "Brutality I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Whispers of the Damned",
+          "supports": [],
+          "note": ""
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Conceal",
+            "Volatile Shades",
+            "Cooldown Recovery I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Jagged Edge",
+          "supports": [
+            "Prolonged Duration I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Herald of Plague",
+          "supports": [],
+          "note": {
+            "lt": "Antras nuolatinis – po +30 Spirit iš The Azak Bog. Išnešioja nuodus po būrį.",
+            "en": "Second persistent, after the +30 Spirit from The Azak Bog. Spreads poison through the pack."
+          },
+          "fromLevel": 36
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Durklai",
+            "en": "Daggers"
+          },
+          "want": {
+            "lt": "33 lygio bazės su didele fizine žala",
+            "en": "Level 33 bases with high physical damage"
+          },
+          "note": "",
+          "item": "Dagger"
+        },
+        {
+          "slot": {
+            "lt": "Pirštinės",
+            "en": "Gloves"
+          },
+          "want": {
+            "lt": "Snakebite arba fizinė žala",
+            "en": "Snakebite or physical damage"
+          },
+          "note": {
+            "lt": "Snakebite leidžia taikiniui turėti dar vieną tavo Poison. Nuo 33 lygio, neprivaloma.",
+            "en": "Snakebite lets a target carry one more of your Poisons. From level 33, optional."
+          },
+          "item": "Gloves"
+        },
+        {
+          "slot": {
+            "lt": "Šalmas, šarvai",
+            "en": "Helmet, body armour"
+          },
+          "want": {
+            "lt": "Evasion/Energy Shield bazės su life",
+            "en": "Evasion/Energy Shield bases with life"
+          },
+          "note": "",
+          "item": "Helmet:dex_int,Body Armour:dex_int"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas",
+            "en": "Amulet"
+          },
+          "want": {
+            "lt": "+1 to Level of all Melee Skills",
+            "en": "+1 to Level of all Melee Skills"
+          },
+          "note": "",
+          "item": "Amulet"
+        }
+      ],
+      "notes": {
+        "lt": "Trial of Chaos: Reaper's Touch.",
+        "en": "Trial of Chaos: Reaper's Touch."
+      }
+    },
+    {
+      "fromLevel": 46,
+      "toLevel": 60,
+      "title": {
+        "lt": "Act 4–5: stipresni nuodai",
+        "en": "Act 4–5: stronger poison"
+      },
+      "skills": [
+        {
+          "gem": "Viper Strike",
+          "supports": [
+            "Brutality II",
+            "Escalating Poison",
+            "Deadly Poison II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Viper's Bite",
+          "supports": [
+            "Brutality II",
+            "Deadly Poison II",
+            "Swift Affliction II",
+            "Culmination I"
+          ],
+          "note": {
+            "lt": "Culmination stiprėja nuo Viper Strike smūgių.",
+            "en": "Culmination grows with your Viper Strike hits."
+          }
+        },
+        {
+          "gem": "Ethereal Knives",
+          "supports": [
+            "Retreat II",
+            "Rapid Attacks II",
+            "Brutality II"
+          ],
+          "note": {
+            "lt": "Priskirk 2 set'ui.",
+            "en": "Bind it to weapon set 2."
+          }
+        },
+        {
+          "gem": "Whispers of the Damned",
+          "supports": [
+            "Cooldown Recovery II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Conceal",
+            "Volatile Shades",
+            "Cooldown Recovery II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Jagged Edge",
+          "supports": [
+            "Prolonged Duration I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Herald of Plague",
+          "supports": [],
+          "note": ""
+        },
+        {
+          "gem": "Withering Presence",
+          "supports": [
+            "Prolonged Duration II"
+          ],
+          "note": {
+            "lt": "Trečias nuolatinis – po +40 Spirit Act 5. Veikia tik tada, kai esi matomas.",
+            "en": "Third persistent, after the +40 Spirit in Act 5. Works only while you are visible."
+          },
+          "fromLevel": 58
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Durklai",
+            "en": "Daggers"
+          },
+          "want": {
+            "lt": "45 lygio Mail Breaker su fizine žala",
+            "en": "Level 45 Mail Breakers with physical damage"
+          },
+          "note": "",
+          "item": "Dagger"
+        },
+        {
+          "slot": {
+            "lt": "Žiedas",
+            "en": "Ring"
+          },
+          "want": {
+            "lt": "Fizinė žala ir „Leech Physical Attack Damage as Mana\"",
+            "en": "Physical damage and \"Leech Physical Attack Damage as Mana\""
+          },
+          "note": {
+            "lt": "Vieno tokio užtenka.",
+            "en": "One is enough."
+          },
+          "item": "Ring"
+        },
+        {
+          "slot": {
+            "lt": "Kiekvienas šarvas",
+            "en": "Every armour piece"
+          },
+          "want": {
+            "lt": "Life ir 20%+ vieno atsparumo",
+            "en": "Life and 20%+ of one resistance"
+          },
+          "note": "",
+          "item": "Body Armour:dex_int"
+        }
+      ],
+      "notes": {
+        "lt": "Tuos pačius du durklus priskirk abiem weapon set'ams. 2 set'o pasyvus leisk Impale mazgams: Vivisection, Shuriken.",
+        "en": "Put the same two daggers in both weapon sets. Spend set 2 passives on Impale nodes: Vivisection, Shuriken."
+      }
+    },
+    {
+      "fromLevel": 61,
+      "toLevel": 72,
+      "title": {
+        "lt": "Act 6 ir pirmi žemėlapiai",
+        "en": "Act 6 and first maps"
+      },
+      "skills": [
+        {
+          "gem": "Viper Strike",
+          "supports": [
+            "Brutality II",
+            "Deadly Poison II",
+            "Escalating Poison",
+            "Swift Affliction II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Viper's Bite",
+          "supports": [
+            "Brutality II",
+            "Deadly Poison II",
+            "Swift Affliction II",
+            "Culmination II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Ethereal Knives",
+          "supports": [
+            "Rapid Attacks II",
+            "Brutality II",
+            "Retreat II"
+          ],
+          "note": {
+            "lt": "2 set'as, tik iš Stealth.",
+            "en": "Weapon set 2, only from Stealth."
+          }
+        },
+        {
+          "gem": "Whispers of the Damned",
+          "supports": [
+            "Echoing Cry",
+            "Cooldown Recovery II",
+            "Magnified Area II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Conceal",
+            "Cooldown Recovery II",
+            "Volatile Shades"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Into The Shadows",
+          "supports": [
+            "Conceal",
+            "Cooldown Recovery II"
+          ],
+          "note": {
+            "lt": "Ascendancy skill'as, po trečio bandymo. Suveikia pats.",
+            "en": "Ascendancy skill, after the third trial. Triggers on its own."
+          },
+          "fromLevel": 66
+        },
+        {
+          "gem": "Jagged Edge",
+          "supports": [
+            "Prolonged Duration I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Herald of Plague",
+          "supports": [],
+          "note": ""
+        },
+        {
+          "gem": "Withering Presence",
+          "supports": [
+            "Prolonged Duration II"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Durklai",
+            "en": "Daggers"
+          },
+          "want": {
+            "lt": "61 lygio Cinquedea su 80%+ increased Physical Damage",
+            "en": "Level 61 Cinquedea with 80%+ increased Physical Damage"
+          },
+          "note": {
+            "lt": "Ištraukia vienu Impale daugiau.",
+            "en": "Extracts one more Impale."
+          },
+          "item": "Dagger"
+        },
+        {
+          "slot": {
+            "lt": "Atsparumai",
+            "en": "Resistances"
+          },
+          "want": {
+            "lt": "75% Fire, Cold, Lightning",
+            "en": "75% Fire, Cold, Lightning"
+          },
+          "note": {
+            "lt": "Prieš eidamas giliau į žemėlapius.",
+            "en": "Before you go deeper into maps."
+          }
+        },
+        {
+          "slot": {
+            "lt": "Šalmas, šarvai, batai",
+            "en": "Helmet, body armour, boots"
+          },
+          "want": {
+            "lt": "Evasion/Energy Shield ir life",
+            "en": "Evasion/Energy Shield and life"
+          },
+          "note": {
+            "lt": "Kol bazės silpnos, life svarbiausia.",
+            "en": "While the bases are weak, life comes first."
+          },
+          "item": "Helmet:dex_int,Body Armour:dex_int,Boots:dex_int"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai",
+            "en": "Rings"
+          },
+          "want": {
+            "lt": "Fizinė žala, Chaos Damage, atsparumai",
+            "en": "Physical damage, Chaos Damage, resistances"
+          },
+          "note": "",
+          "item": "Ring"
+        }
+      ],
+      "notes": {
+        "lt": "Lizdų eilė su Jeweller's Orb: Viper Strike, Viper's Bite, Ethereal Knives, Shroud.",
+        "en": "Socket order for Jeweller's Orbs: Viper Strike, Viper's Bite, Ethereal Knives, Shroud."
+      }
+    },
+    {
+      "fromLevel": 73,
+      "toLevel": 100,
+      "title": {
+        "lt": "Žemėlapiai su Cospri's Will",
+        "en": "Maps with Cospri's Will"
+      },
+      "skills": [
+        {
+          "gem": "Viper Strike",
+          "supports": [
+            "Brutality II",
+            "Deadly Poison II",
+            "Escalating Poison",
+            "Swift Affliction II",
+            "Close Combat II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Viper's Bite",
+          "supports": [
+            "Brutality II",
+            "Deadly Poison II",
+            "Swift Affliction II",
+            "Culmination II",
+            "Arakaali's Lust"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Ethereal Knives",
+          "supports": [
+            "Rapid Attacks II",
+            "Brutality II",
+            "Longshot II",
+            "Retreat II"
+          ],
+          "note": {
+            "lt": "2 set'as, tik iš Stealth.",
+            "en": "Weapon set 2, only from Stealth."
+          }
+        },
+        {
+          "gem": "Whispers of the Damned",
+          "supports": [
+            "Echoing Cry",
+            "Cooldown Recovery II",
+            "Magnified Area II",
+            "Reprieve"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Conceal",
+            "Cooldown Recovery II",
+            "Volatile Shades",
+            "Beguiling Shades"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Into The Shadows",
+          "supports": [
+            "Conceal",
+            "Cooldown Recovery II",
+            "Resilient Shades II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Jagged Edge",
+          "supports": [
+            "Prolonged Duration I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Herald of Plague",
+          "supports": [],
+          "note": ""
+        },
+        {
+          "gem": "Ghost Dance",
+          "supports": [
+            "Cooldown Recovery II"
+          ],
+          "note": {
+            "lt": "Vietoj Withering Presence gem'o: jį dabar duoda patys Cospri's Will šarvai.",
+            "en": "Replaces the Withering Presence gem, which Cospri's Will now grants by itself."
+          }
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Durklai",
+            "en": "Daggers"
+          },
+          "want": {
+            "lt": "Apie 300 fizinio DPS kiekvienas, + Level of all Attack Skills",
+            "en": "About 300 physical DPS each, + Level of all Attack Skills"
+          },
+          "note": {
+            "lt": "Cinquedea tinka ilgai, vėliau Storm Dagger arba Ritual Dagger.",
+            "en": "Cinquedea lasts a long time, later Storm Dagger or Ritual Dagger."
+          },
+          "item": "Dagger"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai",
+            "en": "Body armour"
+          },
+          "want": {
+            "lt": "Cospri's Will (73 lygis)",
+            "en": "Cospri's Will (level 73)"
+          },
+          "note": {
+            "lt": "Withered ant boso nebesibaigia. Gruodžio 16 d. kainavo apie 5 Exalted.",
+            "en": "Withered on the boss never runs out. Cost about 5 Exalted on December 16."
+          },
+          "item": "Body Armour:dex_int"
+        },
+        {
+          "slot": {
+            "lt": "Pirštinės",
+            "en": "Gloves"
+          },
+          "want": {
+            "lt": "Melee Skills lygiai, fizinė žala, life",
+            "en": "Melee Skill levels, physical damage, life"
+          },
+          "note": "",
+          "item": "Gloves:dex_int"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai",
+            "en": "Rings"
+          },
+          "want": {
+            "lt": "Fizinė žala, mana leech, atsparumai",
+            "en": "Physical damage, mana leech, resistances"
+          },
+          "note": "",
+          "item": "Ring"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas",
+            "en": "Amulet"
+          },
+          "want": {
+            "lt": "Melee Skills lygiai, atsparumai",
+            "en": "Melee Skill levels, resistances"
+          },
+          "note": {
+            "lt": "Cospri's Will Fire, Cold ir Lightning atsparumų neduoda.",
+            "en": "Cospri's Will gives no Fire, Cold or Lightning Resistance."
+          },
+          "item": "Amulet"
+        }
+      ],
+      "notes": {
+        "lt": "Prieš bosą kelias sekundes pabūk matomas, kad susikrautų Withered, tada pradėk rotaciją.",
+        "en": "Stay visible next to the boss for a few seconds so Withered stacks up, then start the rotation."
+      }
+    }
+  ],
+  "gameVersion": "1.0.0",
+  "tested": false,
+  "passives": [
+    "10364",
+    "42857",
+    "7576",
+    "33866",
+    "49220",
+    "36778",
+    "36479",
+    "12925",
+    "61196",
+    "56045",
+    "38676",
+    "27910",
+    "53938",
+    "36931",
+    "11604",
+    "17088",
+    "42750",
+    "37691",
+    "56453",
+    "24647",
+    "30634",
+    "63064",
+    "11871",
+    "53471",
+    "11836",
+    "32721",
+    "7054",
+    "47009",
+    "37250",
+    "1420",
+    "9050",
+    "24958",
+    "41877",
+    "33463",
+    "45304",
+    "6078",
+    "61119",
+    "63431",
+    "49996",
+    "32183",
+    "12253",
+    "14658",
+    "22517",
+    "32896",
+    "42959",
+    "41017",
+    "14262",
+    "15671",
+    "14267",
+    "28976",
+    "23374",
+    "2500",
+    "6030",
+    "15986",
+    "29458",
+    "53595",
+    "38628",
+    "16387",
+    "51741",
+    "5655",
+    "12237",
+    "64667",
+    "44360",
+    "41601",
+    "21336",
+    "62984",
+    "57821",
+    "31765",
+    "59538",
+    "47976",
+    "14446",
+    "58022",
+    "5186",
+    "6800",
+    "32438",
+    "55149",
+    "26762",
+    "35380",
+    "44373",
+    "26034",
+    "42805",
+    "56838",
+    "34324",
+    "26598",
+    "32701",
+    "29517",
+    "65009",
+    "35644",
+    "33815",
+    "4083",
+    "43677",
+    "33366",
+    "10944",
+    "55193",
+    "17367",
+    "12761",
+    "12249",
+    "19156",
+    "53941",
+    "48773",
+    "27705",
+    "2582",
+    "56847",
+    "28835",
+    "43088",
+    "58593",
+    "18314",
+    "60239",
+    "49356",
+    "26556",
+    "59657",
+    "42078"
+  ],
+  "ascendancyPassives": [
+    "43404",
+    "1053",
+    "49159",
+    "12799",
+    "25344",
+    "11312",
+    "36460",
+    "29307"
+  ],
+  "passiveMilestones": [
+    {
+      "points": 5,
+      "id": "49220",
+      "name": "Nimble Hands"
+    },
+    {
+      "points": 7,
+      "id": "36479",
+      "name": "Weak Points"
+    },
+    {
+      "points": 14,
+      "id": "36931",
+      "name": "Concussive Attack"
+    },
+    {
+      "points": 19,
+      "id": "56453",
+      "name": "Killer Instinct"
+    },
+    {
+      "points": 22,
+      "id": "63064",
+      "name": "From the Shadows"
+    },
+    {
+      "points": 26,
+      "id": "32721",
+      "name": "Distracted Target"
+    },
+    {
+      "points": 30,
+      "id": "1420",
+      "name": "Dizzying Sweep"
+    },
+    {
+      "points": 38,
+      "id": "63431",
+      "name": "Leeching Toxins"
+    },
+    {
+      "points": 45,
+      "id": "42959",
+      "name": "Low Tolerance"
+    },
+    {
+      "points": 54,
+      "id": "15986",
+      "name": "Building Toxins"
+    },
+    {
+      "points": 57,
+      "id": "38628",
+      "name": "Escalating Toxins"
+    },
+    {
+      "points": 64,
+      "id": "41601",
+      "name": "Festering Wounds"
+    },
+    {
+      "points": 66,
+      "id": "62984",
+      "name": "Mindful Awareness"
+    },
+    {
+      "points": 76,
+      "id": "55149",
+      "name": "Pure Chaos"
+    },
+    {
+      "points": 79,
+      "id": "44373",
+      "name": "Wither Away"
+    },
+    {
+      "points": 83,
+      "id": "34324",
+      "name": "Spectral Ward"
+    },
+    {
+      "points": 91,
+      "id": "43677",
+      "name": "Crippling Toxins"
+    },
+    {
+      "points": 94,
+      "id": "55193",
+      "name": "Subterfuge Mask"
+    },
+    {
+      "points": 98,
+      "id": "19156",
+      "name": "Immaterial"
+    },
+    {
+      "points": 99,
+      "id": "53941",
+      "name": "Shimmering"
+    },
+    {
+      "points": 105,
+      "id": "43088",
+      "name": "Agonising Calamity"
+    },
+    {
+      "points": 109,
+      "id": "49356",
+      "name": "First Principle of the Hollow"
+    },
+    {
+      "points": 112,
+      "id": "42078",
+      "name": "The Hollowkeeper"
+    }
+  ]
+}

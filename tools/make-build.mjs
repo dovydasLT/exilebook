@@ -8,6 +8,7 @@ import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { planPassives } from '../src/core/planner.mjs';
 import { ascendancyStart, resolveNode } from '../src/core/treegraph.mjs';
 import { validateBuild, GAME_VERSION } from '../src/core/build.mjs';
+import { localise } from '../src/core/i18n.mjs';
 
 const at = (rel) => new URL(rel, import.meta.url);
 const json = (rel) => JSON.parse(readFileSync(at(rel), 'utf8'));
@@ -36,7 +37,7 @@ for (const file of readdirSync(at('../builds/src/')).filter((f) => f.endsWith('.
   const problems = [
     ...main.missing.map((t) => `medyje nėra „${t}"`),
     ...ascPlan.missing.map((t) => `ascendancy neturi „${t}"`),
-    ...validateBuild(build, data),
+    ...validateBuild(localise(build, 'lt'), data),
   ];
   if (problems.length) {
     failed = true;

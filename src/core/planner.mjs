@@ -1,5 +1,6 @@
 // Turns "I want these notables, in this order" into a legal point-by-point allocation.
 
+import { t } from './i18n.mjs';
 import { makeGraph, shortestPath, checkAllocation, resolveNode } from './treegraph.mjs';
 
 const graphs = new WeakMap();
@@ -63,12 +64,50 @@ export function togglePoint(graph, startNode, ids, id, limit = Infinity) {
   if (ids.includes(id)) {
     const rest = ids.filter((x) => x !== id);
     if (checkAllocation(graph, startNode, rest).ok) return { ids: rest, message: null };
-    return { ids, message: 'Per šį tašką eina kelias į vėlesnius. Pirma nuimk juos.' };
+    return { ids, message: t('Per šį tašką eina kelias į vėlesnius. Pirma nuimk juos.') };
   }
   const path = shortestPath(graph, new Set([startNode, ...ids]), id);
-  if (!path.length) return { ids, message: 'Šio taško iš dabartinio kelio pasiekti negalima.' };
+  if (!path.length) return { ids, message: t('Šio taško iš dabartinio kelio pasiekti negalima.') };
   if (ids.length + path.length > limit) {
-    return { ids, message: `Iki šio taško reikia ${path.length} tšk., o iš viso galima tik ${limit}.` };
+    return { ids, message: t('Iki šio taško reikia {0} tšk., o iš viso galima tik {1}.', path.length, limit) };
   }
   return { ids: [...ids, ...path], message: null };
+}
+
+/**
+ * The build as this character should follow it. Somebody who got to a notable by another road does not need
+ * the build's own connecting Attribute points: those that nothing hangs on any more are left out.
+ * @returns {any} the same build, or a copy with a shorter `passives`
+ */
+export function fitToCharacter(build, character, tree) {
+  if (!build || !character || character.cls !== build.class || !character.taken?.length) return build;
+  const graph = graphOf(tree);
+  const start = tree.classes.find((c) => c.name === build.class)?.startNode;
+  const taken = new Set(character.taken);
+  let route = build.passives;
+  const reaches = (wanted) => {
+    const allowed = new Set([...wanted, ...taken]);
+    const seen = new Set([start]);
+    const queue = [start];
+    for (let i = 0; i < queue.length; i++) for (const n of graph.neighbors(queue[i])) if (allowed.has(n) && !seen.has(n)) { seen.add(n); queue.push(n); }
+    return wanted.every((id) => seen.has(id));
+  };
+  if (!reaches(route)) return build;
+  for (const id of build.passives) {
+    if (taken.has(id) || tree.nodes[id]?.kind !== 'attribute') continue;
+    const without = route.filter((x) => x !== id);
+    if (reaches(without)) route = without;
+  }
+  if (route.length === build.passives.length) return build;
+  // Points left out may have been the way to the next one, so put the rest back in an order that can be taken.
+  const have = new Set([start, ...taken]);
+  const left = route.filter((id) => !taken.has(id));
+  const order = route.filter((id) => taken.has(id));
+  while (left.length) {
+    const i = left.findIndex((id) => graph.neighbors(id).some((n) => have.has(n)));
+    const [id] = left.splice(Math.max(0, i), 1);
+    have.add(id);
+    order.push(id);
+  }
+  return { ...build, passives: order };
 }

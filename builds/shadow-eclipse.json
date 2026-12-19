@@ -1,0 +1,1364 @@
+{
+  "id": "shadow-eclipse",
+  "name": "Eclipse Shadow Assault – Assassin",
+  "class": "Shadow",
+  "ascendancy": "Assassin",
+  "checkedOn": "2026-12-20",
+  "revision": 1,
+  "style": "boss",
+  "ratings": {
+    "boss": 5,
+    "clear": 5,
+    "safety": 2,
+    "ease": 2,
+    "budget": 3
+  },
+  "bossNote": {
+    "lt": "Prisikviesi Shades, įjungi Eclipse ir laikai Shadow Assault – visa žala sukrenta per kelias sekundes: Scorpius taip nurodo nužudęs Arbiter of Ash ir Arbiter of Divinity, o Lazy Exile – daugumą žemėlapių bosų. Tai greitas burst, ne vienas smūgis; tikslaus laiko su tikslia įranga niekas nepaskelbė.",
+    "en": "You gather Shades, cast Eclipse and hold Shadow Assault, so all your damage lands within a few seconds: Scorpius reports killing Arbiter of Ash and Arbiter of Divinity this way, and Lazy Exile most map bosses. It is a fast burst, not a single hit; nobody has published an exact time with exact gear."
+  },
+  "summary": {
+    "lt": "Du durklai ir puolimas iš Stealth. Blade of Night išvalo būrius, Shadow Assault skirtas bosams, o nuo 52 lygio Eclipse kiekvieną smūgį paverčia ambush'u. Greitas ir labai stiprus prieš bosus, bet trapus ir reikalauja gerų durklų.",
+    "en": "Two daggers and attacks out of Stealth. Blade of Night clears packs, Shadow Assault is for bosses, and from level 52 Eclipse turns every hit into an ambush. Fast and very strong against bosses, but fragile and hungry for good daggers."
+  },
+  "playstyle": [
+    {
+      "lt": "Shroud į šoną nuo būrio, ne į jo vidurį: turi likti vietos įsibėgėti.",
+      "en": "Shroud to the side of a pack, not into the middle: you need room to dash back in."
+    },
+    {
+      "lt": "Blade of Night iš Stealth – šoki į būrį ir smogi visiems aplink.",
+      "en": "Blade of Night from Stealth: you dash in and hit everything around the target."
+    },
+    {
+      "lt": "Bloodstalker (po pirmo ascendancy) – antras įėjimas į Stealth. Toliau vėl Blade of Night.",
+      "en": "Bloodstalker (after the first ascendancy) is your second way into Stealth. Then Blade of Night again."
+    },
+    {
+      "lt": "Nužudytas priešas atstato Shroud. Žudyk kitu skill'u, ne pačiu Shroud.",
+      "en": "A kill resets Shroud. Make the kill with another skill, not with Shroud itself."
+    },
+    {
+      "lt": "Bosai iki 52 lygio: Blade of Night → Shroud → Ethereal Knives iš Stealth → Shadow Assault.",
+      "en": "Bosses before level 52: Blade of Night → Shroud → Ethereal Knives from Stealth → Shadow Assault."
+    },
+    {
+      "lt": "Bosai nuo 52 lygio: Shroud → Shadow Assault → Bloodstalker → Shadow Assault → Blade of Night → Nightmare → Eclipse, tada laikyk Shadow Assault.",
+      "en": "Bosses from level 52: Shroud → Shadow Assault → Bloodstalker → Shadow Assault → Blade of Night → Nightmare → Eclipse, then hold Shadow Assault."
+    },
+    {
+      "lt": "Jei bosas atlaikė, atsitrauk į Stealth, vėl užpildyk Eclipse ir kartok.",
+      "en": "If the boss survives, go back into Stealth, refill Eclipse and repeat."
+    }
+  ],
+  "weakPoints": [
+    {
+      "lt": "Be Stealth ar Eclipse žalos beveik nėra. Jei tave pastebėjo, pirma pasislėpk.",
+      "en": "Outside Stealth or Eclipse you deal almost no damage. If you get spotted, hide first."
+    },
+    {
+      "lt": "Trapus: kovoji iš arti, o gynyba ateina vėlai. Hardcore šito nesirink.",
+      "en": "Fragile: you fight up close and the defences come late. Not a pick for hardcore."
+    },
+    {
+      "lt": "Pradžia lėta. Tikroji jėga – nuo 52 lygio, kai atsiranda Eclipse.",
+      "en": "Slow start. The real power comes at level 52 with Eclipse."
+    },
+    {
+      "lt": "Viskas priklauso nuo durklų. Jei smūgis būrio nebeužmuša, pirma keisk durklus.",
+      "en": "Everything depends on the daggers. If one hit no longer kills a pack, replace the daggers first."
+    },
+    {
+      "lt": "Kiek trunka Eclipse, gidai nesutaria: Scorpius rodo beveik nuolatinį, Lazy Exile po nerf'ų mini apie 4 sekundes. Planuok trumpą langą.",
+      "en": "Guides disagree on how long Eclipse lasts: Scorpius shows it nearly permanent, Lazy Exile says about 4 seconds after the nerfs. Plan for a short window."
+    },
+    {
+      "lt": "Keli bosai vienu metu – silpnoji vieta.",
+      "en": "Several bosses at once are the weak spot."
+    },
+    {
+      "lt": "GGG ruošia Assassin balanso pakeitimus (ypač Prospero's Coins), bet detalių dar nėra. Po pataisos šį build'ą reikės peržiūrėti.",
+      "en": "GGG is preparing Assassin balance changes (Prospero's Coins above all) but has given no details yet. This build needs another look after that patch."
+    }
+  ],
+  "credits": [
+    {
+      "who": "Scorpius",
+      "what": {
+        "lt": "3 mygtukų Assassin: skill'ai, bosų rotacija, Arbiter of Ash ir Divinity",
+        "en": "3-button Assassin: skills, boss rotation, Arbiter of Ash and Divinity"
+      },
+      "url": "https://www.youtube.com/watch?v=NFAXOcs_6qE"
+    },
+    {
+      "who": "Kami Labs",
+      "what": {
+        "lt": "Scorpius build'o etapai, support'ai ir Spirit skaičiavimas",
+        "en": "stages, supports and Spirit budget of the Scorpius build"
+      },
+      "url": "https://kami-labs.fr/path-of-exile-2/builds-path-of-exile-2/build-ombre-blade-of-night-assassin-saison-1-0/"
+    },
+    {
+      "who": "Lazy Exile",
+      "what": {
+        "lt": "pasyvų medis pagal aktus",
+        "en": "passive tree by act"
+      },
+      "url": "https://mobalytics.gg/poe-2/builds/lazy-exile-shadow-eclipse-assassin-league-starter"
+    },
+    {
+      "who": "Game8",
+      "what": {
+        "lt": "Lazy Exile 90 lygio versija: durklų bazės, Eclipse langas, silpnybės",
+        "en": "Lazy Exile's level 90 version: dagger bases, Eclipse window, weaknesses"
+      },
+      "url": "https://game8.co/games/Path-of-Exile-2/archives/650314"
+    },
+    {
+      "who": "ConquestCapped",
+      "what": {
+        "lt": "kampanijos atlygiai ir įrangos kainos",
+        "en": "campaign rewards and gear prices"
+      },
+      "url": "https://conquestcapped.com/guides/path-of-exile-2/eclipse-assassin-build/"
+    },
+    {
+      "who": "PoExile",
+      "what": {
+        "lt": "GGG paskelbtų pakeitimų santrauka",
+        "en": "summary of the changes GGG announced"
+      },
+      "url": "https://poexile.com/news/2026-12-16-official-what-we-are-working-on/"
+    }
+  ],
+  "sourceNote": {
+    "lt": "Skill'ai paimti iš Scorpius build'o, medžio kryptis – iš Lazy Exile. Pats Lazy Exile vėliau perėjo į Eviscerate su kardu. Taškų kelią apskaičiavo ši programa, tekstai parašyti iš naujo, žaidime build'as netikrintas. Weapon Set taškai sudėti į bendrą eilę: tai 1 set'as.",
+    "en": "Skills come from the Scorpius build, the direction of the tree from Lazy Exile. Lazy Exile himself later moved to Eviscerate with a sword. This app computed the path, the texts were written from scratch, and the build has not been tested in game. Weapon Set points are folded into one line: that is set 1."
+  },
+  "ascendancySteps": [
+    {
+      "node": "First Blood",
+      "choice": "",
+      "when": {
+        "lt": "Trial of the Sekhemas, Act 2",
+        "en": "Trial of the Sekhemas, Act 2"
+      },
+      "why": {
+        "lt": "Duoda Bloodstalker – antrą įėjimą į Stealth. Be jo build'as neveikia.",
+        "en": "Grants Bloodstalker, your second way into Stealth. The build does not work without it."
+      }
+    },
+    {
+      "node": "Dark Fortune",
+      "choice": "",
+      "when": {
+        "lt": "Trial of Chaos, Act 3",
+        "en": "Trial of Chaos, Act 3"
+      },
+      "why": {
+        "lt": "3 Darkness per sekundę: stipresni ambush'ai, o vėliau greičiau prisipildo Eclipse.",
+        "en": "3 Darkness per second: stronger ambushes, and later Eclipse fills faster."
+      }
+    },
+    {
+      "node": "Prospero's Blade",
+      "choice": "",
+      "when": {
+        "lt": "Bandymas po kampanijos",
+        "en": "Trial after the campaign"
+      },
+      "why": {
+        "lt": "Bosai meta Prospero's Coins, gali užsidėti dvi. Ieškok „Strikes deal Splash Damage\".",
+        "en": "Bosses drop Prospero's Coins and you can wear two. Look for \"Strikes deal Splash Damage\"."
+      }
+    },
+    {
+      "node": "Reaper's Touch",
+      "choice": "",
+      "when": {
+        "lt": "Bandymas po kampanijos",
+        "en": "Trial after the campaign"
+      },
+      "why": {
+        "lt": "15% daugiau žalos Rare ir Unique priešams, taigi ir bosams.",
+        "en": "15% more damage against Rare and Unique enemies, bosses included."
+      }
+    }
+  ],
+  "attributeRule": {
+    "lt": "Attribute taškuose dažniausiai imk Dexterity. Intelligence – kai prašo durklai ar gem'ai, Strength – tik tiek, kiek reikia Brutality ir Heft.",
+    "en": "Take Dexterity on most attribute points. Intelligence when daggers or gems ask for it, Strength only as much as Brutality and Heft need."
+  },
+  "rewardChoices": {
+    "a2-relic-altar": 0,
+    "a3-venom-draught": 0,
+    "a4-tribal-medicine": 0,
+    "a4-tawhoa": 1,
+    "a4-tasalio": 1,
+    "a4-ngamahu": 1,
+    "a4-goddess-of-justice": 0
+  },
+  "areaNotes": {
+    "G1_5": {
+      "lt": "Ginklo pagerinimo atlygiuose rinkis durklą.",
+      "en": "Pick the dagger in the weapon upgrade rewards."
+    },
+    "G1_12": {
+      "lt": "The King in the Mists: +30 Spirit. Iškart įsijunk Jagged Edge. Charm atlygiui rinkis apsaugą nuo šalčio.",
+      "en": "The King in the Mists: +30 Spirit. Turn on Jagged Edge right away. Take the cold protection charm as the reward."
+    },
+    "G2_2": {
+      "lt": "Balbala čia duoda Barya – su ja Trial of the Sekhemas. Rinkis Assassin ir First Blood.",
+      "en": "Balbala gives you the Barya here, the key to the Trial of the Sekhemas. Choose Assassin and First Blood."
+    },
+    "G2_13": {
+      "lt": "Pirmas ascendancy: Darkness Effect → First Blood.",
+      "en": "First ascendancy: Darkness Effect → First Blood."
+    },
+    "G3_5": {
+      "lt": "Xyclucian duoda Ultimatum – su juo Trial of Chaos. Imk Ambush Damage → Dark Fortune.",
+      "en": "Xyclucian drops the Ultimatum for the Trial of Chaos. Take Ambush Damage → Dark Fortune."
+    },
+    "G3_7": {
+      "lt": "Ignagduk: +30 Spirit. Vietoj Jagged Edge įsijunk Grim Bargain: jis ima visus 60.",
+      "en": "Ignagduk: +30 Spirit. Swap Jagged Edge for Grim Bargain, which takes all 60."
+    },
+    "G3_10": {
+      "lt": "Antras ascendancy: Dark Fortune.",
+      "en": "Second ascendancy: Dark Fortune."
+    },
+    "G5_8_2": {
+      "lt": "The Blighted: +40 Spirit. Grąžink Jagged Edge šalia Grim Bargain.",
+      "en": "The Blighted: +40 Spirit. Bring Jagged Edge back next to Grim Bargain."
+    }
+  },
+  "stages": [
+    {
+      "fromLevel": 1,
+      "toLevel": 13,
+      "title": {
+        "lt": "Act 1: mokaisi slėptis",
+        "en": "Act 1: learning to hide"
+      },
+      "skills": [
+        {
+          "gem": "Viper Strike",
+          "supports": [
+            "Brutality I",
+            "Escalating Poison"
+          ],
+          "note": {
+            "lt": "Pagrindinis smūgis ir bosų skill'as iki Shadow Assault.",
+            "en": "Your main hit and boss skill until Shadow Assault."
+          }
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Conceal",
+            "Rapid Attacks I"
+          ],
+          "note": {
+            "lt": "Judėjimas ir Stealth. Nešok tiesiai į būrio vidurį.",
+            "en": "Movement and Stealth. Do not dash straight into the pack."
+          }
+        },
+        {
+          "gem": "Blade of Night",
+          "supports": [
+            "Brutality I",
+            "Vampirism"
+          ],
+          "note": {
+            "lt": "Nuo 6 lygio – būriams, visada iš Stealth.",
+            "en": "From level 6, for packs, always from Stealth."
+          }
+        },
+        {
+          "gem": "Ethereal Knives",
+          "supports": [
+            "Brutality I",
+            "Retreat I"
+          ],
+          "note": {
+            "lt": "Iš Stealth uždeda Impale ir tavęs neišduoda.",
+            "en": "From Stealth it applies Impales without giving you away."
+          }
+        },
+        {
+          "gem": "Jagged Edge",
+          "supports": [],
+          "note": {
+            "lt": "Nuolatinis, 30 Spirit. Reikia Freythorn atlygio.",
+            "en": "Persistent, 30 Spirit. Needs the Freythorn reward."
+          },
+          "fromLevel": 11
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Durklai",
+            "en": "Daggers"
+          },
+          "want": {
+            "lt": "Du durklai su kuo didesne fizine žala",
+            "en": "Two daggers with as much physical damage as you can find"
+          },
+          "note": {
+            "lt": "Antrą dėkis vos radęs. Naujos bazės – 5 ir 10 lygyje.",
+            "en": "Equip a second one as soon as you find it. New bases at levels 5 and 10."
+          },
+          "item": "Dagger"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai, pirštinės",
+            "en": "Rings, gloves"
+          },
+          "want": {
+            "lt": "Pridėtinė žala atakoms, geriausia fizinė",
+            "en": "Added damage to attacks, physical first"
+          },
+          "note": "",
+          "item": "Ring,Gloves:dex"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai",
+            "en": "Body armour"
+          },
+          "want": {
+            "lt": "Life ir atsparumai",
+            "en": "Life and resistances"
+          },
+          "note": {
+            "lt": "Bazė kol kas nesvarbi.",
+            "en": "The base does not matter yet."
+          },
+          "item": "Body Armour:dex"
+        }
+      ],
+      "notes": {
+        "lt": "Act 1 silpniausias. Jei žalos trūksta, pirma pažiūrėk naujų durklų pas prekeivį.",
+        "en": "Act 1 is the weakest part. If damage feels low, check the vendor for new daggers first."
+      }
+    },
+    {
+      "fromLevel": 14,
+      "toLevel": 30,
+      "title": {
+        "lt": "Act 2: Shadow Assault ir Bloodstalker",
+        "en": "Act 2: Shadow Assault and Bloodstalker"
+      },
+      "skills": [
+        {
+          "gem": "Blade of Night",
+          "supports": [
+            "Brutality II",
+            "Vampirism",
+            "Rapid Attacks I"
+          ],
+          "note": {
+            "lt": "Pagrindinis būrių skill'as.",
+            "en": "Main skill for packs."
+          }
+        },
+        {
+          "gem": "Shadow Assault",
+          "supports": [
+            "Crescendo I",
+            "Concentrated Area",
+            "Rapid Attacks I"
+          ],
+          "note": {
+            "lt": "Nuo šiol – pagrindinis bosų skill'as. Trečias smūgis sukuria šešėlį.",
+            "en": "Your main boss skill from now on. The third strike makes a Shade."
+          }
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Conceal",
+            "Rapid Attacks I",
+            "Magnified Area I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Ethereal Knives",
+          "supports": [
+            "Brutality I",
+            "Retreat I"
+          ],
+          "note": {
+            "lt": "Bosams: kelis kartus iš Stealth prieš Shadow Assault.",
+            "en": "For bosses: a few times from Stealth before Shadow Assault."
+          }
+        },
+        {
+          "gem": "Bloodstalker",
+          "supports": [
+            "Conceal",
+            "Retreat I"
+          ],
+          "note": {
+            "lt": "Ascendancy skill'as – atsiranda po First Blood.",
+            "en": "Ascendancy skill, available after First Blood."
+          },
+          "fromLevel": 22
+        },
+        {
+          "gem": "Jagged Edge",
+          "supports": [
+            "Prolonged Duration I"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Durklai",
+            "en": "Daggers"
+          },
+          "want": {
+            "lt": "16 lygio bazė, vėliau 27 lygio; fizinė žala",
+            "en": "Level 16 base, then the level 27 one; physical damage"
+          },
+          "note": {
+            "lt": "Labai gerai, jei yra „+ Level of all Melee Skills\".",
+            "en": "\"+ Level of all Melee Skills\" is a great bonus."
+          },
+          "item": "Dagger"
+        },
+        {
+          "slot": {
+            "lt": "Batai",
+            "en": "Boots"
+          },
+          "want": {
+            "lt": "15% Movement Speed",
+            "en": "15% Movement Speed"
+          },
+          "note": "",
+          "item": "Boots:dex"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai, pirštinės",
+            "en": "Rings, gloves"
+          },
+          "want": {
+            "lt": "Pridėtinė žala atakoms ir atsparumai",
+            "en": "Added attack damage and resistances"
+          },
+          "note": "",
+          "item": "Ring,Gloves:dex"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai, šalmas",
+            "en": "Body armour, helmet"
+          },
+          "want": {
+            "lt": "Life ir atsparumai",
+            "en": "Life and resistances"
+          },
+          "note": {
+            "lt": "Prieš Jamanra susirink Lightning Resistance.",
+            "en": "Stack Lightning Resistance before Jamanra."
+          },
+          "item": "Body Armour:dex,Helmet:dex"
+        }
+      ],
+      "notes": {
+        "lt": "Trial of the Sekhemas: Assassin → First Blood.",
+        "en": "Trial of the Sekhemas: Assassin → First Blood."
+      }
+    },
+    {
+      "fromLevel": 31,
+      "toLevel": 45,
+      "title": {
+        "lt": "Act 3: daugiau Darkness",
+        "en": "Act 3: more Darkness"
+      },
+      "skills": [
+        {
+          "gem": "Blade of Night",
+          "supports": [
+            "Brutality II",
+            "Vampirism",
+            "Rapid Attacks I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Shadow Assault",
+          "supports": [
+            "Crescendo I",
+            "Concentrated Area",
+            "Rapid Attacks I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Conceal",
+            "Rapid Attacks I",
+            "Magnified Area I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Bloodstalker",
+          "supports": [
+            "Conceal",
+            "Retreat II",
+            "Brutality II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Ethereal Knives",
+          "supports": [
+            "Brutality II",
+            "Retreat II",
+            "Chain I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Duplicity",
+          "supports": [
+            "Conceal",
+            "Steadfast I"
+          ],
+          "note": {
+            "lt": "Laikyk prieš didelį boso smūgį: jį gauna šešėlis, o tu atsiduri už nugaros.",
+            "en": "Hold it before a big boss hit: a Shade takes it and you appear behind the boss."
+          }
+        },
+        {
+          "gem": "Jagged Edge",
+          "supports": [
+            "Prolonged Duration I"
+          ],
+          "note": {
+            "lt": "Tik iki Grim Bargain, abiem Spirit neužteks.",
+            "en": "Only until Grim Bargain, there is not enough Spirit for both."
+          }
+        },
+        {
+          "gem": "Grim Bargain",
+          "supports": [],
+          "note": {
+            "lt": "60 Spirit. Crit'ai grąžina Darkness. Įsijunk po The Azak Bog.",
+            "en": "60 Spirit. Crits bring Darkness back. Turn it on after The Azak Bog."
+          },
+          "fromLevel": 36
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Durklai",
+            "en": "Daggers"
+          },
+          "want": {
+            "lt": "33 lygio bazė su didele fizine žala",
+            "en": "Level 33 base with high physical damage"
+          },
+          "note": "",
+          "item": "Dagger"
+        },
+        {
+          "slot": {
+            "lt": "Šalmas, šarvai",
+            "en": "Helmet, body armour"
+          },
+          "want": {
+            "lt": "Evasion/Energy Shield bazės su life",
+            "en": "Evasion/Energy Shield bases with life"
+          },
+          "note": "",
+          "item": "Helmet:dex_int,Body Armour:dex_int"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai, pirštinės",
+            "en": "Rings, gloves"
+          },
+          "want": {
+            "lt": "Pridėtinė fizinė žala, atsparumai",
+            "en": "Added physical damage, resistances"
+          },
+          "note": "",
+          "item": "Ring,Gloves:dex_int"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas",
+            "en": "Amulet"
+          },
+          "want": {
+            "lt": "+1 to Level of all Melee Skills",
+            "en": "+1 to Level of all Melee Skills"
+          },
+          "note": "",
+          "item": "Amulet"
+        }
+      ],
+      "notes": {
+        "lt": "Trial of Chaos: Dark Fortune.",
+        "en": "Trial of Chaos: Dark Fortune."
+      }
+    },
+    {
+      "fromLevel": 46,
+      "toLevel": 60,
+      "title": {
+        "lt": "Act 4–5: atsiranda Eclipse",
+        "en": "Act 4–5: Eclipse arrives"
+      },
+      "skills": [
+        {
+          "gem": "Blade of Night",
+          "supports": [
+            "Brutality II",
+            "Vampirism",
+            "Rapid Attacks II",
+            "Heavy Swing"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Shadow Assault",
+          "supports": [
+            "Concentrated Area",
+            "Crescendo II",
+            "Rapid Attacks II",
+            "Brutality II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Conceal",
+            "Rapid Attacks II",
+            "Magnified Area II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Bloodstalker",
+          "supports": [
+            "Conceal",
+            "Brutality II",
+            "Retreat II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Ethereal Knives",
+          "supports": [
+            "Brutality II",
+            "Retreat II",
+            "Chain I"
+          ],
+          "note": {
+            "lt": "Iki 52 lygio. Tada Impale už tave kraus Nightmare.",
+            "en": "Until level 52. After that Nightmare stacks Impales for you."
+          }
+        },
+        {
+          "gem": "Eclipse",
+          "supports": [
+            "Glorious Carnage",
+            "Efficiency I"
+          ],
+          "note": {
+            "lt": "Pirmas 13 lygio gem'as – šitam. Kol veikia, kiekvienas smūgis yra ambush'as.",
+            "en": "Your first level 13 gem goes here. While it runs, every hit is an ambush."
+          },
+          "fromLevel": 52
+        },
+        {
+          "gem": "Nightmare",
+          "supports": [
+            "Impale",
+            "Glorious Carnage",
+            "Rapid Attacks I"
+          ],
+          "note": {
+            "lt": "Tik bosams, priskirk 2 set'ui. Būriuose ištraukia tave iš Stealth.",
+            "en": "Bosses only, bind it to weapon set 2. In packs it pulls you out of Stealth."
+          },
+          "fromLevel": 52
+        },
+        {
+          "gem": "Duplicity",
+          "supports": [
+            "Conceal",
+            "Steadfast II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Grim Bargain",
+          "supports": [],
+          "note": {
+            "lt": "60 Spirit, lieka įjungtas visada.",
+            "en": "60 Spirit, always on."
+          }
+        },
+        {
+          "gem": "Jagged Edge",
+          "supports": [
+            "Prolonged Duration I"
+          ],
+          "note": {
+            "lt": "Grįžta po +40 Spirit Act 5.",
+            "en": "Comes back after the +40 Spirit in Act 5."
+          },
+          "fromLevel": 58
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Durklai",
+            "en": "Daggers"
+          },
+          "want": {
+            "lt": "45 lygio Mail Breaker arba 49 lygio Phantom Kris",
+            "en": "Level 45 Mail Breaker or level 49 Phantom Kris"
+          },
+          "note": {
+            "lt": "Pirmas laužo šarvus, antras duoda daugiau Darkness.",
+            "en": "The first breaks armour, the second gives more Darkness."
+          },
+          "item": "Dagger"
+        },
+        {
+          "slot": {
+            "lt": "Žiedas",
+            "en": "Ring"
+          },
+          "want": {
+            "lt": "Fizinė žala ir „Leech Physical Attack Damage as Mana\"",
+            "en": "Physical damage and \"Leech Physical Attack Damage as Mana\""
+          },
+          "note": {
+            "lt": "Vienas toks žiedas išsprendžia mana bėdas.",
+            "en": "One such ring solves most mana trouble."
+          },
+          "item": "Ring"
+        },
+        {
+          "slot": {
+            "lt": "Kiekvienas šarvas",
+            "en": "Every armour piece"
+          },
+          "want": {
+            "lt": "Evasion/Energy Shield, life, atsparumai",
+            "en": "Evasion/Energy Shield, life, resistances"
+          },
+          "note": "",
+          "item": "Body Armour:dex_int"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas",
+            "en": "Amulet"
+          },
+          "want": {
+            "lt": "Melee Skills lygiai, life",
+            "en": "Melee Skill levels, life"
+          },
+          "note": "",
+          "item": "Amulet"
+        }
+      ],
+      "notes": {
+        "lt": "Tuos pačius du durklus priskirk abiem weapon set'ams. 2 set'o pasyvus leisk Impale mazgams: Vivisection, Sharpened Storm.",
+        "en": "Put the same two daggers in both weapon sets. Spend set 2 passives on Impale nodes: Vivisection, Sharpened Storm."
+      }
+    },
+    {
+      "fromLevel": 61,
+      "toLevel": 74,
+      "title": {
+        "lt": "Act 6 ir pirmi žemėlapiai",
+        "en": "Act 6 and first maps"
+      },
+      "skills": [
+        {
+          "gem": "Blade of Night",
+          "supports": [
+            "Brutality II",
+            "Close Combat II",
+            "Rapid Attacks II",
+            "Heavy Swing"
+          ],
+          "note": {
+            "lt": "Žemėlapiuose užtenka Shroud, Bloodstalker ir šito.",
+            "en": "In maps you only need Shroud, Bloodstalker and this."
+          }
+        },
+        {
+          "gem": "Shadow Assault",
+          "supports": [
+            "Concentrated Area",
+            "Ancestral Crescendo",
+            "Rapid Attacks II",
+            "Close Combat II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Conceal",
+            "Cooldown Recovery II",
+            "Rapid Attacks II",
+            "Beguiling Shades"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Bloodstalker",
+          "supports": [
+            "Conceal",
+            "Retreat III",
+            "Cooldown Recovery II",
+            "Brutality II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Eclipse",
+          "supports": [
+            "Glorious Carnage",
+            "Rapid Casting II",
+            "Efficiency II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Nightmare",
+          "supports": [
+            "Impale",
+            "Rapid Attacks II",
+            "Heavy Swing",
+            "Close Combat II"
+          ],
+          "note": {
+            "lt": "2 set'as, tik bosams.",
+            "en": "Weapon set 2, bosses only."
+          }
+        },
+        {
+          "gem": "Duplicity",
+          "supports": [
+            "Conceal",
+            "Steadfast II"
+          ],
+          "note": {
+            "lt": "Atsarginis: dideliems bosų smūgiams.",
+            "en": "Backup for big boss hits."
+          }
+        },
+        {
+          "gem": "Grim Bargain",
+          "supports": [
+            "Precision I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Jagged Edge",
+          "supports": [
+            "Prolonged Duration II"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Durklai",
+            "en": "Daggers"
+          },
+          "want": {
+            "lt": "58–67 lygio bazės, 80%+ increased Physical Damage",
+            "en": "Level 58–67 bases, 80%+ increased Physical Damage"
+          },
+          "note": {
+            "lt": "Pigiausias būdas tapti daug stipresniam.",
+            "en": "The cheapest way to get much stronger."
+          },
+          "item": "Dagger"
+        },
+        {
+          "slot": {
+            "lt": "Atsparumai",
+            "en": "Resistances"
+          },
+          "want": {
+            "lt": "75% Fire, Cold, Lightning",
+            "en": "75% Fire, Cold, Lightning"
+          },
+          "note": {
+            "lt": "Pirma šito, tik tada brangių durklų.",
+            "en": "This first, expensive daggers later."
+          }
+        },
+        {
+          "slot": {
+            "lt": "Šarvai",
+            "en": "Body armour"
+          },
+          "want": {
+            "lt": "Evasion + Energy Shield, jei pavyks – Spirit",
+            "en": "Evasion + Energy Shield, Spirit if you can get it"
+          },
+          "note": "",
+          "item": "Body Armour:dex_int"
+        },
+        {
+          "slot": {
+            "lt": "Diržas",
+            "en": "Belt"
+          },
+          "want": {
+            "lt": "Life ir atsparumai",
+            "en": "Life and resistances"
+          },
+          "note": "",
+          "item": "Belt"
+        }
+      ],
+      "notes": {
+        "lt": "Lizdų eilė su Jeweller's Orb: Shadow Assault, Blade of Night, Shroud, Bloodstalker. (Eilė mano, gidai jos neduoda.)",
+        "en": "Socket order for Jeweller's Orbs: Shadow Assault, Blade of Night, Shroud, Bloodstalker. (My order, the guides do not give one.)"
+      }
+    },
+    {
+      "fromLevel": 75,
+      "toLevel": 100,
+      "title": {
+        "lt": "Žemėlapiai ir pinnacle bosai",
+        "en": "Maps and pinnacle bosses"
+      },
+      "skills": [
+        {
+          "gem": "Blade of Night",
+          "supports": [
+            "Brutality II",
+            "Close Combat II",
+            "Momentum",
+            "Inner Rage",
+            "Rapid Attacks II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Shadow Assault",
+          "supports": [
+            "Concentrated Area",
+            "Ancestral Crescendo",
+            "Rapid Attacks II",
+            "Close Combat II",
+            "Heft"
+          ],
+          "note": {
+            "lt": "Po Eclipse tiesiog laikyk šitą.",
+            "en": "After Eclipse, just hold this."
+          }
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Conceal",
+            "Cooldown Recovery II",
+            "Rapid Attacks II",
+            "Efficiency II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Bloodstalker",
+          "supports": [
+            "Conceal",
+            "Retreat III",
+            "Brutality II",
+            "Culling Strike II",
+            "Rapid Casting II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Eclipse",
+          "supports": [
+            "Glorious Carnage",
+            "Rapid Casting II",
+            "Efficiency II",
+            "Reprieve"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Nightmare",
+          "supports": [
+            "Impale",
+            "Rapid Attacks II",
+            "Heavy Swing",
+            "Close Combat II"
+          ],
+          "note": {
+            "lt": "2 set'as, tik bosams.",
+            "en": "Weapon set 2, bosses only."
+          }
+        },
+        {
+          "gem": "Grim Bargain",
+          "supports": [
+            "Precision I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Jagged Edge",
+          "supports": [
+            "Prolonged Duration II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Cloak of Darkness",
+          "supports": [
+            "Clarity I"
+          ],
+          "note": {
+            "lt": "Dar 60 Spirit iš šarvų ar amuleto. Kol jų nėra, praleisk. Scorpius tai vadina geriausia gynyba šitam build'ui.",
+            "en": "Needs 60 more Spirit from body armour or amulet. Skip it until then. Scorpius rates it the best defence for this build."
+          }
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Durklai",
+            "en": "Daggers"
+          },
+          "want": {
+            "lt": "Plate Piercer (75) ir Ornate Knife (77)",
+            "en": "Plate Piercer (75) and Ornate Knife (77)"
+          },
+          "note": {
+            "lt": "Plate Piercer laužo šarvus, Ornate Knife ambush žala yra Lucky.",
+            "en": "Plate Piercer breaks armour, Ornate Knife makes ambush damage Lucky."
+          },
+          "item": "Dagger"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai, pirštinės",
+            "en": "Rings, gloves"
+          },
+          "want": {
+            "lt": "Pridėtinė fizinė žala, mana leech",
+            "en": "Added physical damage, mana leech"
+          },
+          "note": "",
+          "item": "Ring,Gloves:dex_int"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai",
+            "en": "Body armour"
+          },
+          "want": {
+            "lt": "Reckoner Jacket: Tailwind įeinant į Stealth",
+            "en": "Reckoner Jacket: Tailwind when you enter Stealth"
+          },
+          "note": {
+            "lt": "Arba šarvai su Spirit, kad tilptų Cloak of Darkness.",
+            "en": "Or one with Spirit to fit Cloak of Darkness."
+          },
+          "item": "Body Armour:dex_int"
+        },
+        {
+          "slot": {
+            "lt": "Diržas (vėliau)",
+            "en": "Belt (later)"
+          },
+          "want": {
+            "lt": "Ryslatha's Coil",
+            "en": "Ryslatha's Coil"
+          },
+          "note": {
+            "lt": "Neprivaloma. Dera su Ornate Knife ir Heft.",
+            "en": "Optional. Works well with Ornate Knife and Heft."
+          },
+          "item": "Belt"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas",
+            "en": "Amulet"
+          },
+          "want": {
+            "lt": "Melee Skills lygiai ir Spirit",
+            "en": "Melee Skill levels and Spirit"
+          },
+          "note": "",
+          "item": "Amulet"
+        }
+      ],
+      "notes": {
+        "lt": "Jei žemėlapiuose trūksta mana ar life, vietoj Dark Fortune imk Soul Collector. Jis eina po Reaper's Touch.",
+        "en": "If you lack mana or life in maps, take Soul Collector instead of Dark Fortune. It sits behind Reaper's Touch."
+      }
+    }
+  ],
+  "gameVersion": "1.0.0",
+  "tested": false,
+  "passives": [
+    "10364",
+    "42857",
+    "7576",
+    "33866",
+    "49220",
+    "36778",
+    "36479",
+    "12925",
+    "61196",
+    "56045",
+    "38676",
+    "27910",
+    "53938",
+    "36931",
+    "24647",
+    "30634",
+    "63064",
+    "27955",
+    "32654",
+    "44914",
+    "11604",
+    "17088",
+    "42750",
+    "37691",
+    "56453",
+    "16387",
+    "51741",
+    "57821",
+    "60184",
+    "2802",
+    "162",
+    "47569",
+    "31765",
+    "31840",
+    "14715",
+    "63084",
+    "5207",
+    "24958",
+    "41877",
+    "33463",
+    "46442",
+    "52533",
+    "7207",
+    "19206",
+    "21336",
+    "62984",
+    "722",
+    "3419",
+    "20429",
+    "28797",
+    "632",
+    "56366",
+    "26034",
+    "42805",
+    "56838",
+    "34324",
+    "7054",
+    "47009",
+    "37250",
+    "1420",
+    "50635",
+    "25971",
+    "11871",
+    "53471",
+    "11836",
+    "32721",
+    "16705",
+    "34621",
+    "535",
+    "20677",
+    "38541",
+    "61601",
+    "4346",
+    "4519",
+    "13724",
+    "25851",
+    "52695",
+    "60138",
+    "49996",
+    "32183",
+    "12253",
+    "41017",
+    "7294",
+    "39307",
+    "37026",
+    "27513",
+    "45012",
+    "64462",
+    "53150",
+    "4157",
+    "34168",
+    "58593",
+    "18314",
+    "60239",
+    "49356",
+    "17367",
+    "12761",
+    "12249",
+    "19156"
+  ],
+  "ascendancyPassives": [
+    "10414",
+    "19530",
+    "30998",
+    "63282",
+    "43404",
+    "1053",
+    "49159",
+    "12799"
+  ],
+  "passiveMilestones": [
+    {
+      "points": 5,
+      "id": "49220",
+      "name": "Nimble Hands"
+    },
+    {
+      "points": 7,
+      "id": "36479",
+      "name": "Weak Points"
+    },
+    {
+      "points": 14,
+      "id": "36931",
+      "name": "Concussive Attack"
+    },
+    {
+      "points": 17,
+      "id": "63064",
+      "name": "From the Shadows"
+    },
+    {
+      "points": 20,
+      "id": "44914",
+      "name": "Eye for Trouble"
+    },
+    {
+      "points": 25,
+      "id": "56453",
+      "name": "Killer Instinct"
+    },
+    {
+      "points": 32,
+      "id": "47569",
+      "name": "A Debt to Darkness"
+    },
+    {
+      "points": 37,
+      "id": "5207",
+      "name": "Dissimulation"
+    },
+    {
+      "points": 44,
+      "id": "19206",
+      "name": "Deceptive Coin"
+    },
+    {
+      "points": 46,
+      "id": "62984",
+      "name": "Mindful Awareness"
+    },
+    {
+      "points": 52,
+      "id": "56366",
+      "name": "Perandus Heirloom"
+    },
+    {
+      "points": 56,
+      "id": "34324",
+      "name": "Spectral Ward"
+    },
+    {
+      "points": 60,
+      "id": "1420",
+      "name": "Dizzying Sweep"
+    },
+    {
+      "points": 62,
+      "id": "25971",
+      "name": "Tenfold Attacks"
+    },
+    {
+      "points": 66,
+      "id": "32721",
+      "name": "Distracted Target"
+    },
+    {
+      "points": 70,
+      "id": "20677",
+      "name": "Oath of the Brotherhood"
+    },
+    {
+      "points": 72,
+      "id": "61601",
+      "name": "Finish the Job"
+    },
+    {
+      "points": 75,
+      "id": "13724",
+      "name": "Silent Steps"
+    },
+    {
+      "points": 78,
+      "id": "60138",
+      "name": "Stylebender"
+    },
+    {
+      "points": 86,
+      "id": "27513",
+      "name": "Material Solidification"
+    },
+    {
+      "points": 89,
+      "id": "53150",
+      "name": "Honed Blade"
+    },
+    {
+      "points": 91,
+      "id": "34168",
+      "name": "Assassinate"
+    },
+    {
+      "points": 95,
+      "id": "49356",
+      "name": "First Principle of the Hollow"
+    },
+    {
+      "points": 99,
+      "id": "19156",
+      "name": "Immaterial"
+    }
+  ]
+}

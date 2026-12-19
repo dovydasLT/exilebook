@@ -1,5 +1,7 @@
 // Search-and-pick dialog over every gem in the game data.
 
+import { t } from '../../core/i18n.mjs';
+import { hover } from '../hover.mjs';
 import { html, useEffect, useMemo, useRef, useState } from '../lib.mjs';
 import { GemIcon } from '../art.mjs';
 
@@ -40,19 +42,19 @@ export function GemPicker({ gems, art, kind, title, taken = [], onPick, onClose 
       <div class="picker" role="dialog" aria-label=${title}>
         <div class="picker-top">
           <h2>${title}</h2>
-          <input ref=${input} type="search" placeholder="Pavadinimas, žyma arba ginklas (pvz. sword, cold, trap)" value=${q} onInput=${(e) => setQ(e.target.value)} />
-          <button class="btn" onClick=${onClose}>Uždaryti</button>
+          <input ref=${input} type="search" placeholder=${t('Pavadinimas, žyma arba ginklas (pvz. sword, cold, trap)')} value=${q} onInput=${(e) => setQ(e.target.value)} />
+          <button class="btn" onClick=${onClose}>${t('Uždaryti')}</button>
         </div>
         <div class="picker-list">
           ${found.slice(0, 80).map((g) => html`
-            <button class="pick" key=${g.name} onClick=${() => onPick(g.name)}>
+            <button class="pick" key=${g.name} ...${hover('gem', { name: g.name })} onClick=${() => onPick(g.name)}>
               <span class="pick-pic"><${GemIcon} art=${art} gem=${g} name=${g.name} size=${32} /></span>
               <span><b>${g.name}</b>${g.spirit ? html` <span class="tag">Spirit</span>` : ''}
                 <small>${[...(g.tags ?? []), g.weapon].filter(Boolean).join(', ')}</small></span>
-              <span class="lvl">${g.reqLevel ? `nuo ${g.reqLevel} lygio` : ''}</span>
+              <span class="lvl">${g.reqLevel ? t('nuo {0} lygio', g.reqLevel) : ''}</span>
             </button>`)}
-          ${found.length === 0 && html`<p class="empty">Nieko nerasta. Gem'ų pavadinimai – angliški, kaip žaidime.</p>`}
-          ${found.length > 80 && html`<p class="empty">Rodoma 80 iš ${found.length}. Patikslink paiešką.</p>`}
+          ${found.length === 0 && html`<p class="empty">${t('Nieko nerasta. Gem\'ų pavadinimai – angliški, kaip žaidime.')}</p>`}
+          ${found.length > 80 && html`<p class="empty">${t('Rodoma 80 iš {0}. Patikslink paiešką.', found.length)}</p>`}
         </div>
       </div>
     </div>`;

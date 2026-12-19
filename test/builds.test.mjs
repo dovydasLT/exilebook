@@ -1,15 +1,30 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
+import { localise } from '../src/core/i18n.mjs';
 import { validateBuild } from '../src/core/build.mjs';
 
 const json = (path) => JSON.parse(readFileSync(new URL(path, import.meta.url), 'utf8'));
 const data = { tree: json('../data/tree.json'), gems: json('../data/gems.json'), areas: json('../data/areas.json'), campaign: json('../data/campaign.json') };
 const dir = new URL('../builds/', import.meta.url);
-const builds = readdirSync(dir).filter((f) => f.endsWith('.json')).map((f) => json(`../builds/${f}`));
+const files = readdirSync(dir).filter((f) => f.endsWith('.json')).map((f) => json(`../builds/${f}`));
+const builds = files.map((b) => localise(b, 'lt'));
 
-test('a Duelist build and a Shadow build ship with the app', () => {
-  assert.deepEqual(builds.map((b) => b.class).sort(), ['Duelist', 'Shadow']);
+test('every build is fully bilingual and rated', () => {
+  for (const b of files) {
+    const en = JSON.stringify(localise(b, 'en'));
+    assert.doesNotMatch(en, /[ąčęėįšųūž]/i, b.id);
+    for (const k of ['boss', 'clear', 'safety', 'ease', 'budget']) assert.ok(b.ratings[k] >= 1 && b.ratings[k] <= 5, `${b.id} ${k}`);
+    assert.ok(b.bossNote.lt && b.bossNote.en);
+  }
+});
+
+test('each class ships with builds for different playstyles, one of them for bosses', () => {
+  for (const cls of ['Duelist', 'Shadow']) {
+    const mine = builds.filter((b) => b.class === cls);
+    assert.ok(mine.length >= 3, cls);
+    assert.ok(mine.some((b) => b.style === 'boss'), cls);
+  }
 });
 
 for (const build of builds) {

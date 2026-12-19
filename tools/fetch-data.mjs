@@ -56,6 +56,7 @@ export function convertTree(raw, version) {
     if (id === 'root' || !keep(n)) continue;
     const node = {
       id,
+      key: n.id, // the name the game log uses: "allocated passive skill id: two_handed14"
       name: cleanText(n.name),
       x: Math.round(n.x * 10) / 10,
       y: Math.round(n.y * 10) / 10,
