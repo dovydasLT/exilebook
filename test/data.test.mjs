@@ -47,3 +47,18 @@ test('areas map the code from the log to the zone name', () => {
   assert.deepEqual(areas.G1_14, { name: 'The Manor Ramparts', act: 1, level: 14 });
   assert.ok(areas.G6_1, 'act 6 exists in 1.0');
 });
+
+test('campaign rewards point at real zones and add up to 24 passive points', () => {
+  const campaign = load('campaign');
+  const areas = load('areas');
+  const ids = campaign.rewards.map((r) => r.id);
+  assert.equal(new Set(ids).size, ids.length, 'reward ids are unique');
+  for (const r of campaign.rewards) {
+    assert.ok(areas[r.areaCode], `${r.id}: zone ${r.areaCode} missing`);
+    assert.equal(areas[r.areaCode].name, r.area, `${r.id}: zone name`);
+    assert.equal(areas[r.areaCode].act, r.act, `${r.id}: act`);
+  }
+  const points = campaign.rewards.filter((r) => r.kind === 'passive').reduce((n, r) => n + r.points, 0);
+  assert.equal(points, 24);
+  assert.deepEqual(campaign.acts.map((a) => a.act), [1, 2, 3, 4, 5, 6]);
+});
