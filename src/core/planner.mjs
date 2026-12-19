@@ -1,6 +1,6 @@
 // Turns "I want these notables, in this order" into a legal point-by-point allocation.
 
-import { makeGraph, shortestPath, resolveNode } from './treegraph.mjs';
+import { makeGraph, shortestPath, checkAllocation, resolveNode } from './treegraph.mjs';
 
 const graphs = new WeakMap();
 const graphOf = (tree) => {
@@ -47,4 +47,28 @@ export function planPassives(tree, className, startNode, targets) {
     }
   }
   return { ids, missing };
+}
+
+/**
+ * A click on a tree point in the editor: take it (with everything on the way) or give it back.
+ * Never returns an illegal allocation; when nothing can change, `message` says why.
+ * @param {ReturnType<typeof makeGraph>} graph
+ * @param {string} startNode
+ * @param {string[]} ids current allocation, in order
+ * @param {string} id the point clicked
+ * @param {number} [limit] most points allowed (ascendancy: 8)
+ * @returns {{ids: string[], message: string|null}}
+ */
+export function togglePoint(graph, startNode, ids, id, limit = Infinity) {
+  if (ids.includes(id)) {
+    const rest = ids.filter((x) => x !== id);
+    if (checkAllocation(graph, startNode, rest).ok) return { ids: rest, message: null };
+    return { ids, message: 'Per šį tašką eina kelias į vėlesnius. Pirma nuimk juos.' };
+  }
+  const path = shortestPath(graph, new Set([startNode, ...ids]), id);
+  if (!path.length) return { ids, message: 'Šio taško iš dabartinio kelio pasiekti negalima.' };
+  if (ids.length + path.length > limit) {
+    return { ids, message: `Iki šio taško reikia ${path.length} tšk., o iš viso galima tik ${limit}.` };
+  }
+  return { ids: [...ids, ...path], message: null };
 }

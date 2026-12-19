@@ -159,3 +159,24 @@ test('a bad share code throws a readable error', () => {
   assert.throws(() => decodeBuild('EXB1:!!!!'), /Blogas build'o kodas/);
   assert.throws(() => decodeBuild('EXB1:' + Buffer.from('[1,2]').toString('base64url')), /Blogas build'o kodas/);
 });
+
+// ── build files that were edited by hand or pasted from someone else ──
+import { normaliseBuild } from '../src/core/build.mjs';
+
+test('normaliseBuild fills every hole so a half-written build file can still be shown', () => {
+  const b = normaliseBuild({ id: 'x', class: 'Duelist', stages: [{ title: 'A', skills: [{ gem: 'Perforate' }, null, { supports: [] }] }, 'junk'], passives: 'oops', credits: [null] });
+  assert.equal(b.id, 'x');
+  assert.deepEqual(b.passives, []);
+  assert.deepEqual(b.ascendancyPassives, []);
+  assert.equal(b.stages.length, 1);
+  assert.deepEqual(b.stages[0].skills, [{ note: '', gem: 'Perforate', supports: [] }]);
+  assert.deepEqual(b.stages[0].gear, []);
+  assert.equal(b.stages[0].fromLevel, 1);
+  assert.deepEqual(b.credits, []);
+  assert.deepEqual(b.areaNotes, {});
+  assert.ok(Array.isArray(b.playstyle) && Array.isArray(b.weakPoints) && Array.isArray(b.ascendancySteps));
+});
+
+test('normaliseBuild gives a build with no stages one stage for the whole game', () => {
+  assert.equal(normaliseBuild({ class: 'Shadow' }).stages.length, 1);
+});

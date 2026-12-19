@@ -611,6 +611,7 @@
   ],
   "gameVersion": "1.0.0",
   "tested": false,
+  "revision": 1,
   "passives": [
     "10364",
     "42857",

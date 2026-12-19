@@ -11,7 +11,7 @@ export const DEFAULT_SETTINGS = {
     prevPassive: 'Alt+Shift+N',
     toggleMouse: 'Alt+M',
   },
-  overlay: { visible: true, corner: 'top-right', scale: 1, opacity: 0.92 },
+  overlay: { visible: true, corner: 'top-left', scale: 1, opacity: 0.92 },
   characters: {}, // name -> { cls, level, buildId, passiveIndex, doneRewards }
   activeCharacter: null,
   seenFullscreenHint: false,

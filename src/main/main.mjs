@@ -136,7 +136,8 @@ function setOverlayMouse(on) {
   broadcast();
 }
 
-const webPreferences = { preload: join(ROOT, 'src', 'main', 'preload.cjs'), contextIsolation: true, sandbox: true, nodeIntegration: false };
+// The overlay is never focused, so it must keep drawing while the game has the keyboard.
+const webPreferences = { preload: join(ROOT, 'src', 'main', 'preload.cjs'), contextIsolation: true, sandbox: true, nodeIntegration: false, backgroundThrottling: false };
 
 function createMainWindow() {
   mainWin = new BrowserWindow({
@@ -228,14 +229,29 @@ function registerIpc() {
 async function devScreenshots() {
   const dir = process.env.EXILEBOOK_SHOT_DIR;
   if (!dir) return;
-  await new Promise((r) => setTimeout(r, Number(process.env.EXILEBOOK_SHOT_DELAY ?? 2500)));
-  for (const [name, win] of [['main', mainWin], ['overlay', overlayWin]]) {
-    if (!win || win.isDestroyed()) continue;
+  const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+  const shoot = async (name, win) => {
+    if (!win || win.isDestroyed()) return;
     const image = await win.webContents.capturePage();
     writeFileSync(join(dir, `${name}.png`), image.toPNG());
+  };
+  await wait(Number(process.env.EXILEBOOK_SHOT_DELAY ?? 2500));
+  await shoot('main', mainWin);
+  await shoot('overlay', overlayWin);
+  // EXILEBOOK_SHOT_STEPS=[{"name":"tree","js":"…","win":"main"}]: run a script in a window, then take a picture.
+  let steps = [];
+  try { steps = JSON.parse(process.env.EXILEBOOK_SHOT_STEPS ?? '[]'); } catch { steps = []; }
+  for (const step of steps) {
+    const win = step.win === 'overlay' ? overlayWin : mainWin;
+    try { await win.webContents.executeJavaScript(step.js, true); } catch (e) { console.error(`step ${step.name}: ${e.message}`); }
+    await wait(step.wait ?? 700);
+    await shoot(step.name, win);
   }
   if (process.env.EXILEBOOK_SHOT_QUIT) app.quit();
 }
+
+// Pictures for checking the UI must not come out stale when another window covers ours.
+if (process.env.EXILEBOOK_SHOT_DIR) app.commandLine.appendSwitch('disable-features', 'CalculateNativeWinOcclusion');
 
 if (!app.requestSingleInstanceLock()) {
   app.quit();
@@ -259,6 +275,14 @@ if (!app.requestSingleInstanceLock()) {
     registerHotkeys();
     createMainWindow();
     createOverlayWindow();
+    if (process.env.EXILEBOOK_DEV) {
+      for (const [name, win] of [['main', mainWin], ['overlay', overlayWin]]) {
+        win.webContents.on('console-message', (_e, level, message, line, source) => {
+          if (level >= 2) console.error(`[${name}] ${message} (${source}:${line})`);
+        });
+        win.webContents.on('did-fail-load', (_e, code, text, url) => console.error(`[${name}] load failed ${code} ${text} ${url}`));
+      }
+    }
     devScreenshots();
   });
   app.on('will-quit', () => { globalShortcut.unregisterAll(); stopTail(); });

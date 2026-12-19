@@ -26,6 +26,7 @@ for (const file of readdirSync(at('../builds/src/')).filter((f) => f.endsWith('.
     ...rest,
     gameVersion: GAME_VERSION,
     tested: false,
+    revision: src.revision ?? 1, // raise it in the authoring file to update copies the player has not edited
     passives: main.ids,
     ascendancyPassives: ascPlan.ids,
     passiveMilestones: milestones(src.class, main.ids, targets),

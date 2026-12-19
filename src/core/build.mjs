@@ -122,3 +122,33 @@ export function gemsOfStage(stage) {
   }
   return names;
 }
+
+const list = (v) => (Array.isArray(v) ? v : []);
+const dict = (v) => (v && typeof v === 'object' && !Array.isArray(v) ? v : {});
+
+/**
+ * A build as the views expect it: every list is a list, every stage has skills and gear.
+ * Used on files read from disk and on pasted share codes, which may be half-written or hand-edited.
+ */
+export function normaliseBuild(b) {
+  const src = dict(b);
+  const base = newBuild(String(src.class ?? '?'));
+  const stages = list(src.stages).filter((s) => s && typeof s === 'object').map((s) => ({
+    fromLevel: 1, toLevel: 100, title: '', notes: '', ...s,
+    skills: list(s.skills).filter((k) => k && typeof k.gem === 'string').map((k) => ({ note: '', ...k, supports: list(k.supports).map(String) })),
+    gear: list(s.gear).filter((g) => g && typeof g === 'object').map((g) => ({ slot: '', want: '', note: '', ...g })),
+  }));
+  return {
+    ...base, ...src,
+    name: String(src.name ?? base.name),
+    passives: list(src.passives).map(String),
+    ascendancyPassives: list(src.ascendancyPassives).map(String),
+    playstyle: list(src.playstyle).map(String),
+    weakPoints: list(src.weakPoints).map(String),
+    credits: list(src.credits).filter((c) => c && typeof c === 'object'),
+    ascendancySteps: list(src.ascendancySteps).filter((s) => s && typeof s === 'object'),
+    stages: stages.length ? stages : base.stages,
+    areaNotes: dict(src.areaNotes),
+    rewardChoices: dict(src.rewardChoices),
+  };
+}

@@ -62,3 +62,33 @@ test('ascendancy plans stay inside the ascendancy and never path through a choic
   assert.deepEqual(planPassives(tree, 'Duelist', 'AS', ['Far']).missing, ['Far']);
   assert.deepEqual(planPassives(tree, 'Duelist', 'AS', ['Option One']).missing, ['Option One']);
 });
+
+// ── clicking a point in the editor ──
+import { togglePoint } from '../src/core/planner.mjs';
+import { makeGraph as graphFor } from '../src/core/treegraph.mjs';
+
+const line = { nodes: {
+  s: { id: 's', out: ['a'] }, a: { id: 'a', out: ['b'] }, b: { id: 'b', out: ['c'] }, c: { id: 'c', out: [] },
+  lone: { id: 'lone', out: [] },
+} };
+
+test('clicking a far point takes every point on the way to it, in order', () => {
+  assert.deepEqual(togglePoint(graphFor(line), 's', [], 'c'), { ids: ['a', 'b', 'c'], message: null });
+});
+
+test('clicking the end of the route removes it; a point others depend on stays, with a reason', () => {
+  const g = graphFor(line);
+  assert.deepEqual(togglePoint(g, 's', ['a', 'b', 'c'], 'c').ids, ['a', 'b']);
+  const kept = togglePoint(g, 's', ['a', 'b', 'c'], 'a');
+  assert.deepEqual(kept.ids, ['a', 'b', 'c']);
+  assert.match(kept.message, /nuimk/);
+});
+
+test('a point that cannot be reached, or would go over the limit, changes nothing and says why', () => {
+  const g = graphFor(line);
+  assert.deepEqual(togglePoint(g, 's', ['a'], 'lone').ids, ['a']);
+  assert.ok(togglePoint(g, 's', ['a'], 'lone').message);
+  const over = togglePoint(g, 's', ['a'], 'c', 2);
+  assert.deepEqual(over.ids, ['a']);
+  assert.match(over.message, /2/);
+});
