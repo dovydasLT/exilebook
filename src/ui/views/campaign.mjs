@@ -32,6 +32,7 @@ export function CampaignTab({ build, editing, set, data, character }) {
         <div class="act-head">
           <h2>${act.title}</h2>
           <span class="muted">${act.levelFrom}–${act.levelTo} lygis, miestas ${act.town}, bosas ${act.boss}</span>
+          ${character && html`<span class="num">${campaign.rewards.filter((r) => r.act === act.act && done.has(r.id)).length} / ${campaign.rewards.filter((r) => r.act === act.act).length}</span>`}
         </div>
         ${campaign.rewards.filter((r) => r.act === act.act).map((r) => html`
           <div class=${cx('reward', `kind-${r.kind}`, done.has(r.id) && 'is-done')} key=${r.id}>

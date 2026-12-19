@@ -22,7 +22,7 @@ export function adviceFor(build, state, data) {
   const from = Math.max(0, Math.min(state.passiveIndex ?? 0, build.passives.length));
   const nextPassives = build.passives.slice(from, from + NEXT_PASSIVES_SHOWN).map((id, i) => {
     const node = resolveNode(data.tree, build.class, id);
-    return { n: from + i + 1, id, name: node?.name ?? id, kind: node?.kind ?? 'small', stats: node?.stats ?? [] };
+    return { n: from + i + 1, id, name: node?.name ?? id, kind: node?.kind ?? 'small', stats: node?.stats ?? [], icon: node?.icon };
   });
 
   const done = new Set(state.doneRewards ?? []);

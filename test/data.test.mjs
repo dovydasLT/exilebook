@@ -62,3 +62,13 @@ test('campaign rewards point at real zones and add up to 24 passive points', () 
   assert.equal(points, 24);
   assert.deepEqual(campaign.acts.map((a) => a.act), [1, 2, 3, 4, 5, 6]);
 });
+
+test('tree nodes carry an index into the shared icon list', () => {
+  const tree = load('tree');
+  assert.ok(Array.isArray(tree.icons) && tree.icons.length > 400);
+  const notable = Object.values(tree.nodes).find((n) => n.kind === 'notable' && !n.asc);
+  assert.ok(Number.isInteger(notable.icon) && tree.icons[notable.icon].startsWith('Art/2DArt/SkillIcons/'));
+  for (const n of Object.values(tree.nodes)) if (n.icon !== undefined) assert.ok(tree.icons[n.icon], `icon of ${n.id}`);
+  const duelist = tree.classes.find((c) => c.name === 'Duelist');
+  assert.ok(Number.isInteger(tree.overrides[duelist.overrides['59915']].icon));
+});

@@ -6,6 +6,7 @@ import { pickBuildId } from '../core/player.mjs';
 import { encodeBuild, decodeBuild } from '../core/share.mjs';
 import { BuildView } from './views/build.mjs';
 import { SettingsView } from './views/settings.mjs';
+import { ClassArt } from './art.mjs';
 
 const api = window.api;
 const freshId = (cls) => newBuild(cls).id;
@@ -18,7 +19,7 @@ function App() {
   const [page, setPage] = useState('build'); // 'build' | 'settings'
   const [selected, setSelected] = useState(null);
   const [draft, setDraft] = useState(null);
-  const [tab, setTab] = useState('overview');
+  const [tab, setTab] = useState('progress');
   const [toast, setToast] = useState(null);
 
   const say = (text, bad = false) => {
@@ -111,7 +112,7 @@ function App() {
         ${page === 'settings' && html`<${SettingsView} state=${state} />`}
         ${page === 'build' && build && knownClass && html`
           <${BuildView} key=${build.id} build=${build} editing=${editing} onChange=${setDraft} problems=${problems} data=${data}
-            character=${character} actions=${actions} tab=${tab} setTab=${setTab} />`}
+            character=${character} characters=${state.characters} areaCode=${state.player.areaCode} actions=${actions} tab=${tab} setTab=${setTab} />`}
         ${page === 'build' && build && !knownClass && html`
           <div class="blank"><h1>${build.name}</h1>
             <p>Šio build'o klasės „${build.class}" žaidimo duomenyse nėra, todėl jo parodyti negaliu.</p>
@@ -133,17 +134,25 @@ function Rail({ data, state, builds, errors, problemsOf, character, characterBui
   const fits = character ? builds.filter((b) => b.class === character.cls) : [];
   const groups = [...new Set(builds.map((b) => b.class))].sort();
   const shownDraft = draft && !builds.some((b) => b.id === draft.id) ? draft : null;
+  const ascIdOf = (b) => data.tree.classes.find((c) => c.name === b.class)?.ascendancies.find((a) => a.name === b.ascendancy)?.id ?? null;
+  const followed = character ? builds.find((b) => b.id === characterBuildId) : null;
+  const syncedAt = state.syncedAt ? new Date(state.syncedAt).toLocaleTimeString('lt-LT', { hour: '2-digit', minute: '2-digit' }) : null;
 
   return html`
     <aside class="rail">
-      <div class="brand">EXILEBOOK<small>Path of Exile 2 build'ai, versija ${data.tree.version}</small></div>
+      <div class="brand">Exilebook<small>Path of Exile 2 build'ai, žaidimo versija ${data.tree.version}</small></div>
       <div class="rail-scroll">
         <h2>Veikėjas</h2>
         ${character ? html`
           <div class="hero">
-            <span class="hero-level" title="Lygis">${character.level}</span>
-            <div class="hero-name">${character.name}</div>
-            <div class="hero-line">${character.cls}${zone ? `, ${zone}` : ''}</div>
+            <div class="hero-top">
+              <${ClassArt} art=${data.art} cls=${character.cls} ascId=${followed ? ascIdOf(followed) : null} size=${52} />
+              <div class="hero-id">
+                <div class="hero-name">${character.name}</div>
+                <div class="hero-line">${character.cls}${zone ? `, ${zone}` : ''}</div>
+              </div>
+              <div class="hero-level">${character.level}<small>lygis</small></div>
+            </div>
             ${names.length > 1 && html`
               <div class="hero-row"><label for="who">Veikėjas</label>
                 <select id="who" value=${character.name} onChange=${(e) => api.activateCharacter(e.target.value)}>
@@ -166,8 +175,10 @@ function Rail({ data, state, builds, errors, problemsOf, character, characterBui
           </div>` : html`
           <div class="hero"><p class="muted">Veikėjo dar nematau. Įeik į žaidimą ir pakelk lygį arba pridėk veikėją ranka.</p></div>`}
 
-        <div class=${cx('logline', !state.logFound && 'is-bad')}>
-          <span class="dot" />${state.logFound ? 'Žaidimo žurnalas skaitomas' : 'Žaidimo žurnalas nerastas – parink jį nustatymuose'}
+        <div class=${cx('sync', !state.logFound && 'is-bad')} title="Lygį ir zoną programa skaito iš žaidimo žurnalo Client.txt. Tas pats rodoma ir overlay.">
+          <span class="dot" />${state.logFound
+            ? `Sinchronizuota su žaidimu${syncedAt ? `, ${syncedAt}` : ''}`
+            : 'Žaidimo žurnalas nerastas. Parink jį nustatymuose.'}
         </div>
         <div class="rail-actions">
           ${adding
@@ -178,17 +189,21 @@ function Rail({ data, state, builds, errors, problemsOf, character, characterBui
         <h2>Build'ai</h2>
         ${groups.map((g) => html`
           <div key=${g}>
-            <div class="blist-class">${g}</div>
             ${builds.filter((b) => b.class === g).map((b) => html`
               <button key=${b.id} class=${cx('bitem', selected === b.id && 'is-on')} onClick=${() => onOpen(b.id)}>
-                <div class="bitem-name">${b.name}</div>
-                <div class="bitem-meta">${[b.ascendancy, !b.tested && 'neišbandyta žaidime', (problemsOf.get(b.id)?.length ?? 0) > 0 && 'yra bėdų'].filter(Boolean).join(', ')}</div>
+                <${ClassArt} art=${data.art} cls=${b.class} ascId=${ascIdOf(b)} size=${38} />
+                <div class="bitem-text">
+                  <div class="bitem-name">${b.name}</div>
+                  <div class="bitem-meta">${[b.class, b.id === characterBuildId && 'seka ' + character.name, (problemsOf.get(b.id)?.length ?? 0) > 0 && 'yra bėdų'].filter(Boolean).join(', ')}</div>
+                </div>
               </button>`)}
           </div>`)}
         ${shownDraft && html`
-          <div><div class="blist-class">${shownDraft.class}</div>
-            <button class="bitem is-on"><div class="bitem-name">${shownDraft.name}</div><div class="bitem-meta">dar neišsaugotas</div></button></div>`}
-        ${errors.map((e) => html`<div class="logline is-bad" key=${e.file}><span class="dot" />Failo ${e.file} perskaityti nepavyko</div>`)}
+          <button class="bitem is-on">
+            <${ClassArt} art=${data.art} cls=${shownDraft.class} ascId=${ascIdOf(shownDraft)} size=${38} />
+            <div class="bitem-text"><div class="bitem-name">${shownDraft.name}</div><div class="bitem-meta">dar neišsaugotas</div></div>
+          </button>`}
+        ${errors.map((e) => html`<div class="sync is-bad" key=${e.file}><span class="dot" />Failo ${e.file} perskaityti nepavyko</div>`)}
 
         <div class="rail-actions">
           <select style=${{ flex: 1, minWidth: '110px' }} value=${newClass} onChange=${(e) => setNewClass(e.target.value)} aria-label="Naujo build'o klasė">

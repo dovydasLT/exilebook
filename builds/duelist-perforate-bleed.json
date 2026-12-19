@@ -4,6 +4,7 @@
   "class": "Duelist",
   "ascendancy": "Master at Arms",
   "checkedOn": "2026-12-19",
+  "revision": 2,
   "summary": "Vienas dvirankis kardas. Perforate uždeda kraujavimą, Rending Dash jį „suvalgo\" ir tuo pačiu pagydo. Nuo 14 lygio užtenka dviejų mygtukų, jokio unikalaus daikto nereikia.",
   "playstyle": [
     "Dabar (iki 14 lygio): atmušk smūgį su Parry, šok į būrį su Engage, likusius pribaik Bloodied Blade.",
@@ -134,22 +135,26 @@
         {
           "slot": "Ginklai",
           "want": "1 set: du vienarankiai kardai (antras duoda Parry). 2 set: dvirankis kardas",
-          "note": "Ieškok užrašo „Grants Skill: Parry\"."
+          "note": "Ieškok užrašo „Grants Skill: Parry\".",
+          "item": "One Hand Sword,Two Hand Sword"
         },
         {
           "slot": "Kardas",
           "want": "Kuo didesnė fizinė žala",
-          "note": "Elementinė žala ant kardo kraujavimui nepadeda."
+          "note": "Elementinė žala ant kardo kraujavimui nepadeda.",
+          "item": "Two Hand Sword"
         },
         {
           "slot": "Šarvai",
           "want": "Life ir atsparumai",
-          "note": "Armour bazės."
+          "note": "Armour bazės.",
+          "item": "Body Armour:str"
         },
         {
           "slot": "Batai",
           "want": "Movement Speed",
-          "note": ""
+          "note": "",
+          "item": "Boots:str"
         }
       ],
       "notes": "Pirmus tris attribute taškus gali dėti į Intelligence/Dexterity, jei support gem'ai jų prašo – vėliau pakeisi."
@@ -217,22 +222,26 @@
         {
           "slot": "Kardas",
           "want": "Dvirankis, didžiausia fizinė žala; keisk kas kelis lygius",
-          "note": "Perforate su dvirankiu gręžia plačiau."
+          "note": "Perforate su dvirankiu gręžia plačiau.",
+          "item": "Two Hand Sword"
         },
         {
           "slot": "Šarvai, šalmas",
           "want": "Armour bazė, Life, atsparumai",
-          "note": ""
+          "note": "",
+          "item": "Body Armour:str,Helmet:str"
         },
         {
           "slot": "Batai",
           "want": "15%+ Movement Speed",
-          "note": ""
+          "note": "",
+          "item": "Boots:str"
         },
         {
           "slot": "Žiedai",
           "want": "Atsparumai ir Life",
-          "note": ""
+          "note": "",
+          "item": "Ring"
         }
       ],
       "notes": "Trial of the Sekhemas: Formative Years → Pit Fighter. Nuo tada kiekvienas Rending Dash gydo."
@@ -312,17 +321,20 @@
         {
           "slot": "Kardas",
           "want": "Act 4: Essence of Abrasion ant magic kardo su dideliu % Physical",
-          "note": "Tikslas – apie 300 DPS."
+          "note": "Tikslas – apie 300 DPS.",
+          "item": "Two Hand Sword"
         },
         {
           "slot": "Šarvai",
           "want": "Life, atsparumai, Armour",
-          "note": "Nuo Act 4 atsparumai jau svarbūs."
+          "note": "Nuo Act 4 atsparumai jau svarbūs.",
+          "item": "Body Armour:str"
         },
         {
           "slot": "Žiedas arba pirštinės",
           "want": "Physical Attack Damage Leeched as Mana",
-          "note": "Išsprendžia maną."
+          "note": "Išsprendžia maną.",
+          "item": "Ring,Gloves:str"
         }
       ],
       "notes": "Trial of Chaos: Manifold Master. Parry, Engage ir Intimidate išimk – vienas dvirankis kardas visuose trijuose set'uose."
@@ -409,17 +421,20 @@
         {
           "slot": "Kardas",
           "want": "Greater Essence of Abrasion, apie 500 DPS",
-          "note": ""
+          "note": "",
+          "item": "Two Hand Sword"
         },
         {
           "slot": "Visi šarvai",
           "want": "Life + atsparumai, artėk prie 75%",
-          "note": ""
+          "note": "",
+          "item": "Body Armour:str,Helmet:str,Gloves:str,Boots:str"
         },
         {
           "slot": "Diržas",
           "want": "Life, atsparumai, Strength",
-          "note": ""
+          "note": "",
+          "item": "Belt"
         }
       ],
       "notes": "52 lygio Glory skill'us (Sandblast ir kt.) kampanijoje gali praleisti."
@@ -514,17 +529,20 @@
         {
           "slot": "Šarvai",
           "want": "Armour + „Armour also applies to Elemental Damage\"",
-          "note": "Pavojingiausi – elementiniai smūgiai."
+          "note": "Pavojingiausi – elementiniai smūgiai.",
+          "item": "Body Armour:str"
         },
         {
           "slot": "Kardas",
           "want": "Fizinė žala, greitis, + melee skill lygiai",
-          "note": ""
+          "note": "",
+          "item": "Two Hand Sword"
         },
         {
           "slot": "Diržas (vėliau)",
           "want": "Ryslatha's Coil",
-          "note": "Neprivaloma. Unikalių daiktų pavadinimai nepatikrinti pagal žaidimo failus."
+          "note": "Neprivaloma. Unikalių daiktų pavadinimai nepatikrinti pagal žaidimo failus.",
+          "item": "Belt"
         }
       ],
       "notes": "Likusius du ascendancy: Defensive Styles → Abundance, tada Traditions of Combat → Karui Artefacts. Du kardai su Giant's Blood – tik kai daiktai jau geri."
@@ -532,7 +550,6 @@
   ],
   "gameVersion": "1.0.0",
   "tested": false,
-  "revision": 1,
   "passives": [
     "59915",
     "7741",

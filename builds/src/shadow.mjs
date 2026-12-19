@@ -2,7 +2,23 @@
 // Authoring file – `node tools/make-build.mjs` turns it into builds/shadow-freezing-trap.json.
 
 const S = (gem, supports = [], note = '', fromLevel) => ({ gem, supports, note, ...(fromLevel ? { fromLevel } : {}) });
-const G = (slot, want, note = '') => ({ slot, want, note });
+// Which game item each slot name means: the app shows that item's picture and the base that fits the level.
+const ITEMS = {
+  'Ginklai': 'TrapTool,Dagger',
+  'Spąstai': 'TrapTool',
+  'Žiedai, pirštinės': 'Ring,Gloves:dex',
+  'Šarvai': 'Body Armour:dex',
+  'Batai': 'Boots:dex',
+  'Žiedai': 'Ring',
+  'Šarvai, šalmas': 'Body Armour:dex,Helmet:dex',
+  'Šalmas, šarvai': 'Helmet:dex_int,Body Armour:dex_int',
+  'Kiekvienas šarvas': 'Body Armour:dex_int',
+  'Amuletas': 'Amulet',
+  'Žiedas arba pirštinės': 'Ring,Gloves:dex',
+  'Diržas': 'Belt',
+  'Diržas (vėliau)': 'Belt'
+};
+const G = (slot, want, note = '') => ({ slot, want, note, ...(ITEMS[slot] ? { item: ITEMS[slot] } : {}) });
 
 export default {
   id: 'shadow-freezing-trap',
@@ -10,6 +26,7 @@ export default {
   class: 'Shadow',
   ascendancy: 'Infiltrator',
   checkedOn: '2026-12-19',
+  revision: 2,
   summary:
     'Kovoji iš atstumo: Freezing Trap sušaldo būrį, Concussive Trap sušalusius susprogdina, Herald of Ice išvalo likusius. Shroud – judėjimas ir slėpimasis. Iki žemėlapių nereikia jokio unikalaus daikto.',
   playstyle: [

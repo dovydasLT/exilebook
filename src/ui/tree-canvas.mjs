@@ -1,13 +1,32 @@
-// The passive tree drawn as a chart you can pan and zoom, with the build's route numbered on it.
+// The passive tree as the game draws it – its own icons, frames and class painting – that you can pan and zoom,
+// with the build's route on top: gold is taken, green is still to take.
 
 import { html, useEffect, useMemo, useRef, useState, KIND_LT } from './lib.mjs';
 import { resolveNode } from '../core/treegraph.mjs';
+import { ASSETS, NodeBadge, nodeSprites } from './art.mjs';
 
-const RADIUS = { small: 26, attribute: 26, notable: 46, keystone: 64, jewel: 46, start: 96, ascStart: 70 };
+// Size of a node in tree units when the game art is missing; with art, the frame sprite decides.
+const RADIUS = { small: 40, attribute: 40, notable: 62, keystone: 90, jewel: 62, start: 96, ascStart: 45 };
+const SPRITE_FROM_PX = 6; // below this on-screen radius a node is a plain dot
 const INK = {
-  idleEdge: '#2c3439', idleNode: '#3b464c', idleNotable: '#6f7a81',
-  route: '#63b8a4', routeDim: '#35695e', bone: '#e8e2d4', stone: '#171b1e', ember: '#e0a63c', ash: '#9199a0',
+  idleEdge: '#33312d', idleNode: '#4a4740', idleNotable: '#7d776b',
+  taken: '#d2aa55', route: '#5ec4ae', routeDim: '#2f6b5f', bone: '#ece7db', stone: '#101113', ash: '#8b9099',
 };
+
+// Sprite sheets are loaded once and shared by every canvas.
+const sheets = new Map();
+function loadSheet(file, onReady) {
+  let entry = sheets.get(file);
+  if (!entry) {
+    entry = { img: new Image(), ready: false, waiting: new Set() };
+    entry.img.onload = () => { entry.ready = true; for (const w of entry.waiting) w(); entry.waiting.clear(); };
+    entry.img.src = `${ASSETS}${file}`;
+    sheets.set(file, entry);
+  }
+  if (!entry.ready) entry.waiting.add(onReady);
+  return () => entry.waiting.delete(onReady);
+}
+const sheet = (file) => (sheets.get(file)?.ready ? sheets.get(file).img : null);
 
 /**
  * @param {object} p
@@ -20,8 +39,13 @@ const INK = {
  * @param {string|null} [p.nextId] the character's next point
  * @param {string|null} [p.focusId] centre on this node when it changes
  * @param {(id: string) => void} [p.onPick]
+ * @param {any} [p.art]           data.art; without it the tree is drawn as plain shapes
+ * @param {string|null} [p.ascId] ascendancy whose painting sits in the middle of the main tree
+ * @param {string[]|null} [p.nearIds] the part of the route the character is at; shown first instead of the whole route
  */
-export function TreeCanvas({ tree, className, island = null, startNode, route, takenCount, nextId = null, focusId = null, onPick }) {
+export function TreeCanvas({ tree, className, island = null, startNode, route, takenCount, nextId = null, focusId = null, onPick, art = null, ascId = null, nearIds = null }) {
+  const treeArt = art?.tree ?? null;
+  const classArt = treeArt?.classArt?.[className] ?? null;
   const wrapRef = useRef(null);
   const canvasRef = useRef(null);
   const view = useRef({ k: 0.05, tx: 0, ty: 0, fitted: false });
@@ -35,7 +59,12 @@ export function TreeCanvas({ tree, className, island = null, startNode, route, t
       .filter((n) => (n.asc ?? null) === island)
       .map((n) => {
         const seen = resolveNode(tree, className, n.id);
-        return { id: n.id, x: n.x, y: n.y, kind: seen.kind, name: String(seen.name ?? '').trim(), stats: seen.stats ?? [], option: Boolean(n.option), r: RADIUS[seen.kind] ?? 26 };
+        const node = { id: n.id, x: n.x, y: n.y, kind: seen.kind, name: String(seen.name ?? '').trim(), stats: seen.stats ?? [], option: Boolean(n.option), icon: seen.icon, asc: n.asc ?? null, r: RADIUS[seen.kind] ?? 40 };
+        if (treeArt && node.kind !== 'start') {
+          node.sprites = { done: nodeSprites(treeArt, node, 'done'), next: nodeSprites(treeArt, node, 'next'), todo: nodeSprites(treeArt, node, 'todo') };
+          if (node.sprites.todo.frame) node.r = node.sprites.todo.frame[2] * 0.82; // frame sprites are drawn at twice their pixel size
+        }
+        return node;
       });
     const byId = new Map(nodes.map((n) => [n.id, n]));
     const edges = [];
@@ -51,7 +80,15 @@ export function TreeCanvas({ tree, className, island = null, startNode, route, t
       }
     }
     return { nodes, byId, edges };
-  }, [tree, className, island]);
+  }, [tree, className, island, treeArt]);
+
+  // Pictures arrive after the first draw; draw again when each one is ready.
+  useEffect(() => {
+    if (!treeArt) return undefined;
+    const files = ['tree/skills.webp', 'tree/skills-disabled.webp', 'tree/frame.webp', 'tree/group-background.webp', classArt?.file].filter(Boolean);
+    const stops = files.map((f) => loadSheet(f, redraw));
+    return () => stops.forEach((stop) => stop());
+  }, [treeArt, classArt]);
 
   const order = useMemo(() => new Map(route.map((id, i) => [id, i + 1])), [route]);
   const taken = useMemo(() => new Set([startNode, ...route.slice(0, takenCount)]), [route, takenCount, startNode]);
@@ -73,7 +110,7 @@ export function TreeCanvas({ tree, className, island = null, startNode, route, t
   // First sizing: show the route if there is one, else everything.
   useEffect(() => {
     view.current.fitted = false;
-    const id = requestAnimationFrame(() => fit(route.length && !island ? [startNode, ...route] : null));
+    const id = requestAnimationFrame(() => fit(nearIds?.length ? nearIds : route.length && !island ? [startNode, ...route] : null));
     return () => cancelAnimationFrame(id);
   }, [scene]);
 
@@ -87,7 +124,7 @@ export function TreeCanvas({ tree, className, island = null, startNode, route, t
   }, [focusId]);
 
   useEffect(() => {
-    const ro = new ResizeObserver(() => (view.current.fitted ? redraw() : fit(route.length && !island ? [startNode, ...route] : null)));
+    const ro = new ResizeObserver(() => (view.current.fitted ? redraw() : fit(nearIds?.length ? nearIds : route.length && !island ? [startNode, ...route] : null)));
     ro.observe(wrapRef.current);
     return () => ro.disconnect();
   }, [scene]);
@@ -108,6 +145,25 @@ export function TreeCanvas({ tree, className, island = null, startNode, route, t
     ctx.scale(k, k);
 
     const px = (n) => n / k; // a length in screen pixels, expressed in tree units
+
+    // The class painting: in the middle of the main tree, or faint behind an ascendancy.
+    const painting = classArt && sheet(classArt.file);
+    if (painting) {
+      const r = classArt.asc[island ?? ascId] ?? classArt.base;
+      if (island) {
+        const xs = scene.nodes.map((n) => n.x), ys = scene.nodes.map((n) => n.y);
+        const cx0 = (Math.min(...xs) + Math.max(...xs)) / 2, cy0 = (Math.min(...ys) + Math.max(...ys)) / 2;
+        const size = Math.max(Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys)) * 1.5;
+        ctx.globalAlpha = 0.32;
+        ctx.drawImage(painting, r[0], r[1], r[2], r[3], cx0 - size / 2, cy0 - size / 2, size, size);
+        ctx.globalAlpha = 1;
+      } else {
+        ctx.drawImage(painting, r[0], r[1], r[2], r[3], -r[2], -r[3], r[2] * 2, r[3] * 2);
+        const ring = sheet('tree/group-background.webp');
+        const rr = treeArt.ring.MainCircle;
+        if (ring && rr) ctx.drawImage(ring, rr[0], rr[1], rr[2], rr[3], -rr[2], -rr[3], rr[2] * 2, rr[3] * 2);
+      }
+    }
     const trace = (e) => {
       if (e.arc) {
         const r = Math.hypot(e.a.x - e.arc.cx, e.a.y - e.arc.cy);
@@ -140,8 +196,8 @@ export function TreeCanvas({ tree, className, island = null, startNode, route, t
       else idle.push(e);
     }
     stroke(idle, INK.idleEdge, 1);
-    stroke(planned, INK.routeDim, 2, true);
-    stroke(walked, INK.route, 2.5);
+    stroke(planned, INK.route, 2, true);
+    stroke(walked, INK.taken, 2.5);
 
     const shape = (n, r) => {
       if (n.kind === 'keystone') {
@@ -159,10 +215,18 @@ export function TreeCanvas({ tree, className, island = null, startNode, route, t
       if (fillColour) { ctx.fillStyle = fillColour; ctx.fill(); }
       if (strokeColour) { ctx.strokeStyle = strokeColour; ctx.lineWidth = px(strokePx); ctx.stroke(); }
     };
-    const g = { idleSmall: [], idleBig: [], planSmall: [], planBig: [], takenSmall: [], takenBig: [], starts: [] };
+    // Zoomed in, a node is the game's icon in its frame; zoomed out it is a dot, so the whole tree stays readable.
+    const on = sheet('tree/skills.webp'), off = sheet('tree/skills-disabled.webp'), frames = sheet('tree/frame.webp');
+    const asSprite = (n) => Boolean(n.sprites && frames && n.r * k >= SPRITE_FROM_PX);
+    const seen = (n) => { const sx = n.x * k + tx, sy = n.y * k + ty, m = n.r * k + 8; return sx > -m && sx < w + m && sy > -m && sy < hgt + m; };
+    const stateOf = (n) => (taken.has(n.id) ? 'done' : onRoute.has(n.id) ? 'next' : 'todo');
+    const g = { idleSmall: [], idleBig: [], planSmall: [], planBig: [], takenSmall: [], takenBig: [], starts: [], sprites: [] };
     for (const n of scene.nodes) {
+      if (!seen(n)) continue;
       const big = n.kind === 'notable' || n.kind === 'keystone' || n.kind === 'jewel';
-      if (n.kind === 'start' || n.kind === 'ascStart') g.starts.push(n);
+      if (n.kind === 'start') { if (!painting) g.starts.push(n); }
+      else if (asSprite(n)) g.sprites.push(n);
+      else if (n.kind === 'ascStart') g.starts.push(n);
       else if (taken.has(n.id)) (big ? g.takenBig : g.takenSmall).push(n);
       else if (onRoute.has(n.id)) (big ? g.planBig : g.planSmall).push(n);
       else (big ? g.idleBig : g.idleSmall).push(n);
@@ -171,10 +235,22 @@ export function TreeCanvas({ tree, className, island = null, startNode, route, t
     fill(g.idleBig, INK.stone, INK.idleNotable);
     fill(g.planSmall, INK.stone, INK.route);
     fill(g.planBig, INK.stone, INK.route, 2.5);
-    fill(g.takenSmall, INK.route, null);
-    fill(g.takenBig, INK.bone, INK.route, 3);
+    fill(g.takenSmall, INK.taken, null);
+    fill(g.takenBig, INK.bone, INK.taken, 3);
     fill(g.starts.filter((n) => n.id !== startNode), INK.stone, INK.idleNode);
-    fill(g.starts.filter((n) => n.id === startNode), INK.route, INK.bone, 2);
+    fill(g.starts.filter((n) => n.id === startNode), INK.taken, INK.bone, 2);
+    for (const n of g.sprites) {
+      const state = n.kind === 'ascStart' ? 'done' : stateOf(n);
+      const { frame, icon } = n.sprites[state];
+      const pic = state === 'todo' ? off : on;
+      if (icon && pic) {
+        const iw = icon.fit * 2, ih = iw * (icon.h / icon.w);
+        ctx.drawImage(pic, icon.x, icon.y, icon.w, icon.h, n.x - iw / 2, n.y - ih / 2, iw, ih);
+      } else if (frame) {
+        ctx.beginPath(); ctx.arc(n.x, n.y, frame[2] * 0.6, 0, Math.PI * 2); ctx.fillStyle = '#0b0b0c'; ctx.fill();
+      }
+      if (frame) ctx.drawImage(frames, frame[0], frame[1], frame[2], frame[3], n.x - frame[2], n.y - frame[3], frame[2] * 2, frame[3] * 2);
+    }
 
     const ring = (id, colour, extra) => {
       const n = scene.byId.get(id);
@@ -185,7 +261,7 @@ export function TreeCanvas({ tree, className, island = null, startNode, route, t
       ctx.lineWidth = px(2);
       ctx.stroke();
     };
-    if (nextId) ring(nextId, INK.ember, 5);
+    if (nextId) { ring(nextId, INK.route, 4); ring(nextId, 'rgba(94, 196, 174, 0.35)', 9); }
     if (hover) ring(hover.id, INK.bone, 3);
     ctx.restore();
 
@@ -198,13 +274,20 @@ export function TreeCanvas({ tree, className, island = null, startNode, route, t
       if (!inView(n)) continue;
       const sx = n.x * k + tx, sy = n.y * k + ty, sr = n.r * k;
       const num = order.get(n.id);
-      if (num && sr >= 7) {
-        ctx.font = `600 ${Math.min(15, Math.max(9, sr * 0.95))}px Bahnschrift, "Segoe UI", sans-serif`;
-        ctx.fillStyle = taken.has(n.id) ? INK.stone : INK.route;
-        ctx.fillText(String(num), sx, sy + 0.5);
+      if (num && sr >= 9) {
+        // The route number sits on the node's shoulder, so the icon stays visible.
+        const done = taken.has(n.id);
+        const br = Math.min(11, Math.max(7.5, sr * 0.42));
+        const bx = sx + sr * 0.74, by = sy - sr * 0.74;
+        ctx.beginPath(); ctx.arc(bx, by, br, 0, Math.PI * 2);
+        ctx.fillStyle = done ? INK.taken : INK.stone; ctx.fill();
+        ctx.lineWidth = 1.2; ctx.strokeStyle = done ? INK.taken : INK.route; ctx.stroke();
+        ctx.font = `600 ${Math.round(br * 1.15)}px Bahnschrift, "Segoe UI", sans-serif`;
+        ctx.fillStyle = done ? INK.stone : INK.route;
+        ctx.fillText(String(num), bx, by + 0.5);
       }
       const big = n.kind === 'notable' || n.kind === 'keystone';
-      const label = (big && (k > 0.26 || (onRoute.has(n.id) && k > 0.1))) || (n.kind === 'start' && k > 0.03);
+      const label = (big && (k > 0.26 || (onRoute.has(n.id) && k > 0.1))) || (n.kind === 'start' && !classArt && k > 0.03);
       const text = n.kind === 'start' ? (n.id === startNode ? className : '') : n.name;
       if (label && text) labels.push({ text, x: sx, y: sy + sr + 11, strong: onRoute.has(n.id) || n.kind === 'start' });
     }
@@ -219,7 +302,7 @@ export function TreeCanvas({ tree, className, island = null, startNode, route, t
       ctx.lineWidth = 3; ctx.strokeStyle = INK.stone; ctx.strokeText(l.text, l.x, l.y);
       ctx.fillText(l.text, l.x, l.y);
     }
-  }, [tick, scene, order, taken, onRoute, nextId, hover]);
+  }, [tick, scene, order, taken, onRoute, nextId, hover, classArt, ascId]);
 
   const nodeAt = (ev) => {
     const rect = canvasRef.current.getBoundingClientRect();
@@ -227,6 +310,7 @@ export function TreeCanvas({ tree, className, island = null, startNode, route, t
     const wx = (ev.clientX - rect.left - tx) / k, wy = (ev.clientY - rect.top - ty) / k;
     let best = null, bestD = Infinity;
     for (const n of scene.nodes) {
+      if (n.kind === 'start') continue;
       const d = Math.hypot(n.x - wx, n.y - wy) - Math.max(n.r, 7 / k);
       if (d < bestD) { bestD = d; best = n; }
     }
@@ -238,7 +322,7 @@ export function TreeCanvas({ tree, className, island = null, startNode, route, t
     const rect = canvasRef.current.getBoundingClientRect();
     const mx = ev.clientX - rect.left, my = ev.clientY - rect.top;
     const v = view.current;
-    const k = Math.min(1.4, Math.max(0.02, v.k * Math.exp(-ev.deltaY * 0.0015)));
+    const k = Math.min(0.9, Math.max(0.02, v.k * Math.exp(-ev.deltaY * 0.0015)));
     view.current = { ...v, k, tx: mx - ((mx - v.tx) / v.k) * k, ty: my - ((my - v.ty) / v.k) * k };
     redraw();
   };
@@ -272,14 +356,21 @@ export function TreeCanvas({ tree, className, island = null, startNode, route, t
       <canvas ref=${canvasRef} class=${onPick ? 'tree-canvas is-editable' : 'tree-canvas'}
         onWheel=${onWheel} onPointerDown=${onDown} onPointerMove=${onMove} onPointerUp=${onUp} onPointerLeave=${() => !drag.current && setHover(null)} />
       <div class="tree-tools">
-        ${route.length > 0 && html`<button class="btn btn-quiet" onClick=${() => fit([startNode, ...route])}>Rodyti kelią</button>`}
+        ${nearIds?.length > 0 && html`<button class="btn btn-quiet" onClick=${() => fit(nearIds)}>Kur aš dabar</button>`}
+        ${route.length > 0 && html`<button class="btn btn-quiet" onClick=${() => fit([startNode, ...route])}>Visas kelias</button>`}
         <button class="btn btn-quiet" onClick=${() => fit(null)}>${island ? 'Visa ascendancy' : 'Visas medis'}</button>
       </div>
+      <div class="tree-key"><span><i />paimta</span><span><i class="k-next" />dar paimti</span></div>
       <p class="tree-hint">Ratukas – artinti. Tempk – stumdyti.${onPick ? ' Spausk tašką – pridėti arba nuimti.' : ''}</p>
       ${tip && html`
         <div class="tip" style=${{ left: `${Math.min(hover.x + 16, wrapW - 300)}px`, top: `${hover.y + 16}px` }}>
-          <div class="tip-name">${tip.name || '—'}</div>
-          <div class="tip-kind">${KIND_LT[tip.kind] ?? tip.kind}${tip.option ? ', pasirinkimas' : ''}${tipNum ? `, ${tipNum}-as kelio taškas` : ''}</div>
+          <div class="tip-head">
+            <${NodeBadge} art=${art} node=${tip} state=${taken.has(tip.id) ? 'done' : onRoute.has(tip.id) ? 'next' : 'todo'} size=${tip.kind === 'small' || tip.kind === 'attribute' ? 40 : 52} />
+            <div>
+              <div class="tip-name">${tip.name || '—'}</div>
+              <div class="tip-kind">${KIND_LT[tip.kind] ?? tip.kind}${tip.option ? ', pasirinkimas' : ''}${tipNum ? `, ${tipNum}-as kelio taškas` : ''}</div>
+            </div>
+          </div>
           ${tip.stats.map((s) => html`<div class="tip-stat">${s}</div>`)}
         </div>`}
     </div>`;

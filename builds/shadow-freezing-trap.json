@@ -4,6 +4,7 @@
   "class": "Shadow",
   "ascendancy": "Infiltrator",
   "checkedOn": "2026-12-19",
+  "revision": 2,
   "summary": "Kovoji iš atstumo: Freezing Trap sušaldo būrį, Concussive Trap sušalusius susprogdina, Herald of Ice išvalo likusius. Shroud – judėjimas ir slėpimasis. Iki žemėlapių nereikia jokio unikalaus daikto.",
   "playstyle": [
     "Shroud link būrio – esi Stealth, spąstai laukia.",
@@ -146,22 +147,26 @@
         {
           "slot": "Ginklai",
           "want": "1 set: spąstų ginklas (trap). 2 set: durklas",
-          "note": "Žaidimas set'us keičia pats."
+          "note": "Žaidimas set'us keičia pats.",
+          "item": "TrapTool,Dagger"
         },
         {
           "slot": "Spąstai",
           "want": "Fizinė žala; nauja bazė 11 lygyje",
-          "note": "Tai vienintelis daiktas, nuo kurio priklauso žala."
+          "note": "Tai vienintelis daiktas, nuo kurio priklauso žala.",
+          "item": "TrapTool"
         },
         {
           "slot": "Žiedai, pirštinės",
           "want": "Pridėtinė fizinė žala atakoms",
-          "note": ""
+          "note": "",
+          "item": "Ring,Gloves:dex"
         },
         {
           "slot": "Šarvai",
           "want": "Life ir atsparumai",
-          "note": "Bazė kol kas nesvarbi."
+          "note": "Bazė kol kas nesvarbi.",
+          "item": "Body Armour:dex"
         }
       ],
       "notes": "Vieną ankstyvą žalos essence pasilaikyk 16 lygio spąstams."
@@ -233,22 +238,26 @@
         {
           "slot": "Spąstai",
           "want": "16 lygio bazė su 65–84% increased Physical Damage",
-          "note": "Čia išleisk pasilaikytą essence."
+          "note": "Čia išleisk pasilaikytą essence.",
+          "item": "TrapTool"
         },
         {
           "slot": "Batai",
           "want": "15% Movement Speed",
-          "note": ""
+          "note": "",
+          "item": "Boots:dex"
         },
         {
           "slot": "Žiedai",
           "want": "Atsparumai iš Act 2 prekeivio (23–26 lygis)",
-          "note": ""
+          "note": "",
+          "item": "Ring"
         },
         {
           "slot": "Šarvai, šalmas",
           "want": "Life arba atsparumai",
-          "note": ""
+          "note": "",
+          "item": "Body Armour:dex,Helmet:dex"
         }
       ],
       "notes": "Trial of the Sekhemas: Infiltrator → Expert Planning."
@@ -337,22 +346,26 @@
         {
           "slot": "Spąstai",
           "want": "33 lygio bazė su 85%+ Physical; Act 4 pradžioje – naujesnė",
-          "note": "48 lygio bazės venk: ji lėta."
+          "note": "48 lygio bazės venk: ji lėta.",
+          "item": "TrapTool"
         },
         {
           "slot": "Šalmas, šarvai",
           "want": "Evasion/Energy Shield bazės",
-          "note": ""
+          "note": "",
+          "item": "Helmet:dex_int,Body Armour:dex_int"
         },
         {
           "slot": "Kiekvienas šarvas",
           "want": "20%+ vieno atsparumo",
-          "note": "Nuo Act 4 atsparumai jau svarbūs."
+          "note": "Nuo Act 4 atsparumai jau svarbūs.",
+          "item": "Body Armour:dex_int"
         },
         {
           "slot": "Amuletas",
           "want": "+1 to Level of all Trap Skills",
-          "note": ""
+          "note": "",
+          "item": "Amulet"
         }
       ],
       "notes": "Trial of Chaos: Target: The Lord's Labyrinth. Abandoned Prison atlygyje rinkis mana flask."
@@ -456,7 +469,8 @@
         {
           "slot": "Spąstai",
           "want": "54/57 lygio bazė: fizinė žala, tada šalčio",
-          "note": ""
+          "note": "",
+          "item": "TrapTool"
         },
         {
           "slot": "Mana flask",
@@ -466,12 +480,14 @@
         {
           "slot": "Žiedas arba pirštinės",
           "want": "Mana leech",
-          "note": "Nuo čia – būtina."
+          "note": "Nuo čia – būtina.",
+          "item": "Ring,Gloves:dex"
         },
         {
           "slot": "Diržas",
           "want": "Atsparumai",
-          "note": ""
+          "note": "",
+          "item": "Belt"
         }
       ],
       "notes": "Lizdų eilė su Jeweller's Orb: Freezing Trap, Concussive Trap, Shroud, Herald of Ice."
@@ -588,22 +604,26 @@
         {
           "slot": "Spąstai",
           "want": "500+ fizinio DPS ir +3 spąstų lygiai",
-          "note": ""
+          "note": "",
+          "item": "TrapTool"
         },
         {
           "slot": "Šarvai",
           "want": "„Deflection from Evasion\", apie pusę evasion",
-          "note": ""
+          "note": "",
+          "item": "Body Armour:dex"
         },
         {
           "slot": "Amuletas",
           "want": "40+ Spirit",
-          "note": ""
+          "note": "",
+          "item": "Amulet"
         },
         {
           "slot": "Diržas (vėliau)",
           "want": "Coward's Legacy",
-          "note": "Neprivaloma. Unikalių daiktų pavadinimai nepatikrinti pagal žaidimo failus."
+          "note": "Neprivaloma. Unikalių daiktų pavadinimai nepatikrinti pagal žaidimo failus.",
+          "item": "Belt"
         }
       ],
       "notes": "Su Coward's Legacy spąstuose vietoj Rearm II dedamas Execute III. Be diržo laikykis šio sąrašo."
@@ -611,7 +631,6 @@
   ],
   "gameVersion": "1.0.0",
   "tested": false,
-  "revision": 1,
   "passives": [
     "10364",
     "42857",

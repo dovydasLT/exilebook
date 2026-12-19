@@ -2,7 +2,20 @@
 // Authoring file – `node tools/make-build.mjs` turns it into builds/duelist-perforate-bleed.json.
 
 const S = (gem, supports = [], note = '', fromLevel) => ({ gem, supports, note, ...(fromLevel ? { fromLevel } : {}) });
-const G = (slot, want, note = '') => ({ slot, want, note });
+// Which game item each slot name means: the app shows that item's picture and the base that fits the level.
+const ITEMS = {
+  'Ginklai': 'One Hand Sword,Two Hand Sword',
+  'Kardas': 'Two Hand Sword',
+  'Šarvai': 'Body Armour:str',
+  'Šarvai, šalmas': 'Body Armour:str,Helmet:str',
+  'Batai': 'Boots:str',
+  'Žiedai': 'Ring',
+  'Žiedas arba pirštinės': 'Ring,Gloves:str',
+  'Visi šarvai': 'Body Armour:str,Helmet:str,Gloves:str,Boots:str',
+  'Diržas': 'Belt',
+  'Diržas (vėliau)': 'Belt'
+};
+const G = (slot, want, note = '') => ({ slot, want, note, ...(ITEMS[slot] ? { item: ITEMS[slot] } : {}) });
 
 export default {
   id: 'duelist-perforate-bleed',
@@ -10,6 +23,7 @@ export default {
   class: 'Duelist',
   ascendancy: 'Master at Arms',
   checkedOn: '2026-12-19',
+  revision: 2,
   summary:
     'Vienas dvirankis kardas. Perforate uždeda kraujavimą, Rending Dash jį „suvalgo" ir tuo pačiu pagydo. Nuo 14 lygio užtenka dviejų mygtukų, jokio unikalaus daikto nereikia.',
   playstyle: [

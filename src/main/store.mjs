@@ -12,7 +12,7 @@ export const DEFAULT_SETTINGS = {
     toggleMouse: 'Alt+M',
   },
   overlay: { visible: true, corner: 'top-left', scale: 1, opacity: 0.92 },
-  characters: {}, // name -> { cls, level, buildId, passiveIndex, doneRewards }
+  characters: {}, // name -> { cls, level, buildId, passiveIndex, doneRewards, gems, ascDone, visited }
   activeCharacter: null,
   seenFullscreenHint: false,
 };

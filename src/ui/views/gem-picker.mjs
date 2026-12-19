@@ -1,24 +1,19 @@
 // Search-and-pick dialog over every gem in the game data.
 
-import { html, useEffect, useMemo, useRef, useState, gemColour } from '../lib.mjs';
-
-/** Coloured dot for a gem: red = Strength, green = Dexterity, blue = Intelligence. */
-export function GemDot({ gem }) {
-  const colour = gemColour(gem);
-  const pair = colour === 'mix' ? (gem.attr.includes('str') ? (gem.attr.includes('dex') ? '' : 'si') : 'di') : '';
-  return html`<span class=${`gem-dot gem-${colour} ${pair}`} />`;
-}
+import { html, useEffect, useMemo, useRef, useState } from '../lib.mjs';
+import { GemIcon } from '../art.mjs';
 
 /**
  * @param {object} p
  * @param {any[]} p.gems
+ * @param {any} [p.art]  data.art, for the gem icons
  * @param {'skill'|'support'} p.kind
  * @param {string} p.title
  * @param {string[]} [p.taken] names already used (hidden from the list)
  * @param {(name: string) => void} p.onPick
  * @param {() => void} p.onClose
  */
-export function GemPicker({ gems, kind, title, taken = [], onPick, onClose }) {
+export function GemPicker({ gems, art, kind, title, taken = [], onPick, onClose }) {
   const [q, setQ] = useState('');
   const input = useRef(null);
   useEffect(() => { input.current?.focus(); }, []);
@@ -51,7 +46,7 @@ export function GemPicker({ gems, kind, title, taken = [], onPick, onClose }) {
         <div class="picker-list">
           ${found.slice(0, 80).map((g) => html`
             <button class="pick" key=${g.name} onClick=${() => onPick(g.name)}>
-              <${GemDot} gem=${g} />
+              <span class="pick-pic"><${GemIcon} art=${art} gem=${g} name=${g.name} size=${32} /></span>
               <span><b>${g.name}</b>${g.spirit ? html` <span class="tag">Spirit</span>` : ''}
                 <small>${[...(g.tags ?? []), g.weapon].filter(Boolean).join(', ')}</small></span>
               <span class="lvl">${g.reqLevel ? `nuo ${g.reqLevel} lygio` : ''}</span>

@@ -44,6 +44,14 @@ function nodeKind(n) {
 export function convertTree(raw, version) {
   const keep = (n) => n && n.id !== undefined && !n.isMastery;
   const nodes = {};
+  // Icon paths repeat a lot, so nodes hold an index into one shared list.
+  const icons = [];
+  const iconAt = new Map();
+  const iconIndex = (path) => {
+    if (!path) return undefined;
+    if (!iconAt.has(path)) { iconAt.set(path, icons.length); icons.push(path); }
+    return iconAt.get(path);
+  };
   for (const [id, n] of Object.entries(raw.nodes)) {
     if (id === 'root' || !keep(n)) continue;
     const node = {
@@ -55,6 +63,7 @@ export function convertTree(raw, version) {
       stats: (n.stats ?? []).flatMap((s) => cleanText(s).split('\n')),
       out: [],
     };
+    if (n.icon) node.icon = iconIndex(n.icon);
     if (n.ascendancyId) node.asc = n.ascendancyId;
     if (n.isMultipleChoiceOption) node.option = true;
     if (n.isBlighted) node.anoint = true;
@@ -93,6 +102,7 @@ export function convertTree(raw, version) {
   const overrides = {};
   for (const [id, n] of Object.entries(raw.skillOverrides ?? {})) {
     overrides[id] = { name: cleanText(n.name), kind: nodeKind(n), stats: (n.stats ?? []).flatMap((s) => cleanText(s).split('\n')) };
+    if (n.icon) overrides[id].icon = iconIndex(n.icon);
   }
 
   const main = Object.values(nodes).filter((n) => !n.asc);
@@ -100,7 +110,7 @@ export function convertTree(raw, version) {
     minX: Math.min(...main.map((n) => n.x)), minY: Math.min(...main.map((n) => n.y)),
     maxX: Math.max(...main.map((n) => n.x)), maxY: Math.max(...main.map((n) => n.y)),
   };
-  return { version, bounds, classes, overrides, nodes };
+  return { version, bounds, classes, overrides, icons, nodes };
 }
 
 /** name/description of every skills["Id"] = { ... } block in a Path of Building skill file. */

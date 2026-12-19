@@ -2,11 +2,15 @@
 
 import { html, useState, cx } from '../lib.mjs';
 import { gemsOfStage } from '../../core/build.mjs';
-import { GemDot, GemPicker } from './gem-picker.mjs';
+import { GemPicker } from './gem-picker.mjs';
 import { TreeTab, AscendancyTab } from './tree.mjs';
 import { CampaignTab } from './campaign.mjs';
+import { ProgressTab } from './progress.mjs';
+import { itemClassesOf, baseLadder } from '../../core/gear.mjs';
+import { ClassArt, GemIcon, ItemIcon, baseStats, baseDps } from '../art.mjs';
 
 const TABS = [
+  ['progress', 'Eiga'],
   ['overview', 'Apžvalga'],
   ['stages', 'Skill\'ai ir daiktai'],
   ['tree', 'Pasyvai'],
@@ -26,51 +30,73 @@ const lines = (text) => String(text).split('\n').map((s) => s.trim()).filter(Boo
  * @param {any|null} p.character  {name, cls, level, passiveIndex, doneRewards} of the active character
  * @param {object} p.actions  {edit, save, cancel, duplicate, remove, exportCode}
  */
-export function BuildView({ build, editing, onChange, problems, data, character, actions, tab, setTab }) {
+export function BuildView({ build, editing, onChange, problems, data, character, characters, areaCode, actions, tab, setTab }) {
   const set = (patch) => onChange({ ...build, ...patch });
-  const mine = character && character.cls === build.class ? character : null;
   const cls = data.tree.classes.find((c) => c.name === build.class);
+  const ascId = cls?.ascendancies.find((a) => a.name === build.ascendancy)?.id ?? null;
+  // Who follows this build: the character being played if it is of this class, else the highest other one of the class.
+  const mine = character && character.cls === build.class ? character : null;
+  const tracker = mine ?? Object.entries(characters ?? {})
+    .filter(([, c]) => c.cls === build.class).sort((x, y) => y[1].level - x[1].level)
+    .map(([name, c]) => ({ name, ...c }))[0] ?? null;
+  const tabs = editing ? TABS.filter(([id]) => id !== 'progress') : TABS;
+  const shown = editing && tab === 'progress' ? 'overview' : tab;
+  const total = build.passives.length;
+  const taken = tracker ? Math.min(tracker.passiveIndex, total) : 0;
+  const ring = 2 * Math.PI * 53;
 
   return html`
     <header class="bhead">
-      <div class="bhead-top">
-        <h1>${editing
-          ? html`<input type="text" value=${build.name} onInput=${(e) => set({ name: e.target.value })} aria-label="Build'o pavadinimas" />`
-          : build.name}</h1>
+      <${ClassArt} art=${data.art} cls=${build.class} ascId=${ascId} size=${520} className="bhead-art" />
+      <div class="bhead-main">
+        <div class="medal" title=${tracker ? `${taken} iš ${total} pasyvų taškų paimta` : ''}>
+          <svg viewBox="0 0 112 112" aria-hidden="true">
+            <circle class="ring-rest" cx="56" cy="56" r="53" />
+            ${tracker && total > 0 && html`<circle class="ring-done" cx="56" cy="56" r="53" stroke-dasharray=${ring} stroke-dashoffset=${ring * (1 - taken / total)} />`}
+          </svg>
+          <${ClassArt} art=${data.art} cls=${build.class} ascId=${ascId} size=${96} />
+        </div>
+        <div class="bhead-text">
+          <h1>${editing
+            ? html`<input type="text" value=${build.name} onInput=${(e) => set({ name: e.target.value })} aria-label="Build'o pavadinimas" />`
+            : build.name}</h1>
+          <div class="bhead-sub">
+            <span class="tag">${build.class}</span>
+            ${editing
+              ? html`<select value=${build.ascendancy} onChange=${(e) => set({ ascendancy: e.target.value, ascendancyPassives: [] })} aria-label="Ascendancy">
+                  <option value="">be ascendancy</option>
+                  ${(cls?.ascendancies ?? []).map((a) => html`<option value=${a.name}>${a.name}</option>`)}
+                </select>`
+              : build.ascendancy && html`<span class="tag">${build.ascendancy}</span>`}
+            <span class="tag">žaidimo versija ${build.gameVersion ?? '?'}</span>
+            ${!build.tested && html`<span class="tag tag-warn">neišbandyta žaidime</span>`}
+            ${problems.length > 0 && html`<span class="tag tag-warn">${problems.length} ${problems.length === 1 ? 'bėda' : 'bėdos'}</span>`}
+          </div>
+          ${tracker && !editing && html`
+            <p class="bhead-track"><b>${tracker.name}</b>, ${tracker.level} lygis: paimta ${taken} iš ${total} pasyvų taškų${mine ? '' : ' (šiuo metu žaidi kitu veikėju)'}</p>`}
+        </div>
         <div class="bhead-actions">
           ${editing
             ? html`<button class="btn btn-main" onClick=${actions.save}>Išsaugoti</button>
                    <button class="btn" onClick=${actions.cancel}>Atšaukti</button>`
-            : html`<button class="btn btn-main" onClick=${actions.edit}>Redaguoti</button>
+            : html`<button class="btn" onClick=${actions.edit}>Redaguoti</button>
                    <button class="btn" onClick=${actions.duplicate}>Kopijuoti</button>
                    <button class="btn" onClick=${actions.exportCode}>Kopijuoti kodą</button>
                    <button class="btn btn-danger" onClick=${actions.remove}>Ištrinti</button>`}
         </div>
       </div>
-      <div class="bhead-sub">
-        <span>${build.class}</span>
-        ${editing
-          ? html`<select style=${{ width: 'auto' }} value=${build.ascendancy} onChange=${(e) => set({ ascendancy: e.target.value, ascendancyPassives: [] })} aria-label="Ascendancy">
-              <option value="">be ascendancy</option>
-              ${(cls?.ascendancies ?? []).map((a) => html`<option value=${a.name}>${a.name}</option>`)}
-            </select>`
-          : build.ascendancy && html`<span>${build.ascendancy}</span>`}
-        <span>žaidimo versija ${build.gameVersion ?? '?'}</span>
-        ${build.checkedOn && html`<span>tikrinta ${build.checkedOn}</span>`}
-        ${!build.tested && html`<span class="tag tag-warn">neišbandyta žaidime</span>`}
-        ${problems.length > 0 && html`<span class="tag tag-warn">${problems.length} ${problems.length === 1 ? 'bėda' : 'bėdos'}</span>`}
-      </div>
       <nav class="tabs">
-        ${TABS.map(([id, label]) => html`<button class=${cx('tab', tab === id && 'is-on')} onClick=${() => setTab(id)}>${label}</button>`)}
+        ${tabs.map(([id, label]) => html`<button class=${cx('tab', shown === id && 'is-on')} onClick=${() => setTab(id)}>${label}</button>`)}
       </nav>
     </header>
-    ${tab === 'tree' && html`<${TreeTab} build=${build} editing=${editing} set=${set} data=${data} character=${mine} />`}
-    ${tab === 'asc' && html`<${AscendancyTab} build=${build} editing=${editing} set=${set} data=${data} />`}
-    ${(tab === 'overview' || tab === 'stages' || tab === 'campaign') && html`
+    ${shown === 'tree' && html`<${TreeTab} build=${build} editing=${editing} set=${set} data=${data} character=${tracker} ascId=${ascId} />`}
+    ${shown === 'asc' && html`<${AscendancyTab} build=${build} editing=${editing} set=${set} data=${data} character=${tracker} />`}
+    ${(shown === 'progress' || shown === 'overview' || shown === 'stages' || shown === 'campaign') && html`
       <div class="main-scroll">
-        ${tab === 'overview' && html`<${Overview} build=${build} editing=${editing} set=${set} problems=${problems} />`}
-        ${tab === 'stages' && html`<${Stages} build=${build} editing=${editing} set=${set} data=${data} character=${mine} />`}
-        ${tab === 'campaign' && html`<${CampaignTab} build=${build} editing=${editing} set=${set} data=${data} character=${character} />`}
+        ${shown === 'progress' && html`<${ProgressTab} build=${build} data=${data} tracker=${tracker} areaCode=${mine ? areaCode : null} setTab=${setTab} />`}
+        ${shown === 'overview' && html`<${Overview} build=${build} editing=${editing} set=${set} problems=${problems} />`}
+        ${shown === 'stages' && html`<${Stages} build=${build} editing=${editing} set=${set} data=${data} character=${tracker} />`}
+        ${shown === 'campaign' && html`<${CampaignTab} build=${build} editing=${editing} set=${set} data=${data} character=${tracker} />`}
       </div>`}`;
 }
 
@@ -176,6 +202,8 @@ function Stages({ build, editing, set, data, character }) {
   const setStage = (patch) => set({ stages: stages.map((s, n) => (n === i ? { ...s, ...patch } : s)) });
   const setSkill = (k, patch) => setStage({ skills: stage.skills.map((s, n) => (n === k ? { ...s, ...patch } : s)) });
   const setGear = (k, patch) => setStage({ gear: stage.gear.map((g, n) => (n === k ? { ...g, ...patch } : g)) });
+  // Item bases are shown for the character's level while it is inside this stage, else for the level the stage starts at.
+  const gearLevel = character && character.level >= stage.fromLevel && character.level <= stage.toLevel ? character.level : stage.fromLevel;
 
   const setTo = (value) => {
     const max = i < stages.length - 1 ? stages[i + 1].toLevel - 1 : 100;
@@ -223,8 +251,9 @@ function Stages({ build, editing, set, data, character }) {
         ${stage.skills.length === 0 && html`<p class="muted">Šiame etape skill'ų dar nėra.</p>`}
         ${stage.skills.map((s, k) => html`
           <div class="skill" key=${`${i}-${k}-${s.gem}`}>
+            <${GemIcon} art=${data.art} gem=${gem(s.gem)} name=${s.gem} size=${48} />
+            <div>
             <div class="skill-head">
-              <${GemDot} gem=${gem(s.gem)} />
               <span class="skill-name">${s.gem}</span>
               ${gem(s.gem)?.spirit && html`<span class="tag">Spirit</span>`}
               ${isNew(s.gem) && html`<span class="tag tag-new">nauja</span>`}
@@ -235,7 +264,7 @@ function Stages({ build, editing, set, data, character }) {
             <div class="sups">
               ${s.supports.map((name, m) => html`
                 <span class="sup" key=${name}>
-                  <${GemDot} gem=${gem(name)} />${name}
+                  <${GemIcon} art=${data.art} gem=${gem(name)} name=${name} size=${22} />${name}
                   ${isNew(name) && !isNew(s.gem) && html`<span class="tag tag-new">nauja</span>`}
                   ${editing && html`<button class="x" title="Pašalinti" onClick=${() => setSkill(k, { supports: s.supports.filter((_, n) => n !== m) })}>✕</button>`}
                 </span>`)}
@@ -248,6 +277,7 @@ function Stages({ build, editing, set, data, character }) {
                     onChange=${(e) => { const v = Number(e.target.value); const { fromLevel, ...rest } = s; setStage({ skills: stage.skills.map((x, n) => (n === k ? (v ? { ...rest, fromLevel: v } : rest) : x)) }); }} />
                 </div>`
               : s.note && html`<p class="skill-note">${s.note}</p>`}
+            </div>
           </div>`)}
         ${editing && html`<button class="btn" style=${{ marginTop: '12px' }} onClick=${() => setPicker({ kind: 'skill' })}>+ Skill'as</button>`}
       </section>
@@ -255,17 +285,10 @@ function Stages({ build, editing, set, data, character }) {
       <section class="sec">
         <h2>Daiktai</h2>
         ${(stage.gear ?? []).length === 0 && html`<p class="muted">Daiktų patarimų šiam etapui nėra.</p>`}
-        <table class="gear">
-          ${(stage.gear ?? []).map((g, k) => html`
-            <tr key=${k}>
-              ${editing
-                ? html`<td><input type="text" placeholder="Vieta" value=${g.slot} onInput=${(e) => setGear(k, { slot: e.target.value })} /></td>
-                       <td><input type="text" placeholder="Ko ieškoti" value=${g.want} onInput=${(e) => setGear(k, { want: e.target.value })} />
-                           <input type="text" style=${{ marginTop: '4px' }} placeholder="Pastaba" value=${g.note ?? ''} onInput=${(e) => setGear(k, { note: e.target.value })} /></td>
-                       <td style=${{ width: '24px' }}><button class="x" title="Pašalinti" onClick=${() => setStage({ gear: stage.gear.filter((_, n) => n !== k) })}>✕</button></td>`
-                : html`<td>${g.slot}</td><td>${g.want}${g.note && html`<small>${g.note}</small>`}</td>`}
-            </tr>`)}
-        </table>
+        ${!editing && (stage.gear ?? []).some((g) => itemClassesOf(g).length) && html`
+          <p class="muted" style=${{ fontSize: '13px', marginBottom: '4px' }}>Bazės parinktos ${gearLevel} lygiui${character && gearLevel === character.level ? ` (${character.name})` : ''}.</p>`}
+        ${(stage.gear ?? []).map((g, k) => html`<${GearRow} key=${k} row=${g} editing=${editing} level=${gearLevel} art=${data.art}
+          onChange=${(patch) => setGear(k, patch)} onRemove=${() => setStage({ gear: stage.gear.filter((_, n) => n !== k) })} />`)}
         ${editing && html`<button class="btn" style=${{ marginTop: '12px' }} onClick=${() => setStage({ gear: [...(stage.gear ?? []), { slot: '', want: '', note: '' }] })}>+ Daiktas</button>`}
 
         ${editing
@@ -275,8 +298,55 @@ function Stages({ build, editing, set, data, character }) {
       </section>
     </div>
 
-    ${picker && html`<${GemPicker} gems=${data.gems} kind=${picker.kind}
+    ${picker && html`<${GemPicker} gems=${data.gems} art=${data.art} kind=${picker.kind}
       title=${picker.kind === 'skill' ? 'Pridėti skill\'ą' : `Support gem'as: ${stage.skills[picker.skillIndex].gem}`}
       taken=${picker.kind === 'skill' ? stage.skills.map((s) => s.gem) : stage.skills[picker.skillIndex].supports}
       onPick=${pickGem} onClose=${() => setPicker(null)} />`}`;
+}
+
+/** One line of gear advice with the game's picture of the item, and the base that fits the level. */
+function GearRow({ row, editing, level, art, onChange, onRemove }) {
+  const classes = itemClassesOf(row);
+  const ladders = classes.map(({ cls, attr }) => ({ cls, ...baseLadder(art?.items?.[cls] ?? [], level, attr) })).filter((l) => l.now);
+  const detailed = ladders.length <= 2 ? ladders.filter((l) => baseStats(l.now)) : [];
+  const line = (b) => html`<b>${b.name}</b> nuo ${b.level} lygio${baseStats(b) ? `: ${baseStats(b)}` : ''}${baseDps(b) ? ` (${baseDps(b)} DPS)` : ''}`;
+
+  if (editing) {
+    const known = Object.keys(art?.items ?? {});
+    return html`
+      <div class="gearrow">
+        <div class="gear-pics">${ladders.slice(0, 1).map((l) => html`<${ItemIcon} item=${l.now} box=${56} />`)}</div>
+        <div class="gear-edit">
+          <div style=${{ display: 'flex', gap: '6px' }}>
+            <input type="text" placeholder="Vieta" value=${row.slot} onInput=${(e) => onChange({ slot: e.target.value })} />
+            <select value=${row.item ?? ''} onChange=${(e) => onChange({ item: e.target.value || undefined })} aria-label="Daikto rūšis paveikslėliui">
+              <option value="">paveikslėlis pagal vietos pavadinimą</option>
+              ${row.item && !known.includes(row.item) && html`<option value=${row.item}>${row.item}</option>`}
+              ${known.map((c) => html`<option value=${c}>${c}</option>`)}
+            </select>
+            <button class="x" title="Pašalinti" onClick=${onRemove}>✕</button>
+          </div>
+          <input type="text" placeholder="Ko ieškoti" value=${row.want} onInput=${(e) => onChange({ want: e.target.value })} />
+          <input type="text" placeholder="Pastaba" value=${row.note ?? ''} onInput=${(e) => onChange({ note: e.target.value })} />
+        </div>
+      </div>`;
+  }
+  return html`
+    <div class="gearrow">
+      <div class="gear-pics">
+        ${ladders.length > 0
+          ? ladders.slice(0, 4).map((l) => html`<span title=${`${l.now.name}, nuo ${l.now.level} lygio`}><${ItemIcon} item=${l.now} box=${ladders.length > 2 ? 40 : ladders.length === 1 && l.now.h > 3 ? 104 : 64} /></span>`)
+          : html`<${ItemIcon} item=${null} box=${64} />`}
+      </div>
+      <div>
+        <div class="gear-slot">${row.slot}</div>
+        <div class="gear-want">${row.want}</div>
+        ${row.note && html`<div class="gear-note">${row.note}</div>`}
+        ${detailed.map((l) => html`
+          <dl class="ladder" key=${l.cls}>
+            <div><dt>Dabar</dt><dd>${line(l.now)}</dd></div>
+            ${l.next && html`<div class="is-next"><dt>Kita</dt><dd>${line(l.next)}</dd></div>`}
+          </dl>`)}
+      </div>
+    </div>`;
 }

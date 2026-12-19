@@ -6,6 +6,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseLogLine } from '../core/logparse.mjs';
 import { applyEvent, emptyPlayer, replay, updateCharacter } from '../core/player.mjs';
+import { noteVisit } from '../core/progress.mjs';
 import { findLogPath, readTailLines, tailFile } from './logtail.mjs';
 import { createStore } from './store.mjs';
 
@@ -34,6 +35,7 @@ const live = {
   overlayVisible: true,
   overlayMouse: false,
   hotkeyErrors: [],
+  syncedAt: null, // when the last line of the game log was read
 };
 
 function snapshot() {
@@ -56,8 +58,17 @@ function broadcast(channel = 'state', payload = snapshot()) {
 
 function onLogEvent(event, { activate = true } = {}) {
   live.player = applyEvent(live.player, event);
-  if (event.type !== 'level') return;
+  live.syncedAt = Date.now();
   const s = store.getSettings();
+  if (event.type === 'area') {
+    // The log does not say who entered a zone: it is whoever levelled last, else the character picked in the app.
+    const name = live.player.name ?? s.activeCharacter;
+    const c = s.characters[name];
+    const seen = c && noteVisit(c, event.code, data.areas);
+    if (seen && seen !== c) store.setSettings({ characters: { [name]: seen } });
+    return;
+  }
+  if (event.type !== 'level') return;
   const next = updateCharacter(s.characters[event.name], { cls: event.cls, level: event.level });
   const patch = { characters: { [event.name]: next } };
   if (activate) patch.activeCharacter = event.name; // a live level-up is certainly the character being played
@@ -77,6 +88,13 @@ function startLog() {
   live.player = player;
   const characters = {};
   for (const [name, now] of Object.entries(seen)) characters[name] = updateCharacter(s.characters[name], now);
+  // Zones walked before the app was opened; lines before the first level-up belong to nobody we can name.
+  let walker = null;
+  for (const e of events) {
+    if (e.type === 'level') walker = e.name;
+    else if (e.type === 'area' && walker && characters[walker]) characters[walker] = noteVisit(characters[walker], e.code, data.areas);
+  }
+  live.syncedAt = Date.now();
   const patch = { characters };
   if (!s.activeCharacter || !({ ...s.characters, ...characters })[s.activeCharacter]) patch.activeCharacter = player.name;
   store.setSettings(patch);
@@ -190,6 +208,8 @@ function registerIpc() {
     if (Number.isInteger(patch.passiveIndex)) clean.passiveIndex = Math.max(0, patch.passiveIndex);
     if (Number.isInteger(patch.level)) clean.level = Math.min(100, Math.max(1, patch.level));
     if (Array.isArray(patch.doneRewards)) clean.doneRewards = patch.doneRewards.map(String);
+    if (Array.isArray(patch.gems)) clean.gems = [...new Set(patch.gems.map(String))].slice(0, 400);
+    if (Number.isInteger(patch.ascDone)) clean.ascDone = Math.min(8, Math.max(0, patch.ascDone));
     store.setSettings({ characters: { [name]: { ...c, ...clean } } });
     broadcast();
   });
@@ -268,6 +288,7 @@ if (!app.requestSingleInstanceLock()) {
       gems: readData('gems', []),
       areas: readData('areas', {}),
       campaign: readData('campaign', { acts: [], rewards: [], steps: [] }),
+      art: readData('art', { tree: null, gems: {}, items: {} }),
     };
     live.overlayVisible = store.getSettings().overlay.visible !== false;
     startLog();
