@@ -1,0 +1,856 @@
+{
+  "id": "shadow-freezing-trap",
+  "name": "Freezing Trap – Infiltrator",
+  "class": "Shadow",
+  "ascendancy": "Infiltrator",
+  "checkedOn": "2026-12-19",
+  "summary": "Kovoji iš atstumo: Freezing Trap sušaldo būrį, Concussive Trap sušalusius susprogdina, Herald of Ice išvalo likusius. Shroud – judėjimas ir slėpimasis. Iki žemėlapių nereikia jokio unikalaus daikto.",
+  "playstyle": [
+    "Shroud link būrio – esi Stealth, spąstai laukia.",
+    "Mesk Shrapnel Trap, ant viršaus Freezing Trap.",
+    "Dagger Stab (nuo 31 lygio – Detonate): išeini iš Stealth, viskas sprogsta ir būrys sušąla.",
+    "Concussive Trap ant to, kas sušalo, bet dar gyva. Visada pirma šaldyk, tik tada Concussive.",
+    "Bosai nuo 22 lygio: Freezing Mark → Shroud → Shrapnel Trap ×2 → Freezing Trap ×2 → Concussive Trap ×2 → Detonate.",
+    "Kai Shroud neatsistatęs – ką nors nužudyk kitu skill'u: nužudymas ne iš Stealth jį atstato."
+  ],
+  "weakPoints": [
+    "Pradžioje trapus: gynyba silpna, saugo atstumas, Freeze ir Blind. Nestovėk prie priešų.",
+    "Mana: spąstų lygiai kelia kainą. Geras mana flask, vėliau mana leech ant žiedo ar pirštinių.",
+    "Visa žala ateina iš spąstų ginklo. Planuok naują bazę 11, 16, 33, 45 ir 54–57 lygyje.",
+    "Kol esi Stealth, spąstai nesuveikia. Vienu metu gali būti tik 5.",
+    "Iki Herald of Ice (apie 10 lygį) silpni būriai valosi lėtai.",
+    "Daug mygtukų. Pradžiai užtenka keturių: Shroud, Freezing Trap, Dagger Stab/Detonate, Concussive Trap.",
+    "GGG paskelbė spąstų pakeitimus, kurių 1.0.0c dar nėra – po pataisos build'ą reikės peržiūrėti."
+  ],
+  "credits": [
+    {
+      "who": "Maxroll",
+      "what": "Freezing Trap Infiltrator: etapai, support'ai, pasyvų kryptis",
+      "url": "https://maxroll.gg/poe2/build-guides/freezing-trap-infiltrator"
+    },
+    {
+      "who": "Redviles",
+      "what": "nepriklausomas spąstų levelinimo planas",
+      "url": "https://mobalytics.gg/poe-2/builds/redviles-shadow-traps-leveling-guide"
+    },
+    {
+      "who": "games.gg",
+      "what": "spąstų taisyklės ir 1.0.0c pakeitimai",
+      "url": "https://games.gg/path-of-exile-2/guides/path-of-exile-2-shadow-leveling-guide-traps-or-daggers/"
+    }
+  ],
+  "sourceNote": "Skill'ų ir pasyvų kryptis paimta iš viešų 1.0 gidų. Taškų kelias medyje apskaičiuotas šios programos, tekstai parašyti iš naujo. Weapon Set taškai čia sudėti į vieną bendrą eilę (spąstų pusė).",
+  "ascendancySteps": [
+    {
+      "node": "Expert Planning",
+      "choice": "",
+      "when": "Trial of the Sekhemas, Act 2",
+      "why": "+1 panaudojimas kiekvienam skill'ui su cooldown – daugiau spąstų ir dar vienas Shroud."
+    },
+    {
+      "node": "Target: The Lord's Labyrinth",
+      "choice": "",
+      "when": "Trial of Chaos, Act 3",
+      "why": "Duoda Dart Traps: jie iššauna kaskart, kai sprogsta tavo spąstai."
+    },
+    {
+      "node": "Target: Cadigan's Forge",
+      "choice": "Remnants of Kalguur",
+      "when": "Bandymas po kampanijos",
+      "why": "Runic Ward – papildomas gynybos sluoksnis."
+    },
+    {
+      "node": "The Grand Heist",
+      "choice": "Cadigan's Masterwork",
+      "when": "Bandymas po kampanijos",
+      "why": "Sargybinis, kiekvienoje zonoje duodantis atsitiktinių runų stiprinimų."
+    }
+  ],
+  "attributeRule": "Attribute taškuose imk Dexterity, Intelligence – kai prašo gem'as. Strength tik tiek, kiek reikia Brutality ar šarvams. (Mano išvada, gidai tikslios taisyklės neduoda.)",
+  "rewardChoices": {
+    "a2-relic-altar": 0,
+    "a3-venom-draught": 2,
+    "a4-tribal-medicine": 1,
+    "a4-tawhoa": 1,
+    "a4-tasalio": 1,
+    "a4-ngamahu": 1,
+    "a4-goddess-of-justice": 1
+  },
+  "areaNotes": {
+    "G1_5": "Ginklo pagerinimo atlygiuose pirma rinkis spąstus (trap), ne durklą.",
+    "G1_12": "The King in the Mists: +30 Spirit. Iškart įsijunk Herald of Ice. Charm atlygiui rinkis apsaugą nuo šalčio.",
+    "G2_2": "Balbala čia duoda Barya – su ja Trial of the Sekhemas. Rinkis Infiltrator ir Expert Planning.",
+    "G2_13": "Pirmas ascendancy: Cooldown Recovery Rate → Expert Planning.",
+    "G3_5": "Xyclucian duoda Ultimatum – su juo Trial of Chaos. Imk Hazard Damage → Target: The Lord's Labyrinth.",
+    "G3_7": "Ignagduk: +30 Spirit. Po to įsijunk Wind Dancer.",
+    "G3_10": "Antras ascendancy: Target: The Lord's Labyrinth (Dart Traps)."
+  },
+  "stages": [
+    {
+      "fromLevel": 1,
+      "toLevel": 13,
+      "title": "Act 1: šaldyk ir sprogdink",
+      "skills": [
+        {
+          "gem": "Freezing Trap",
+          "supports": [
+            "Elemental Armament I",
+            "Ice Bite I"
+          ],
+          "note": "Paruošimas: sušaldo būrį."
+        },
+        {
+          "gem": "Concussive Trap",
+          "supports": [
+            "Elemental Armament I",
+            "Rearm I"
+          ],
+          "note": "Atpildas: ant sušalusių priešų sprogsta šalčiu."
+        },
+        {
+          "gem": "Shrapnel Trap",
+          "supports": [
+            "Brutality I"
+          ],
+          "note": "Skill'ą duoda pats spąstų ginklas, gem'o lizdo nereikia."
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Conceal",
+            "Rapid Attacks I"
+          ],
+          "note": "Judėjimas ir Stealth. Reikia durklo antrame set'e."
+        },
+        {
+          "gem": "Dagger Stab",
+          "supports": [],
+          "note": "Vienas dūris, kad išeitum iš Stealth ir spąstai suveiktų."
+        },
+        {
+          "gem": "Frost Bomb",
+          "supports": [],
+          "note": "Bosams pradžioje (Exposure)."
+        },
+        {
+          "gem": "Herald of Ice",
+          "supports": [
+            "Magnified Area I",
+            "Elemental Armament I"
+          ],
+          "note": "Nuolatinis, 30 Spirit. Reikia Freythorn atlygio.",
+          "fromLevel": 11
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Ginklai",
+          "want": "1 set: spąstų ginklas (trap). 2 set: durklas",
+          "note": "Žaidimas set'us keičia pats."
+        },
+        {
+          "slot": "Spąstai",
+          "want": "Fizinė žala; nauja bazė 11 lygyje",
+          "note": "Tai vienintelis daiktas, nuo kurio priklauso žala."
+        },
+        {
+          "slot": "Žiedai, pirštinės",
+          "want": "Pridėtinė fizinė žala atakoms",
+          "note": ""
+        },
+        {
+          "slot": "Šarvai",
+          "want": "Life ir atsparumai",
+          "note": "Bazė kol kas nesvarbi."
+        }
+      ],
+      "notes": "Vieną ankstyvą žalos essence pasilaikyk 16 lygio spąstams."
+    },
+    {
+      "fromLevel": 14,
+      "toLevel": 30,
+      "title": "Act 2: daugiau spąstų",
+      "skills": [
+        {
+          "gem": "Freezing Trap",
+          "supports": [
+            "Elemental Armament II",
+            "Ice Bite I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Concussive Trap",
+          "supports": [
+            "Elemental Armament II",
+            "Rearm I",
+            "Concentrated Area"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Shrapnel Trap",
+          "supports": [
+            "Brutality II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Conceal",
+            "Rapid Attacks I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Dagger Stab",
+          "supports": [],
+          "note": "Iki 31 lygio, tada jį pakeis Detonate."
+        },
+        {
+          "gem": "Freezing Mark",
+          "supports": [
+            "Mark of Siphoning I"
+          ],
+          "note": "Bosų žymė."
+        },
+        {
+          "gem": "Frost Bomb",
+          "supports": [],
+          "note": "Bosų pradžia."
+        },
+        {
+          "gem": "Herald of Ice",
+          "supports": [
+            "Elemental Armament II",
+            "Magnified Area I"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Spąstai",
+          "want": "16 lygio bazė su 65–84% increased Physical Damage",
+          "note": "Čia išleisk pasilaikytą essence."
+        },
+        {
+          "slot": "Batai",
+          "want": "15% Movement Speed",
+          "note": ""
+        },
+        {
+          "slot": "Žiedai",
+          "want": "Atsparumai iš Act 2 prekeivio (23–26 lygis)",
+          "note": ""
+        },
+        {
+          "slot": "Šarvai, šalmas",
+          "want": "Life arba atsparumai",
+          "note": ""
+        }
+      ],
+      "notes": "Trial of the Sekhemas: Infiltrator → Expert Planning."
+    },
+    {
+      "fromLevel": 31,
+      "toLevel": 50,
+      "title": "Act 3–4: Detonate ir Dart Traps",
+      "skills": [
+        {
+          "gem": "Freezing Trap",
+          "supports": [
+            "Elemental Armament II",
+            "Freeze",
+            "Ice Bite II"
+          ],
+          "note": "Nuo 41 lygio pridėk Elemental Penetration."
+        },
+        {
+          "gem": "Concussive Trap",
+          "supports": [
+            "Elemental Armament II",
+            "Concentrated Area",
+            "Elemental Focus"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Shrapnel Trap",
+          "supports": [
+            "Brutality II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Dart Traps",
+          "supports": [
+            "Brutality II",
+            "Impale"
+          ],
+          "note": "Ascendancy skill'as – atsiranda po Trial of Chaos.",
+          "fromLevel": 36
+        },
+        {
+          "gem": "Detonate",
+          "supports": [],
+          "note": "Pakeičia Dagger Stab: susprogdina spąstus neišeinant artyn."
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Conceal",
+            "Rapid Attacks I",
+            "Beguiling Shades"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Freezing Mark",
+          "supports": [
+            "Eternal Mark",
+            "Mark of Siphoning I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Herald of Ice",
+          "supports": [
+            "Elemental Armament II",
+            "Magnified Area II",
+            "Elemental Focus"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Wind Dancer",
+          "supports": [
+            "Surprise Attack",
+            "Knockback"
+          ],
+          "note": "Antras nuolatinis – po +30 Spirit iš The Azak Bog.",
+          "fromLevel": 36
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Spąstai",
+          "want": "33 lygio bazė su 85%+ Physical; Act 4 pradžioje – naujesnė",
+          "note": "48 lygio bazės venk: ji lėta."
+        },
+        {
+          "slot": "Šalmas, šarvai",
+          "want": "Evasion/Energy Shield bazės",
+          "note": ""
+        },
+        {
+          "slot": "Kiekvienas šarvas",
+          "want": "20%+ vieno atsparumo",
+          "note": "Nuo Act 4 atsparumai jau svarbūs."
+        },
+        {
+          "slot": "Amuletas",
+          "want": "+1 to Level of all Trap Skills",
+          "note": ""
+        }
+      ],
+      "notes": "Trial of Chaos: Target: The Lord's Labyrinth. Abandoned Prison atlygyje rinkis mana flask."
+    },
+    {
+      "fromLevel": 51,
+      "toLevel": 65,
+      "title": "Act 5–6: keturi support'ai",
+      "skills": [
+        {
+          "gem": "Freezing Trap",
+          "supports": [
+            "Elemental Armament II",
+            "Ice Bite II",
+            "Elemental Penetration",
+            "Cold Attunement"
+          ],
+          "note": "Jei priešai nebesušąla – grąžink Freeze vietoj Cold Attunement."
+        },
+        {
+          "gem": "Concussive Trap",
+          "supports": [
+            "Elemental Armament II",
+            "Concentrated Area",
+            "Elemental Focus",
+            "Rearm II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Shrapnel Trap",
+          "supports": [
+            "Brutality II",
+            "Heft",
+            "Magnified Area II",
+            "Rearm II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Dart Traps",
+          "supports": [
+            "Brutality II",
+            "Impale",
+            "Heft"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Detonate",
+          "supports": [],
+          "note": ""
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Conceal",
+            "Rapid Attacks II",
+            "Beguiling Shades",
+            "Cooldown Recovery II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Freezing Mark",
+          "supports": [
+            "Eternal Mark",
+            "Mark of Siphoning II",
+            "Charged Mark"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Herald of Ice",
+          "supports": [
+            "Elemental Armament II",
+            "Magnified Area II",
+            "Elemental Focus"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Wind Dancer",
+          "supports": [
+            "Knockback",
+            "Close Combat II",
+            "Surprise Attack"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Ghost Dance",
+          "supports": [
+            "Cooldown Recovery II"
+          ],
+          "note": "Trečias nuolatinis – po +40 Spirit Act 5.",
+          "fromLevel": 56
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Spąstai",
+          "want": "54/57 lygio bazė: fizinė žala, tada šalčio",
+          "note": ""
+        },
+        {
+          "slot": "Mana flask",
+          "want": "Su papildomais užtaisais",
+          "note": ""
+        },
+        {
+          "slot": "Žiedas arba pirštinės",
+          "want": "Mana leech",
+          "note": "Nuo čia – būtina."
+        },
+        {
+          "slot": "Diržas",
+          "want": "Atsparumai",
+          "note": ""
+        }
+      ],
+      "notes": "Lizdų eilė su Jeweller's Orb: Freezing Trap, Concussive Trap, Shroud, Herald of Ice."
+    },
+    {
+      "fromLevel": 66,
+      "toLevel": 100,
+      "title": "Žemėlapiai",
+      "skills": [
+        {
+          "gem": "Freezing Trap",
+          "supports": [
+            "Elemental Armament II",
+            "Ice Bite II",
+            "Elemental Penetration",
+            "Cold Attunement"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Concussive Trap",
+          "supports": [
+            "Elemental Armament II",
+            "Concentrated Area",
+            "Elemental Focus",
+            "Rearm II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Shrapnel Trap",
+          "supports": [
+            "Brutality II",
+            "Heft",
+            "Magnified Area II",
+            "Rearm II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Dart Traps",
+          "supports": [
+            "Brutality II",
+            "Impale",
+            "Heft"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Detonate",
+          "supports": [],
+          "note": ""
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Conceal",
+            "Rapid Attacks II",
+            "Beguiling Shades",
+            "Cooldown Recovery II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Freezing Mark",
+          "supports": [
+            "Eternal Mark",
+            "Mark of Siphoning II",
+            "Charged Mark"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Herald of Ice",
+          "supports": [
+            "Elemental Armament II",
+            "Magnified Area II",
+            "Elemental Focus"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Wind Dancer",
+          "supports": [
+            "Knockback",
+            "Close Combat II",
+            "Surprise Attack"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Ghost Dance",
+          "supports": [
+            "Cooldown Recovery II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Remnants of Kalguur",
+          "supports": [
+            "Harmonic Remnants II",
+            "Abundant Remnants II",
+            "Direstrike II"
+          ],
+          "note": "Po trečio ascendancy (Target: Cadigan's Forge)."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Atsparumai",
+          "want": "75% Fire, Cold, Lightning",
+          "note": ""
+        },
+        {
+          "slot": "Spąstai",
+          "want": "500+ fizinio DPS ir +3 spąstų lygiai",
+          "note": ""
+        },
+        {
+          "slot": "Šarvai",
+          "want": "„Deflection from Evasion\", apie pusę evasion",
+          "note": ""
+        },
+        {
+          "slot": "Amuletas",
+          "want": "40+ Spirit",
+          "note": ""
+        },
+        {
+          "slot": "Diržas (vėliau)",
+          "want": "Coward's Legacy",
+          "note": "Neprivaloma. Unikalių daiktų pavadinimai nepatikrinti pagal žaidimo failus."
+        }
+      ],
+      "notes": "Su Coward's Legacy spąstuose vietoj Rearm II dedamas Execute III. Be diržo laikykis šio sąrašo."
+    }
+  ],
+  "gameVersion": "1.0.0",
+  "tested": false,
+  "passives": [
+    "10364",
+    "42857",
+    "7576",
+    "33866",
+    "49220",
+    "36778",
+    "36479",
+    "12925",
+    "61196",
+    "56045",
+    "38676",
+    "27910",
+    "53938",
+    "36931",
+    "24647",
+    "53149",
+    "32683",
+    "11604",
+    "17088",
+    "42750",
+    "37691",
+    "56453",
+    "7054",
+    "47009",
+    "37250",
+    "1420",
+    "9050",
+    "24958",
+    "49652",
+    "20380",
+    "30643",
+    "53287",
+    "35304",
+    "29726",
+    "16387",
+    "51741",
+    "57821",
+    "31765",
+    "59538",
+    "34912",
+    "62496",
+    "8644",
+    "27417",
+    "29474",
+    "55114",
+    "64295",
+    "33964",
+    "63659",
+    "21336",
+    "62984",
+    "47976",
+    "14446",
+    "50121",
+    "22713",
+    "4959",
+    "19722",
+    "61403",
+    "45377",
+    "14310",
+    "32340",
+    "24721",
+    "41877",
+    "33463",
+    "58593",
+    "26556",
+    "59657",
+    "18314",
+    "60239",
+    "49356",
+    "42078",
+    "26034",
+    "42805",
+    "56838",
+    "34324",
+    "62624",
+    "3630",
+    "13457",
+    "29408",
+    "31888",
+    "34300",
+    "27834",
+    "34449",
+    "37688",
+    "58329",
+    "31950",
+    "21080",
+    "1869",
+    "27095",
+    "48658",
+    "8569",
+    "55507",
+    "38338",
+    "5257",
+    "17367",
+    "12761",
+    "12249",
+    "19156",
+    "53941"
+  ],
+  "ascendancyPassives": [
+    "36668",
+    "58418",
+    "56451",
+    "38263",
+    "13317",
+    "15622",
+    "43555",
+    "42151"
+  ],
+  "passiveMilestones": [
+    {
+      "points": 5,
+      "id": "49220",
+      "name": "Nimble Hands"
+    },
+    {
+      "points": 7,
+      "id": "36479",
+      "name": "Weak Points"
+    },
+    {
+      "points": 14,
+      "id": "36931",
+      "name": "Concussive Attack"
+    },
+    {
+      "points": 17,
+      "id": "32683",
+      "name": "Paralysed in Fear"
+    },
+    {
+      "points": 22,
+      "id": "56453",
+      "name": "Killer Instinct"
+    },
+    {
+      "points": 26,
+      "id": "1420",
+      "name": "Dizzying Sweep"
+    },
+    {
+      "points": 32,
+      "id": "53287",
+      "name": "Engineering Enigma"
+    },
+    {
+      "points": 34,
+      "id": "29726",
+      "name": "Catalytic Trigger"
+    },
+    {
+      "points": 43,
+      "id": "27417",
+      "name": "Prospero's Pact"
+    },
+    {
+      "points": 45,
+      "id": "55114",
+      "name": "Specialty Sapper"
+    },
+    {
+      "points": 48,
+      "id": "63659",
+      "name": "Clever Construction"
+    },
+    {
+      "points": 50,
+      "id": "62984",
+      "name": "Mindful Awareness"
+    },
+    {
+      "points": 55,
+      "id": "4959",
+      "name": "Heavy Frost"
+    },
+    {
+      "points": 56,
+      "id": "19722",
+      "name": "Thin Ice"
+    },
+    {
+      "points": 61,
+      "id": "24721",
+      "name": "Brain Freeze"
+    },
+    {
+      "points": 66,
+      "id": "59657",
+      "name": "First Teachings of the Keeper"
+    },
+    {
+      "points": 69,
+      "id": "49356",
+      "name": "First Principle of the Hollow"
+    },
+    {
+      "points": 70,
+      "id": "42078",
+      "name": "The Hollowkeeper"
+    },
+    {
+      "points": 74,
+      "id": "34324",
+      "name": "Spectral Ward"
+    },
+    {
+      "points": 77,
+      "id": "13457",
+      "name": "Shadow Dancing"
+    },
+    {
+      "points": 80,
+      "id": "34300",
+      "name": "Conservative Casting"
+    },
+    {
+      "points": 83,
+      "id": "37688",
+      "name": "Devastating Devices"
+    },
+    {
+      "points": 89,
+      "id": "48658",
+      "name": "Shattering"
+    },
+    {
+      "points": 93,
+      "id": "5257",
+      "name": "Echoing Frost"
+    },
+    {
+      "points": 97,
+      "id": "19156",
+      "name": "Immaterial"
+    },
+    {
+      "points": 98,
+      "id": "53941",
+      "name": "Shimmering"
+    }
+  ]
+}

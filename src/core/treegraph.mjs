@@ -16,6 +16,8 @@ export function makeGraph(tree) {
       const other = tree.nodes[to];
       // The main tree and each ascendancy are separate islands.
       if (!other || (node.asc ?? null) !== (other.asc ?? null)) continue;
+      // Options of a "choose one" notable are picked inside that notable, never walked through.
+      if (node.option || other.option) continue;
       link(node.id, to);
       link(to, node.id);
     }

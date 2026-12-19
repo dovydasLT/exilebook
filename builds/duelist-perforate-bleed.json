@@ -1,0 +1,747 @@
+{
+  "id": "duelist-perforate-bleed",
+  "name": "Perforate Bleed – Master at Arms",
+  "class": "Duelist",
+  "ascendancy": "Master at Arms",
+  "checkedOn": "2026-12-19",
+  "summary": "Vienas dvirankis kardas. Perforate uždeda kraujavimą, Rending Dash jį „suvalgo\" ir tuo pačiu pagydo. Nuo 14 lygio užtenka dviejų mygtukų, jokio unikalaus daikto nereikia.",
+  "playstyle": [
+    "Dabar (iki 14 lygio): atmušk smūgį su Parry, šok į būrį su Engage, likusius pribaik Bloodied Blade.",
+    "Nuo 14 lygio, būriai: trumpai palaikyk Bloodied Blade (stovėsena), tada laikyk Perforate – trečias dūris gręžia ir uždeda Bleeding.",
+    "Rending Dash per tai, kas liko gyva: sunaudoja Blood Loss, pagydo (po pirmo ascendancy) ir už nužudymus duoda Frenzy Charges.",
+    "Bosai: pirma Skewer, tada Perforate kelis kartus, Blood Rage, Blade Conduit po bosu ir vėl Perforate.",
+    "Rending Dash ant boso spausk tik tada, kai jo gyvybių juostoje matosi tamsesnė dalis (Blood Loss)."
+  ],
+  "weakPoints": [
+    "Viskas priklauso nuo kardo fizinės žalos. Pasenęs kardas = silpnas build'as; tikrink prekeivius kas kelis lygius.",
+    "Mana: Perforate su 4–5 support'ais brangus. Reikia vieno daikto su „Physical Attack Damage Leeched as Mana\".",
+    "Elementinė žala: armour nuo jos pats negina. Laiku paimk Tempered Defences ir prieš žemėlapius pakelk atsparumus iki 75%.",
+    "Stovi šalia priešų. Parry nespaudyk be perstojo – jis pildo tavo paties Heavy Stun juostą.",
+    "Herald of Blood neįsijungs, kol neturi 30 Spirit (The King in the Mists, Freythorn).",
+    "Weapon Mastery: Conviction veikia tik tam weapon set'ui, kuriam ją pasirinkai – ten turi būti Perforate.",
+    "Giant's Blood neimk su vienu kardu: jis trigubina ginklo reikalavimus."
+  ],
+  "credits": [
+    {
+      "who": "P4wnyhof",
+      "what": "Explosive Bleed Master at Arms idėja: Perforate + Rending Dash, Pit Fighter pirmas",
+      "url": "https://mobalytics.gg/poe-2/profile/p4wnyhof/builds/1-0-explosive-bleed-master-at-arms-duelist"
+    },
+    {
+      "who": "expcarry",
+      "what": "lygių ribos ir dažnos klaidos",
+      "url": "https://expcarry.com/poe-2-perforate-bleed-duelist-build"
+    },
+    {
+      "who": "outputlag",
+      "what": "Parry šaltiniai ir žinomos bėdos",
+      "url": "https://outputlag.com/guides/path-of-exile-2-duelist-leveling-guide-1-0/"
+    }
+  ],
+  "sourceNote": "Skill'ų ir pasyvų kryptis paimta iš viešų 1.0 gidų. Taškų kelias medyje apskaičiuotas šios programos, tekstai parašyti iš naujo. Žemėlapių dalis supaprastinta pradedančiajam (vienas kardas, be Giant's Blood).",
+  "ascendancySteps": [
+    {
+      "node": "Formative Years",
+      "choice": "Pit Fighter",
+      "when": "Trial of the Sekhemas, Act 2",
+      "why": "Duoda Blood of the Arena: fiziniai smūgiai palieka Blood Loss, o jį sunaudojus grįžta gyvybės. Tai šio build'o gydymas."
+    },
+    {
+      "node": "Manifold Master",
+      "choice": "Conviction (Perforate set'ui), Ruin (Bloodied Blade), Pinpoint arba Determination (Rending Dash)",
+      "when": "Trial of Chaos, Act 3",
+      "why": "Trečias weapon set'as ir po vieną nemokamą Weapon Mastery kiekvienam. Conviction leidžia Final Strike atlikti du kartus."
+    },
+    {
+      "node": "Defensive Styles",
+      "choice": "Abundance",
+      "when": "Bandymas po kampanijos",
+      "why": "Life Leech gali viršyti maksimalias gyvybes, kol mušiesi."
+    },
+    {
+      "node": "Traditions of Combat",
+      "choice": "Karui Artefacts",
+      "when": "Bandymas po kampanijos",
+      "why": "+200 maksimalių gyvybių. Vaal Artefacts verta tik pereinant prie dviejų kardų."
+    }
+  ],
+  "attributeRule": "Attribute taškuose imk Strength. Dexterity ar Intelligence – tik tiek, kiek prašo gem'as ar ginklas, kurio negali užsidėti.",
+  "rewardChoices": {
+    "a2-relic-altar": 0,
+    "a3-venom-draught": 0,
+    "a4-tribal-medicine": 1,
+    "a4-tawhoa": 1,
+    "a4-tasalio": 1,
+    "a4-ngamahu": 1,
+    "a4-goddess-of-justice": 0
+  },
+  "areaNotes": {
+    "G1_12": "Nukauk The King in the Mists: +30 Spirit ir pirmas Spirit gem'as. Iškart įsijunk Herald of Blood.",
+    "G1_14": "14 lygis: pjauk Perforate ir Rending Dash, abu dėk ant dvirankio kardo.",
+    "G2_2": "Balbala čia duoda Barya – su ja eik į Trial of the Sekhemas ir imk Formative Years → Pit Fighter.",
+    "G2_13": "Pirmas ascendancy: Armour and Evasion → Formative Years, pasirink Pit Fighter.",
+    "G3_5": "Xyclucian duoda Ultimatum – su juo Trial of Chaos. Imk Passive Points → Manifold Master.",
+    "G3_7": "Ignagduk: +30 Spirit. Po to įsijunk Combat Frenzy.",
+    "G3_10": "Antras ascendancy: Manifold Master. Conviction rinkis tam set'ui, kuriame Perforate."
+  },
+  "stages": [
+    {
+      "fromLevel": 1,
+      "toLevel": 13,
+      "title": "Act 1: Parry ir Bloodied Blade",
+      "skills": [
+        {
+          "gem": "Bloodied Blade",
+          "supports": [
+            "Rage I",
+            "Open Wound"
+          ],
+          "note": "Pagrindinis smūgis. Palaikyk, tada kirsk – išeina banga."
+        },
+        {
+          "gem": "Engage",
+          "supports": [
+            "Magnified Area I",
+            "Impaling Blade I"
+          ],
+          "note": "Po Parry: sprogdina būrį ir duoda Frenzy Charge."
+        },
+        {
+          "gem": "Parry",
+          "supports": [
+            "Shattering Parry",
+            "Armour Demolisher I"
+          ],
+          "note": "Skill'ą duoda daiktas (antras vienarankis kardas, Buckler ar Targe)."
+        },
+        {
+          "gem": "Intimidate",
+          "supports": [
+            "Tireless"
+          ],
+          "note": "Šūksnis bosams."
+        },
+        {
+          "gem": "Herald of Blood",
+          "supports": [
+            "Magnified Area I"
+          ],
+          "note": "Nuolatinis, 30 Spirit. Reikia Freythorn atlygio.",
+          "fromLevel": 11
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Ginklai",
+          "want": "1 set: du vienarankiai kardai (antras duoda Parry). 2 set: dvirankis kardas",
+          "note": "Ieškok užrašo „Grants Skill: Parry\"."
+        },
+        {
+          "slot": "Kardas",
+          "want": "Kuo didesnė fizinė žala",
+          "note": "Elementinė žala ant kardo kraujavimui nepadeda."
+        },
+        {
+          "slot": "Šarvai",
+          "want": "Life ir atsparumai",
+          "note": "Armour bazės."
+        },
+        {
+          "slot": "Batai",
+          "want": "Movement Speed",
+          "note": ""
+        }
+      ],
+      "notes": "Pirmus tris attribute taškus gali dėti į Intelligence/Dexterity, jei support gem'ai jų prašo – vėliau pakeisi."
+    },
+    {
+      "fromLevel": 14,
+      "toLevel": 30,
+      "title": "Act 2: Perforate + Rending Dash",
+      "skills": [
+        {
+          "gem": "Perforate",
+          "supports": [
+            "Crescendo I",
+            "Rapid Attacks I"
+          ],
+          "note": "Naujas pagrindinis smūgis. Trečias dūris uždeda Bleeding."
+        },
+        {
+          "gem": "Rending Dash",
+          "supports": [
+            "Concentrated Area",
+            "Brutality I"
+          ],
+          "note": "Sunaudoja Blood Loss: didelė žala ir gydymas."
+        },
+        {
+          "gem": "Bloodied Blade",
+          "supports": [
+            "Brutality I",
+            "Open Wound"
+          ],
+          "note": "Dabar – stovėsenos mygtukas."
+        },
+        {
+          "gem": "Herald of Blood",
+          "supports": [
+            "Magnified Area I"
+          ],
+          "note": "Be pakeitimų."
+        },
+        {
+          "gem": "Engage",
+          "supports": [
+            "Magnified Area I",
+            "Impaling Blade I"
+          ],
+          "note": "Jei patinka Parry – laikyk iki Act 3."
+        },
+        {
+          "gem": "Skewer",
+          "supports": [
+            "Impaling Blade I"
+          ],
+          "note": "Bosams: pirmas smūgis, atveria Weakness."
+        },
+        {
+          "gem": "Blood Rage",
+          "supports": [
+            "Charge Profusion I"
+          ],
+          "note": "Rage paverčia į Frenzy Charges."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Kardas",
+          "want": "Dvirankis, didžiausia fizinė žala; keisk kas kelis lygius",
+          "note": "Perforate su dvirankiu gręžia plačiau."
+        },
+        {
+          "slot": "Šarvai, šalmas",
+          "want": "Armour bazė, Life, atsparumai",
+          "note": ""
+        },
+        {
+          "slot": "Batai",
+          "want": "15%+ Movement Speed",
+          "note": ""
+        },
+        {
+          "slot": "Žiedai",
+          "want": "Atsparumai ir Life",
+          "note": ""
+        }
+      ],
+      "notes": "Trial of the Sekhemas: Formative Years → Pit Fighter. Nuo tada kiekvienas Rending Dash gydo."
+    },
+    {
+      "fromLevel": 31,
+      "toLevel": 50,
+      "title": "Act 3–4: vienas kardas visiems set'ams",
+      "skills": [
+        {
+          "gem": "Perforate",
+          "supports": [
+            "Deep Cuts I",
+            "Rapid Attacks II",
+            "Rage II"
+          ],
+          "note": "Po Manifold Master Crescendo I nebereikalingas (Conviction daro tą patį)."
+        },
+        {
+          "gem": "Rending Dash",
+          "supports": [
+            "Concentrated Area",
+            "Cooldown Recovery I",
+            "Pin"
+          ],
+          "note": "Pin maitina Combat Frenzy."
+        },
+        {
+          "gem": "Bloodied Blade",
+          "supports": [
+            "Brutality II",
+            "Open Wound"
+          ],
+          "note": "Stovėsena."
+        },
+        {
+          "gem": "Herald of Blood",
+          "supports": [
+            "Magnified Area I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Combat Frenzy",
+          "supports": [
+            "Charge Profusion I"
+          ],
+          "note": "Nuolatinis. Įjunk po antro +30 Spirit (The Azak Bog).",
+          "fromLevel": 36
+        },
+        {
+          "gem": "Skewer",
+          "supports": [
+            "Impaling Blade I"
+          ],
+          "note": "Bosų pradžia."
+        },
+        {
+          "gem": "Blood Rage",
+          "supports": [
+            "Charge Profusion I",
+            "Cooldown Recovery I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Blade Conduit",
+          "supports": [
+            "Astral Projection",
+            "Persistent Ground II",
+            "Encroaching Ground"
+          ],
+          "note": "Po bosu: žaibo ratas, paliekantis Shocked Ground."
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Kardas",
+          "want": "Act 4: Essence of Abrasion ant magic kardo su dideliu % Physical",
+          "note": "Tikslas – apie 300 DPS."
+        },
+        {
+          "slot": "Šarvai",
+          "want": "Life, atsparumai, Armour",
+          "note": "Nuo Act 4 atsparumai jau svarbūs."
+        },
+        {
+          "slot": "Žiedas arba pirštinės",
+          "want": "Physical Attack Damage Leeched as Mana",
+          "note": "Išsprendžia maną."
+        }
+      ],
+      "notes": "Trial of Chaos: Manifold Master. Parry, Engage ir Intimidate išimk – vienas dvirankis kardas visuose trijuose set'uose."
+    },
+    {
+      "fromLevel": 51,
+      "toLevel": 65,
+      "title": "Act 5–6: Ancestral Crescendo",
+      "skills": [
+        {
+          "gem": "Perforate",
+          "supports": [
+            "Ancestral Crescendo",
+            "Rapid Attacks II",
+            "Rage II",
+            "Swift Affliction II"
+          ],
+          "note": "Ancestral Crescendo – didžiausias šio etapo pastiprinimas. Reikia 4 lizdų."
+        },
+        {
+          "gem": "Rending Dash",
+          "supports": [
+            "Concentrated Area",
+            "Cooldown Recovery II",
+            "Pin"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Bloodied Blade",
+          "supports": [
+            "Open Wound",
+            "Deep Cuts II",
+            "Brutality II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Blade Conduit",
+          "supports": [
+            "Astral Projection",
+            "Persistent Ground II",
+            "Encroaching Ground"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Herald of Blood",
+          "supports": [
+            "Magnified Area I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Combat Frenzy",
+          "supports": [
+            "Charge Profusion I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Blood Rage",
+          "supports": [
+            "Cooldown Recovery II",
+            "Charge Profusion I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Skewer",
+          "supports": [
+            "Impaling Blade I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Berserk",
+          "supports": [],
+          "note": "Nuolatinis. Dėk tik jei gyvybės laikosi stabiliai – jis kainuoja Life už Rage.",
+          "fromLevel": 58
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Kardas",
+          "want": "Greater Essence of Abrasion, apie 500 DPS",
+          "note": ""
+        },
+        {
+          "slot": "Visi šarvai",
+          "want": "Life + atsparumai, artėk prie 75%",
+          "note": ""
+        },
+        {
+          "slot": "Diržas",
+          "want": "Life, atsparumai, Strength",
+          "note": ""
+        }
+      ],
+      "notes": "52 lygio Glory skill'us (Sandblast ir kt.) kampanijoje gali praleisti."
+    },
+    {
+      "fromLevel": 66,
+      "toLevel": 100,
+      "title": "Žemėlapiai: tas pats, tik stipriau",
+      "skills": [
+        {
+          "gem": "Perforate",
+          "supports": [
+            "Ancestral Crescendo",
+            "Swift Affliction II",
+            "Brutality II",
+            "Rage III",
+            "Heft"
+          ],
+          "note": "Su mažiau lizdų išmesk Heft arba Rage III. Haemocrystals čia NEDĖK."
+        },
+        {
+          "gem": "Bloodied Blade",
+          "supports": [
+            "Brutality II",
+            "Open Wound",
+            "Rapid Attacks II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Rending Dash",
+          "supports": [
+            "Brutality II",
+            "Pin",
+            "Concentrated Area"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Blade Conduit",
+          "supports": [
+            "Astral Projection",
+            "Persistent Ground II",
+            "Encroaching Ground"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Sandblast",
+          "supports": [
+            "Prolonged Duration II",
+            "Eroding Sands",
+            "Pin",
+            "Haemocrystals"
+          ],
+          "note": "Kai Glory pilna. Haemocrystals dedamas čia, nes šis skill'as pats kraujavimo neuždeda."
+        },
+        {
+          "gem": "Herald of Blood",
+          "supports": [
+            "Magnified Area I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Blood Rage",
+          "supports": [
+            "Charge Profusion I",
+            "Cooldown Recovery II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Combat Frenzy",
+          "supports": [
+            "Charge Profusion I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Berserk",
+          "supports": [],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": "Atsparumai",
+          "want": "75% Fire, Cold, Lightning prieš pirmą žemėlapį",
+          "note": ""
+        },
+        {
+          "slot": "Šarvai",
+          "want": "Armour + „Armour also applies to Elemental Damage\"",
+          "note": "Pavojingiausi – elementiniai smūgiai."
+        },
+        {
+          "slot": "Kardas",
+          "want": "Fizinė žala, greitis, + melee skill lygiai",
+          "note": ""
+        },
+        {
+          "slot": "Diržas (vėliau)",
+          "want": "Ryslatha's Coil",
+          "note": "Neprivaloma. Unikalių daiktų pavadinimai nepatikrinti pagal žaidimo failus."
+        }
+      ],
+      "notes": "Likusius du ascendancy: Defensive Styles → Abundance, tada Traditions of Combat → Karui Artefacts. Du kardai su Giant's Blood – tik kai daiktai jau geri."
+    }
+  ],
+  "gameVersion": "1.0.0",
+  "tested": false,
+  "passives": [
+    "59915",
+    "7741",
+    "42500",
+    "59881",
+    "44605",
+    "8092",
+    "59028",
+    "41210",
+    "54417",
+    "49657",
+    "63526",
+    "28370",
+    "14997",
+    "47856",
+    "32561",
+    "51825",
+    "9164",
+    "25513",
+    "47363",
+    "10247",
+    "28510",
+    "45969",
+    "25374",
+    "16168",
+    "55478",
+    "48006",
+    "54232",
+    "44659",
+    "36629",
+    "16725",
+    "34210",
+    "64939",
+    "30123",
+    "26092",
+    "52392",
+    "53589",
+    "48670",
+    "51299",
+    "35265",
+    "31903",
+    "37258",
+    "28304",
+    "52556",
+    "16347",
+    "52373",
+    "37276",
+    "41646",
+    "55231",
+    "9857",
+    "54990",
+    "21762",
+    "51561",
+    "62498",
+    "7716",
+    "11786",
+    "29447",
+    "18157",
+    "48635",
+    "21755",
+    "56608",
+    "15182",
+    "65322",
+    "58718",
+    "35015",
+    "33216",
+    "58109",
+    "14340",
+    "26786",
+    "18882",
+    "29941",
+    "28268",
+    "36630",
+    "7721",
+    "27726",
+    "32416",
+    "26532",
+    "46023",
+    "26324",
+    "27950",
+    "11916",
+    "50609",
+    "28175",
+    "21716",
+    "9583",
+    "47316",
+    "14091",
+    "23993",
+    "42981",
+    "41657",
+    "45992",
+    "17029",
+    "58815",
+    "37084",
+    "10048",
+    "40321",
+    "40121",
+    "60598",
+    "44424"
+  ],
+  "ascendancyPassives": [
+    "45394",
+    "30726",
+    "34463",
+    "50042",
+    "1276",
+    "57008",
+    "27144",
+    "34566"
+  ],
+  "passiveMilestones": [
+    {
+      "points": 5,
+      "id": "44605",
+      "name": "Guts and Glory"
+    },
+    {
+      "points": 8,
+      "id": "41210",
+      "name": "Armed to the Teeth"
+    },
+    {
+      "points": 18,
+      "id": "25513",
+      "name": "Overwhelm"
+    },
+    {
+      "points": 19,
+      "id": "47363",
+      "name": "Colossal Weapon"
+    },
+    {
+      "points": 26,
+      "id": "48006",
+      "name": "Devastation"
+    },
+    {
+      "points": 35,
+      "id": "52392",
+      "name": "Singular Purpose"
+    },
+    {
+      "points": 46,
+      "id": "37276",
+      "name": "Battle Trance"
+    },
+    {
+      "points": 50,
+      "id": "54990",
+      "name": "Bloodletting"
+    },
+    {
+      "points": 57,
+      "id": "18157",
+      "name": "Tempered Defences"
+    },
+    {
+      "points": 65,
+      "id": "33216",
+      "name": "Slicing Stance"
+    },
+    {
+      "points": 72,
+      "id": "36630",
+      "name": "Non Lethal"
+    },
+    {
+      "points": 73,
+      "id": "7721",
+      "name": "Relentless"
+    },
+    {
+      "points": 75,
+      "id": "32416",
+      "name": "Sturdy Metal"
+    },
+    {
+      "points": 79,
+      "id": "27950",
+      "name": "Polished Iron"
+    },
+    {
+      "points": 81,
+      "id": "50609",
+      "name": "Hard to Kill"
+    },
+    {
+      "points": 85,
+      "id": "47316",
+      "name": "Goring"
+    },
+    {
+      "points": 88,
+      "id": "42981",
+      "name": "Cruel Methods"
+    },
+    {
+      "points": 91,
+      "id": "17029",
+      "name": "Blade Catcher"
+    },
+    {
+      "points": 94,
+      "id": "10048",
+      "name": "Greatsword"
+    },
+    {
+      "points": 98,
+      "id": "44424",
+      "name": "For Battle"
+    }
+  ]
+}
