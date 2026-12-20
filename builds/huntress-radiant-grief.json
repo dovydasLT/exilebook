@@ -1,0 +1,1081 @@
+{
+  "id": "huntress-radiant-grief",
+  "name": "Radiant Grief – Ritualist",
+  "class": "Huntress",
+  "ascendancy": "Ritualist",
+  "checkedOn": "2026-12-20",
+  "revision": 1,
+  "style": "boss",
+  "ratings": {
+    "boss": 5,
+    "clear": 5,
+    "safety": 4,
+    "ease": 4,
+    "budget": 3
+  },
+  "bossNote": {
+    "lt": "Incinerate ignite stiprėja su kiekviena tos pačios liepsnos akimirka, todėl vienas ilgas laikymas sudegina bosą. KallTorak rašo, kad Xesht (10 mln. life) krenta maždaug per 5 sekundes, o vien šalmo Radiance daugumą bosų įveikia greičiau nei per 20 sekundžių. Tai jo paties skaičiai su labai gerais daiktais, nepriklausomai nepatikrinti.",
+    "en": "The ignite of Incinerate grows with every moment of the same flame, so one long channel burns a boss down. KallTorak writes that Xesht (10 million life) dies in about 5 seconds, and that the helmet's Radiance alone kills most bosses in under 20 seconds. Those are his own figures on very good gear, not independently checked."
+  },
+  "summary": {
+    "lt": "Užsidedi šalmą Radiant Grief ir viskas aplink tave dega savaime – tereikia vaikščioti. Bosams laikai Incinerate. Nuo 16 lygio iki žemėlapių kainuoja labai mažai.",
+    "en": "You put on the Radiant Grief helmet and everything around you burns by itself, you just walk. For bosses you hold Incinerate. From level 16 to maps it costs very little."
+  },
+  "playstyle": [
+    {
+      "lt": "Iki 16 lygio: Sand Scour, kad pakeltum kardą, tada Charged Slash. Bosams pirma Earthrend – Charged Slash žaibai įkrauna jo ašmenis.",
+      "en": "Before level 16: Sand Scour to ready the sword, then Charged Slash. On bosses start with Earthrend, because the lightning of Charged Slash charges its blades."
+    },
+    {
+      "lt": "Nuo 16 lygio, būriai: eik per priešus. Radiance padega pati.",
+      "en": "From level 16, packs: walk through the enemies. Radiance ignites them by itself."
+    },
+    {
+      "lt": "Act 2 bosai: laikyk Candlemaker's Incinerate, jį duoda pirštinės.",
+      "en": "Act 2 bosses: hold Candlemaker's Incinerate, granted by the gloves."
+    },
+    {
+      "lt": "Nuo 31 lygio, bosai: prieš kovą keliskart mesk Elemental Weakness (tai kuras), tada vienas ilgas Incinerate be pertraukų.",
+      "en": "From level 31, bosses: cast Elemental Weakness a few times before the fight (that is your fuel), then one long Incinerate without a break."
+    },
+    {
+      "lt": "Nuo 45 lygio leisk bosui kartą tau pataikyti: diržas jį apakina, ir ignite dega maždaug dvigubai greičiau.",
+      "en": "From level 45 let the boss hit you once: the belt blinds it and your ignites burn about twice as fast."
+    }
+  ],
+  "weakPoints": [
+    {
+      "lt": "Act 1 žaidi su kardu, o prieš bosus build'as silpnas iki Act 3.",
+      "en": "Act 1 is played with a sword, and against bosses the build is weak until Act 3."
+    },
+    {
+      "lt": "Amuletas Fireflower tau smogia ugnimi kaskart, kai ką nors padegi. Be 75%+ ugnies atsparumo ir daug armour jis tave nužudys dideliame būryje.",
+      "en": "The Fireflower amulet hits you with fire every time you ignite something. Without 75%+ fire resistance and a lot of armour it will kill you in a big pack."
+    },
+    {
+      "lt": "Nutrauktas Incinerate pradeda iš naujo. Todėl medyje yra Unwavering Stance: bosas tavęs nebepertraukia smūgiu.",
+      "en": "An interrupted Incinerate starts over. That is why the tree has Unwavering Stance: a boss can no longer interrupt you with a light stun."
+    },
+    {
+      "lt": "Daliai žaidėjų Radiance padega tik po to, kai jie gauna smūgį. KallTorak patarimas: nusiimk diržą, šalmą ir amuletą ir užsidėk iš naujo.",
+      "en": "For some players Radiance only ignites after they get hit. KallTorak's tip: take off the belt, helmet and amulet and put them back on."
+    },
+    {
+      "lt": "Keliems žaidėjams Incinerate išmetė iš žaidimo. Tada naudok Flameblast – jis silpnesnis.",
+      "en": "Incinerate crashed the game for a few players. If so, use Flameblast, which is weaker."
+    },
+    {
+      "lt": "Pilna versija, kuri stovėdama atlaiko Tier 16 Simulacrum, yra brangi. Žemėlapiams iki T15 jos nereikia.",
+      "en": "The full version that can stand still in a Tier 16 Simulacrum is expensive. You do not need it for maps up to T15."
+    }
+  ],
+  "credits": [
+    {
+      "who": "KallTorak",
+      "what": {
+        "lt": "visas build'as: gem'ai, pasyvai, daiktai, bosų laikai",
+        "en": "the whole build: gems, passives, gear, boss times"
+      },
+      "url": "https://mobalytics.gg/poe-2/builds/radiant-grief-righteous-fire-ritualist"
+    },
+    {
+      "who": "KallTorak (YouTube)",
+      "what": {
+        "lt": "versija be mygtukų: nuo 28 tūkst. iki 470 tūkst. DPS",
+        "en": "the version without buttons: from 28k to 470k DPS"
+      },
+      "url": "https://www.youtube.com/watch?v=kBviEuXiNhU"
+    },
+    {
+      "who": "KallTorak (YouTube)",
+      "what": {
+        "lt": "Tier 16 Simulacrum stovint vietoje",
+        "en": "Tier 16 Simulacrum while standing still"
+      },
+      "url": "https://www.youtube.com/watch?v=dmd2z8hM5Ig"
+    },
+    {
+      "who": "Pohx",
+      "what": {
+        "lt": "tas pats šalmas kampanijoje, antras nepriklausomas žaidėjas",
+        "en": "the same helmet in the campaign, a second independent player"
+      },
+      "url": "https://mobalytics.gg/poe-2/profile/pohx/builds/1-0-pohx-s-radiant-grief-ritualist"
+    },
+    {
+      "who": "poecaddy",
+      "what": {
+        "lt": "1.0.0c: Blazing Glare žala dabar auga su lygiu",
+        "en": "1.0.0c: Blazing Glare damage now grows with level"
+      },
+      "url": "https://poecaddy.com/patch-notes/1-0-0c"
+    }
+  ],
+  "sourceNote": {
+    "lt": "Remiamasi KallTorak gidu. Skirtumai pagal žaidimo skaičius: Incinerate gauna Scouring Flame vietoj Fire Attunement, o medyje yra One With Flame, kad savi ignite tau nekenktų ir be brangaus jewel. Žaidime build'as neišbandytas, Weapon Set taškai sudėti į vieną eilę.",
+    "en": "Based on KallTorak's guide. Differences, by the game's numbers: Incinerate gets Scouring Flame instead of Fire Attunement, and the tree has One With Flame, so your own ignites do not hurt you even without an expensive jewel. The build has not been tested in game, and Weapon Set points are folded into one line."
+  },
+  "ascendancySteps": [
+    {
+      "node": "Unfurled Finger",
+      "choice": "",
+      "when": {
+        "lt": "Trial of the Sekhemas, Act 2",
+        "en": "Trial of the Sekhemas, Act 2"
+      },
+      "why": {
+        "lt": "Trečias žiedas: daugiau atsparumų ir vieta Blackflame.",
+        "en": "A third ring: more resistances and room for Blackflame."
+      }
+    },
+    {
+      "node": "Mystic Attunement",
+      "choice": "",
+      "when": {
+        "lt": "Trial of Chaos, Act 3",
+        "en": "Trial of Chaos, Act 3"
+      },
+      "why": {
+        "lt": "Viskas nuo žiedų ir amuleto 25% stipriau, Fireflower lygiai taip pat.",
+        "en": "Everything from rings and the amulet is 25% stronger, including the levels on Fireflower."
+      }
+    },
+    {
+      "node": "Intricate Sigils",
+      "choice": "",
+      "when": {
+        "lt": "Bandymas po kampanijos",
+        "en": "Trial after the campaign"
+      },
+      "why": {
+        "lt": "Papildomas Charm. Corrupted Lifeforce neimk: KallTorak rašo, kad prieš Unique bosus jis neveikia.",
+        "en": "One more Charm. Skip Corrupted Lifeforce: KallTorak writes that it does nothing against unique bosses."
+      }
+    },
+    {
+      "node": "Mind Phylacteries",
+      "choice": "",
+      "when": {
+        "lt": "Bandymas po kampanijos",
+        "en": "Trial after the campaign"
+      },
+      "why": {
+        "lt": "Kai Charm ištuštėja, jis ima maną. Mana tau beveik nereikalinga, todėl Guard iš Ruby Charm nesibaigia.",
+        "en": "An empty Charm uses mana instead. You barely need mana, so the Guard from a Ruby Charm never runs out."
+      }
+    }
+  ],
+  "attributeRule": {
+    "lt": "Attribute taškuose imk tai, ko prašo daiktai: Strength šarvams ir skydui, Intelligence gem'ams. Dexterity – tik šalmui.",
+    "en": "Take what your gear asks for on attribute points: Strength for armour and shield, Intelligence for gems. Dexterity only for the helmet."
+  },
+  "rewardChoices": {
+    "a2-relic-altar": 1,
+    "a3-venom-draught": 0,
+    "a4-tribal-medicine": 1,
+    "a4-tawhoa": 0,
+    "a4-tasalio": 0,
+    "a4-ngamahu": 0,
+    "a4-goddess-of-justice": 0
+  },
+  "areaNotes": {
+    "G1_12": {
+      "lt": "The King in the Mists: +30 Spirit. Įsijunk Withering Presence.",
+      "en": "The King in the Mists: +30 Spirit. Turn on Withering Presence."
+    },
+    "G1_15": {
+      "lt": "Prieš Count Geonor jau turėtum dėvėti Radiant Grief (16 lygis). Pasiimk atsparumo šalčiui.",
+      "en": "Wear Radiant Grief (level 16) before Count Geonor if you can. Bring cold resistance."
+    },
+    "G2_2": {
+      "lt": "Balbala duoda Barya – su ja Trial of the Sekhemas. Rinkis Ritualist.",
+      "en": "Balbala gives a Barya for the Trial of the Sekhemas. Choose Ritualist."
+    },
+    "G2_13": {
+      "lt": "Pirmas ascendancy: Unfurled Finger. Iškart turėk trečią žiedą.",
+      "en": "First ascendancy: Unfurled Finger. Have a third ring ready."
+    },
+    "G3_5": {
+      "lt": "Xyclucian duoda Ultimatum – su juo Trial of Chaos.",
+      "en": "Xyclucian gives an Ultimatum for the Trial of Chaos."
+    },
+    "G3_10": {
+      "lt": "Antras ascendancy: Mystic Attunement.",
+      "en": "Second ascendancy: Mystic Attunement."
+    },
+    "G5_8_2": {
+      "lt": "The Blighted: +40 Spirit. Įsijunk Blasphemy su Despair.",
+      "en": "The Blighted: +40 Spirit. Turn on Blasphemy with Despair."
+    }
+  },
+  "stages": [
+    {
+      "fromLevel": 1,
+      "toLevel": 15,
+      "title": {
+        "lt": "Act 1: dvirankis kardas",
+        "en": "Act 1: two-handed sword"
+      },
+      "skills": [
+        {
+          "gem": "Charged Slash",
+          "supports": [
+            "Elemental Armament I",
+            "Chain I"
+          ],
+          "note": {
+            "lt": "Būriams, kai kardas pakeltas.",
+            "en": "For packs, when the sword is readied."
+          }
+        },
+        {
+          "gem": "Sand Scour",
+          "supports": [
+            "Rage I",
+            "Rapid Attacks I"
+          ],
+          "note": {
+            "lt": "Pakelia kardą. Spausk prieš Charged Slash.",
+            "en": "Readies the sword. Use it before Charged Slash."
+          }
+        },
+        {
+          "gem": "Earthrend",
+          "supports": [
+            "Upheaval"
+          ],
+          "note": {
+            "lt": "Bosams, prieš Charged Slash.",
+            "en": "For bosses, before Charged Slash."
+          },
+          "fromLevel": 6
+        },
+        {
+          "gem": "Frost Bomb",
+          "supports": [
+            "Potent Exposure"
+          ],
+          "note": {
+            "lt": "Prieš bosą.",
+            "en": "Before a boss."
+          }
+        },
+        {
+          "gem": "Withering Presence",
+          "supports": [],
+          "note": {
+            "lt": "Po Freythorn.",
+            "en": "After Freythorn."
+          },
+          "fromLevel": 11
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Dvirankis kardas",
+            "en": "Two-handed sword"
+          },
+          "want": {
+            "lt": "Kuo didesnė fizinė žala",
+            "en": "As much physical damage as you can get"
+          },
+          "note": {
+            "lt": "Tik iki 16 lygio, daug neišleisk.",
+            "en": "Only until level 16, do not spend much."
+          },
+          "item": "Two Hand Sword"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai, batai",
+            "en": "Body armour, boots"
+          },
+          "want": {
+            "lt": "Life, Movement Speed",
+            "en": "Life, Movement Speed"
+          },
+          "note": "",
+          "item": "Body Armour:str,Boots:str"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai",
+            "en": "Rings"
+          },
+          "want": {
+            "lt": "Atsparumas šalčiui",
+            "en": "Cold resistance"
+          },
+          "note": "",
+          "item": "Ring"
+        }
+      ],
+      "notes": {
+        "lt": "Pirk Radiant Grief iš anksto. Imk su kuo aukštesniu Radiance lygiu (pvz., 18): jis prisitaiko prie tavo lygio ir auga kartu.",
+        "en": "Buy Radiant Grief early. Take one with a high Radiance level (18, for example): it scales down to your level and grows with you."
+      }
+    },
+    {
+      "fromLevel": 16,
+      "toLevel": 30,
+      "title": {
+        "lt": "Act 2: pradedi degti",
+        "en": "Act 2: you start burning"
+      },
+      "skills": [
+        {
+          "gem": "Radiance",
+          "supports": [
+            "Ignite I",
+            "Searing Flame I"
+          ],
+          "note": {
+            "lt": "Duoda šalmas. Padega viską aplink.",
+            "en": "Granted by the helmet. Ignites everything around you."
+          }
+        },
+        {
+          "gem": "Candlemaker's Incinerate",
+          "supports": [
+            "Ignite I",
+            "Searing Flame I"
+          ],
+          "note": {
+            "lt": "Duoda pirštinės Candlemaker. Laikyk į bosą.",
+            "en": "Granted by the Candlemaker gloves. Hold it on a boss."
+          }
+        },
+        {
+          "gem": "Elemental Weakness",
+          "supports": [],
+          "note": {
+            "lt": "Ant boso.",
+            "en": "On a boss."
+          },
+          "fromLevel": 22
+        },
+        {
+          "gem": "Withering Presence",
+          "supports": [],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Radiant Grief",
+            "en": "Radiant Grief"
+          },
+          "want": {
+            "lt": "Radiant Grief, kuo didesnis Radiance lygis ir Light Radius",
+            "en": "Radiant Grief, highest Radiance level and Light Radius you can afford"
+          },
+          "note": {
+            "lt": "Nuo 16 lygio. Light Radius čia reiškia ir žalą, ir plotą.",
+            "en": "From level 16. Light Radius means both damage and area here."
+          },
+          "item": "Helmet:dex"
+        },
+        {
+          "slot": {
+            "lt": "Lazda",
+            "en": "Staff"
+          },
+          "want": {
+            "lt": "The Searing Touch",
+            "en": "The Searing Touch"
+          },
+          "note": {
+            "lt": "Stiprina ignite ir jį platina.",
+            "en": "Strengthens ignites and spreads them."
+          },
+          "item": "Staff"
+        },
+        {
+          "slot": {
+            "lt": "Pirštinės",
+            "en": "Gloves"
+          },
+          "want": {
+            "lt": "Candlemaker",
+            "en": "Candlemaker"
+          },
+          "note": {
+            "lt": "Nuo 12 lygio.",
+            "en": "From level 12."
+          },
+          "item": "Gloves:int"
+        },
+        {
+          "slot": {
+            "lt": "Trys žiedai",
+            "en": "Three rings"
+          },
+          "want": {
+            "lt": "Life, atsparumai, Light Radius",
+            "en": "Life, resistances, Light Radius"
+          },
+          "note": {
+            "lt": "Cracklecreep pats išplatina ignite.",
+            "en": "Cracklecreep spreads ignites by itself."
+          },
+          "item": "Ring"
+        }
+      ],
+      "notes": {
+        "lt": "Jei Radiance nustojo žudyti, trūksta gem'o lygių. Padeda tik „+ Fire Skills\" – „+ Spell Skills\" jai neveikia.",
+        "en": "If Radiance stops killing, you lack gem levels. Only \"+ Fire Skills\" helps, \"+ Spell Skills\" does nothing for it."
+      }
+    },
+    {
+      "fromLevel": 31,
+      "toLevel": 51,
+      "title": {
+        "lt": "Act 3–5: Incinerate bosams",
+        "en": "Act 3–5: Incinerate for bosses"
+      },
+      "skills": [
+        {
+          "gem": "Radiance",
+          "supports": [
+            "Ignite II",
+            "Searing Flame II",
+            "Magnified Area I",
+            "Eternal Flame II"
+          ],
+          "note": {
+            "lt": "Būriams.",
+            "en": "For packs."
+          }
+        },
+        {
+          "gem": "Incinerate",
+          "supports": [
+            "Searing Flame II",
+            "Ignite II",
+            "Burgeon I",
+            "Considered Casting"
+          ],
+          "note": {
+            "lt": "Bosams. Nuo mano, išleistos kitiems skill'ams, kaupia iki 5 sekundžių kuro.",
+            "en": "For bosses. Stores up to 5 seconds of fuel from the mana you spend on other skills."
+          }
+        },
+        {
+          "gem": "Elemental Weakness",
+          "supports": [
+            "Magnified Area I"
+          ],
+          "note": {
+            "lt": "Įdėk ir Unleash. Brangus, todėl greitai pildo kurą. Vien 2–3 metimų pilnam bakui neužtenka – mėtyk ir pakeliui per zoną.",
+            "en": "Socket Unleash too. Expensive, so it fills the fuel quickly. Two or three casts alone do not fill it, so cast it on your way through the zone too."
+          }
+        },
+        {
+          "gem": "Contagion",
+          "supports": [],
+          "note": {
+            "lt": "Su žiedu Blackflame ignite tampa chaos, ir mirštantis priešas jį perduoda kitiems.",
+            "en": "With the Blackflame ring your ignites are chaos, and a dying enemy passes them on."
+          }
+        },
+        {
+          "gem": "Withering Presence",
+          "supports": [
+            "Prolonged Duration I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Blazing Glare",
+          "supports": [
+            "Elemental Focus",
+            "Magnified Area I",
+            "Zenith I",
+            "Controlled Destruction"
+          ],
+          "note": {
+            "lt": "Duoda diržas Solerai's Radiance, suveikia, kai gauni smūgį. Elemental Focus čia būtinas: kitaip jo silpnas ignite perrašo tavąjį.",
+            "en": "Granted by the Solerai's Radiance belt, fires when you are hit. Elemental Focus is a must: otherwise its weak ignite overrides yours."
+          },
+          "fromLevel": 45
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Lazdelė",
+            "en": "Wand"
+          },
+          "want": {
+            "lt": "Ashcaller",
+            "en": "Ashcaller"
+          },
+          "note": {
+            "lt": "Pigi unikali lazdelė, KallTorak ją nešioja nuo Act 3.",
+            "en": "A cheap unique wand, KallTorak uses it from Act 3 on."
+          },
+          "item": "Wand"
+        },
+        {
+          "slot": {
+            "lt": "Skydas",
+            "en": "Shield"
+          },
+          "want": {
+            "lt": "Armour, atsparumai",
+            "en": "Armour, resistances"
+          },
+          "note": "",
+          "item": "TowerShield"
+        },
+        {
+          "slot": {
+            "lt": "Trys žiedai",
+            "en": "Three rings"
+          },
+          "want": {
+            "lt": "Blackflame (nuo 20 lygio) ir du su atsparumais",
+            "en": "Blackflame (from level 20) and two with resistances"
+          },
+          "note": "",
+          "item": "Ring"
+        },
+        {
+          "slot": {
+            "lt": "Diržas",
+            "en": "Belt"
+          },
+          "want": {
+            "lt": "Solerai's Radiance (nuo 45 lygio)",
+            "en": "Solerai's Radiance (from level 45)"
+          },
+          "note": {
+            "lt": "Apakintus priešus ignite degina 80–100% greičiau.",
+            "en": "Ignites on blinded enemies burn 80–100% faster."
+          },
+          "item": "Belt"
+        }
+      ],
+      "notes": {
+        "lt": "Su Blackflame Fire Penetration nebereikia: tavo ignite jau daro chaos žalą. Todėl Despair naudingesnis už Elemental Weakness, o pastarasis lieka tik kurui.",
+        "en": "With Blackflame you no longer need Fire Penetration, because your ignites deal chaos damage. That makes Despair better than Elemental Weakness, which stays only as fuel."
+      }
+    },
+    {
+      "fromLevel": 52,
+      "toLevel": 77,
+      "title": {
+        "lt": "Fireflower ir pirmi žemėlapiai",
+        "en": "Fireflower and the first maps"
+      },
+      "skills": [
+        {
+          "gem": "Radiance",
+          "supports": [
+            "Searing Flame III",
+            "Swift Affliction II",
+            "Ignite III",
+            "Magnified Area II"
+          ],
+          "note": {
+            "lt": "Penktam lizdui dėk Fire Mastery: vienas gem'o lygis čia labai daug.",
+            "en": "Put Fire Mastery into a fifth socket: one gem level is a lot here."
+          }
+        },
+        {
+          "gem": "Incinerate",
+          "supports": [
+            "Searing Flame III",
+            "Ignite III",
+            "Burgeon II",
+            "Considered Casting"
+          ],
+          "note": {
+            "lt": "Vienas ilgas laikymas. Nepaleisk anksčiau laiko.",
+            "en": "One long hold. Do not let go early."
+          }
+        },
+        {
+          "gem": "Elemental Weakness",
+          "supports": [
+            "Heightened Curse"
+          ],
+          "note": {
+            "lt": "Tik kurui. Įdėk ir Unleash.",
+            "en": "Only for fuel. Socket Unleash too."
+          }
+        },
+        {
+          "gem": "Blasphemy",
+          "supports": [
+            "Magnified Area II"
+          ],
+          "note": {
+            "lt": "Įdėk į jį Despair. 60 Spirit.",
+            "en": "Socket Despair into it. 60 Spirit."
+          }
+        },
+        {
+          "gem": "Withering Presence",
+          "supports": [
+            "Prolonged Duration II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Contagion",
+          "supports": [
+            "Magnified Area II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Blazing Glare",
+          "supports": [
+            "Elemental Focus",
+            "Magnified Area II",
+            "Cooldown Recovery II",
+            "Zenith II",
+            "Controlled Destruction"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Lazdelė",
+            "en": "Wand"
+          },
+          "want": {
+            "lt": "Ashcaller",
+            "en": "Ashcaller"
+          },
+          "note": "",
+          "item": "Wand"
+        },
+        {
+          "slot": {
+            "lt": "Skydas",
+            "en": "Shield"
+          },
+          "want": {
+            "lt": "Chernobog's Pillar",
+            "en": "Chernobog's Pillar"
+          },
+          "note": {
+            "lt": "Block ir papildoma ugnies žala. KallTorak pataria jį pirkti pirmą.",
+            "en": "Block and extra fire damage. KallTorak advises buying it first."
+          },
+          "item": "TowerShield"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas",
+            "en": "Amulet"
+          },
+          "want": {
+            "lt": "Fireflower (nuo 52 lygio), kuo daugiau + Fire Skills",
+            "en": "Fireflower (from level 52), as many + Fire Skills as you can"
+          },
+          "note": {
+            "lt": "Dėkis tik turėdamas 75% ugnies atsparumo ir gerą armour.",
+            "en": "Wear it only with 75% fire resistance and good armour."
+          },
+          "item": "Amulet"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai, batai",
+            "en": "Body armour, boots"
+          },
+          "want": {
+            "lt": "Armour, Life, „Armour also applies to Elemental Damage\"",
+            "en": "Armour, life, \"Armour also applies to Elemental Damage\""
+          },
+          "note": "",
+          "item": "Body Armour:str,Boots:str"
+        }
+      ],
+      "notes": {
+        "lt": "Self Immolation medyje imamas tik po Flamekeeper ir One With Flame: kartu jie ignite tau sumažina daugiau nei 100%, tad jis nebedaro žalos. Anksčiau jo neimk – pats save padegsi.",
+        "en": "Self Immolation on the tree comes only after Flamekeeper and One With Flame: together they cut ignites on you by more than 100%, so they do no damage. Do not take it earlier or you burn yourself."
+      }
+    },
+    {
+      "fromLevel": 78,
+      "toLevel": 100,
+      "title": {
+        "lt": "Žemėlapiai: vaikštantis gaisras",
+        "en": "Maps: the walking fire"
+      },
+      "skills": [
+        {
+          "gem": "Radiance",
+          "supports": [
+            "Scouring Flame",
+            "Swift Affliction II",
+            "Fire Mastery",
+            "Ignite III",
+            "Eternal Flame II"
+          ],
+          "note": {
+            "lt": "KallTorak rinkinys. Scouring Flame pakeičia Searing Flame, nes nemažina smūgio, nuo kurio priklauso padegimas. Eternal Flame II reikia, nes Blackflame labai trumpina ignite.",
+            "en": "KallTorak's set. Scouring Flame replaces Searing Flame because it does not lower the hit that decides whether enemies catch fire. You need Eternal Flame II because Blackflame shortens ignites a lot."
+          }
+        },
+        {
+          "gem": "Incinerate",
+          "supports": [
+            "Searing Flame III",
+            "Ignite III",
+            "Burgeon II",
+            "Considered Casting",
+            "Scouring Flame"
+          ],
+          "note": {
+            "lt": "Tik bosams. Scouring Flame duoda 50% stipresnį ignite – pagal skaičius daugiau nei Fire Attunement.",
+            "en": "Only for bosses. Scouring Flame gives a 50% stronger ignite, by the numbers more than Fire Attunement."
+          }
+        },
+        {
+          "gem": "Elemental Weakness",
+          "supports": [
+            "Heightened Curse",
+            "Magnified Area II"
+          ],
+          "note": {
+            "lt": "Kuras Incinerate. Įdėk ir Unleash.",
+            "en": "Fuel for Incinerate. Socket Unleash too."
+          }
+        },
+        {
+          "gem": "Blasphemy",
+          "supports": [
+            "Heightened Curse",
+            "Magnified Area II"
+          ],
+          "note": {
+            "lt": "Viduje Despair, jam dar tinka Ritualistic Curse. 60 Spirit.",
+            "en": "Despair goes inside, and Ritualistic Curse works on it too. 60 Spirit."
+          }
+        },
+        {
+          "gem": "Withering Presence",
+          "supports": [
+            "Prolonged Duration II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Contagion",
+          "supports": [
+            "Magnified Area II",
+            "Swift Affliction II"
+          ],
+          "note": {
+            "lt": "Dideliems būriams. Tinka ir Unleash.",
+            "en": "For big packs. Unleash works here too."
+          }
+        },
+        {
+          "gem": "Blazing Glare",
+          "supports": [
+            "Elemental Focus",
+            "Magnified Area II",
+            "Cooldown Recovery II",
+            "Zenith II",
+            "Controlled Destruction"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Lazdelė",
+            "en": "Wand"
+          },
+          "want": {
+            "lt": "Ashcaller, vėliau Runeseeker's Call",
+            "en": "Ashcaller, later Runeseeker's Call"
+          },
+          "note": "",
+          "item": "Wand"
+        },
+        {
+          "slot": {
+            "lt": "Radiant Grief",
+            "en": "Radiant Grief"
+          },
+          "want": {
+            "lt": "20 lygio Radiance, kuo didesnis Light Radius",
+            "en": "Level 20 Radiance, as much Light Radius as possible"
+          },
+          "note": {
+            "lt": "Nuo 78 lygio: 18 lygio šalmą Perfect Flux pakelia iki 20.",
+            "en": "From level 78: a Perfect Flux raises a level 18 helmet to 20."
+          },
+          "item": "Helmet:dex"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas",
+            "en": "Amulet"
+          },
+          "want": {
+            "lt": "Fireflower +4 ar daugiau",
+            "en": "Fireflower +4 or higher"
+          },
+          "note": {
+            "lt": "Instill: Chakra of Sight (Light Radius), vėliau Magnum Opus.",
+            "en": "Instill: Chakra of Sight (Light Radius), later Magnum Opus."
+          },
+          "item": "Amulet"
+        },
+        {
+          "slot": {
+            "lt": "Trys žiedai",
+            "en": "Three rings"
+          },
+          "want": {
+            "lt": "Blackflame ir du su Light Radius, Fire Damage, Life",
+            "en": "Blackflame and two with Light Radius, fire damage, life"
+          },
+          "note": "",
+          "item": "Ring"
+        },
+        {
+          "slot": {
+            "lt": "Diržas",
+            "en": "Belt"
+          },
+          "want": {
+            "lt": "Solerai's Radiance su dviem Charm vietomis",
+            "en": "Solerai's Radiance with two Charm slots"
+          },
+          "note": "",
+          "item": "Belt"
+        }
+      ],
+      "notes": {
+        "lt": "Gynybos viršūnė: Ruby Charm su „Also grants Guard\" ir Magnum Opus, o kitas Charm vietas palik tuščias. Fireflower tau vis smogia, Charm vis suveikia, ir KallTorak beveik nuolat turi per 2000 Guard.",
+        "en": "The top defence: a Ruby Charm with \"Also grants Guard\" plus Magnum Opus, with the other Charm slots left empty. Fireflower keeps hitting you, the Charm keeps triggering, and KallTorak has over 2,000 Guard almost all the time."
+      }
+    }
+  ],
+  "gameVersion": "1.0.0",
+  "tested": false,
+  "passives": [
+    "13828",
+    "1140",
+    "15507",
+    "48401",
+    "61312",
+    "21280",
+    "28050",
+    "63888",
+    "11882",
+    "42460",
+    "46182",
+    "33838",
+    "64747",
+    "51213",
+    "1773",
+    "40918",
+    "36298",
+    "8510",
+    "13030",
+    "55",
+    "61976",
+    "18923",
+    "24922",
+    "34201",
+    "20952",
+    "17702",
+    "51048",
+    "58814",
+    "26952",
+    "59661",
+    "12245",
+    "55802",
+    "2847",
+    "52125",
+    "54282",
+    "52746",
+    "54148",
+    "56608",
+    "56978",
+    "24367",
+    "12293",
+    "58713",
+    "17717",
+    "55449",
+    "15182",
+    "54818",
+    "2864",
+    "13279",
+    "37612",
+    "31903",
+    "45137",
+    "44487",
+    "39884",
+    "38876",
+    "61490",
+    "8600",
+    "27439",
+    "22975",
+    "16845",
+    "14540",
+    "43778",
+    "36894",
+    "61938",
+    "62498",
+    "7716",
+    "11786",
+    "29447",
+    "18157",
+    "63114",
+    "21387",
+    "53719",
+    "59777",
+    "27296",
+    "59785",
+    "1200",
+    "2617",
+    "13326",
+    "55188",
+    "52669",
+    "11275",
+    "13893",
+    "42390",
+    "11433",
+    "44753",
+    "24630",
+    "20874",
+    "28982",
+    "32845",
+    "64819",
+    "47753",
+    "51868",
+    "19794",
+    "23630",
+    "41768",
+    "29611",
+    "32474",
+    "47931",
+    "53329",
+    "64724",
+    "11525",
+    "53030",
+    "31290",
+    "32764",
+    "21213",
+    "18073",
+    "49952",
+    "13856",
+    "18496",
+    "38463",
+    "21111",
+    "33099"
+  ],
+  "ascendancyPassives": [
+    "58574",
+    "34785",
+    "3223",
+    "7068",
+    "60859",
+    "4891",
+    "37972",
+    "18280"
+  ],
+  "passiveMilestones": [
+    {
+      "points": 14,
+      "id": "51213",
+      "name": "Wasting"
+    },
+    {
+      "points": 20,
+      "id": "55",
+      "name": "Fast Acting Toxins"
+    },
+    {
+      "points": 31,
+      "id": "12245",
+      "name": "Arsonist"
+    },
+    {
+      "points": 37,
+      "id": "54148",
+      "name": "Smoke Inhalation"
+    },
+    {
+      "points": 44,
+      "id": "55449",
+      "name": "Stopping Power"
+    },
+    {
+      "points": 53,
+      "id": "39884",
+      "name": "Searing Heat"
+    },
+    {
+      "points": 60,
+      "id": "14540",
+      "name": "Unwavering Stance"
+    },
+    {
+      "points": 68,
+      "id": "18157",
+      "name": "Tempered Defences"
+    },
+    {
+      "points": 79,
+      "id": "52669",
+      "name": "Flamekeeper"
+    },
+    {
+      "points": 84,
+      "id": "44753",
+      "name": "One With Flame"
+    },
+    {
+      "points": 85,
+      "id": "24630",
+      "name": "Fulmination"
+    },
+    {
+      "points": 91,
+      "id": "51868",
+      "name": "Molten Carapace"
+    },
+    {
+      "points": 93,
+      "id": "23630",
+      "name": "Self Immolation"
+    },
+    {
+      "points": 101,
+      "id": "53030",
+      "name": "Immolation"
+    },
+    {
+      "points": 104,
+      "id": "21213",
+      "name": "Cirel of Tarth's Light"
+    },
+    {
+      "points": 108,
+      "id": "18496",
+      "name": "Lasting Trauma"
+    },
+    {
+      "points": 111,
+      "id": "33099",
+      "name": "Hunter's Talisman"
+    }
+  ]
+}

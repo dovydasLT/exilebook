@@ -1,0 +1,1107 @@
+{
+  "id": "ranger-blade-vortex",
+  "name": "Poison Blade Vortex – Pathfinder",
+  "class": "Ranger",
+  "ascendancy": "Pathfinder",
+  "checkedOn": "2026-12-20",
+  "revision": 1,
+  "style": "clear",
+  "ratings": {
+    "boss": 4,
+    "clear": 5,
+    "safety": 3,
+    "ease": 2,
+    "budget": 3
+  },
+  "bossNote": {
+    "lt": "Viper's Bite paverčia visus boso nuodus į Necrotic Poison, kuris kaupiasi be limito, o aplink tave besisukantys ašmenys vis prideda naujų. Kuo ilgiau stovi šalia, tuo greičiau krenta gyvybė. Ky sako, kad single target – stiprioji šio build'o pusė, bet tikslaus boso laiko nei jis, nei kiti gidai neduoda.",
+    "en": "Viper's Bite turns all poison on the boss into Necrotic Poison, which stacks without a limit, while the blades spinning around you keep adding more. The longer you stay close, the faster the life drops. Ky calls single target the strong side of this build, but neither he nor other guides give a measured boss time."
+  },
+  "summary": {
+    "lt": "Bėgi per žemėlapį, o aplink tave sukasi iki 50 nuodingų ašmenų. Kampanijoje tai dar kitas build'as: du durklai, Viper Strike ir Stealth. Į Blade Vortex pereini tik žemėlapiuose, kai surenki daiktus.",
+    "en": "You run through the map with up to 50 poisonous blades spinning around you. In the campaign it is a different build: two daggers, Viper Strike and Stealth. You only switch to Blade Vortex in maps, once you have the gear."
+  },
+  "playstyle": [
+    {
+      "lt": "Iki 30 lygio, būriai: Viper Strike, tada Pestilent Volley – nuodai persimeta visiems šalia.",
+      "en": "Until level 30, packs: Viper Strike, then Pestilent Volley, which spreads the poison to everyone nearby."
+    },
+    {
+      "lt": "Iki 30 lygio, bosai: Shroud → du kartus Ethereal Knives iš Stealth → Viper Strike be sustojimo.",
+      "en": "Until level 30, bosses: Shroud → Ethereal Knives twice from Stealth → Viper Strike without stopping."
+    },
+    {
+      "lt": "Nuo 31 lygio, bosai: tas pats, o kai nuodų pilna – Viper's Bite. Tada vėl Viper Strike.",
+      "en": "From level 31, bosses: the same, and when the poison is full use Viper's Bite. Then back to Viper Strike."
+    },
+    {
+      "lt": "Žemėlapiai, būriai: Ravenous Swarm ir Repulsion patys uždeda nuodus ir Impale, tu trumpai palaikai Blade Vortex ir bėgi toliau.",
+      "en": "Maps, packs: Ravenous Swarm and Repulsion apply poison and Impales on their own, you hold Blade Vortex for a moment and run on."
+    },
+    {
+      "lt": "Žemėlapiai, bosai: prieik ir spausk Viper's Bite, kol ašmenys sukasi. Kai jie baigiasi, palaikyk Blade Vortex ir ištrauk naujus.",
+      "en": "Maps, bosses: walk up and press Viper's Bite while the blades spin. When they run out, hold Blade Vortex and pull new ones."
+    }
+  ],
+  "weakPoints": [
+    {
+      "lt": "Daug mygtukų. Keli žaidėjai Ky gido komentaruose kampaniją vadina nerangia.",
+      "en": "Many buttons. Several players in the comments of Ky's guide call the campaign clumsy."
+    },
+    {
+      "lt": "Iki 31 lygio nešok su Shroud tiesiai į būrį: Stealth iškart dingsta. Tai sutvarko support'as Beguiling Shades.",
+      "en": "Until level 31 do not Shroud straight into a pack: Stealth breaks at once. The Beguiling Shades support fixes that."
+    },
+    {
+      "lt": "Pereiti prie Blade Vortex per anksti – didžiausia klaida. Pirma susirink viską, kas surašyta 65–79 lygių etape.",
+      "en": "Switching to Blade Vortex too early is the biggest mistake. First collect everything listed in the level 65–79 stage."
+    },
+    {
+      "lt": "Nuodus stiprina tik fizinė ir chaos žala. Ugnis, šaltis ir žaibas ant durklų nieko neduoda.",
+      "en": "Only physical and chaos damage make poison stronger. Fire, cold and lightning on daggers do nothing."
+    },
+    {
+      "lt": "1.0.0c susilpnino pagalbininkus: Ravenous Swarm nebesikaupia vienas ant kito, Shroud nebeatsistato nuo nužudymų.",
+      "en": "1.0.0c weakened two helpers: Ravenous Swarms no longer stack on each other, and Shroud no longer resets on kills."
+    },
+    {
+      "lt": "Jei Blade Vortex lieka be ašmenų, pirmą nuodų dozę vėl turi duoti Viper's Bite ar Ravenous Swarm.",
+      "en": "If Blade Vortex runs out of blades, Viper's Bite or Ravenous Swarm has to apply the first poison again."
+    }
+  ],
+  "credits": [
+    {
+      "who": "Ky",
+      "what": {
+        "lt": "visas build'as: kampanija, perėjimas prie Blade Vortex, gem'ai, pasyvai",
+        "en": "the whole build: campaign, the switch to Blade Vortex, gems, passives"
+      },
+      "url": "https://mobalytics.gg/poe-2/builds/acidic-concoction-pathfinder"
+    },
+    {
+      "who": "Ky (YouTube)",
+      "what": {
+        "lt": "Blade Vortex gidas ir žemėlapio įrašas",
+        "en": "Blade Vortex guide and map footage"
+      },
+      "url": "https://www.youtube.com/watch?v=p9WM7maHHlo"
+    },
+    {
+      "who": "KamiLabs",
+      "what": {
+        "lt": "bosų rotacija kampanijoje, silpnosios vietos",
+        "en": "boss rotation in the campaign, weak points"
+      },
+      "url": "https://kami-labs.fr/en/path-of-exile-2/builds-path-of-exile-2/build-rodeuse-acidic-concoction-viper-strike-saison-1-0/"
+    },
+    {
+      "who": "poecaddy",
+      "what": {
+        "lt": "1.0.0c pakeitimai: Shroud ir Ravenous Swarm",
+        "en": "1.0.0c changes: Shroud and Ravenous Swarm"
+      },
+      "url": "https://poecaddy.com/patch-notes/1-0-0c"
+    }
+  ],
+  "sourceNote": {
+    "lt": "Pagrindas – Ky gidas. Skirtumas: jis pirma ima Brew Concoction (Acidic Concoction), vėliau jį meta. Pagal gem'ų aprašymus Viper's Bite nuo 31 lygio nuodus paverčia lygiai taip pat, todėl čia iškart imamas Overwhelming Toxicity ir nieko nereikia keisti. Žaidime build'as neišbandytas, Weapon Set taškai sudėti į vieną eilę.",
+    "en": "Based on Ky's guide. One difference: he takes Brew Concoction (Acidic Concoction) and drops it later. By the gem texts Viper's Bite converts poison in exactly the same way from level 31, so here you take Overwhelming Toxicity right away and refund nothing. The build has not been tested in game, and Weapon Set points are folded into one line."
+  },
+  "ascendancySteps": [
+    {
+      "node": "Overwhelming Toxicity",
+      "choice": "",
+      "when": {
+        "lt": "Trial of the Sekhemas, Act 2",
+        "en": "Trial of the Sekhemas, Act 2"
+      },
+      "why": {
+        "lt": "Priešas gali turėti dvigubai daugiau tavo nuodų. Jie trumpesni, bet juos atnaujini paversdamas į Necrotic Poison.",
+        "en": "An enemy can carry twice as many of your poisons. They are shorter, but converting them to Necrotic Poison refreshes them."
+      }
+    },
+    {
+      "node": "Enduring Elixirs",
+      "choice": "",
+      "when": {
+        "lt": "Trial of Chaos, Act 3",
+        "en": "Trial of Chaos, Act 3"
+      },
+      "why": {
+        "lt": "Life Flask gydo toliau net esant pilnoms gyvybėms. Ky dėl to ir giria šio build'o gijimą.",
+        "en": "Your Life Flask keeps healing even at full life. This is why Ky praises the recovery of this build."
+      }
+    },
+    {
+      "node": "Relentless Pursuit",
+      "choice": "",
+      "when": {
+        "lt": "Bandymas po kampanijos",
+        "en": "Trial after the campaign"
+      },
+      "why": {
+        "lt": "Niekas tavęs nebesulėtina.",
+        "en": "Nothing slows you down any more."
+      }
+    },
+    {
+      "node": "Running Assault",
+      "choice": "",
+      "when": {
+        "lt": "Bandymas po kampanijos",
+        "en": "Trial after the campaign"
+      },
+      "why": {
+        "lt": "Laikydamas Blade Vortex juda greičiau, o sprint'o metu tavęs neapsvaigina.",
+        "en": "You move faster while holding Blade Vortex and cannot be Heavy Stunned while sprinting."
+      }
+    }
+  ],
+  "attributeRule": {
+    "lt": "Attribute taškuose imk Dexterity, o kai durklai ar gem'ai prašo Intelligence – ją. Strength – tik support'ams.",
+    "en": "Take Dexterity on attribute points, and Intelligence when daggers or gems ask for it. Strength only for supports."
+  },
+  "rewardChoices": {
+    "a2-relic-altar": 0,
+    "a3-venom-draught": 0,
+    "a4-tribal-medicine": 0,
+    "a4-tawhoa": 1,
+    "a4-tasalio": 1,
+    "a4-ngamahu": 1,
+    "a4-goddess-of-justice": 0
+  },
+  "areaNotes": {
+    "G1_2": {
+      "lt": "Ranger pradeda su lanku. Pirmą durklą ieškok pas prekeivį ar ant žemės, iki tol šauk Poisonburst Arrow.",
+      "en": "The Ranger starts with a bow. Look for a first dagger at the vendor or on the ground, and shoot Poisonburst Arrow until then."
+    },
+    "G1_12": {
+      "lt": "The King in the Mists: +30 Spirit. Įsijunk Withering Presence.",
+      "en": "The King in the Mists: +30 Spirit. Turn on Withering Presence."
+    },
+    "G2_2": {
+      "lt": "Balbala duoda Barya – su ja Trial of the Sekhemas. Rinkis Pathfinder.",
+      "en": "Balbala gives a Barya for the Trial of the Sekhemas. Choose Pathfinder."
+    },
+    "G2_13": {
+      "lt": "Pirmas ascendancy: Overwhelming Toxicity.",
+      "en": "First ascendancy: Overwhelming Toxicity."
+    },
+    "G3_5": {
+      "lt": "Xyclucian duoda Ultimatum – su juo Trial of Chaos.",
+      "en": "Xyclucian gives an Ultimatum for the Trial of Chaos."
+    },
+    "G3_7": {
+      "lt": "Ignagduk: +30 Spirit. Įsijunk Herald of Plague.",
+      "en": "Ignagduk: +30 Spirit. Turn on Herald of Plague."
+    },
+    "G3_10": {
+      "lt": "Antras ascendancy: Enduring Elixirs.",
+      "en": "Second ascendancy: Enduring Elixirs."
+    },
+    "G5_8_2": {
+      "lt": "The Blighted: +40 Spirit. Įsijunk Ravenous Swarm.",
+      "en": "The Blighted: +40 Spirit. Turn on Ravenous Swarm."
+    }
+  },
+  "stages": [
+    {
+      "fromLevel": 1,
+      "toLevel": 13,
+      "title": {
+        "lt": "Act 1: du durklai ir nuodai",
+        "en": "Act 1: two daggers and poison"
+      },
+      "skills": [
+        {
+          "gem": "Viper Strike",
+          "supports": [
+            "Escalating Poison",
+            "Brutality I"
+          ],
+          "note": {
+            "lt": "Pagrindinis skill'as visai kampanijai.",
+            "en": "Your main skill for the whole campaign."
+          }
+        },
+        {
+          "gem": "Ethereal Knives",
+          "supports": [
+            "Brutality I"
+          ],
+          "note": {
+            "lt": "Mesk iš Stealth: uždeda Impale ir tavęs neišduoda.",
+            "en": "Throw from Stealth: it applies Impales without giving you away."
+          }
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Second Wind I"
+          ],
+          "note": {
+            "lt": "Judėjimas ir Stealth. Dash'ink šalia būrio, ne į jį.",
+            "en": "Movement and Stealth. Dash next to the pack, not into it."
+          }
+        },
+        {
+          "gem": "Pestilent Volley",
+          "supports": [
+            "Chaos Attunement"
+          ],
+          "note": {
+            "lt": "Į nuodingą priešą: išplatina nuodus.",
+            "en": "Into a poisoned enemy: spreads the poison."
+          },
+          "fromLevel": 6
+        },
+        {
+          "gem": "Withering Presence",
+          "supports": [
+            "Prolonged Duration I"
+          ],
+          "note": {
+            "lt": "Po Freythorn.",
+            "en": "After Freythorn."
+          },
+          "fromLevel": 11
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Durklai",
+            "en": "Daggers"
+          },
+          "want": {
+            "lt": "Du durklai, kuo didesnė fizinė žala",
+            "en": "Two daggers, as much physical damage as you can get"
+          },
+          "note": {
+            "lt": "Antrą dėkis vos radęs.",
+            "en": "Equip a second one as soon as you find it."
+          },
+          "item": "Dagger"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai",
+            "en": "Rings"
+          },
+          "want": {
+            "lt": "Pridėtinė fizinė žala atakoms",
+            "en": "Added physical damage to attacks"
+          },
+          "note": {
+            "lt": "Iron Ring tinka puikiai.",
+            "en": "An Iron Ring is perfect."
+          },
+          "item": "Ring"
+        },
+        {
+          "slot": {
+            "lt": "Batai",
+            "en": "Boots"
+          },
+          "want": {
+            "lt": "Movement Speed",
+            "en": "Movement Speed"
+          },
+          "note": "",
+          "item": "Boots:dex"
+        }
+      ],
+      "notes": {
+        "lt": "Per daug mygtukų? Iki 30 lygio gali žaisti su lanku ir Poisonburst Arrow – Ky tai siūlo kaip paprastesnį kelią.",
+        "en": "Too many buttons? Until level 30 you can use a bow and Poisonburst Arrow instead. Ky suggests it as the simpler way."
+      }
+    },
+    {
+      "fromLevel": 14,
+      "toLevel": 30,
+      "title": {
+        "lt": "Act 2: dvigubai daugiau nuodų",
+        "en": "Act 2: twice the poison"
+      },
+      "skills": [
+        {
+          "gem": "Viper Strike",
+          "supports": [
+            "Escalating Poison",
+            "Brutality I",
+            "Deadly Poison I"
+          ],
+          "note": {
+            "lt": "Smogk, kol nuodų pilna.",
+            "en": "Hit until the poison is full."
+          }
+        },
+        {
+          "gem": "Pestilent Volley",
+          "supports": [
+            "Chaos Attunement",
+            "Deadly Poison I"
+          ],
+          "note": {
+            "lt": "Būriams, po Viper Strike.",
+            "en": "For packs, after Viper Strike."
+          }
+        },
+        {
+          "gem": "Ethereal Knives",
+          "supports": [
+            "Brutality I",
+            "Ricochet I"
+          ],
+          "note": {
+            "lt": "Bosams, du kartus iš Stealth.",
+            "en": "For bosses, twice from Stealth."
+          }
+        },
+        {
+          "gem": "Whispers of the Damned",
+          "supports": [],
+          "note": {
+            "lt": "Prieš bosą ar didelį būrį. Stealth nenutraukia.",
+            "en": "Before a boss or a big pack. Does not break Stealth."
+          }
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Second Wind I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Withering Presence",
+          "supports": [
+            "Prolonged Duration I"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Durklai",
+            "en": "Daggers"
+          },
+          "want": {
+            "lt": "Fizinė žala",
+            "en": "Physical damage"
+          },
+          "note": {
+            "lt": "Naują porą ieškok kas kelis lygius.",
+            "en": "Look for a new pair every few levels."
+          },
+          "item": "Dagger"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai",
+            "en": "Rings"
+          },
+          "want": {
+            "lt": "Fizinė žala, atsparumai",
+            "en": "Physical damage, resistances"
+          },
+          "note": "",
+          "item": "Ring"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai, šalmas",
+            "en": "Body armour, helmet"
+          },
+          "want": {
+            "lt": "Life ir atsparumai",
+            "en": "Life and resistances"
+          },
+          "note": "",
+          "item": "Body Armour:dex,Helmet:dex"
+        }
+      ],
+      "notes": {
+        "lt": "Overwhelming Toxicity padvigubina nuodų kiekį, bet trumpina jų laiką, todėl bosui muški be pertraukų.",
+        "en": "Overwhelming Toxicity doubles the number of poisons but shortens them, so keep hitting the boss without breaks."
+      }
+    },
+    {
+      "fromLevel": 31,
+      "toLevel": 64,
+      "title": {
+        "lt": "Act 3–6: Viper's Bite",
+        "en": "Act 3–6: Viper's Bite"
+      },
+      "skills": [
+        {
+          "gem": "Viper Strike",
+          "supports": [
+            "Escalating Poison",
+            "Deadly Poison II",
+            "Chaos Attunement",
+            "Magnified Area II"
+          ],
+          "note": {
+            "lt": "Sukauna nuodus.",
+            "en": "Builds the poison."
+          }
+        },
+        {
+          "gem": "Viper's Bite",
+          "supports": [
+            "Deadly Poison II",
+            "Rapid Attacks II",
+            "Impale"
+          ],
+          "note": {
+            "lt": "Kai nuodų pilna: paverčia juos Necrotic Poison ir iškviečia gyvatę.",
+            "en": "When the poison is full: turns it into Necrotic Poison and calls the serpent."
+          }
+        },
+        {
+          "gem": "Ethereal Knives",
+          "supports": [
+            "Brutality II",
+            "Ricochet I",
+            "Deliberation"
+          ],
+          "note": {
+            "lt": "Bosams, iš Stealth.",
+            "en": "For bosses, from Stealth."
+          }
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Beguiling Shades",
+            "Second Wind I"
+          ],
+          "note": {
+            "lt": "Beguiling Shades – pirmas support'as, kurį pasiimk Act 3.",
+            "en": "Beguiling Shades is the first support to take in Act 3."
+          }
+        },
+        {
+          "gem": "Whispers of the Damned",
+          "supports": [
+            "Echoing Cry"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Herald of Plague",
+          "supports": [],
+          "note": {
+            "lt": "Nužudyto priešo nuodai peršoka kitam. 30 Spirit.",
+            "en": "Poison from a killed enemy jumps to another. 30 Spirit."
+          }
+        },
+        {
+          "gem": "Pestilent Volley",
+          "supports": [
+            "Chaos Attunement",
+            "Deadly Poison I"
+          ],
+          "note": {
+            "lt": "Dideliems būriams.",
+            "en": "For big packs."
+          }
+        },
+        {
+          "gem": "Withering Presence",
+          "supports": [
+            "Prolonged Duration I"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Durklai",
+            "en": "Daggers"
+          },
+          "want": {
+            "lt": "Fizinė žala, Attack Speed",
+            "en": "Physical damage, Attack Speed"
+          },
+          "note": "",
+          "item": "Dagger"
+        },
+        {
+          "slot": {
+            "lt": "Pirštinės",
+            "en": "Gloves"
+          },
+          "want": {
+            "lt": "Fizinė žala atakoms, Life",
+            "en": "Physical damage to attacks, life"
+          },
+          "note": "",
+          "item": "Gloves:dex"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas",
+            "en": "Amulet"
+          },
+          "want": {
+            "lt": "+ melee skill lygiai arba Life",
+            "en": "+ melee skill levels or life"
+          },
+          "note": "",
+          "item": "Amulet"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai, šalmas",
+            "en": "Body armour, helmet"
+          },
+          "want": {
+            "lt": "Evasion, Life, artėk prie 75% atsparumų",
+            "en": "Evasion, life, get close to 75% resistances"
+          },
+          "note": "",
+          "item": "Body Armour:dex,Helmet:dex"
+        }
+      ],
+      "notes": {
+        "lt": "Life ir Mana Flask atnaujink laiku: pasyvai Autumn Forest ir Spring Forest juos užpildo patys.",
+        "en": "Keep your Life and Mana Flasks up to date: Autumn Forest and Spring Forest on the tree refill them for you."
+      }
+    },
+    {
+      "fromLevel": 65,
+      "toLevel": 79,
+      "title": {
+        "lt": "Žemėlapiai: perėjimas prie Blade Vortex",
+        "en": "Maps: the switch to Blade Vortex"
+      },
+      "skills": [
+        {
+          "gem": "Blade Vortex",
+          "supports": [
+            "Excision",
+            "Durability II",
+            "Deadly Poison II",
+            "Brutality II"
+          ],
+          "note": {
+            "lt": "1 set. Ištraukia Impale ir paverčia juos ašmenimis. Ašmenys iš nuodingų priešų patys nuodija su 500% more Magnitude.",
+            "en": "Set 1. Pulls Impales out and turns them into blades. Blades from poisoned enemies poison on their own with 500% more Magnitude."
+          }
+        },
+        {
+          "gem": "Viper's Bite",
+          "supports": [
+            "Deadly Poison II",
+            "Rapid Attacks II",
+            "Impale",
+            "Close Combat II"
+          ],
+          "note": {
+            "lt": "2 set. Bosams ir judėjimui tarp būrių.",
+            "en": "Set 2. For bosses and for moving between packs."
+          }
+        },
+        {
+          "gem": "Ravenous Swarm",
+          "supports": [],
+          "note": {
+            "lt": "Pati nuodija. Ky įdeda Impale, Escalating Poison ir Corrosion: pagal duomenis jie netinka pačiam buff'ui, jie skirti spiečiaus atakoms. 30 Spirit.",
+            "en": "Poisons by itself. Ky sockets Impale, Escalating Poison and Corrosion: by the data they do not fit the buff, they are meant for the attacks of the swarm. 30 Spirit."
+          }
+        },
+        {
+          "gem": "Herald of Plague",
+          "supports": [],
+          "note": {
+            "lt": "30 Spirit.",
+            "en": "30 Spirit."
+          }
+        },
+        {
+          "gem": "Verisium Manifestations",
+          "supports": [
+            "Last Gasp"
+          ],
+          "note": {
+            "lt": "Iš Runic Ward kviečia padėjėjus. Ky dar įdeda Impale ir Rapid Attacks II – jie veikia padėjėjų atakas. 30 Spirit.",
+            "en": "Summons helpers from Runic Ward. Ky also sockets Impale and Rapid Attacks II, which work on the helpers' attacks. 30 Spirit."
+          }
+        },
+        {
+          "gem": "Whispers of the Damned",
+          "supports": [
+            "Echoing Cry",
+            "Raging Cry",
+            "Mobility"
+          ],
+          "note": {
+            "lt": "Tik dideliems būriams.",
+            "en": "Only for big packs."
+          }
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Beguiling Shades",
+            "Second Wind I",
+            "Cooldown Recovery II"
+          ],
+          "note": {
+            "lt": "Judėjimas.",
+            "en": "Movement."
+          }
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Durklai",
+            "en": "Daggers"
+          },
+          "want": {
+            "lt": "Dvi Cinquedea po 170–180 fizinio DPS",
+            "en": "Two Cinquedea with 170–180 physical DPS each"
+          },
+          "note": {
+            "lt": "Ant jų arba pirštinių reikia Life gained on Hit: ašmenys pataiko labai dažnai.",
+            "en": "You need Life gained on Hit on them or on your gloves: the blades hit very often."
+          },
+          "item": "Dagger"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai, šalmas",
+            "en": "Body armour, helmet"
+          },
+          "want": {
+            "lt": "Runeforge: iš viso apie 600 Runic Ward",
+            "en": "Runeforge: about 600 Runic Ward in total"
+          },
+          "note": {
+            "lt": "Runeforge daromas prie Verisium Anvil savo hideout'e.",
+            "en": "You runeforge at the Verisium Anvil in your hideout."
+          },
+          "item": "Body Armour:dex/int,Helmet:dex/int"
+        },
+        {
+          "slot": {
+            "lt": "Pirštinės",
+            "en": "Gloves"
+          },
+          "want": {
+            "lt": "Life gained on Hit, fizinė žala, Life",
+            "en": "Life gained on Hit, physical damage, life"
+          },
+          "note": "",
+          "item": "Gloves:dex/int"
+        },
+        {
+          "slot": {
+            "lt": "Diržas",
+            "en": "Belt"
+          },
+          "want": {
+            "lt": "Shavronne's Satchel",
+            "en": "Shavronne's Satchel"
+          },
+          "note": {
+            "lt": "Ky jį nešioja iškart po kampanijos.",
+            "en": "Ky wears it right after the campaign."
+          },
+          "item": "Belt"
+        }
+      ],
+      "notes": {
+        "lt": "Kol neturi bent 4 lizdų 20% quality Blade Vortex, dviejų gerų durklų ir Runic Ward, lik prie ankstesnio etapo skill'ų – jie žemėlapius irgi valo.",
+        "en": "Until you have a 20% quality Blade Vortex with at least 4 sockets, two good daggers and Runic Ward, stay with the skills of the previous stage. They clear maps too."
+      }
+    },
+    {
+      "fromLevel": 80,
+      "toLevel": 100,
+      "title": {
+        "lt": "Žemėlapiai: pilnas sūkurys",
+        "en": "Maps: the full vortex"
+      },
+      "skills": [
+        {
+          "gem": "Blade Vortex",
+          "supports": [
+            "Excision",
+            "Durability II",
+            "Deadly Poison II",
+            "Brutality II",
+            "Chaos Attunement"
+          ],
+          "note": {
+            "lt": "1 set. Vėliau vietoj Chaos Attunement dėk brangų Tacati's Ire, jei turi Rage iš Viper's Bite.",
+            "en": "Set 1. Later swap Chaos Attunement for the expensive Tacati's Ire, if Viper's Bite keeps your Rage up."
+          }
+        },
+        {
+          "gem": "Viper's Bite",
+          "supports": [
+            "Deadly Poison II",
+            "Rage III",
+            "Rapid Attacks II",
+            "Impale",
+            "Close Combat II"
+          ],
+          "note": {
+            "lt": "2 set. Prie boso spausk be sustojimo.",
+            "en": "Set 2. Press it non-stop on a boss."
+          }
+        },
+        {
+          "gem": "Blasphemy",
+          "supports": [
+            "Magnified Area II"
+          ],
+          "note": {
+            "lt": "Įdėk į jį Repulsion (pirk, nes pats jo neišpjausi): sprogimai su Impale support'u patys paruošia ašmenis. 60 Spirit.",
+            "en": "Socket Repulsion into it (buy it, you cannot cut it): with the Impale support its explosions prepare blades for you. 60 Spirit."
+          }
+        },
+        {
+          "gem": "Ravenous Swarm",
+          "supports": [],
+          "note": {
+            "lt": "Su Impale, Escalating Poison ir Corrosion, kaip anksčiau. 30 Spirit.",
+            "en": "With Impale, Escalating Poison and Corrosion as before. 30 Spirit."
+          }
+        },
+        {
+          "gem": "Verisium Manifestations",
+          "supports": [
+            "Last Gasp"
+          ],
+          "note": {
+            "lt": "30 Spirit. Impale – taip pat čia.",
+            "en": "30 Spirit. Impale goes here too."
+          }
+        },
+        {
+          "gem": "Whispers of the Damned",
+          "supports": [
+            "Echoing Cry",
+            "Raging Cry",
+            "Mobility",
+            "Magnified Area II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Beguiling Shades",
+            "Second Wind I",
+            "Cooldown Recovery II"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Durklai",
+            "en": "Daggers"
+          },
+          "want": {
+            "lt": "Fizinė žala, Attack Speed, Life gained on Hit",
+            "en": "Physical damage, Attack Speed, Life gained on Hit"
+          },
+          "note": "",
+          "item": "Dagger"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas",
+            "en": "Amulet"
+          },
+          "want": {
+            "lt": "Defiance of Destiny arba geltonas su Spirit",
+            "en": "Defiance of Destiny, or a rare one with Spirit"
+          },
+          "note": "",
+          "item": "Amulet"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai, šalmas",
+            "en": "Body armour, helmet"
+          },
+          "want": {
+            "lt": "Runic Ward, Evasion ir Energy Shield, 75% atsparumai",
+            "en": "Runic Ward, Evasion and Energy Shield, 75% resistances"
+          },
+          "note": "",
+          "item": "Body Armour:dex/int,Helmet:dex/int"
+        },
+        {
+          "slot": {
+            "lt": "Diržas",
+            "en": "Belt"
+          },
+          "want": {
+            "lt": "Ryslatha's Coil",
+            "en": "Ryslatha's Coil"
+          },
+          "note": {
+            "lt": "Vėliau: didesnė didžiausia fizinė žala.",
+            "en": "Later: raises your maximum physical damage."
+          },
+          "item": "Belt"
+        }
+      ],
+      "notes": {
+        "lt": "Spirit: iš kampanijos turi 100, o čia reikia 120, todėl bent 20 ieškok ant daiktų. Iki tol išjunk Verisium Manifestations.",
+        "en": "Spirit: the campaign gives you 100 and this needs 120, so find at least 20 on gear. Until then turn Verisium Manifestations off."
+      }
+    }
+  ],
+  "gameVersion": "1.0.0",
+  "tested": false,
+  "passives": [
+    "56651",
+    "35234",
+    "6789",
+    "4313",
+    "28992",
+    "13783",
+    "30695",
+    "19808",
+    "60505",
+    "28050",
+    "63888",
+    "35901",
+    "6951",
+    "23608",
+    "61741",
+    "24401",
+    "63759",
+    "65009",
+    "35644",
+    "33815",
+    "4083",
+    "43677",
+    "27500",
+    "11825",
+    "54984",
+    "36576",
+    "25055",
+    "41580",
+    "18055",
+    "62438",
+    "3597",
+    "28272",
+    "27512",
+    "1594",
+    "29517",
+    "18818",
+    "21314",
+    "50912",
+    "32701",
+    "26598",
+    "14658",
+    "22517",
+    "32896",
+    "42959",
+    "12253",
+    "41017",
+    "45012",
+    "64462",
+    "53150",
+    "17589",
+    "36085",
+    "37548",
+    "37742",
+    "14262",
+    "15671",
+    "14267",
+    "28976",
+    "23374",
+    "2500",
+    "6030",
+    "15986",
+    "29458",
+    "53595",
+    "38628",
+    "30808",
+    "15775",
+    "722",
+    "31765",
+    "59538",
+    "47976",
+    "14446",
+    "58022",
+    "5186",
+    "6800",
+    "32438",
+    "55149",
+    "26762",
+    "35380",
+    "44373",
+    "32443",
+    "16109",
+    "17246",
+    "58389",
+    "36352",
+    "18357",
+    "57821",
+    "51741",
+    "57230",
+    "52695",
+    "60138",
+    "5655",
+    "12237",
+    "3418",
+    "55982",
+    "64667",
+    "44360",
+    "41601",
+    "62464",
+    "17854",
+    "35696",
+    "11504",
+    "30839",
+    "35671",
+    "31172"
+  ],
+  "ascendancyPassives": [
+    "14508",
+    "29074",
+    "16",
+    "41619",
+    "9798",
+    "24868",
+    "33736",
+    "61991"
+  ],
+  "passiveMilestones": [
+    {
+      "points": 5,
+      "id": "28992",
+      "name": "Honed Instincts"
+    },
+    {
+      "points": 7,
+      "id": "30695",
+      "name": "Vile Wounds"
+    },
+    {
+      "points": 15,
+      "id": "61741",
+      "name": "Lasting Toxins"
+    },
+    {
+      "points": 17,
+      "id": "63759",
+      "name": "Stacking Toxins"
+    },
+    {
+      "points": 22,
+      "id": "43677",
+      "name": "Crippling Toxins"
+    },
+    {
+      "points": 28,
+      "id": "41580",
+      "name": "Maiming Strike"
+    },
+    {
+      "points": 32,
+      "id": "28272",
+      "name": "Autumn Forest"
+    },
+    {
+      "points": 33,
+      "id": "27512",
+      "name": "Viridi's Boon"
+    },
+    {
+      "points": 34,
+      "id": "1594",
+      "name": "Spring Forest"
+    },
+    {
+      "points": 38,
+      "id": "50912",
+      "name": "Imbibed Power"
+    },
+    {
+      "points": 44,
+      "id": "42959",
+      "name": "Low Tolerance"
+    },
+    {
+      "points": 49,
+      "id": "53150",
+      "name": "Honed Blade"
+    },
+    {
+      "points": 51,
+      "id": "36085",
+      "name": "Infused Edge"
+    },
+    {
+      "points": 53,
+      "id": "37742",
+      "name": "Shuriken"
+    },
+    {
+      "points": 61,
+      "id": "15986",
+      "name": "Building Toxins"
+    },
+    {
+      "points": 64,
+      "id": "38628",
+      "name": "Escalating Toxins"
+    },
+    {
+      "points": 76,
+      "id": "55149",
+      "name": "Pure Chaos"
+    },
+    {
+      "points": 79,
+      "id": "44373",
+      "name": "Wither Away"
+    },
+    {
+      "points": 85,
+      "id": "18357",
+      "name": "Torturer's Thrill"
+    },
+    {
+      "points": 90,
+      "id": "60138",
+      "name": "Stylebender"
+    },
+    {
+      "points": 94,
+      "id": "55982",
+      "name": "Necrosectomy"
+    },
+    {
+      "points": 97,
+      "id": "41601",
+      "name": "Festering Wounds"
+    },
+    {
+      "points": 99,
+      "id": "17854",
+      "name": "Escape Velocity"
+    },
+    {
+      "points": 104,
+      "id": "31172",
+      "name": "Falcon Technique"
+    }
+  ]
+}

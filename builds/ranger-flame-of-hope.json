@@ -1,0 +1,1244 @@
+{
+  "id": "ranger-flame-of-hope",
+  "name": "Flame of Hope Snipe – Deadeye",
+  "class": "Ranger",
+  "ascendancy": "Deadeye",
+  "checkedOn": "2026-12-20",
+  "revision": 1,
+  "style": "boss",
+  "ratings": {
+    "boss": 5,
+    "clear": 5,
+    "safety": 3,
+    "ease": 3,
+    "budget": 3
+  },
+  "bossNote": {
+    "lt": "Užšaldai bosą, pastatai kelis Blazing Vortex ir per juos iššauni Snipe: kiekvienas vortex išspjauna strėlės kopijas. ds lily įraše bosai krenta nuo vienos tokios salvės. Tai autorės įrašas, ne nepriklausomas testas, o komentaruose dalis žaidėjų to pakartoti nesugeba. Pinnacle boso laiko neradau.",
+    "en": "You freeze the boss, place a few Blazing Vortices and fire Snipe through them: each vortex spits out copies of the arrow. In ds lily's video bosses drop to one such volley. That is the author's own footage, not an independent test, and some players in the comments cannot repeat it. I found no pinnacle boss time."
+  },
+  "summary": {
+    "lt": "Ice Shot valo ekraną, Snipe nuima bosus. Iki 50 lygio tai paprastas šalčio lankas, nuo 50 lygio unikalus lankas The Flame of Hope padaugina strėles.",
+    "en": "Ice Shot clears the screen, Snipe takes down bosses. Until level 50 this is a normal cold bow, from level 50 the unique bow The Flame of Hope multiplies your arrows."
+  },
+  "playstyle": [
+    {
+      "lt": "Iki 14 lygio: į žemę įsmeik kelis Lightning Rod, tada šauk Lightning Arrow. Bosams užšaldyk su Freezing Salvo ir paleisk Snipe.",
+      "en": "Before level 14: plant a few Lightning Rods, then shoot Lightning Arrow. For bosses freeze with Freezing Salvo and release Snipe."
+    },
+    {
+      "lt": "Nuo 14 lygio būriams: Ice Shot. Užšaldytus priešus sprogdina Herald of Ice.",
+      "en": "From level 14 for packs: Ice Shot. Herald of Ice blows up the frozen enemies."
+    },
+    {
+      "lt": "Snipe laikyk nuspaudęs ir paleisk tiksliai, kai blyksteli. Ne laiku paleista strėlė nesprogsta.",
+      "en": "Hold Snipe and let go exactly when it flashes. An arrow released at the wrong moment does not explode."
+    },
+    {
+      "lt": "Nuo 50 lygio, bosai: Freezing Mark → Blazing Vortex → Ice Shot, kol užšals → Barrage → Snipe per vortex'ų vidurį.",
+      "en": "From level 50, bosses: Freezing Mark → Blazing Vortex → Ice Shot until frozen → Barrage → Snipe through the middle of the vortices."
+    },
+    {
+      "lt": "Nuo 50 lygio, stiprūs būriai: vienas Blazing Vortex ir Ice Shot per jį.",
+      "en": "From level 50, tough packs: one Blazing Vortex and Ice Shot through it."
+    }
+  ],
+  "weakPoints": [
+    {
+      "lt": "Snipe turi šauti iš 1 set. The Flame of Hope beveik neturi fizinės žalos, todėl iš jo Snipe nedaro nieko. Tai dažniausia klaida, kai „bosui nulis žalos\".",
+      "en": "Snipe must fire from set 1. The Flame of Hope has almost no physical damage, so Snipe from it does nothing. This is the usual mistake behind \"zero damage on the boss\"."
+    },
+    {
+      "lt": "Vortex gyvena neilgai ir dingsta po kelių pataikymų. Kol jis atsistato, bosui darai mažiau žalos.",
+      "en": "A vortex does not last long and vanishes after a few hits. While it is on cooldown you do less to the boss."
+    },
+    {
+      "lt": "Gynyba vidutinė: ds lily turi apie 2000 Life ir 2000 Energy Shield.",
+      "en": "Defence is average: ds lily has about 2,000 life and 2,000 Energy Shield."
+    },
+    {
+      "lt": "Kopijų ekrane tiek daug, kad žaidimas gali strigti. Tai mini pati autorė.",
+      "en": "There are so many copies on screen that the game can lag. The author says so herself."
+    },
+    {
+      "lt": "GGG jau uždraudė kopijuoti grįžtančias strėles (1.0.0c), todėl Cadiro's Gambit strėlinė nebe tokia stipri. Pats kopijavimas liko ir yra aprašytas skill'e, bet jį gali keisti dar kartą.",
+      "en": "GGG already stopped returning arrows from being copied (1.0.0c), so the Cadiro's Gambit quiver is not as strong any more. The copying itself stayed and is written on the skill, but it could be changed again."
+    },
+    {
+      "lt": "The Flame of Hope kaina pirmomis dienomis šokinėjo. Iki jo build'as veikia ir su Tornado Shot, tik silpniau.",
+      "en": "The price of The Flame of Hope jumped around in the first days. Until you have it the build works with Tornado Shot too, just weaker."
+    }
+  ],
+  "credits": [
+    {
+      "who": "ds lily",
+      "what": {
+        "lt": "The Flame of Hope idėja, gem'ai, pasyvai, boso rotacija ir įrašas",
+        "en": "the Flame of Hope idea, gems, passives, boss rotation and footage"
+      },
+      "url": "https://mobalytics.gg/poe-2/builds/flame-of-hope-deadeye"
+    },
+    {
+      "who": "ds lily (YouTube)",
+      "what": {
+        "lt": "bosų įveikimo įrašas",
+        "en": "footage of the boss kills"
+      },
+      "url": "https://www.youtube.com/watch?v=n_x3VVNIO70"
+    },
+    {
+      "who": "Kami (KamiLabs)",
+      "what": {
+        "lt": "kuris set'as ką šauna, Snipe klaida iš 2 set",
+        "en": "which set fires what, the mistake of firing Snipe from set 2"
+      },
+      "url": "https://kami-labs.fr/en/path-of-exile-2/builds-path-of-exile-2/build-rodeuse-flame-of-hope-deadeye-saison-1-0/"
+    },
+    {
+      "who": "Fubgun",
+      "what": {
+        "lt": "Ice Shot Deadeye pradžia kampanijoje",
+        "en": "the Ice Shot Deadeye start in the campaign"
+      },
+      "url": "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye-leveling-guide"
+    },
+    {
+      "who": "PoE Vault",
+      "what": {
+        "lt": "1.0 pataisų sąrašas: grįžtančios strėlės",
+        "en": "list of 1.0 hotfixes: returning projectiles"
+      },
+      "url": "https://www.poe-vault.com/poe2/news/path-of-exile-2-1-0-hotfix-tracker"
+    }
+  ],
+  "sourceNote": {
+    "lt": "Skill'ai, support'ai ir pasyvai paimti iš ds lily gido ir patikrinti pagal žaidimo duomenis. Act 1 ir taškų eilę medyje sudėliojo ši programa. Weapon Set taškai sudėti į vieną bendrą eilę. Žaidime build'as neišbandytas.",
+    "en": "Skills, supports and passives come from ds lily's guide and were checked against the game data. Act 1 and the order of points in the tree were put together by this app. Weapon Set points are folded into one line. The build has not been tested in game."
+  },
+  "ascendancySteps": [
+    {
+      "node": "Gathering Winds",
+      "choice": "",
+      "when": {
+        "lt": "Trial of the Sekhemas, Act 2",
+        "en": "Trial of the Sekhemas, Act 2"
+      },
+      "why": {
+        "lt": "Naudodamas skill'us kaupi Tailwind: greičiau bėgi ir šaudai.",
+        "en": "Using skills builds Tailwind: you move and shoot faster."
+      }
+    },
+    {
+      "node": "Projectile Proximity Specialisation",
+      "choice": {
+        "lt": "artimo atstumo variantas",
+        "en": "the close-range option"
+      },
+      "when": {
+        "lt": "Trial of Chaos, Act 3",
+        "en": "Trial of Chaos, Act 3"
+      },
+      "why": {
+        "lt": "Snipe naudoja Close Combat II, todėl stosi arti. (Kurį variantą ima ds lily, gide neparašyta – čia mano išvada.)",
+        "en": "Snipe uses Close Combat II, so you stand close. (The guide does not say which option ds lily takes, this is my conclusion.)"
+      }
+    },
+    {
+      "node": "Mirage Deadeye",
+      "choice": "",
+      "when": {
+        "lt": "Bandymas po kampanijos",
+        "en": "Trial after the campaign"
+      },
+      "why": {
+        "lt": "Tavo kopija pati šaudo Ice Shot. Ji daro perpus mažiau žalos, bet padeda šaldyti.",
+        "en": "A copy of you fires Ice Shot on its own. It deals half the damage but helps with freezing."
+      }
+    },
+    {
+      "node": "Endless Munitions",
+      "choice": "",
+      "when": {
+        "lt": "Bandymas po kampanijos",
+        "en": "Trial after the campaign"
+      },
+      "why": {
+        "lt": "Viena strėle daugiau, ir ją kopijuoja kiekvienas vortex.",
+        "en": "One more arrow, and every vortex copies it too."
+      }
+    }
+  ],
+  "attributeRule": {
+    "lt": "Attribute taškuose imk Dexterity. Intelligence ir Strength – tik tiek, kiek prašo support'ai.",
+    "en": "Take Dexterity on attribute points. Intelligence and Strength only as much as your supports ask for."
+  },
+  "rewardChoices": {
+    "a2-relic-altar": 1,
+    "a3-venom-draught": 0,
+    "a4-tribal-medicine": 0,
+    "a4-tawhoa": 1,
+    "a4-tasalio": 1,
+    "a4-ngamahu": 1,
+    "a4-goddess-of-justice": 0
+  },
+  "areaNotes": {
+    "G1_12": {
+      "lt": "The King in the Mists: +30 Spirit. Įsijunk Herald of Ice.",
+      "en": "The King in the Mists: +30 Spirit. Turn on Herald of Ice."
+    },
+    "G2_2": {
+      "lt": "Balbala duoda Barya – su ja eik į Trial of the Sekhemas. Rinkis Deadeye.",
+      "en": "Balbala gives a Barya for the Trial of the Sekhemas. Choose Deadeye."
+    },
+    "G2_13": {
+      "lt": "Pirmas ascendancy: Gathering Winds.",
+      "en": "First ascendancy: Gathering Winds."
+    },
+    "G3_5": {
+      "lt": "Xyclucian duoda Ultimatum – su juo eisi į Trial of Chaos.",
+      "en": "Xyclucian gives an Ultimatum. It opens the Trial of Chaos."
+    },
+    "G3_7": {
+      "lt": "Ignagduk: +30 Spirit. Įsijunk Combat Frenzy.",
+      "en": "Ignagduk: +30 Spirit. Turn on Combat Frenzy."
+    },
+    "G3_10": {
+      "lt": "Antras ascendancy: Projectile Proximity Specialisation.",
+      "en": "Second ascendancy: Projectile Proximity Specialisation."
+    },
+    "G5_8_2": {
+      "lt": "The Blighted: +40 Spirit. Įsijunk Ghost Dance.",
+      "en": "The Blighted: +40 Spirit. Turn on Ghost Dance."
+    }
+  },
+  "stages": [
+    {
+      "fromLevel": 1,
+      "toLevel": 13,
+      "title": {
+        "lt": "Act 1: žaibas būriams, Snipe bosams",
+        "en": "Act 1: lightning for packs, Snipe for bosses"
+      },
+      "skills": [
+        {
+          "gem": "Lightning Arrow",
+          "supports": [
+            "Elemental Armament I",
+            "Innervate"
+          ],
+          "note": {
+            "lt": "Būriams.",
+            "en": "For packs."
+          }
+        },
+        {
+          "gem": "Lightning Rod",
+          "supports": [
+            "Concentrated Area",
+            "Elemental Armament I"
+          ],
+          "note": {
+            "lt": "Įsmeik pirma: Lightning Arrow spinduliai jas sprogdina.",
+            "en": "Plant these first: the beams of Lightning Arrow set them off."
+          }
+        },
+        {
+          "gem": "Freezing Salvo",
+          "supports": [
+            "Cold Attunement"
+          ],
+          "note": {
+            "lt": "Užšaldo bosą.",
+            "en": "Freezes the boss."
+          },
+          "fromLevel": 6
+        },
+        {
+          "gem": "Snipe",
+          "supports": [
+            "Concentrated Area",
+            "Window of Opportunity I"
+          ],
+          "note": {
+            "lt": "Į užšaldytą priešą: 11 gem'o lygyje sprogimas tada apie 30% stipresnis, 20 lygyje – apie 60%.",
+            "en": "Into a frozen enemy: at gem level 11 the explosion is then about 30% stronger, at level 20 about 60%."
+          },
+          "fromLevel": 6
+        },
+        {
+          "gem": "Frost Bomb",
+          "supports": [],
+          "note": {
+            "lt": "Prieš bosą: sumažina jo atsparumą.",
+            "en": "Before a boss: lowers its resistances."
+          }
+        },
+        {
+          "gem": "Herald of Ice",
+          "supports": [
+            "Elemental Armament I"
+          ],
+          "note": {
+            "lt": "Reikia 30 Spirit iš Freythorn.",
+            "en": "Needs the 30 Spirit from Freythorn."
+          },
+          "fromLevel": 11
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Lankas (1 set)",
+            "en": "Bow (set 1)"
+          },
+          "want": {
+            "lt": "Kuo didesnė fizinė žala",
+            "en": "As much physical damage as you can get"
+          },
+          "note": {
+            "lt": "Šalčio ar žaibo žala irgi tinka.",
+            "en": "Added cold or lightning damage is fine too."
+          },
+          "item": "Bow"
+        },
+        {
+          "slot": {
+            "lt": "Strėlinė (1 set)",
+            "en": "Quiver (set 1)"
+          },
+          "want": {
+            "lt": "Pridėtinė žala atakoms",
+            "en": "Added damage to attacks"
+          },
+          "note": "",
+          "item": "Quiver"
+        },
+        {
+          "slot": {
+            "lt": "Batai",
+            "en": "Boots"
+          },
+          "want": {
+            "lt": "Movement Speed",
+            "en": "Movement Speed"
+          },
+          "note": "",
+          "item": "Boots:dex"
+        }
+      ],
+      "notes": {
+        "lt": "Naują lanką ieškok kas kelis lygius: nuo jo priklauso beveik visa žala.",
+        "en": "Look for a new bow every few levels: almost all your damage comes from it."
+      }
+    },
+    {
+      "fromLevel": 14,
+      "toLevel": 30,
+      "title": {
+        "lt": "Act 2: Ice Shot",
+        "en": "Act 2: Ice Shot"
+      },
+      "skills": [
+        {
+          "gem": "Ice Shot",
+          "supports": [
+            "Ice Bite I",
+            "Elemental Armament I"
+          ],
+          "note": {
+            "lt": "Pagrindinis skill'as būriams nuo čia iki galo.",
+            "en": "Your main skill for packs from here to the end."
+          }
+        },
+        {
+          "gem": "Snipe",
+          "supports": [
+            "Window of Opportunity I",
+            "Concentrated Area",
+            "Elemental Armament I"
+          ],
+          "note": {
+            "lt": "Bosams, kai jie užšalę.",
+            "en": "For bosses, once they are frozen."
+          }
+        },
+        {
+          "gem": "Barrage",
+          "supports": [],
+          "note": {
+            "lt": "Spausk prieš Snipe: strėlė pasikartoja.",
+            "en": "Press it before Snipe: the shot repeats."
+          }
+        },
+        {
+          "gem": "Herald of Ice",
+          "supports": [
+            "Magnified Area I",
+            "Elemental Armament I"
+          ],
+          "note": {
+            "lt": "Užšaldyti priešai sprogsta.",
+            "en": "Frozen enemies explode."
+          }
+        },
+        {
+          "gem": "Freezing Mark",
+          "supports": [
+            "Prolonged Duration I"
+          ],
+          "note": {
+            "lt": "Bosui: jis greičiau užšąla.",
+            "en": "On a boss: it freezes faster."
+          },
+          "fromLevel": 22
+        },
+        {
+          "gem": "Combat Frenzy",
+          "supports": [
+            "Charge Profusion I"
+          ],
+          "note": {
+            "lt": "Frenzy Charges už užšaldymą. Įsijunk po antro +30 Spirit.",
+            "en": "Frenzy Charges for freezing. Turn it on after the second +30 Spirit."
+          },
+          "fromLevel": 26
+        },
+        {
+          "gem": "Frost Bomb",
+          "supports": [
+            "Magnified Area I"
+          ],
+          "note": {
+            "lt": "Prieš bosą.",
+            "en": "Before a boss."
+          }
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Lankas (1 set)",
+            "en": "Bow (set 1)"
+          },
+          "want": {
+            "lt": "Fizinė žala, projectile skill lygiai",
+            "en": "Physical damage, projectile skill levels"
+          },
+          "note": "",
+          "item": "Bow"
+        },
+        {
+          "slot": {
+            "lt": "Strėlinė (1 set)",
+            "en": "Quiver (set 1)"
+          },
+          "want": {
+            "lt": "Attack Speed, pridėtinė žala",
+            "en": "Attack Speed, added damage"
+          },
+          "note": "",
+          "item": "Quiver"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai",
+            "en": "Rings"
+          },
+          "want": {
+            "lt": "Pridėtinė žala atakoms, atsparumai",
+            "en": "Added damage to attacks, resistances"
+          },
+          "note": "",
+          "item": "Ring"
+        },
+        {
+          "slot": {
+            "lt": "Batai",
+            "en": "Boots"
+          },
+          "want": {
+            "lt": "15%+ Movement Speed",
+            "en": "15%+ Movement Speed"
+          },
+          "note": "",
+          "item": "Boots:dex"
+        }
+      ],
+      "notes": {
+        "lt": "Combat Frenzy telpa tik po Ignagduk (Act 3), jei neturi daugiau Spirit iš daiktų.",
+        "en": "Combat Frenzy only fits after Ignagduk (Act 3), unless your gear gives more Spirit."
+      }
+    },
+    {
+      "fromLevel": 31,
+      "toLevel": 49,
+      "title": {
+        "lt": "Act 3–4: strėlės per tornado",
+        "en": "Act 3–4: arrows through a tornado"
+      },
+      "skills": [
+        {
+          "gem": "Ice Shot",
+          "supports": [
+            "Ice Bite II",
+            "Elemental Armament II",
+            "Fork",
+            "Rapid Attacks II"
+          ],
+          "note": {
+            "lt": "Būriams. Prieš bosą Fork duoda mažiau – jei jis lėtai šąla, įsidėk Cold Attunement.",
+            "en": "For packs. Fork does less on a boss: if it freezes slowly, use Cold Attunement instead."
+          }
+        },
+        {
+          "gem": "Snipe",
+          "supports": [
+            "Window of Opportunity II",
+            "Concentrated Area",
+            "Elemental Armament II",
+            "Elemental Focus"
+          ],
+          "note": {
+            "lt": "Elemental Focus neleidžia Snipe šaldyti, todėl užšaldyk su Ice Shot.",
+            "en": "Elemental Focus stops Snipe from freezing, so freeze with Ice Shot."
+          }
+        },
+        {
+          "gem": "Ice-Tipped Arrows",
+          "supports": [
+            "Magnified Area II",
+            "Elemental Armament I",
+            "Short Fuse I"
+          ],
+          "note": {
+            "lt": "Sustiprina kitas 4 atakas.",
+            "en": "Empowers your next 4 attacks."
+          }
+        },
+        {
+          "gem": "Barrage",
+          "supports": [
+            "Heightened Charges",
+            "Perpetual Charge"
+          ],
+          "note": {
+            "lt": "Prieš Snipe.",
+            "en": "Before Snipe."
+          }
+        },
+        {
+          "gem": "Tornado Shot",
+          "supports": [
+            "Durability II",
+            "Overabundance II"
+          ],
+          "note": {
+            "lt": "Šauk strėles per jį: išspjauna 3 kopijas. Tai treniruotė prieš The Flame of Hope.",
+            "en": "Shoot through it: it spits out 3 copies. Practice for The Flame of Hope."
+          },
+          "fromLevel": 41
+        },
+        {
+          "gem": "Freezing Mark",
+          "supports": [
+            "Charged Mark",
+            "Eternal Mark"
+          ],
+          "note": {
+            "lt": "Bosui pirma visko.",
+            "en": "On a boss before anything else."
+          }
+        },
+        {
+          "gem": "Combat Frenzy",
+          "supports": [
+            "Charge Profusion I",
+            "Lunar Bombardment"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Herald of Ice",
+          "supports": [
+            "Magnified Area II",
+            "Elemental Armament II",
+            "Longshot II"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Lankas (1 set)",
+            "en": "Bow (set 1)"
+          },
+          "want": {
+            "lt": "Fizinė žala, + projectile skill lygiai",
+            "en": "Physical damage, + projectile skill levels"
+          },
+          "note": "",
+          "item": "Bow"
+        },
+        {
+          "slot": {
+            "lt": "Strėlinė (1 set)",
+            "en": "Quiver (set 1)"
+          },
+          "want": {
+            "lt": "Attack Speed, projectile žala",
+            "en": "Attack Speed, projectile damage"
+          },
+          "note": "",
+          "item": "Quiver"
+        },
+        {
+          "slot": {
+            "lt": "Pirštinės",
+            "en": "Gloves"
+          },
+          "want": {
+            "lt": "Pridėtinė žala, Attack Speed, Life",
+            "en": "Added damage, Attack Speed, life"
+          },
+          "note": "",
+          "item": "Gloves:dex"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai, šalmas",
+            "en": "Body armour, helmet"
+          },
+          "want": {
+            "lt": "Evasion, Life, atsparumai",
+            "en": "Evasion, life, resistances"
+          },
+          "note": "",
+          "item": "Body Armour:dex,Helmet:dex"
+        }
+      ],
+      "notes": {
+        "lt": "Taupyk valiutą 50 lygiui: tada pirksi The Flame of Hope.",
+        "en": "Save currency for level 50: that is when you buy The Flame of Hope."
+      }
+    },
+    {
+      "fromLevel": 50,
+      "toLevel": 72,
+      "title": {
+        "lt": "The Flame of Hope: strėlių daugyba",
+        "en": "The Flame of Hope: multiplying arrows"
+      },
+      "skills": [
+        {
+          "gem": "Blazing Vortex",
+          "supports": [
+            "Durability II",
+            "Cooldown Recovery II",
+            "Overabundance II"
+          ],
+          "note": {
+            "lt": "2 set, jį duoda pats lankas. 18 gem'o lygyje vienas vortex išspjauna 6 kopijas, nuo 19 – 7.",
+            "en": "Set 2, granted by the bow itself. At gem level 18 one vortex spits out 6 copies, from 19 it is 7."
+          }
+        },
+        {
+          "gem": "Snipe",
+          "supports": [
+            "Window of Opportunity II",
+            "Concentrated Area",
+            "Elemental Armament II",
+            "Elemental Focus"
+          ],
+          "note": {
+            "lt": "1 set. Bosams per vortex'us.",
+            "en": "Set 1. For bosses, through the vortices."
+          }
+        },
+        {
+          "gem": "Ice Shot",
+          "supports": [
+            "Ice Bite II",
+            "Elemental Armament II",
+            "Fork",
+            "Rapid Attacks II"
+          ],
+          "note": {
+            "lt": "1 set. Būriams ir bosui užšaldyti.",
+            "en": "Set 1. For packs and to freeze the boss."
+          }
+        },
+        {
+          "gem": "Freezing Mark",
+          "supports": [
+            "Charged Mark",
+            "Eternal Mark",
+            "Prolonged Duration II"
+          ],
+          "note": {
+            "lt": "2 set.",
+            "en": "Set 2."
+          }
+        },
+        {
+          "gem": "Barrage",
+          "supports": [
+            "Heightened Charges",
+            "Perpetual Charge",
+            "Cooldown Recovery II"
+          ],
+          "note": {
+            "lt": "Prieš Snipe.",
+            "en": "Before Snipe."
+          }
+        },
+        {
+          "gem": "Ice-Tipped Arrows",
+          "supports": [
+            "Elemental Armament II",
+            "Magnified Area II",
+            "Short Fuse I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Combat Frenzy",
+          "supports": [
+            "Charge Profusion I",
+            "Lunar Bombardment"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Herald of Ice",
+          "supports": [
+            "Elemental Armament II",
+            "Magnified Area II",
+            "Longshot II"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Lankas (1 set)",
+            "en": "Bow (set 1)"
+          },
+          "want": {
+            "lt": "Fizinė žala, + projectile skill lygiai",
+            "en": "Physical damage, + projectile skill levels"
+          },
+          "note": {
+            "lt": "Biudžetui tinka unikalus Windripper su Leopold's Applause pirštinėmis.",
+            "en": "On a budget the unique Windripper with Leopold's Applause gloves works."
+          },
+          "item": "Bow"
+        },
+        {
+          "slot": {
+            "lt": "The Flame of Hope (2 set)",
+            "en": "The Flame of Hope (set 2)"
+          },
+          "want": {
+            "lt": "Svarbus tik Blazing Vortex lygis",
+            "en": "Only the level of Blazing Vortex matters"
+          },
+          "note": {
+            "lt": "Nuo 50 lygio. 18 lygio gem'as pigesnis už 20. Strėlinės šiam set'ui nereikia.",
+            "en": "From level 50. A level 18 gem is cheaper than level 20. This set needs no quiver."
+          },
+          "item": "Bow"
+        },
+        {
+          "slot": {
+            "lt": "Strėlinė (1 set)",
+            "en": "Quiver (set 1)"
+          },
+          "want": {
+            "lt": "Attack Speed, projectile skill lygiai",
+            "en": "Attack Speed, projectile skill levels"
+          },
+          "note": "",
+          "item": "Quiver"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai, šalmas",
+            "en": "Body armour, helmet"
+          },
+          "want": {
+            "lt": "Evasion ir Energy Shield, atsparumai",
+            "en": "Evasion and Energy Shield, resistances"
+          },
+          "note": "",
+          "item": "Body Armour:dex/int,Helmet:dex/int"
+        }
+      ],
+      "notes": {
+        "lt": "Skill'ų lange Snipe ir Ice Shot priskirk tik 1 set'ui, Blazing Vortex ir Freezing Mark – tik 2 set'ui. Lankus žaidimas pakeis pats.",
+        "en": "In the skill window lock Snipe and Ice Shot to set 1, Blazing Vortex and Freezing Mark to set 2. The game swaps bows for you."
+      }
+    },
+    {
+      "fromLevel": 73,
+      "toLevel": 100,
+      "title": {
+        "lt": "Žemėlapiai: viena salvė bosui",
+        "en": "Maps: one volley per boss"
+      },
+      "skills": [
+        {
+          "gem": "Snipe",
+          "supports": [
+            "Window of Opportunity II",
+            "Concentrated Area",
+            "Elemental Armament II",
+            "Elemental Focus",
+            "Close Combat II"
+          ],
+          "note": {
+            "lt": "Šie penki support'ai duoda apie 3,8 karto daugiau žalos, kai stovi arti, ir apie 2,9 – iš toli.",
+            "en": "These five supports add up to about 3.8 times the damage up close and about 2.9 from afar."
+          }
+        },
+        {
+          "gem": "Ice Shot",
+          "supports": [
+            "Ice Bite II",
+            "Elemental Armament II",
+            "Fork",
+            "Rapid Attacks II",
+            "Close Combat II"
+          ],
+          "note": {
+            "lt": "Būriams.",
+            "en": "For packs."
+          }
+        },
+        {
+          "gem": "Blazing Vortex",
+          "supports": [
+            "Durability II",
+            "Efficiency II",
+            "Overabundance II",
+            "Cooldown Recovery II"
+          ],
+          "note": {
+            "lt": "2 set. Vortex'us statyk tarp savęs ir boso.",
+            "en": "Set 2. Place the vortices between you and the boss."
+          }
+        },
+        {
+          "gem": "Freezing Mark",
+          "supports": [
+            "Charged Mark",
+            "Prolonged Duration II",
+            "Eternal Mark"
+          ],
+          "note": {
+            "lt": "2 set.",
+            "en": "Set 2."
+          }
+        },
+        {
+          "gem": "Barrage",
+          "supports": [
+            "Heightened Charges",
+            "Perpetual Charge",
+            "Cooldown Recovery II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Mirage Deadeye",
+          "supports": [
+            "Cooldown Recovery II"
+          ],
+          "note": {
+            "lt": "Į patį gem'ą įdėk Ice Shot su Elemental Armament II ir Fork: jie stiprina Ice Shot, ne patį Mirage.",
+            "en": "Socket Ice Shot into this gem, with Elemental Armament II and Fork: they support Ice Shot, not the Mirage itself."
+          }
+        },
+        {
+          "gem": "Combat Frenzy",
+          "supports": [
+            "Charge Profusion I",
+            "Lunar Bombardment"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Herald of Ice",
+          "supports": [
+            "Elemental Armament II",
+            "Longshot II",
+            "Cold Mastery",
+            "Magnified Area II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Ice-Tipped Arrows",
+          "supports": [
+            "Elemental Armament II",
+            "Magnified Area II",
+            "Short Fuse I",
+            "Deliberation"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Ghost Dance",
+          "supports": [
+            "Cooldown Recovery II"
+          ],
+          "note": {
+            "lt": "Atstato Energy Shield. Jei trūksta Spirit, palik be jo.",
+            "en": "Restores Energy Shield. Leave it out if you lack Spirit."
+          }
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Lankas (1 set)",
+            "en": "Bow (set 1)"
+          },
+          "want": {
+            "lt": "Apie 400 fizinio DPS, +2 projectile skill lygiai",
+            "en": "About 400 physical DPS, +2 projectile skill levels"
+          },
+          "note": {
+            "lt": "Tada pakeisk ir Leopold's Applause: ds lily jas naudoja tik su Windripper.",
+            "en": "Then replace Leopold's Applause too: ds lily only uses them with Windripper."
+          },
+          "item": "Bow"
+        },
+        {
+          "slot": {
+            "lt": "The Flame of Hope (2 set)",
+            "en": "The Flame of Hope (set 2)"
+          },
+          "want": {
+            "lt": "Blazing Vortex 19–20 lygio",
+            "en": "Blazing Vortex level 19–20"
+          },
+          "note": "",
+          "item": "Bow"
+        },
+        {
+          "slot": {
+            "lt": "Strėlinė (1 set)",
+            "en": "Quiver (set 1)"
+          },
+          "want": {
+            "lt": "Geltona strėlinė su projectile lygiais",
+            "en": "A rare quiver with projectile levels"
+          },
+          "note": "",
+          "item": "Quiver"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai, šalmas",
+            "en": "Body armour, helmet"
+          },
+          "want": {
+            "lt": "Evasion ir Energy Shield, 75% atsparumai",
+            "en": "Evasion and Energy Shield, 75% resistances"
+          },
+          "note": "",
+          "item": "Body Armour:dex/int,Helmet:dex/int"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas",
+            "en": "Amulet"
+          },
+          "want": {
+            "lt": "+ projectile skill lygiai, Life",
+            "en": "+ projectile skill levels, life"
+          },
+          "note": "",
+          "item": "Amulet"
+        }
+      ],
+      "notes": {
+        "lt": "Heart of the Well jewel: ieškok papildomos šalčio ar žaibo žalos ir Cooldown Recovery. Kuo greičiau atsistato vortex, tuo dažniau gali nuimti bosą viena salve.",
+        "en": "Heart of the Well jewel: look for extra cold or lightning damage and Cooldown Recovery. The faster the vortex comes back, the more often you can take a boss down with one volley."
+      }
+    }
+  ],
+  "gameVersion": "1.0.0",
+  "tested": false,
+  "passives": [
+    "56651",
+    "35234",
+    "6789",
+    "4313",
+    "28992",
+    "13783",
+    "30695",
+    "22795",
+    "42781",
+    "19808",
+    "60505",
+    "28050",
+    "63888",
+    "35901",
+    "62464",
+    "17854",
+    "27500",
+    "11825",
+    "54984",
+    "36576",
+    "25055",
+    "41580",
+    "42794",
+    "31433",
+    "34015",
+    "24287",
+    "5305",
+    "3431",
+    "43082",
+    "41096",
+    "25700",
+    "32155",
+    "12611",
+    "26068",
+    "37389",
+    "28061",
+    "35878",
+    "50884",
+    "48116",
+    "2582",
+    "56847",
+    "28835",
+    "28044",
+    "27705",
+    "20787",
+    "5390",
+    "16142",
+    "65009",
+    "29517",
+    "32701",
+    "21746",
+    "43691",
+    "24647",
+    "53149",
+    "32683",
+    "43877",
+    "47895",
+    "56493",
+    "18818",
+    "21314",
+    "50912",
+    "46782",
+    "53698",
+    "20916",
+    "56045",
+    "38676",
+    "27910",
+    "53938",
+    "36931",
+    "11604",
+    "17088",
+    "42750",
+    "37691",
+    "56453",
+    "15625",
+    "23253",
+    "22811",
+    "21112",
+    "328",
+    "60764",
+    "48773",
+    "44776",
+    "14539",
+    "38728",
+    "51707",
+    "65091",
+    "3209",
+    "59720",
+    "2334",
+    "58397",
+    "52800",
+    "57615",
+    "32319",
+    "33542",
+    "21495",
+    "43044",
+    "7526",
+    "61976",
+    "18923",
+    "24922",
+    "12451",
+    "33751",
+    "8810",
+    "24786",
+    "30657",
+    "59064",
+    "28258",
+    "13624",
+    "63830",
+    "40068",
+    "48198",
+    "15975",
+    "62984",
+    "21336",
+    "49220"
+  ],
+  "ascendancyPassives": [
+    "3987",
+    "30",
+    "61461",
+    "42416",
+    "39723",
+    "5817",
+    "46854",
+    "12033"
+  ],
+  "passiveMilestones": [
+    {
+      "points": 5,
+      "id": "28992",
+      "name": "Honed Instincts"
+    },
+    {
+      "points": 7,
+      "id": "30695",
+      "name": "Vile Wounds"
+    },
+    {
+      "points": 9,
+      "id": "42781",
+      "name": "Clean Shot"
+    },
+    {
+      "points": 16,
+      "id": "17854",
+      "name": "Escape Velocity"
+    },
+    {
+      "points": 22,
+      "id": "41580",
+      "name": "Maiming Strike"
+    },
+    {
+      "points": 24,
+      "id": "31433",
+      "name": "Catalysis"
+    },
+    {
+      "points": 29,
+      "id": "43082",
+      "name": "Acceleration"
+    },
+    {
+      "points": 33,
+      "id": "12611",
+      "name": "Harness the Elements"
+    },
+    {
+      "points": 38,
+      "id": "50884",
+      "name": "Primal Sundering"
+    },
+    {
+      "points": 43,
+      "id": "28044",
+      "name": "Coming Calamity"
+    },
+    {
+      "points": 47,
+      "id": "16142",
+      "name": "Deep Freeze"
+    },
+    {
+      "points": 55,
+      "id": "32683",
+      "name": "Essence of the Mountain"
+    },
+    {
+      "points": 58,
+      "id": "56493",
+      "name": "Agile Succession"
+    },
+    {
+      "points": 61,
+      "id": "50912",
+      "name": "Imbibed Power"
+    },
+    {
+      "points": 64,
+      "id": "20916",
+      "name": "Blinding Strike"
+    },
+    {
+      "points": 69,
+      "id": "36931",
+      "name": "Concussive Attack"
+    },
+    {
+      "points": 74,
+      "id": "56453",
+      "name": "Killer Instinct"
+    },
+    {
+      "points": 77,
+      "id": "22811",
+      "name": "The Wild Cat"
+    },
+    {
+      "points": 80,
+      "id": "60764",
+      "name": "Feathered Fletching"
+    },
+    {
+      "points": 85,
+      "id": "51707",
+      "name": "Enhanced Reflexes"
+    },
+    {
+      "points": 88,
+      "id": "59720",
+      "name": "Beastial Skin"
+    },
+    {
+      "points": 90,
+      "id": "58397",
+      "name": "Proficiency"
+    },
+    {
+      "points": 94,
+      "id": "33542",
+      "name": "Quick Fingers"
+    },
+    {
+      "points": 103,
+      "id": "8810",
+      "name": "Multitasking"
+    },
+    {
+      "points": 109,
+      "id": "63830",
+      "name": "Marked for Sickness"
+    },
+    {
+      "points": 111,
+      "id": "48198",
+      "name": "Step Like Mist"
+    },
+    {
+      "points": 113,
+      "id": "62984",
+      "name": "Mindful Awareness"
+    },
+    {
+      "points": 115,
+      "id": "49220",
+      "name": "Flow Like Water"
+    }
+  ]
+}

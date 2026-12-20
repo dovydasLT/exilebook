@@ -1,0 +1,1063 @@
+{
+  "id": "huntress-monkey",
+  "name": "Tamed Boss Monkey – Spirit Walker",
+  "class": "Huntress",
+  "ascendancy": "Spirit Walker",
+  "checkedOn": "2026-12-20",
+  "revision": 1,
+  "style": "allround",
+  "ratings": {
+    "boss": 4,
+    "clear": 3,
+    "safety": 4,
+    "ease": 5,
+    "budget": 4
+  },
+  "bossNote": {
+    "lt": "Bosą muša tavo prijaukinta beždžionė, o tu tik uždedi Freezing Mark ir vengi smūgių. Mezuman įveikė Arbiter of Ash 84 lygyje, savo žodžiais, su maždaug 1 Divine vertės daiktais, o Dexykai tuo pačiu ascendancy be vargo ėjo per bosus Hardcore SSF. Tikslaus laiko nei vienas neskelbia.",
+    "en": "Your tamed monkey hits the boss while you only apply Freezing Mark and dodge. Mezuman beat the Arbiter of Ash at level 84 with, in his words, about 1 Divine worth of gear, and Dexykai walked through bosses with the same ascendancy in Hardcore SSF. Neither gives an exact time."
+  },
+  "summary": {
+    "lt": "Prisijaukini Act 3 bosą Mighty Silverfist ir jis kariauja už tave. Kampanijos pradžioje muši pats su Twister, vėliau beveik nieko nespaudi.",
+    "en": "You tame the Act 3 boss Mighty Silverfist and he fights for you. Early in the campaign you fight yourself with Twister, later you press almost nothing."
+  },
+  "playstyle": [
+    {
+      "lt": "Iki Act 3, būriai: tris kartus Whirling Slash toje pačioje vietoje, tada Twister per susidariusį viesulą.",
+      "en": "Until Act 3, packs: Whirling Slash three times on the same spot, then Twister through the whirlwind you made."
+    },
+    {
+      "lt": "Iki Act 3, bosai: Frost Bomb, Barrage, tada tas pats Whirling Slash ir Twister.",
+      "en": "Until Act 3, bosses: Frost Bomb, Barrage, then the same Whirling Slash and Twister."
+    },
+    {
+      "lt": "Kaip prisijaukinti: mesk Tame Beast į Rare žvėrį (su The Natural Order – ir į Unique) ir užmušk jį, kol jį supa dvasios.",
+      "en": "How to tame: cast Tame Beast on a Rare beast (with The Natural Order also on a Unique one) and kill it while the wisps surround it."
+    },
+    {
+      "lt": "Nuo Act 3, būriai: eik, o beždžionė ir kiti žvėrys puola patys.",
+      "en": "From Act 3, packs: keep walking, the monkey and the other beasts attack on their own."
+    },
+    {
+      "lt": "Nuo Act 3, bosai: Freezing Mark ir vengimas. Užšalusiam bosui žvėrys daro 60% didesnę žalą (Sic 'Em).",
+      "en": "From Act 3, bosses: Freezing Mark and dodging. Companions deal 60% increased damage to a frozen boss (Sic 'Em)."
+    }
+  ],
+  "weakPoints": [
+    {
+      "lt": "Beždžionės taikinio nevaldai: ji puola ką nori, kartais ne tą priešą.",
+      "en": "You do not control the monkey: it attacks what it wants, sometimes the wrong enemy."
+    },
+    {
+      "lt": "Nuo 1.0 žuvęs žvėris grįžta tik po 15 sekundžių (buvo 7,5). Tada esi beveik be žalos.",
+      "en": "Since 1.0 a dead companion only returns after 15 seconds (it was 7.5). During that time you deal almost no damage."
+    },
+    {
+      "lt": "1.0 beždžionę ir susilpnino, ir sustiprino: mažiau crit, bet pataisyta pridėtinė fizinė žala. CaptainLance9 dabar žalą vadina tik gera, o Mezuman – „per stipria\".",
+      "en": "1.0 both weakened and strengthened the monkey: less crit, but its added physical damage was fixed. CaptainLance9 now calls the damage merely viable, Mezuman calls it way too strong."
+    },
+    {
+      "lt": "Stipriausia beždžionė (Zekoa su Extra Crits) reikalauja pasiruošto žemėlapio ir sėkmės.",
+      "en": "The best monkey (Zekoa with Extra Crits) needs a prepared map and some luck."
+    },
+    {
+      "lt": "Pereinant iš Twister į žvėris reikia aukso taškams keisti. CaptainLance9 pataria turėti apie 20 tūkst.",
+      "en": "Moving from Twister to companions costs gold for refunds. CaptainLance9 advises having about 20k."
+    },
+    {
+      "lt": "Kiti žvėrys gali užstoti kelią siauruose koridoriuose.",
+      "en": "The beasts can block your way in narrow corridors."
+    }
+  ],
+  "credits": [
+    {
+      "who": "Mezuman",
+      "what": {
+        "lt": "1.0 gidas: gem'ai, kokius žvėris ir kaip gaudyti",
+        "en": "1.0 guide: gems, which beasts to catch and how"
+      },
+      "url": "https://mobalytics.gg/poe-2/profile/mezuman-giaymu/builds/25e61bb8-886a-40bd-b167-56adbfc517a4"
+    },
+    {
+      "who": "Mezuman (YouTube)",
+      "what": {
+        "lt": "Arbiter of Ash 84 lygyje su pigiais daiktais",
+        "en": "Arbiter of Ash at level 84 on cheap gear"
+      },
+      "url": "https://www.youtube.com/watch?v=85YJFz2-Zks"
+    },
+    {
+      "who": "CaptainLance9",
+      "what": {
+        "lt": "1.0 pakeitimai, žvėrių modifikatoriai, vėlyvi daiktai",
+        "en": "1.0 changes, beast modifiers, late gear"
+      },
+      "url": "https://mobalytics.gg/poe-2/builds/spirit-walker-beast-master"
+    },
+    {
+      "who": "imortilize",
+      "what": {
+        "lt": "kampanijos eiga, pasyvų medis, Spirit",
+        "en": "campaign route, passive tree, Spirit"
+      },
+      "url": "https://mobalytics.gg/poe-2/builds/companion-huntress-league-starter"
+    },
+    {
+      "who": "Maxroll",
+      "what": {
+        "lt": "ascendancy eilė, Zekoa modifikatoriai, Idolatry kaina",
+        "en": "ascendancy order, Zekoa modifiers, the cost of Idolatry"
+      },
+      "url": "https://maxroll.gg/poe2/build-guides/minion-army-spirit-walker-build-guide"
+    },
+    {
+      "who": "Dexykai (YouTube)",
+      "what": {
+        "lt": "Spirit Walker Hardcore SSF prieš bosus",
+        "en": "Spirit Walker against bosses in Hardcore SSF"
+      },
+      "url": "https://www.youtube.com/watch?v=zO8QdcXGKyc"
+    }
+  ],
+  "sourceNote": {
+    "lt": "Skill'ai iš Mezuman ir imortilize gidų, medis – daugiausia imortilize kryptis, taškų kelią suskaičiavo programa. Žvėrių žalos žaidimo duomenyse nėra, todėl jos patikrinti negalėjau. Support'ai (Rapid Attacks, Rage, Feeding Frenzy, Chaos Attunement) prie Tame Beast tinka tik jau pagavus žvėrį, kai gem'as tampa jo gem'u. Žaidime neišbandyta.",
+    "en": "Skills come from the guides of Mezuman and imortilize, the tree mostly follows imortilize, and the app computed the path. The game data has no damage numbers for beasts, so I could not check them. The supports (Rapid Attacks, Rage, Feeding Frenzy, Chaos Attunement) only fit Tame Beast once you have caught a beast and the gem turns into that beast. Not tested in game."
+  },
+  "ascendancySteps": [
+    {
+      "node": "Wild Protector",
+      "choice": "",
+      "when": {
+        "lt": "Trial of the Sekhemas, Act 2",
+        "en": "Trial of the Sekhemas, Act 2"
+      },
+      "why": {
+        "lt": "Lokys, kuris laiko priešus ant savęs ir jų neužima žvėrių limito.",
+        "en": "A bear that holds enemies and does not count toward your companion limit."
+      }
+    },
+    {
+      "node": "The Natural Order",
+      "choice": "",
+      "when": {
+        "lt": "Trial of Chaos, Act 3",
+        "en": "Trial of Chaos, Act 3"
+      },
+      "why": {
+        "lt": "Gali prisijaukinti Unique bosą. Nuo čia prasideda tikras build'as.",
+        "en": "You can tame a Unique boss. This is where the real build starts."
+      }
+    },
+    {
+      "node": "The Mórrigan's Balance",
+      "choice": "",
+      "when": {
+        "lt": "Bandymas po kampanijos",
+        "en": "Trial after the campaign"
+      },
+      "why": {
+        "lt": "Žvėrys gauna 60% tavo ieties žalos. Nuo tada ieškok ieties su kuo didesne fizine žala. (Kai kurie gidai dar rašo senu pavadinimu The Catha's Balance.)",
+        "en": "Companions gain 60% of your spear's damage. From then on look for a spear with as much physical damage as possible. (Some guides still use the old name, The Catha's Balance.)"
+      }
+    },
+    {
+      "node": "Idolatry",
+      "choice": "",
+      "when": {
+        "lt": "Paskutinis bandymas",
+        "en": "The last trial"
+      },
+      "why": {
+        "lt": "Už kiekvieną Idol daiktuose žvėrys daro 10% daugiau žalos, bet kiekvienas kitas augment atima 4% atsparumų. Imk tik turėdamas Idol'ų ir atsparumų atsargą – Maxroll kitu atveju pataria neimti.",
+        "en": "Companions deal 10% increased damage per Idol in your gear, but every other augment costs 4% resistances. Take it only with Idols and spare resistances. Otherwise Maxroll advises against it."
+      }
+    }
+  ],
+  "attributeRule": {
+    "lt": "Attribute taškuose imk Dexterity, o Intelligence – tiek, kiek prašo skeptras. Strength naudinga tik tiek, kiek reikia daiktams; nuo Sturdy Ally ją gauna ir žvėrys.",
+    "en": "Take Dexterity on attribute points and as much Intelligence as your sceptre asks for. Strength only for gear, although with Sturdy Ally your beasts get it too."
+  },
+  "rewardChoices": {
+    "a2-relic-altar": 0,
+    "a3-venom-draught": 0,
+    "a4-tribal-medicine": 0,
+    "a4-tawhoa": 1,
+    "a4-tasalio": 1,
+    "a4-ngamahu": 1,
+    "a4-goddess-of-justice": 0
+  },
+  "areaNotes": {
+    "G1_12": {
+      "lt": "The King in the Mists: +30 Spirit.",
+      "en": "The King in the Mists: +30 Spirit."
+    },
+    "G2_2": {
+      "lt": "Balbala duoda Barya – su ja Trial of the Sekhemas. Rinkis Spirit Walker.",
+      "en": "Balbala gives a Barya for the Trial of the Sekhemas. Choose Spirit Walker."
+    },
+    "G2_4_1": {
+      "lt": "Čia Mezuman gaudo pirmą žvėrį: du Rare Plague Harvester šalia prekeivio, dažnai su Haste ar fizinės žalos aura. Reikia 22 lygio ir Tame Beast.",
+      "en": "Mezuman catches the first beast here: two Rare Plague Harvesters near the merchant, often with a Haste or physical damage aura. You need level 22 and Tame Beast."
+    },
+    "G2_13": {
+      "lt": "Pirmas ascendancy: Wild Protector.",
+      "en": "First ascendancy: Wild Protector."
+    },
+    "G3_2_1": {
+      "lt": "Prie Troubled Camp būna Rare šernas. Ieškok su Haste aura – grįžk prie checkpoint ir bandyk iš naujo.",
+      "en": "There is a Rare boar near the Troubled Camp. Look for one with a Haste aura and reset at the checkpoint to try again."
+    },
+    "G3_3": {
+      "lt": "Čia gyvena Mighty Silverfist. Dabar pasiimk jo knygą, o su The Natural Order grįžk jo prisijaukinti.",
+      "en": "Mighty Silverfist lives here. Take his book now and come back to tame him once you have The Natural Order."
+    },
+    "G3_5": {
+      "lt": "Xyclucian duoda Ultimatum – su juo Trial of Chaos.",
+      "en": "Xyclucian gives an Ultimatum for the Trial of Chaos."
+    },
+    "G3_7": {
+      "lt": "Ignagduk: +30 Spirit.",
+      "en": "Ignagduk: +30 Spirit."
+    },
+    "G3_10": {
+      "lt": "Antras ascendancy: The Natural Order. Iškart po to – atgal į Jungle Ruins pas Mighty Silverfist.",
+      "en": "Second ascendancy: The Natural Order. Right after it go back to Jungle Ruins for Mighty Silverfist."
+    },
+    "G5_8_2": {
+      "lt": "The Blighted: +40 Spirit.",
+      "en": "The Blighted: +40 Spirit."
+    }
+  },
+  "stages": [
+    {
+      "fromLevel": 1,
+      "toLevel": 13,
+      "title": {
+        "lt": "Act 1: Twister",
+        "en": "Act 1: Twister"
+      },
+      "skills": [
+        {
+          "gem": "Whirling Slash",
+          "supports": [
+            "Rapid Attacks I",
+            "Rage I"
+          ],
+          "note": {
+            "lt": "Tris kartus vietoje: viesulas auga.",
+            "en": "Three times on the spot: the whirlwind grows."
+          }
+        },
+        {
+          "gem": "Twister",
+          "supports": [
+            "Concentrated Area",
+            "Retreat I"
+          ],
+          "note": {
+            "lt": "Per viesulą. Tai tavo žala.",
+            "en": "Through the whirlwind. This is your damage."
+          }
+        },
+        {
+          "gem": "Frost Bomb",
+          "supports": [],
+          "note": {
+            "lt": "Bosams. Palieka šaltą žemę, iš kurios Twister gauna šalčio žalos.",
+            "en": "For bosses. Leaves cold ground that gives Twister cold damage."
+          }
+        },
+        {
+          "gem": "Skeletal Warrior",
+          "supports": [],
+          "note": {
+            "lt": "Duoda skeptras Rattling Sceptre. Skeletai atitraukia priešus.",
+            "en": "Granted by a Rattling Sceptre. The skeletons draw enemies away."
+          }
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Ietis",
+            "en": "Spear"
+          },
+          "want": {
+            "lt": "Kuo didesnė žala",
+            "en": "As much damage as you can get"
+          },
+          "note": {
+            "lt": "Visą valiutą dėk čia: Twister stiprumas – tavo ietis.",
+            "en": "Spend all your currency here: Twister is as strong as your spear."
+          },
+          "item": "Spear"
+        },
+        {
+          "slot": {
+            "lt": "Skeptras (kita ranka)",
+            "en": "Sceptre (off hand)"
+          },
+          "want": {
+            "lt": "Rattling Sceptre",
+            "en": "Rattling Sceptre"
+          },
+          "note": {
+            "lt": "Vietoj skydo, kai tik rasi.",
+            "en": "Instead of the shield, as soon as you find one."
+          },
+          "item": "Sceptre"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai, pirštinės",
+            "en": "Rings, gloves"
+          },
+          "want": {
+            "lt": "Pridėtinė žala atakoms",
+            "en": "Added damage to attacks"
+          },
+          "note": "",
+          "item": "Ring,Gloves:dex"
+        },
+        {
+          "slot": {
+            "lt": "Batai",
+            "en": "Boots"
+          },
+          "want": {
+            "lt": "Movement Speed",
+            "en": "Movement Speed"
+          },
+          "note": "",
+          "item": "Boots:dex"
+        }
+      ],
+      "notes": {
+        "lt": "1.0 Twister susilpnino. CaptainLance9 dėl to siūlo durklus ar lanką, o Mezuman ir toliau žaidžia su Twister iki Act 3. Čia laikomasi paprastesnio kelio.",
+        "en": "Twister was weakened in 1.0. CaptainLance9 therefore suggests daggers or a bow, while Mezuman still plays Twister up to Act 3. This build keeps to the simpler way."
+      }
+    },
+    {
+      "fromLevel": 14,
+      "toLevel": 30,
+      "title": {
+        "lt": "Act 2: lokys ir pirmas žvėris",
+        "en": "Act 2: the bear and the first beast"
+      },
+      "skills": [
+        {
+          "gem": "Twister",
+          "supports": [
+            "Concentrated Area",
+            "Retreat I",
+            "Elemental Armament I"
+          ],
+          "note": {
+            "lt": "Vis dar pagrindinė žala.",
+            "en": "Still your main damage."
+          }
+        },
+        {
+          "gem": "Whirling Slash",
+          "supports": [
+            "Rapid Attacks I",
+            "Rage I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Barrage",
+          "supports": [
+            "Perpetual Charge"
+          ],
+          "note": {
+            "lt": "Prieš Twister ant boso.",
+            "en": "Before Twister on a boss."
+          }
+        },
+        {
+          "gem": "Wild Protector",
+          "supports": [
+            "Loyalty"
+          ],
+          "note": {
+            "lt": "Po Trial of the Sekhemas. Loyalty: lokys gauna 10% tau skirtos žalos.",
+            "en": "After the Trial of the Sekhemas. Loyalty: the bear takes 10% of the damage meant for you."
+          },
+          "fromLevel": 22
+        },
+        {
+          "gem": "Tame Beast",
+          "supports": [],
+          "note": {
+            "lt": "Pirmas žvėris su Haste arba fizinės žalos aura.",
+            "en": "A first beast with a Haste or physical damage aura."
+          },
+          "fromLevel": 22
+        },
+        {
+          "gem": "Frost Bomb",
+          "supports": [],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Ietis",
+            "en": "Spear"
+          },
+          "want": {
+            "lt": "Kuo didesnė žala",
+            "en": "As much damage as you can get"
+          },
+          "note": "",
+          "item": "Spear"
+        },
+        {
+          "slot": {
+            "lt": "Skeptras (kita ranka)",
+            "en": "Sceptre (off hand)"
+          },
+          "want": {
+            "lt": "Spirit, + Minion Skills",
+            "en": "Spirit, + Minion Skills"
+          },
+          "note": "",
+          "item": "Sceptre"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai",
+            "en": "Body armour"
+          },
+          "want": {
+            "lt": "Evasion, Life",
+            "en": "Evasion, life"
+          },
+          "note": "",
+          "item": "Body Armour:dex"
+        }
+      ],
+      "notes": {
+        "lt": "Auksą taupyk: Act 3 jo prireiks taškams keisti.",
+        "en": "Save your gold: you need it in Act 3 to refund points."
+      }
+    },
+    {
+      "fromLevel": 31,
+      "toLevel": 45,
+      "title": {
+        "lt": "Act 3: beždžionė",
+        "en": "Act 3: the monkey"
+      },
+      "skills": [
+        {
+          "gem": "Tame Beast",
+          "supports": [
+            "Loyalty"
+          ],
+          "note": {
+            "lt": "Pirmas lizdas – Mighty Silverfist. Jam dėk Rapid Attacks I, Rage II ir Feeding Frenzy I. Antras gem'as – žvėriui su Haste aura, jam Loyalty.",
+            "en": "First gem: Mighty Silverfist, with Rapid Attacks I, Rage II and Feeding Frenzy I. Second gem: the beast with the Haste aura, with Loyalty."
+          }
+        },
+        {
+          "gem": "Wild Protector",
+          "supports": [
+            "Loyalty",
+            "Feeding Frenzy I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Freezing Mark",
+          "supports": [
+            "Prolonged Duration I"
+          ],
+          "note": {
+            "lt": "Ant boso.",
+            "en": "On a boss."
+          }
+        },
+        {
+          "gem": "Twister",
+          "supports": [
+            "Concentrated Area",
+            "Retreat I",
+            "Elemental Armament II"
+          ],
+          "note": {
+            "lt": "Kol dar neturi beždžionės.",
+            "en": "Until you have the monkey."
+          }
+        },
+        {
+          "gem": "Whirling Slash",
+          "supports": [
+            "Rapid Attacks I",
+            "Rage I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Wind Dancer",
+          "supports": [],
+          "note": {
+            "lt": "Evasion. 30 Spirit, jei lieka.",
+            "en": "Evasion. 30 Spirit, if you have it left."
+          }
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Skeptras (kita ranka)",
+            "en": "Sceptre (off hand)"
+          },
+          "want": {
+            "lt": "+ Minion Skills, Spirit, žvėrių žala",
+            "en": "+ Minion Skills, Spirit, companion damage"
+          },
+          "note": {
+            "lt": "Nuo čia svarbiausias daiktas.",
+            "en": "From here on your most important item."
+          },
+          "item": "Sceptre"
+        },
+        {
+          "slot": {
+            "lt": "Šalmas",
+            "en": "Helmet"
+          },
+          "want": {
+            "lt": "+ Minion Skills",
+            "en": "+ Minion Skills"
+          },
+          "note": "",
+          "item": "Helmet:dex/int"
+        },
+        {
+          "slot": {
+            "lt": "Ietis",
+            "en": "Spear"
+          },
+          "want": {
+            "lt": "Fizinė žala",
+            "en": "Physical damage"
+          },
+          "note": "",
+          "item": "Spear"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai",
+            "en": "Body armour"
+          },
+          "want": {
+            "lt": "Evasion, Life, atsparumai",
+            "en": "Evasion, life, resistances"
+          },
+          "note": "",
+          "item": "Body Armour:dex"
+        }
+      ],
+      "notes": {
+        "lt": "Du žvėris leidžia Trusted Kinship medyje, lokys neskaičiuojamas. Pasiėmęs beždžionę Twister gali mesti.",
+        "en": "Trusted Kinship on the tree allows two beasts, and the bear does not count. Once you have the monkey you can drop Twister."
+      }
+    },
+    {
+      "fromLevel": 46,
+      "toLevel": 64,
+      "title": {
+        "lt": "Act 4–6: eini ir žiūri",
+        "en": "Act 4–6: walk and watch"
+      },
+      "skills": [
+        {
+          "gem": "Tame Beast",
+          "supports": [
+            "Loyalty",
+            "Minion Mastery"
+          ],
+          "note": {
+            "lt": "Beždžionei: Rapid Attacks II, Rage II, Feeding Frenzy I, Chaos Attunement – be Loyalty. Loyalty ir Meat Shield II dėk aurų žvėriui.",
+            "en": "For the monkey: Rapid Attacks II, Rage II, Feeding Frenzy I, Chaos Attunement, without Loyalty. Put Loyalty and Meat Shield II on the aura beast."
+          }
+        },
+        {
+          "gem": "Wild Protector",
+          "supports": [
+            "Loyalty",
+            "Feeding Frenzy I",
+            "Minion Mastery"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Freezing Mark",
+          "supports": [
+            "Prolonged Duration II",
+            "Eternal Mark"
+          ],
+          "note": {
+            "lt": "Bosams.",
+            "en": "For bosses."
+          }
+        },
+        {
+          "gem": "Wind Dancer",
+          "supports": [],
+          "note": ""
+        },
+        {
+          "gem": "Pain Offering",
+          "supports": [
+            "Prolonged Duration II"
+          ],
+          "note": {
+            "lt": "Bosams: paaukok skeletą, ir žvėrys muša greičiau bei stipriau. Reikia Rattling Sceptre.",
+            "en": "For bosses: sacrifice a skeleton and your beasts hit faster and harder. Needs a Rattling Sceptre."
+          }
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Skeptras (kita ranka)",
+            "en": "Sceptre (off hand)"
+          },
+          "want": {
+            "lt": "Rattling Sceptre su + Minion Skills",
+            "en": "Rattling Sceptre with + Minion Skills"
+          },
+          "note": "",
+          "item": "Sceptre"
+        },
+        {
+          "slot": {
+            "lt": "Šalmas",
+            "en": "Helmet"
+          },
+          "want": {
+            "lt": "+ Minion Skills, Energy Shield",
+            "en": "+ Minion Skills, Energy Shield"
+          },
+          "note": "",
+          "item": "Helmet:dex/int"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas",
+            "en": "Amulet"
+          },
+          "want": {
+            "lt": "+ Minion Skills, Spirit",
+            "en": "+ Minion Skills, Spirit"
+          },
+          "note": "",
+          "item": "Amulet"
+        },
+        {
+          "slot": {
+            "lt": "Ietis",
+            "en": "Spear"
+          },
+          "want": {
+            "lt": "Kuo didesnė fizinė žala",
+            "en": "As much physical damage as you can get"
+          },
+          "note": {
+            "lt": "Svarbi nuo trečio ascendancy.",
+            "en": "Matters from the third ascendancy on."
+          },
+          "item": "Spear"
+        }
+      ],
+      "notes": {
+        "lt": "Feeding Frenzy I čia geriau už II: beveik ta pati žala (30% prieš 35%), bet beždžionė gauna mažiau žalos ir rečiau miršta.",
+        "en": "Feeding Frenzy I beats II here: nearly the same damage (30% against 35%), but the monkey takes less damage and dies less often."
+      }
+    },
+    {
+      "fromLevel": 65,
+      "toLevel": 100,
+      "title": {
+        "lt": "Žemėlapiai: Zekoa",
+        "en": "Maps: Zekoa"
+      },
+      "skills": [
+        {
+          "gem": "Tame Beast",
+          "supports": [
+            "Minion Mastery"
+          ],
+          "note": {
+            "lt": "Zekoa, the Headcrusher: Rapid Attacks II, Rage III, Feeding Frenzy I, Chaos Attunement ir Minion Mastery. Antram žvėriui su Haste aura – Loyalty ir Meat Shield II.",
+            "en": "Zekoa, the Headcrusher: Rapid Attacks II, Rage III, Feeding Frenzy I, Chaos Attunement and Minion Mastery. Loyalty and Meat Shield II for the second beast with a Haste aura."
+          }
+        },
+        {
+          "gem": "Wild Protector",
+          "supports": [
+            "Loyalty",
+            "Hulking Minions",
+            "Feeding Frenzy I",
+            "Minion Mastery"
+          ],
+          "note": {
+            "lt": "Iš arti grasina priešams, ir jie gauna daugiau žalos.",
+            "en": "Intimidates enemies, so they take more damage."
+          }
+        },
+        {
+          "gem": "Freezing Mark",
+          "supports": [
+            "Mark for Death II",
+            "Eternal Mark",
+            "Prolonged Duration II",
+            "Charged Mark"
+          ],
+          "note": {
+            "lt": "Vienintelis mygtukas bosui.",
+            "en": "The only button you need on a boss."
+          }
+        },
+        {
+          "gem": "Pain Offering",
+          "supports": [
+            "Danse Macabre",
+            "Prolonged Duration II"
+          ],
+          "note": {
+            "lt": "Neprivalomas, stipriems bosams.",
+            "en": "Optional, for tough bosses."
+          }
+        },
+        {
+          "gem": "Wind Dancer",
+          "supports": [
+            "Magnified Area II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Ghost Dance",
+          "supports": [
+            "Cooldown Recovery II"
+          ],
+          "note": {
+            "lt": "Kai turi daug Energy Shield ir laisvų 30 Spirit.",
+            "en": "When you have a lot of Energy Shield and 30 Spirit to spare."
+          }
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Skeptras (kita ranka)",
+            "en": "Sceptre (off hand)"
+          },
+          "want": {
+            "lt": "+ Minion Skills, žvėrių Attack Speed ir žala",
+            "en": "+ Minion Skills, companion Attack Speed and damage"
+          },
+          "note": {
+            "lt": "Sylvan's Effigy (78 lygis) leidžia laikyti daugiau skirtingų žvėrių: geriau būriams, silpniau bosui.",
+            "en": "Sylvan's Effigy (level 78) allows more different beasts: better for packs, weaker on a boss."
+          },
+          "item": "Sceptre"
+        },
+        {
+          "slot": {
+            "lt": "Ietis",
+            "en": "Spear"
+          },
+          "want": {
+            "lt": "Tyranny's Grip arba geltona su kuo didesne fizine žala",
+            "en": "Tyranny's Grip, or a rare one with as much physical damage as possible"
+          },
+          "note": "",
+          "item": "Spear"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas",
+            "en": "Amulet"
+          },
+          "want": {
+            "lt": "+ Minion Skills, Spirit",
+            "en": "+ Minion Skills, Spirit"
+          },
+          "note": "",
+          "item": "Amulet"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai",
+            "en": "Body armour"
+          },
+          "want": {
+            "lt": "Evasion ir Energy Shield, 75% atsparumai",
+            "en": "Evasion and Energy Shield, 75% resistances"
+          },
+          "note": "",
+          "item": "Body Armour:dex/int"
+        },
+        {
+          "slot": {
+            "lt": "Šalmas",
+            "en": "Helmet"
+          },
+          "want": {
+            "lt": "+ Minion Skills",
+            "en": "+ Minion Skills"
+          },
+          "note": "",
+          "item": "Helmet:dex/int"
+        }
+      ],
+      "notes": {
+        "lt": "Zekoa gaudyk Rupture arba Riverside žemėlapyje su trimis Tablet, kurios duoda „Unique Monsters have 1 additional Rare Modifier\". Svarbiausias modifikatorius – Extra Crits. Prieš bosą išjunk savo žvėris antrame weapon set'e, kad jie jo nenužudytų anksčiau, nei mesi Tame Beast.",
+        "en": "Catch Zekoa in a Rupture or Riverside map with three Tablets that give \"Unique Monsters have 1 additional Rare Modifier\". The modifier you want most is Extra Crits. Turn your beasts off in the second weapon set before the boss, so they do not kill him before you cast Tame Beast."
+      }
+    }
+  ],
+  "gameVersion": "1.0.0",
+  "tested": false,
+  "passives": [
+    "56651",
+    "35234",
+    "6789",
+    "4313",
+    "28992",
+    "43923",
+    "19104",
+    "29582",
+    "35987",
+    "48401",
+    "61312",
+    "21280",
+    "28050",
+    "63888",
+    "35901",
+    "27500",
+    "11825",
+    "6530",
+    "1448",
+    "54984",
+    "34015",
+    "48116",
+    "2582",
+    "27705",
+    "39495",
+    "46386",
+    "39986",
+    "57933",
+    "16150",
+    "44699",
+    "10315",
+    "41861",
+    "24287",
+    "24786",
+    "30657",
+    "38463",
+    "20952",
+    "28142",
+    "44684",
+    "5191",
+    "17702",
+    "51048",
+    "30910",
+    "18519",
+    "17600",
+    "10041",
+    "32799",
+    "23961",
+    "8791",
+    "34702",
+    "55664",
+    "31826",
+    "63246",
+    "33585",
+    "26432",
+    "20766",
+    "32185",
+    "3665",
+    "52568",
+    "63192",
+    "62096",
+    "28414",
+    "47853",
+    "34201",
+    "24922",
+    "18923",
+    "8789",
+    "16938",
+    "29930",
+    "37266",
+    "47088",
+    "62464",
+    "17854",
+    "15625",
+    "23253",
+    "22811",
+    "48773",
+    "44776",
+    "14539",
+    "38728",
+    "51707",
+    "65091",
+    "3209",
+    "59720",
+    "12893",
+    "65167",
+    "712",
+    "29843",
+    "20831",
+    "64990",
+    "18897",
+    "53185",
+    "32891",
+    "331",
+    "42103",
+    "53272",
+    "2560",
+    "20044",
+    "30736",
+    "52180"
+  ],
+  "ascendancyPassives": [
+    "37769",
+    "62743",
+    "45228",
+    "39887",
+    "21519",
+    "765",
+    "5733",
+    "56489"
+  ],
+  "passiveMilestones": [
+    {
+      "points": 5,
+      "id": "28992",
+      "name": "Primal Instinct"
+    },
+    {
+      "points": 9,
+      "id": "35987",
+      "name": "Blur"
+    },
+    {
+      "points": 19,
+      "id": "1448",
+      "name": "Bond of the Cat"
+    },
+    {
+      "points": 29,
+      "id": "16150",
+      "name": "Inspiring Ally"
+    },
+    {
+      "points": 31,
+      "id": "10315",
+      "name": "Easy Going"
+    },
+    {
+      "points": 32,
+      "id": "41861",
+      "name": "Trusted Kinship"
+    },
+    {
+      "points": 40,
+      "id": "5191",
+      "name": "Bond of the Wolf"
+    },
+    {
+      "points": 47,
+      "id": "32799",
+      "name": "Captivating Companionship"
+    },
+    {
+      "points": 49,
+      "id": "8791",
+      "name": "Sturdy Ally"
+    },
+    {
+      "points": 52,
+      "id": "31826",
+      "name": "Long Distance Relationship"
+    },
+    {
+      "points": 54,
+      "id": "33585",
+      "name": "Unspoken Bond"
+    },
+    {
+      "points": 59,
+      "id": "52568",
+      "name": "Bond of the Owl"
+    },
+    {
+      "points": 63,
+      "id": "47853",
+      "name": "Bond of the Mamba"
+    },
+    {
+      "points": 70,
+      "id": "37266",
+      "name": "Nourishing Ally"
+    },
+    {
+      "points": 71,
+      "id": "47088",
+      "name": "Sic 'Em"
+    },
+    {
+      "points": 73,
+      "id": "17854",
+      "name": "Escape Velocity"
+    },
+    {
+      "points": 76,
+      "id": "22811",
+      "name": "The Wild Cat"
+    },
+    {
+      "points": 81,
+      "id": "51707",
+      "name": "Enhanced Reflexes"
+    },
+    {
+      "points": 84,
+      "id": "59720",
+      "name": "Beastial Skin"
+    },
+    {
+      "points": 87,
+      "id": "712",
+      "name": "Bond of the Ape"
+    },
+    {
+      "points": 89,
+      "id": "20831",
+      "name": "Catlike Agility"
+    },
+    {
+      "points": 92,
+      "id": "53185",
+      "name": "The Winter Owl"
+    },
+    {
+      "points": 95,
+      "id": "42103",
+      "name": "Enduring Deflection"
+    },
+    {
+      "points": 100,
+      "id": "52180",
+      "name": "Trained Deflection"
+    }
+  ]
+}
