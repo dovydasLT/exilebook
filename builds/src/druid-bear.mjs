@@ -18,7 +18,7 @@ export default {
   class: 'Druid',
   ascendancy: 'Shaman',
   checkedOn: '2026-12-20',
-  revision: 1,
+  revision: 2,
   style: 'clear',
   ratings: { boss: 3, clear: 5, safety: 4, ease: 3, budget: 4 },
   bossNote: T(
@@ -49,8 +49,8 @@ export default {
     { who: 'allthings.how', what: T('1.0.0c pataisų sąrašas', 'the list of 1.0.0c fixes'), url: 'https://allthings.how/path-of-exile-2-1-0-0c-patch-notes/' },
   ],
   sourceNote: T(
-    'Etapai, gem\'ai ir medis – iš Ronarray 1.0 planner\'io. Walking Calamity vietoj Execute II dedu Deliberation: jis duoda 20% visada, o ne tik kai priešas baigia mirti. Bosams Furious Slam palieku Heft, nes Cold Attunement perpus sumažintų Walking Calamity duodamą Fire žalą. Lord of the Wilds su Sceptre praleidau: jam reikia brangaus Sceptre. Taškų kelią apskaičiavo programa, žaidime build\'as netikrintas.',
-    'Stages, gems and tree come from Ronarray\'s 1.0 planner. On Walking Calamity I use Deliberation instead of Execute II: it gives 20% all the time, not only when the enemy is nearly dead. On Furious Slam I keep Heft for bosses, because Cold Attunement would halve the Fire damage you gain from Walking Calamity. I left out Lord of the Wilds with a Sceptre, as it needs an expensive Sceptre. This app computed the path; the build has not been tested in game.',
+    'Etapai, gem\'ai ir medis – iš Ronarray 1.0 planner\'io. Walking Calamity vietoj Execute II dedu Deliberation: jis duoda 20% visada, o ne tik kai priešas baigia mirti. Bosams Furious Slam palieku Heft, nes Cold Attunement perpus sumažintų Walking Calamity duodamą Fire žalą. Lord of the Wilds su Sceptre praleidau: jam reikia brangaus Sceptre. Charge Regulation – Ronarray pasirinkimas; iš kur jis ima charges, neradau. Taškų kelią apskaičiavo programa, žaidime build\'as netikrintas.',
+    'Stages, gems and tree come from Ronarray\'s 1.0 planner. On Walking Calamity I use Deliberation instead of Execute II: it gives 20% all the time, not only when the enemy is nearly dead. On Furious Slam I keep Heft for bosses, because Cold Attunement would halve the Fire damage you gain from Walking Calamity. I left out Lord of the Wilds with a Sceptre, as it needs an expensive Sceptre. Charge Regulation is Ronarray\'s choice; I could not find where his charges come from. This app computed the path; the build has not been tested in game.',
   ),
 
   targets: [
@@ -158,7 +158,7 @@ export default {
         S('Maul', ['Rapid Attacks II', 'Rage III', 'Mana Leech']),
         S('Lunar Assault', ['Freeze', 'Elemental Armament II'], T('2 set\'as. Užšaldo, kad Herald of Ice turėtų ką sprogdinti.', 'Set 2. Freezes enemies so Herald of Ice has something to blow up.')),
         S('Herald of Ice', ['Magnified Area II', 'Cold Attunement'], T('30 Spirit vietoj Herald of Ash.', '30 Spirit, replaces Herald of Ash.')),
-        S('Charge Regulation', [], T('30 Spirit. Stiprėja nuo turimų charges.', '30 Spirit. Gets stronger with the charges you hold.')),
+        S('Charge Regulation', [], T('30 Spirit. Veikia tik kol turi charges, o šitas medis jų neduoda. Ronarray jį naudoja, bet nepaaiškina, iš kur charges; to paties klausia ir komentatorius. Jei charges nematai, vietoj jo palik Herald of Ash.', '30 Spirit. It only works while you hold charges, and this tree gives none. Ronarray runs it but does not say where the charges come from; a commenter asks the same. If you see no charges, keep Herald of Ash on instead.')),
         S('Ferocious Roar', ['Raging Cry', 'Tireless']),
       ],
       gear: [

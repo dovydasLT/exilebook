@@ -4,7 +4,7 @@
   "class": "Ranger",
   "ascendancy": "Pathfinder",
   "checkedOn": "2026-12-20",
-  "revision": 1,
+  "revision": 2,
   "style": "clear",
   "ratings": {
     "boss": 4,
@@ -39,8 +39,8 @@
       "en": "Maps, packs: Ravenous Swarm and Repulsion apply poison and Impales on their own, you hold Blade Vortex for a moment and run on."
     },
     {
-      "lt": "Žemėlapiai, bosai: prieik ir spausk Viper's Bite, kol ašmenys sukasi. Kai jie baigiasi, palaikyk Blade Vortex ir ištrauk naujus.",
-      "en": "Maps, bosses: walk up and press Viper's Bite while the blades spin. When they run out, hold Blade Vortex and pull new ones."
+      "lt": "Žemėlapiai, bosai: prieik su besisukančiais ašmenimis (pirmus nuodus uždeda jie ir Ravenous Swarm) ir spausk Viper's Bite. Kai ašmenys baigiasi, palaikyk Blade Vortex ir ištrauk naujus.",
+      "en": "Maps, bosses: walk up with the blades spinning (they and Ravenous Swarm apply the first poison) and press Viper's Bite. When the blades run out, hold Blade Vortex and pull new ones."
     }
   ],
   "weakPoints": [
@@ -65,8 +65,8 @@
       "en": "1.0.0c weakened two helpers: Ravenous Swarms no longer stack on each other, and Shroud no longer resets on kills."
     },
     {
-      "lt": "Jei Blade Vortex lieka be ašmenų, pirmą nuodų dozę vėl turi duoti Viper's Bite ar Ravenous Swarm.",
-      "en": "If Blade Vortex runs out of blades, Viper's Bite or Ravenous Swarm has to apply the first poison again."
+      "lt": "Viper's Bite pats nenuodija: jis tik paverčia jau esamus nuodus. Jei Blade Vortex lieka be ašmenų, pirmą dozę turi duoti Ravenous Swarm arba vienas Viper Strike. Be Ravenous Swarm apsieina tik brangus jewel Pale Sovereign's Demand.",
+      "en": "Viper's Bite does not poison by itself: it only converts poison that is already there. If Blade Vortex runs out of blades, Ravenous Swarm or one Viper Strike has to apply the first dose. Only the expensive Pale Sovereign's Demand jewel lets you drop Ravenous Swarm."
     }
   ],
   "credits": [
@@ -104,8 +104,8 @@
     }
   ],
   "sourceNote": {
-    "lt": "Pagrindas – Ky gidas. Skirtumas: jis pirma ima Brew Concoction (Acidic Concoction), vėliau jį meta. Pagal gem'ų aprašymus Viper's Bite nuo 31 lygio nuodus paverčia lygiai taip pat, todėl čia iškart imamas Overwhelming Toxicity ir nieko nereikia keisti. Žaidime build'as neišbandytas, Weapon Set taškai sudėti į vieną eilę.",
-    "en": "Based on Ky's guide. One difference: he takes Brew Concoction (Acidic Concoction) and drops it later. By the gem texts Viper's Bite converts poison in exactly the same way from level 31, so here you take Overwhelming Toxicity right away and refund nothing. The build has not been tested in game, and Weapon Set points are folded into one line."
+    "lt": "Pagrindas – Ky gidas. Skirtumas: jis pirma ima Brew Concoction (Acidic Concoction), vėliau jį meta. Pagal gem'ų aprašymus Viper's Bite nuo 31 lygio nuodus paverčia lygiai taip pat, todėl čia iškart imamas Overwhelming Toxicity ir nieko nereikia keisti. Gruodžio 20 d. Ky gide atsirado „BV Step 3\" su jewel Pale Sovereign's Demand ir batais su Decompose – čia jo nėra, nes jis pats jį vadina nebaigtu. Žaidime build'as neišbandytas, Weapon Set taškai sudėti į vieną eilę.",
+    "en": "Based on Ky's guide. One difference: he takes Brew Concoction (Acidic Concoction) and drops it later. By the gem texts Viper's Bite converts poison in exactly the same way from level 31, so here you take Overwhelming Toxicity right away and refund nothing. On 20 December Ky added a \"BV Step 3\" with the Pale Sovereign's Demand jewel and Decompose boots; it is left out here because he still calls it work in progress. The build has not been tested in game, and Weapon Set points are folded into one line."
   },
   "ascendancySteps": [
     {
@@ -200,8 +200,8 @@
       "en": "Second ascendancy: Enduring Elixirs."
     },
     "G5_8_2": {
-      "lt": "The Blighted: +40 Spirit. Įsijunk Ravenous Swarm.",
-      "en": "The Blighted: +40 Spirit. Turn on Ravenous Swarm."
+      "lt": "The Blighted: +40 Spirit. Įsijunk Jagged Edge.",
+      "en": "The Blighted: +40 Spirit. Turn on Jagged Edge."
     }
   },
   "stages": [
@@ -514,7 +514,19 @@
           "supports": [
             "Prolonged Duration I"
           ],
-          "note": ""
+          "note": {
+            "lt": "30 Spirit.",
+            "en": "30 Spirit."
+          }
+        },
+        {
+          "gem": "Jagged Edge",
+          "supports": [],
+          "note": {
+            "lt": "Po The Blighted (Act 5, +40 Spirit). Ištraukti Impale prideda fizinės žalos tavo smūgiams. 30 Spirit.",
+            "en": "After The Blighted (Act 5, +40 Spirit). Extracted Impales add physical damage to your melee hits. 30 Spirit."
+          },
+          "fromLevel": 58
         }
       ],
       "gear": [

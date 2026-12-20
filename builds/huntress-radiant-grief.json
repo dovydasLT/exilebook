@@ -4,7 +4,7 @@
   "class": "Huntress",
   "ascendancy": "Ritualist",
   "checkedOn": "2026-12-20",
-  "revision": 2,
+  "revision": 3,
   "style": "boss",
   "ratings": {
     "boss": 5,
@@ -57,8 +57,8 @@
       "en": "An interrupted Incinerate starts over. That is why the tree has Unwavering Stance: a boss can no longer interrupt you with a light stun."
     },
     {
-      "lt": "Daliai žaidėjų Radiance padega tik po to, kai jie gauna smūgį. KallTorak patarimas: nusiimk diržą, šalmą ir amuletą ir užsidėk iš naujo.",
-      "en": "For some players Radiance only ignites after they get hit. KallTorak's tip: take off the belt, helmet and amulet and put them back on."
+      "lt": "Daliai žaidėjų Radiance padega tik po to, kai jie gauna smūgį. KallTorak patarimas: nusiimk diržą, šalmą ir amuletą ir užsidėk iš naujo, o jei nepadeda – vietoj Searing Flame įdėk Scouring Flame. Gruodžio 20 d. komentaruose dar buvo žaidėjų, kuriems nepadėjo niekas.",
+      "en": "For some players Radiance only ignites after they get hit. KallTorak's tip: take off the belt, helmet and amulet and put them back on, and if that fails swap Searing Flame for Scouring Flame. On 20 December some players in the comments still said nothing helped."
     },
     {
       "lt": "Keliems žaidėjams Incinerate išmetė iš žaidimo. Tada naudok Flameblast – jis silpnesnis.",

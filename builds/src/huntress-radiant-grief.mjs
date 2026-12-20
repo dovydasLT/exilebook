@@ -21,7 +21,7 @@ export default {
   class: 'Huntress',
   ascendancy: 'Ritualist',
   checkedOn: '2026-12-20',
-  revision: 2,
+  revision: 3,
   style: 'boss',
   ratings: { boss: 5, clear: 5, safety: 4, ease: 4, budget: 3 },
   bossNote: T(
@@ -43,7 +43,7 @@ export default {
     T('Act 1 žaidi su kardu, o prieš bosus build\'as silpnas iki Act 3.', 'Act 1 is played with a sword, and against bosses the build is weak until Act 3.'),
     T('Amuletas Fireflower tau smogia ugnimi kaskart, kai ką nors padegi. Be 75%+ ugnies atsparumo ir daug armour jis tave nužudys dideliame būryje.', 'The Fireflower amulet hits you with fire every time you ignite something. Without 75%+ fire resistance and a lot of armour it will kill you in a big pack.'),
     T('Nutrauktas Incinerate pradeda iš naujo. Todėl medyje yra Unwavering Stance: bosas tavęs nebepertraukia smūgiu.', 'An interrupted Incinerate starts over. That is why the tree has Unwavering Stance: a boss can no longer interrupt you with a light stun.'),
-    T('Daliai žaidėjų Radiance padega tik po to, kai jie gauna smūgį. KallTorak patarimas: nusiimk diržą, šalmą ir amuletą ir užsidėk iš naujo.', 'For some players Radiance only ignites after they get hit. KallTorak\'s tip: take off the belt, helmet and amulet and put them back on.'),
+    T('Daliai žaidėjų Radiance padega tik po to, kai jie gauna smūgį. KallTorak patarimas: nusiimk diržą, šalmą ir amuletą ir užsidėk iš naujo, o jei nepadeda – vietoj Searing Flame įdėk Scouring Flame. Gruodžio 20 d. komentaruose dar buvo žaidėjų, kuriems nepadėjo niekas.', 'For some players Radiance only ignites after they get hit. KallTorak\'s tip: take off the belt, helmet and amulet and put them back on, and if that fails swap Searing Flame for Scouring Flame. On 20 December some players in the comments still said nothing helped.'),
     T('Keliems žaidėjams Incinerate išmetė iš žaidimo. Tada naudok Flameblast – jis silpnesnis.', 'Incinerate crashed the game for a few players. If so, use Flameblast, which is weaker.'),
     T('Pilna versija, kuri stovėdama atlaiko Tier 16 Simulacrum, yra brangi. Žemėlapiams iki T15 jos nereikia.', 'The full version that can stand still in a Tier 16 Simulacrum is expensive. You do not need it for maps up to T15.'),
   ],

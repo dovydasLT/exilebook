@@ -4,7 +4,7 @@
   "class": "Monk",
   "ascendancy": "Acolyte of Chayula",
   "checkedOn": "2026-12-20",
-  "revision": 1,
+  "revision": 2,
   "style": "boss",
   "ratings": {
     "boss": 5,
@@ -124,8 +124,8 @@
     }
   ],
   "sourceNote": {
-    "lt": "Decay skaičiai – iš žaidimo duomenų: 20 lygio Herald of Chayula duoda 108 Decay už pataikymą, o sprogimas daro 1 žalos už kiekvieną Decay. Su šito medžio Decay taškais išeina apie 318 už pataikymą. Bosams pakeičiau Herald of Chayula support'us: kai sąlygos tenkinamos, mano rinkinys duoda ×3,4, Moxsy – ×2,8, ir nereikia Lineage gem'o. Ignite dalį išėmiau, nes jai reikia Blackflame. Žaidime build'as netikrintas.",
-    "en": "The Decay numbers come from the game data: Herald of Chayula at level 20 gives 108 Decay per hit, and the explosion deals 1 damage per Decay. With the Decay points in this tree that is about 318 per hit. I changed the Herald of Chayula supports for bosses: when the conditions are met my set gives ×3.4 against ×2.8 for Moxsy's, and it needs no Lineage gem. I left out the Ignite part because it needs Blackflame. The build has not been tested in game."
+    "lt": "Decay skaičiai – iš žaidimo duomenų: 20 lygio Herald of Chayula duoda 108 Decay už pataikymą, o sprogimas daro 1 žalos už kiekvieną Decay. Su šito medžio Decay taškais išeina apie 318 už pataikymą. Bosams pakeičiau Herald of Chayula support'us: kai sąlygos tenkinamos, mano rinkinys duoda ×3,4, Moxsy – ×2,8, ir nereikia Lineage gem'o. Ignite dalį išėmiau, nes jai reikia Blackflame. Nuo Act 3 vietoj Jagged Edge dedu War Banner: Jagged Edge stiprina tik melee smūgius. Nuo 1.0.0c Dreamer's Wrath turi 0,6 s atakos laiką (maxdps.com). Žaidime build'as netikrintas.",
+    "en": "The Decay numbers come from the game data: Herald of Chayula at level 20 gives 108 Decay per hit, and the explosion deals 1 damage per Decay. With the Decay points in this tree that is about 318 per hit. I changed the Herald of Chayula supports for bosses: when the conditions are met my set gives ×3.4 against ×2.8 for Moxsy's, and it needs no Lineage gem. I left out the Ignite part because it needs Blackflame. From Act 3 I use War Banner instead of Jagged Edge, which only boosts melee hits. Since 1.0.0c Dreamer's Wrath has a 0.6 s attack time (maxdps.com). The build has not been tested in game."
   },
   "ascendancySteps": [
     {
@@ -403,7 +403,10 @@
           "supports": [
             "Prolonged Duration I"
           ],
-          "note": ""
+          "note": {
+            "lt": "Stiprina tik melee smūgius, tokius kaip Viper Strike. Whirling Blades ir Decay jis nieko neduoda.",
+            "en": "Only boosts melee hits such as Viper Strike. It does nothing for Whirling Blades or Decay."
+          }
         }
       ],
       "gear": [
@@ -523,11 +526,14 @@
           "note": ""
         },
         {
-          "gem": "Jagged Edge",
+          "gem": "War Banner",
           "supports": [
             "Prolonged Duration I"
           ],
-          "note": ""
+          "note": {
+            "lt": "30 Spirit vietoj Jagged Edge, kuris stiprina tik melee smūgius. Statyk prieš bosą: 25% Attack Speed reiškia daugiau peilių.",
+            "en": "30 Spirit, replaces Jagged Edge, which only boosts melee hits. Place it before a boss: 25% Attack Speed means more knives."
+          }
         },
         {
           "gem": "Ghost Dance",
@@ -666,8 +672,8 @@
             "Prolonged Duration II"
           ],
           "note": {
-            "lt": "30 Spirit vietoj Jagged Edge. Statyk prieš bosą.",
-            "en": "30 Spirit, replaces Jagged Edge. Place it before a boss."
+            "lt": "30 Spirit. Statyk prieš bosą.",
+            "en": "30 Spirit. Place it before a boss."
           }
         },
         {
@@ -965,8 +971,8 @@
         }
       ],
       "notes": {
-        "lt": "Tolesnis žingsnis – Jungroan Ignite versija su Blackflame. Ji brangi ir prašo kito medžio.",
-        "en": "The next step is Jungroan's Ignite version with Blackflame. It is expensive and needs a different tree."
+        "lt": "Tolesnis žingsnis – Jungroan Wildfire Crit versija: Ignite su Blackflame, vietoj Archon of Chayula – Weaving Fire, kitas medis. Ji brangi. Moxsy gruodžio 17 d. versijoje (pagal KamiLabs) po vieno Whirling Blades laikomas Blade Vortex, bet jai reikia Winter's Bite.",
+        "en": "The next step is Jungroan's Wildfire Crit version: Ignite with Blackflame, Weaving Fire instead of Archon of Chayula, and a different tree. It is expensive. Moxsy's December 17 version (per KamiLabs) holds Blade Vortex after one Whirling Blades pass, but it needs Winter's Bite."
       }
     }
   ],

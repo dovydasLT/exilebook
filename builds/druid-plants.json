@@ -4,7 +4,7 @@
   "class": "Druid",
   "ascendancy": "Oracle",
   "checkedOn": "2026-12-20",
-  "revision": 1,
+  "revision": 2,
   "style": "boss",
   "ratings": {
     "boss": 4,
@@ -112,8 +112,8 @@
     }
   ],
   "sourceNote": {
-    "lt": "Gem'ai, medis ir etapai – iš Raxxanterax 1.0 gidų. Bosams vieną support'ą keičiu: Ravenous Swarm laužo boso Armour, todėl Entangle ir Thrashing Vines gauna Exploit Weakness. Pagal gem'ų skaičius Entangle tada ×2,2 vietoj ×1,5, Thrashing Vines – ×2,8 vietoj ×2,0, bet tik kol Armour sulaužytas. Ravenous Swarm dedu tik tuos support'us, kuriuos patvirtina žaidimo duomenys, o autoriaus variantą rasi pastabose. Taškų kelią apskaičiavo programa, žaidime build'as netikrintas.",
-    "en": "Gems, tree and stages come from Raxxanterax's 1.0 guides. I change one support for bosses: Ravenous Swarm breaks the boss's Armour, so Entangle and Thrashing Vines get Exploit Weakness. By the gem numbers Entangle is then ×2.2 instead of ×1.5 and Thrashing Vines ×2.8 instead of ×2.0, but only while the Armour is broken. On Ravenous Swarm I list only supports the game data confirms; the author's choice is in the notes. This app computed the path; the build has not been tested in game."
+    "lt": "Gem'ai, medis ir etapai – iš Raxxanterax 1.0 gidų (endgame gidas atnaujintas gruodžio 19 d.). Ankstesnėje versijoje čia buvo Exploit Weakness ant Entangle ir Thrashing Vines – išėmiau. Jis sulaužytą Armour sunaudoja, tad bonusą gauna tik vienas smūgis, o augalai muša daug smulkių smūgių. Raxxanterax jį deda tik brangiausioje versijoje ir tik į Thrashing Vines, kai Entangle su Uul-Netol's Embrace Armour laužo be perstojo. Dabar abu rinkiniai kaip jo Endgame versijoje, tik Entangle vietoj Corrosion gauna Rapid Casting II: Corrosion reikia nuodų, o jų šitas medis neduoda. Ravenous Swarm dedu tik tuos support'us, kuriuos patvirtina žaidimo duomenys, o autoriaus variantą rasi pastabose. Taškų kelią apskaičiavo programa, žaidime build'as netikrintas.",
+    "en": "Gems, tree and stages come from Raxxanterax's 1.0 guides (the endgame guide was updated on December 19). An earlier version of this page had Exploit Weakness on Entangle and Thrashing Vines; I took it out. It uses up the broken Armour, so only one hit gets the bonus, and plants deal many small hits. Raxxanterax uses it only in his most expensive version and only on Thrashing Vines, where Entangle with Uul-Netol's Embrace keeps breaking Armour. Both sets now match his Endgame version, except that Entangle gets Rapid Casting II instead of Corrosion: Corrosion needs poison, which this tree does not give. On Ravenous Swarm I list only supports the game data confirms; the author's choice is in the notes. This app computed the path; the build has not been tested in game."
   },
   "ascendancySteps": [
     {
@@ -577,11 +577,11 @@
           "gem": "Thunderstorm",
           "supports": [
             "Magnified Area II",
-            "Shock"
+            "Efficiency II"
           ],
           "note": {
-            "lt": "Cast on Critical viduje, kartu su savo support'ais.",
-            "en": "Inside Cast on Critical, together with its supports."
+            "lt": "Cast on Critical viduje, kartu su savo support'ais. Su Screamcatcher audra nebegali uždėti Shock, todėl vietoj Shock – Efficiency II. Be Screamcatcher palik Shock.",
+            "en": "Inside Cast on Critical, together with its supports. With Screamcatcher the storm can no longer Shock, so Efficiency II replaces Shock. Without Screamcatcher keep Shock."
           }
         },
         {
@@ -667,11 +667,11 @@
             "Heft",
             "Physical Mastery",
             "Brutality II",
-            "Exploit Weakness"
+            "Rapid Casting II"
           ],
           "note": {
-            "lt": "Exploit Weakness veikia tik į sulaužytą Armour. Kol neturi Ravenous Swarm, vietoj jo dėk Rapid Casting II.",
-            "en": "Exploit Weakness only works on broken Armour. Until you run Ravenous Swarm, use Rapid Casting II instead."
+            "lt": "Brutality II tinka, kai ant ginklo nėra „Damage as Extra\". Jei yra, vietoj jo dėk Zenith II.",
+            "en": "Brutality II fits when your weapon has no \"Damage as Extra\". If it has, use Zenith II instead."
           }
         },
         {
@@ -681,11 +681,11 @@
             "Heft",
             "Physical Mastery",
             "Brutality II",
-            "Exploit Weakness"
+            "Rapid Casting II"
           ],
           "note": {
-            "lt": "Vienas kartas kas tris Entangle.",
-            "en": "Once for every three Entangle casts."
+            "lt": "Vienas kartas kas tris Entangle. Exploit Weakness čia verta dėti tik turint Uul-Netol's Embrace (Lineage) ant Entangle – taip daro Raxxanterax brangiausioje versijoje.",
+            "en": "Once for every three Entangle casts. Exploit Weakness is only worth it here once Entangle has Uul-Netol's Embrace (Lineage), as in Raxxanterax's most expensive version."
           }
         },
         {

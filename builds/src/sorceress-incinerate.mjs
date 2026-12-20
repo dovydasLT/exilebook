@@ -17,7 +17,7 @@ export default {
   class: 'Sorceress',
   ascendancy: 'Chronomancer',
   checkedOn: '2026-12-20',
-  revision: 1,
+  revision: 2,
   style: 'boss',
   ratings: { boss: 5, clear: 3, safety: 4, ease: 2, budget: 3 },
   bossNote: T(
@@ -42,13 +42,14 @@ export default {
     T('Iki Time Freeze (paskutinis ascendancy) boso sustabdyti negali. Iki tol jį užšaldyk su Ice Nova.', 'Until Time Freeze (the last ascendancy) you cannot stop a boss. Freeze it with Ice Nova until then.'),
     T('Frostflame Nova ir Powered by Verisium brangsta: gruodžio 20 d. vienas žaidėjas rašė apie 3–5 Divine už kiekvieną.', 'Frostflame Nova and Powered by Verisium keep getting more expensive: on December 20 one player wrote 3–5 Divines each.'),
     T('Time Freeze kaskart trumpėja perpus, jei tą patį bosą stabdai dažniau nei kas 30 sekundžių.', 'Time Freeze lasts half as long each time you use it on the same boss within 30 seconds.'),
-    T('Su Fireflower pats gauni Fire žalos uždegdamas priešus. Be recoup ir Sacrosanctum ji pavojinga.', 'With Fireflower you take fire damage whenever you ignite enemies. Without recoup and Sacrosanctum it is dangerous.'),
+    T('Su Fireflower pats gauni Fire žalos uždegdamas priešus. Be recoup ir Sacrosanctum ji pavojinga: Ignatius pataria turėti apie 60% recoup. Phased Form čia nepadeda – PaintMasterPoE rašo, kad jis veikia tik priešų smūgiams.', 'With Fireflower you take fire damage whenever you ignite enemies. Without recoup and Sacrosanctum it is dangerous: Ignatius advises about 60% recoup. Phased Form does not help here: PaintMasterPoE writes that it only works on enemy hits.'),
     T('Būrius valo lėčiau už bosus. Greitas variantas, autoriaus skaičiavimu, kainuoja 100+ Divine.', 'It clears packs slower than it kills bosses. The fast version costs 100+ Divines by the author\'s count.'),
   ],
   credits: [
     { who: 'Ignatius', what: T("visas build'as: etapai, gem'ai, medis, bosų rotacija", 'the whole build: stages, gems, tree, boss rotation'), url: 'https://mobalytics.gg/poe-2/builds/incinerate-frostflame-nova-oil-grenade-chronomancer' },
     { who: 'Ignatius (YouTube)', what: T('Arbiter of Divinity su pigia įranga, mechanikų paaiškinimas', 'Arbiter of Divinity on cheap gear, how the mechanics work'), url: 'https://www.youtube.com/watch?v=5sg3xBanwjY' },
     { who: 'GL1TCH3D', what: T('tas pats Time Freeze ir Incinerate derinys Sekhemas bosams', 'the same Time Freeze and Incinerate combo for Sekhemas bosses'), url: 'https://mobalytics.gg/poe-2/profile/gl1tch3d/builds/1-0-sekh-carry-chrono-incinerate' },
+    { who: 'PaintMasterPoE', what: T('Phased Form veikia tik priešų smūgiams', 'Phased Form only works on enemy hits'), url: 'https://mobalytics.gg/poe-2/builds/paintmaster-lich-comet-recoup' },
     { who: 'PoE2DB', what: T("gem'ų kategorijos ir daiktų lygiai", 'gem categories and item levels'), url: 'https://poe2db.tw/us/Scouring_Flame' },
   ],
   sourceNote: T(

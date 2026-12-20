@@ -12,6 +12,8 @@ const AMULET = T('Amuletas', 'Amulet');
 const ARMOUR = T('Šarvai', 'Body armour');
 const BOOTS = T('Batai', 'Boots');
 const RINGS = T('Žiedai, pirštinės', 'Rings, gloves');
+const MAINHAND = T('Pagrindinė ranka', 'Main hand');
+const GLOVES = T('Pirštinės', 'Gloves');
 
 export default {
   id: 'huntress-monkey',
@@ -19,12 +21,12 @@ export default {
   class: 'Huntress',
   ascendancy: 'Spirit Walker',
   checkedOn: '2026-12-20',
-  revision: 1,
+  revision: 2,
   style: 'allround',
   ratings: { boss: 4, clear: 3, safety: 4, ease: 5, budget: 4 },
   bossNote: T(
-    'Bosą muša tavo prijaukinta beždžionė, o tu tik uždedi Freezing Mark ir vengi smūgių. Mezuman įveikė Arbiter of Ash 84 lygyje, savo žodžiais, su maždaug 1 Divine vertės daiktais, o Dexykai tuo pačiu ascendancy be vargo ėjo per bosus Hardcore SSF. Tikslaus laiko nei vienas neskelbia.',
-    'Your tamed monkey hits the boss while you only apply Freezing Mark and dodge. Mezuman beat the Arbiter of Ash at level 84 with, in his words, about 1 Divine worth of gear, and Dexykai walked through bosses with the same ascendancy in Hardcore SSF. Neither gives an exact time.',
+    'Bosą muša tavo prijaukinta beždžionė, o tu tik uždedi Freezing Mark ir vengi smūgių. Mezuman įveikė Arbiter of Ash 84 lygyje, savo žodžiais, su maždaug 1 Divine vertės daiktais, o Dexykai tuo pačiu ascendancy be vargo ėjo per bosus Hardcore SSF. Tikslaus laiko nei vienas neskelbia. poe.ninja gruodžio 20 d.: iš 3174 Spirit Walker 79% laiko Zekoa.',
+    'Your tamed monkey hits the boss while you only apply Freezing Mark and dodge. Mezuman beat the Arbiter of Ash at level 84 with, in his words, about 1 Divine worth of gear, and Dexykai walked through bosses with the same ascendancy in Hardcore SSF. Neither gives an exact time. poe.ninja on 20 December: of 3,174 Spirit Walkers 79% run Zekoa.',
   ),
   summary: T(
     'Prisijaukini Act 3 bosą Mighty Silverfist ir jis kariauja už tave. Kampanijos pradžioje muši pats su Twister, vėliau beveik nieko nespaudi.',
@@ -51,18 +53,20 @@ export default {
     { who: 'CaptainLance9', what: T('1.0 pakeitimai, žvėrių modifikatoriai, vėlyvi daiktai', '1.0 changes, beast modifiers, late gear'), url: 'https://mobalytics.gg/poe-2/builds/spirit-walker-beast-master' },
     { who: 'imortilize', what: T('kampanijos eiga, pasyvų medis, Spirit', 'campaign route, passive tree, Spirit'), url: 'https://mobalytics.gg/poe-2/builds/companion-huntress-league-starter' },
     { who: 'Maxroll', what: T('ascendancy eilė, Zekoa modifikatoriai, Idolatry kaina', 'ascendancy order, Zekoa modifiers, the cost of Idolatry'), url: 'https://maxroll.gg/poe2/build-guides/minion-army-spirit-walker-build-guide' },
+    { who: 'poe.ninja', what: T('ką laiko Spirit Walker lyderių lentelėje: dvirankė kuoka, Treefingers, Giant\'s Blood (2026-12-20)', 'what Spirit Walkers on the ladder use: two-handed mace, Treefingers, Giant\'s Blood (2026-12-20)'), url: 'https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Spirit+Walker' },
+    { who: 'PoE2DB', what: T('Treefingers ir Chober Chaber savybės', 'the stats of Treefingers and Chober Chaber'), url: 'https://poe2db.tw/us/Treefingers' },
     { who: 'Dexykai (YouTube)', what: T('Spirit Walker Hardcore SSF prieš bosus', 'Spirit Walker against bosses in Hardcore SSF'), url: 'https://www.youtube.com/watch?v=zO8QdcXGKyc' },
   ],
   sourceNote: T(
-    'Skill\'ai iš Mezuman ir imortilize gidų, medis – daugiausia imortilize kryptis, taškų kelią suskaičiavo programa. Žvėrių žalos žaidimo duomenyse nėra, todėl jos patikrinti negalėjau. Support\'ai (Rapid Attacks, Rage, Feeding Frenzy, Chaos Attunement) prie Tame Beast tinka tik jau pagavus žvėrį, kai gem\'as tampa jo gem\'u. Žaidime neišbandyta.',
-    'Skills come from the guides of Mezuman and imortilize, the tree mostly follows imortilize, and the app computed the path. The game data has no damage numbers for beasts, so I could not check them. The supports (Rapid Attacks, Rage, Feeding Frenzy, Chaos Attunement) only fit Tame Beast once you have caught a beast and the gem turns into that beast. Not tested in game.',
+    'Skill\'ai iš Mezuman ir imortilize gidų, medis – daugiausia imortilize kryptis, taškų kelią suskaičiavo programa. Žvėrių žalos žaidimo duomenyse nėra, todėl jos patikrinti negalėjau. Support\'ai (Rapid Attacks, Rage, Feeding Frenzy, Chaos Attunement) prie Tame Beast tinka tik jau pagavus žvėrį, kai gem\'as tampa jo gem\'u. Žemėlapių ginklas (dvirankė kuoka, Treefingers, Giant\'s Blood) – iš poe.ninja lentelės ir Mezuman „Midgame" varianto. Žaidime neišbandyta.',
+    'Skills come from the guides of Mezuman and imortilize, the tree mostly follows imortilize, and the app computed the path. The game data has no damage numbers for beasts, so I could not check them. The supports (Rapid Attacks, Rage, Feeding Frenzy, Chaos Attunement) only fit Tame Beast once you have caught a beast and the gem turns into that beast. The weapon for maps (two-handed mace, Treefingers, Giant\'s Blood) comes from the poe.ninja ladder and Mezuman\'s "Midgame" variant. Not tested in game.',
   ),
 
   targets: [
     'Primal Instinct', 'Blur', 'Bond of the Cat', 'Easy Going', 'Trusted Kinship', 'Inspiring Ally', 'Bond of the Wolf',
     'Captivating Companionship', 'Sturdy Ally', 'Long Distance Relationship', 'Unspoken Bond', 'Bond of the Owl',
     'Bond of the Mamba', 'Nourishing Ally', "Sic 'Em", 'Escape Velocity', 'The Wild Cat', 'Enhanced Reflexes',
-    'Beastial Skin', 'Bond of the Ape', 'Catlike Agility', 'The Winter Owl', 'Enduring Deflection', 'Trained Deflection',
+    'Beastial Skin', 'Bond of the Ape', "Giant's Blood", 'Catlike Agility', 'The Winter Owl', 'Enduring Deflection', 'Trained Deflection',
   ],
   ascendancyTargets: ['Wild Protector', 'The Natural Order', "The Mórrigan's Balance", 'Idolatry'],
   ascendancySteps: [
@@ -71,7 +75,7 @@ export default {
     { node: 'The Natural Order', choice: '', when: T('Trial of Chaos, Act 3', 'Trial of Chaos, Act 3'),
       why: T('Gali prisijaukinti Unique bosą. Nuo čia prasideda tikras build\'as.', 'You can tame a Unique boss. This is where the real build starts.') },
     { node: "The Mórrigan's Balance", choice: '', when: T('Bandymas po kampanijos', 'Trial after the campaign'),
-      why: T('Žvėrys gauna 60% tavo ieties žalos. Nuo tada ieškok ieties su kuo didesne fizine žala. (Kai kurie gidai dar rašo senu pavadinimu The Catha\'s Balance.)', 'Companions gain 60% of your spear\'s damage. From then on look for a spear with as much physical damage as possible. (Some guides still use the old name, The Catha\'s Balance.)') },
+      why: T('Žvėrys gauna 60% tavo pagrindinės rankos ginklo žalos. Nuo tada svarbi jo fizinė žala: iš pradžių ietis, žemėlapiuose – dvirankė kuoka. (Kai kurie gidai dar rašo senu pavadinimu The Catha\'s Balance.)', 'Companions gain 60% of your main-hand weapon\'s damage. From then on its physical damage matters: a spear at first, a two-handed mace in maps. (Some guides still use the old name, The Catha\'s Balance.)') },
     { node: 'Idolatry', choice: '', when: T('Paskutinis bandymas', 'The last trial'),
       why: T('Už kiekvieną Idol daiktuose žvėrys daro 10% daugiau žalos, bet kiekvienas kitas augment atima 4% atsparumų. Imk tik turėdamas Idol\'ų ir atsparumų atsargą – Maxroll kitu atveju pataria neimti.', 'Companions deal 10% increased damage per Idol in your gear, but every other augment costs 4% resistances. Take it only with Idols and spare resistances. Otherwise Maxroll advises against it.') },
   ],
@@ -174,8 +178,8 @@ export default {
     {
       fromLevel: 65, toLevel: 100, title: T('Žemėlapiai: Zekoa', 'Maps: Zekoa'),
       skills: [
-        S('Tame Beast', ['Minion Mastery'], T('Zekoa, the Headcrusher: Rapid Attacks II, Rage III, Feeding Frenzy I, Chaos Attunement ir Minion Mastery. Antram žvėriui su Haste aura – Loyalty ir Meat Shield II.', 'Zekoa, the Headcrusher: Rapid Attacks II, Rage III, Feeding Frenzy I, Chaos Attunement and Minion Mastery. Loyalty and Meat Shield II for the second beast with a Haste aura.')),
-        S('Wild Protector', ['Loyalty', 'Hulking Minions', 'Feeding Frenzy I', 'Minion Mastery'], T('Iš arti grasina priešams, ir jie gauna daugiau žalos.', 'Intimidates enemies, so they take more damage.')),
+        S('Tame Beast', ['Minion Mastery'], T('Zekoa, the Headcrusher: Rapid Attacks II, Rage III, Feeding Frenzy I, Chaos Attunement ir Minion Mastery. Antram žvėriui su Haste aura – Loyalty ir Meat Shield II. Lentelėje 90% deda Feeding Frenzy II: pereik prie jo, kai beždžionė nebemiršta.', 'Zekoa, the Headcrusher: Rapid Attacks II, Rage III, Feeding Frenzy I, Chaos Attunement and Minion Mastery. Loyalty and Meat Shield II for the second beast with a Haste aura. On the ladder 90% use Feeding Frenzy II: move to it once the monkey stops dying.')),
+        S('Wild Protector', ['Rapid Attacks II', 'Rage III', 'Feeding Frenzy I', 'Hulking Minions', 'Minion Mastery'], T('Lokys irgi daro rimtą žalą, todėl jam tie patys žalos support\'ai kaip beždžionei – taip daro ir Mezuman, ir lentelė. Jo riaumojimas uždeda Intimidate.', 'The bear deals real damage too, so it gets the same damage supports as the monkey, as Mezuman and the ladder do. Its roar Intimidates enemies.')),
         S('Freezing Mark', ['Mark for Death II', 'Eternal Mark', 'Prolonged Duration II', 'Charged Mark'], T('Vienintelis mygtukas bosui.', 'The only button you need on a boss.')),
         S('Pain Offering', ['Danse Macabre', 'Prolonged Duration II'], T('Neprivalomas, stipriems bosams.', 'Optional, for tough bosses.')),
         S('Wind Dancer', ['Magnified Area II'], ''),
@@ -183,7 +187,8 @@ export default {
       ],
       gear: [
         G(SCEPTRE, 'Sceptre', T('+ Minion Skills, žvėrių Attack Speed ir žala', '+ Minion Skills, companion Attack Speed and damage'), T('Sylvan\'s Effigy (78 lygis) leidžia laikyti daugiau skirtingų žvėrių: geriau būriams, silpniau bosui.', 'Sylvan\'s Effigy (level 78) allows more different beasts: better for packs, weaker on a boss.')),
-        G(SPEAR, 'Spear', T('Tyranny\'s Grip arba geltona su kuo didesne fizine žala', 'Tyranny\'s Grip, or a rare one with as much physical damage as possible')),
+        G(MAINHAND, 'Two Hand Mace,Spear', T('Dvirankė kuoka su kuo didesne fizine žala; iki tol – ietis', 'A two-handed mace with as much physical damage as possible; a spear until then'), T('poe.ninja: 84% Spirit Walker laiko dvirankę kuoką su skeptru. Tam reikia Giant\'s Blood medyje (maždaug 99-as taškas): kuoka telpa į vieną ranką, bet ginklo reikalavimai patrigubėja. Mezuman ima Chober Chaber (+2–3 Minion Skills, +50 Spirit) – jam reikia daug Intelligence. Kol neturi kuokos ir Treefingers, Giant\'s Blood neimk: jis patrigubins ir ieties reikalavimus.', 'poe.ninja: 84% of Spirit Walkers hold a two-handed mace with a sceptre. That needs Giant\'s Blood on the tree (around point 99): the mace fits in one hand, but the weapon\'s requirements triple. Mezuman uses Chober Chaber (+2–3 Minion Skills, +50 Spirit), which needs a lot of Intelligence. Do not take Giant\'s Blood before you have the mace and Treefingers: it triples the requirements of your spear too.')),
+        G(GLOVES, 'Gloves:str', T('Treefingers', 'Treefingers'), T('Panaikina pagrindinės rankos ginklo Strength reikalavimą. Lentelėje jas mūvi 85% Spirit Walker.', 'Ignores the Strength requirement of your main-hand weapon. 85% of Spirit Walkers on the ladder wear them.')),
         G(AMULET, 'Amulet', T('+ Minion Skills, Spirit', '+ Minion Skills, Spirit')),
         G(ARMOUR, 'Body Armour:dex/int', T('Evasion ir Energy Shield, 75% atsparumai', 'Evasion and Energy Shield, 75% resistances')),
         G(HELMET, 'Helmet:dex/int', T('+ Minion Skills', '+ Minion Skills')),

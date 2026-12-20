@@ -18,7 +18,7 @@ export default {
   class: 'Ranger',
   ascendancy: 'Pathfinder',
   checkedOn: '2026-12-20',
-  revision: 1,
+  revision: 2,
   style: 'clear',
   ratings: { boss: 4, clear: 5, safety: 3, ease: 2, budget: 3 },
   bossNote: T(
@@ -34,7 +34,7 @@ export default {
     T('Iki 30 lygio, bosai: Shroud → du kartus Ethereal Knives iš Stealth → Viper Strike be sustojimo.', 'Until level 30, bosses: Shroud → Ethereal Knives twice from Stealth → Viper Strike without stopping.'),
     T('Nuo 31 lygio, bosai: tas pats, o kai nuodų pilna – Viper\'s Bite. Tada vėl Viper Strike.', 'From level 31, bosses: the same, and when the poison is full use Viper\'s Bite. Then back to Viper Strike.'),
     T('Žemėlapiai, būriai: Ravenous Swarm ir Repulsion patys uždeda nuodus ir Impale, tu trumpai palaikai Blade Vortex ir bėgi toliau.', 'Maps, packs: Ravenous Swarm and Repulsion apply poison and Impales on their own, you hold Blade Vortex for a moment and run on.'),
-    T('Žemėlapiai, bosai: prieik ir spausk Viper\'s Bite, kol ašmenys sukasi. Kai jie baigiasi, palaikyk Blade Vortex ir ištrauk naujus.', 'Maps, bosses: walk up and press Viper\'s Bite while the blades spin. When they run out, hold Blade Vortex and pull new ones.'),
+    T('Žemėlapiai, bosai: prieik su besisukančiais ašmenimis (pirmus nuodus uždeda jie ir Ravenous Swarm) ir spausk Viper\'s Bite. Kai ašmenys baigiasi, palaikyk Blade Vortex ir ištrauk naujus.', 'Maps, bosses: walk up with the blades spinning (they and Ravenous Swarm apply the first poison) and press Viper\'s Bite. When the blades run out, hold Blade Vortex and pull new ones.'),
   ],
   weakPoints: [
     T('Daug mygtukų. Keli žaidėjai Ky gido komentaruose kampaniją vadina nerangia.', 'Many buttons. Several players in the comments of Ky\'s guide call the campaign clumsy.'),
@@ -42,7 +42,7 @@ export default {
     T('Pereiti prie Blade Vortex per anksti – didžiausia klaida. Pirma susirink viską, kas surašyta 65–79 lygių etape.', 'Switching to Blade Vortex too early is the biggest mistake. First collect everything listed in the level 65–79 stage.'),
     T('Nuodus stiprina tik fizinė ir chaos žala. Ugnis, šaltis ir žaibas ant durklų nieko neduoda.', 'Only physical and chaos damage make poison stronger. Fire, cold and lightning on daggers do nothing.'),
     T('1.0.0c susilpnino pagalbininkus: Ravenous Swarm nebesikaupia vienas ant kito, Shroud nebeatsistato nuo nužudymų.', '1.0.0c weakened two helpers: Ravenous Swarms no longer stack on each other, and Shroud no longer resets on kills.'),
-    T('Jei Blade Vortex lieka be ašmenų, pirmą nuodų dozę vėl turi duoti Viper\'s Bite ar Ravenous Swarm.', 'If Blade Vortex runs out of blades, Viper\'s Bite or Ravenous Swarm has to apply the first poison again.'),
+    T('Viper\'s Bite pats nenuodija: jis tik paverčia jau esamus nuodus. Jei Blade Vortex lieka be ašmenų, pirmą dozę turi duoti Ravenous Swarm arba vienas Viper Strike. Be Ravenous Swarm apsieina tik brangus jewel Pale Sovereign\'s Demand.', 'Viper\'s Bite does not poison by itself: it only converts poison that is already there. If Blade Vortex runs out of blades, Ravenous Swarm or one Viper Strike has to apply the first dose. Only the expensive Pale Sovereign\'s Demand jewel lets you drop Ravenous Swarm.'),
   ],
   credits: [
     { who: 'Ky', what: T('visas build\'as: kampanija, perėjimas prie Blade Vortex, gem\'ai, pasyvai', 'the whole build: campaign, the switch to Blade Vortex, gems, passives'), url: 'https://mobalytics.gg/poe-2/builds/acidic-concoction-pathfinder' },
@@ -51,8 +51,8 @@ export default {
     { who: 'poecaddy', what: T('1.0.0c pakeitimai: Shroud ir Ravenous Swarm', '1.0.0c changes: Shroud and Ravenous Swarm'), url: 'https://poecaddy.com/patch-notes/1-0-0c' },
   ],
   sourceNote: T(
-    'Pagrindas – Ky gidas. Skirtumas: jis pirma ima Brew Concoction (Acidic Concoction), vėliau jį meta. Pagal gem\'ų aprašymus Viper\'s Bite nuo 31 lygio nuodus paverčia lygiai taip pat, todėl čia iškart imamas Overwhelming Toxicity ir nieko nereikia keisti. Žaidime build\'as neišbandytas, Weapon Set taškai sudėti į vieną eilę.',
-    'Based on Ky\'s guide. One difference: he takes Brew Concoction (Acidic Concoction) and drops it later. By the gem texts Viper\'s Bite converts poison in exactly the same way from level 31, so here you take Overwhelming Toxicity right away and refund nothing. The build has not been tested in game, and Weapon Set points are folded into one line.',
+    'Pagrindas – Ky gidas. Skirtumas: jis pirma ima Brew Concoction (Acidic Concoction), vėliau jį meta. Pagal gem\'ų aprašymus Viper\'s Bite nuo 31 lygio nuodus paverčia lygiai taip pat, todėl čia iškart imamas Overwhelming Toxicity ir nieko nereikia keisti. Gruodžio 20 d. Ky gide atsirado „BV Step 3" su jewel Pale Sovereign\'s Demand ir batais su Decompose – čia jo nėra, nes jis pats jį vadina nebaigtu. Žaidime build\'as neišbandytas, Weapon Set taškai sudėti į vieną eilę.',
+    'Based on Ky\'s guide. One difference: he takes Brew Concoction (Acidic Concoction) and drops it later. By the gem texts Viper\'s Bite converts poison in exactly the same way from level 31, so here you take Overwhelming Toxicity right away and refund nothing. On 20 December Ky added a "BV Step 3" with the Pale Sovereign\'s Demand jewel and Decompose boots; it is left out here because he still calls it work in progress. The build has not been tested in game, and Weapon Set points are folded into one line.',
   ),
 
   targets: [
@@ -94,7 +94,7 @@ export default {
     G3_5: T('Xyclucian duoda Ultimatum – su juo Trial of Chaos.', 'Xyclucian gives an Ultimatum for the Trial of Chaos.'),
     G3_7: T('Ignagduk: +30 Spirit. Įsijunk Herald of Plague.', 'Ignagduk: +30 Spirit. Turn on Herald of Plague.'),
     G3_10: T('Antras ascendancy: Enduring Elixirs.', 'Second ascendancy: Enduring Elixirs.'),
-    G5_8_2: T('The Blighted: +40 Spirit. Įsijunk Ravenous Swarm.', 'The Blighted: +40 Spirit. Turn on Ravenous Swarm.'),
+    G5_8_2: T('The Blighted: +40 Spirit. Įsijunk Jagged Edge.', 'The Blighted: +40 Spirit. Turn on Jagged Edge.'),
   },
 
   stages: [
@@ -141,7 +141,8 @@ export default {
         S('Whispers of the Damned', ['Echoing Cry'], ''),
         S('Herald of Plague', [], T('Nužudyto priešo nuodai peršoka kitam. 30 Spirit.', 'Poison from a killed enemy jumps to another. 30 Spirit.')),
         S('Pestilent Volley', ['Chaos Attunement', 'Deadly Poison I'], T('Dideliems būriams.', 'For big packs.')),
-        S('Withering Presence', ['Prolonged Duration I'], ''),
+        S('Withering Presence', ['Prolonged Duration I'], T('30 Spirit.', '30 Spirit.')),
+        S('Jagged Edge', [], T('Po The Blighted (Act 5, +40 Spirit). Ištraukti Impale prideda fizinės žalos tavo smūgiams. 30 Spirit.', 'After The Blighted (Act 5, +40 Spirit). Extracted Impales add physical damage to your melee hits. 30 Spirit.'), 58),
       ],
       gear: [
         G(DAGGERS, 'Dagger', T('Fizinė žala, Attack Speed', 'Physical damage, Attack Speed')),

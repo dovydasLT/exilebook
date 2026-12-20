@@ -16,7 +16,7 @@ export default {
   class: 'Witch',
   ascendancy: 'Lich',
   checkedOn: '2026-12-20',
-  revision: 1,
+  revision: 2,
   style: 'clear',
   ratings: { boss: 3, clear: 4, safety: 5, ease: 4, budget: 4 },
   bossNote: T(
@@ -138,7 +138,8 @@ export default {
         S('Despair', ['Heightened Curse', 'Decaying Hex'], T('Bosams: mažina Chaos Resistance ir prideda Decay.', 'For bosses: lowers Chaos Resistance and adds Decay.')),
         S('Soulrend', ['Deliberation', 'Swift Affliction II', 'Acrimony'], T('Duoda Rending Staff. Neturi jos – naudok Bonestorm.', 'Granted by Rending Staff. Without one keep using Bonestorm.'), 33),
         S('Bonestorm', ['Zenith II', 'Considered Casting', 'Burgeon I'], T('Kol neturi Soulrend ar Soul Extraction.', 'Until you have Soulrend or Soul Extraction.')),
-        S('Withering Presence', ['Prolonged Duration I']),
+        S('Withering Presence', ['Prolonged Duration I'], T('Kol neturi antro +30 Spirit. Po to išjunk: Blasphemy paima visus 60.', 'Until the second +30 Spirit. Then turn it off: Blasphemy takes all 60.')),
+        S('Blasphemy', ['Ritualistic Curse'], T('Po Ignagduk (+30 Spirit), 60 Spirit. Viduje – Temporal Chains: lėtina visus aplink.', 'After Ignagduk (+30 Spirit), 60 Spirit. Put Temporal Chains inside: slows everyone around you.'), 40),
       ],
       gear: [
         G(STAFF, 'Staff', T('Rending Staff (33 lygis), + Chaos Spell lygiai', 'Rending Staff (level 33), + Chaos Spell levels'), T("Geriausias bosų ginklas šiam build'ui.", 'The best boss weapon for this build.')),

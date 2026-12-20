@@ -19,7 +19,7 @@ export default {
   class: 'Monk',
   ascendancy: 'Acolyte of Chayula',
   checkedOn: '2026-12-20',
-  revision: 1,
+  revision: 2,
   style: 'boss',
   ratings: { boss: 5, clear: 4, safety: 3, ease: 2, budget: 3 },
   bossNote: T(
@@ -55,8 +55,8 @@ export default {
     { who: 'poe.ninja', what: T('kiek žmonių žaidžia šią ascendancy (apie 14%)', 'how many people play this ascendancy (about 14%)'), url: 'https://poe.ninja/poe2/builds' },
   ],
   sourceNote: T(
-    'Decay skaičiai – iš žaidimo duomenų: 20 lygio Herald of Chayula duoda 108 Decay už pataikymą, o sprogimas daro 1 žalos už kiekvieną Decay. Su šito medžio Decay taškais išeina apie 318 už pataikymą. Bosams pakeičiau Herald of Chayula support\'us: kai sąlygos tenkinamos, mano rinkinys duoda ×3,4, Moxsy – ×2,8, ir nereikia Lineage gem\'o. Ignite dalį išėmiau, nes jai reikia Blackflame. Žaidime build\'as netikrintas.',
-    'The Decay numbers come from the game data: Herald of Chayula at level 20 gives 108 Decay per hit, and the explosion deals 1 damage per Decay. With the Decay points in this tree that is about 318 per hit. I changed the Herald of Chayula supports for bosses: when the conditions are met my set gives ×3.4 against ×2.8 for Moxsy\'s, and it needs no Lineage gem. I left out the Ignite part because it needs Blackflame. The build has not been tested in game.',
+    'Decay skaičiai – iš žaidimo duomenų: 20 lygio Herald of Chayula duoda 108 Decay už pataikymą, o sprogimas daro 1 žalos už kiekvieną Decay. Su šito medžio Decay taškais išeina apie 318 už pataikymą. Bosams pakeičiau Herald of Chayula support\'us: kai sąlygos tenkinamos, mano rinkinys duoda ×3,4, Moxsy – ×2,8, ir nereikia Lineage gem\'o. Ignite dalį išėmiau, nes jai reikia Blackflame. Nuo Act 3 vietoj Jagged Edge dedu War Banner: Jagged Edge stiprina tik melee smūgius. Nuo 1.0.0c Dreamer\'s Wrath turi 0,6 s atakos laiką (maxdps.com). Žaidime build\'as netikrintas.',
+    'The Decay numbers come from the game data: Herald of Chayula at level 20 gives 108 Decay per hit, and the explosion deals 1 damage per Decay. With the Decay points in this tree that is about 318 per hit. I changed the Herald of Chayula supports for bosses: when the conditions are met my set gives ×3.4 against ×2.8 for Moxsy\'s, and it needs no Lineage gem. I left out the Ignite part because it needs Blackflame. From Act 3 I use War Banner instead of Jagged Edge, which only boosts melee hits. Since 1.0.0c Dreamer\'s Wrath has a 0.6 s attack time (maxdps.com). The build has not been tested in game.',
   ),
 
   targets: [
@@ -127,7 +127,7 @@ export default {
         S('Herald of Chayula', ['Deadly Herald', 'Magnified Area I'], T('Iš Herald of the Dreamer. Jo mygtukas Dreamer\'s Wrath susprogdina Decay.', 'From Herald of the Dreamer. Its button, Dreamer\'s Wrath, detonates the Decay.'), 22),
         S('Whirling Blades', ['Rapid Attacks I', 'Ricochet I', 'Chain I'], T('Nuo 22 lygio pagrindinis. Su dviem durklais išmeta 27 peilius.', 'Your main skill from level 22. With two daggers it throws 27 knives.'), 22),
         S('Shroud', ['Conceal', 'Volatile Shades']),
-        S('Jagged Edge', ['Prolonged Duration I']),
+        S('Jagged Edge', ['Prolonged Duration I'], T('Stiprina tik melee smūgius, tokius kaip Viper Strike. Whirling Blades ir Decay jis nieko neduoda.', 'Only boosts melee hits such as Viper Strike. It does nothing for Whirling Blades or Decay.')),
       ],
       gear: [
         G(DAGGERS, 'Dagger', T('Attack Speed ir + Level of all Attack Skills', 'Attack Speed and + Level of all Attack Skills'), T('Po ascendancy paties durklo žala beveik nebesvarbi.', 'After the ascendancy the damage on the dagger hardly matters.')),
@@ -145,7 +145,7 @@ export default {
         S('Ethereal Knives', ['Rapid Attacks II', 'Ricochet II'], T('Kai bosas toli.', 'When the boss is far away.')),
         S('Whispers of the Damned', ['Tireless', 'Echoing Cry'], T('Prieš didelį būrį. Stealth nenutraukia.', 'Before a big pack. Does not break Stealth.')),
         S('Shroud', ['Conceal', 'Cooldown Recovery I']),
-        S('Jagged Edge', ['Prolonged Duration I']),
+        S('War Banner', ['Prolonged Duration I'], T('30 Spirit vietoj Jagged Edge, kuris stiprina tik melee smūgius. Statyk prieš bosą: 25% Attack Speed reiškia daugiau peilių.', '30 Spirit, replaces Jagged Edge, which only boosts melee hits. Place it before a boss: 25% Attack Speed means more knives.')),
         S('Ghost Dance', ['Cooldown Recovery I'], T('30 Spirit po The Azak Bog. Grąžina Energy Shield.', '30 Spirit after The Azak Bog. Brings Energy Shield back.'), 36),
         S('Into the Breach', ['Harmonic Remnants I', 'Abundant Remnants I'], T('Iš antro ascendancy. Rink violetines liepsnas.', 'From the second ascendancy. Pick up the purple flames.'), 38),
       ],
@@ -164,7 +164,7 @@ export default {
         S('Herald of Chayula', ['Deadly Herald', 'Close Combat II', 'Execute III', 'Magnified Area II']),
         S('Eclipse', ['Glorious Carnage', 'Mobility', 'Rapid Casting II'], T('Kol veikia, kiekviena ataka skaitosi iš Stealth, o Whirling Blades meta daug daugiau peilių.', 'While it lasts every attack counts as made from Stealth, and Whirling Blades throws far more knives.')),
         S('Despair', ['Heightened Curse', 'Prolonged Duration II', 'Expand']),
-        S('War Banner', ['Prolonged Duration II'], T('30 Spirit vietoj Jagged Edge. Statyk prieš bosą.', '30 Spirit, replaces Jagged Edge. Place it before a boss.')),
+        S('War Banner', ['Prolonged Duration II'], T('30 Spirit. Statyk prieš bosą.', '30 Spirit. Place it before a boss.')),
         S('Into the Breach', ['Harmonic Remnants II', 'Abundant Remnants II']),
         S('Ethereal Knives', ['Rapid Attacks II', 'Ricochet II', 'Chain III'], T('Padeda greičiau užpildyti Eclipse.', 'Helps to charge Eclipse faster.')),
         S('Shroud', ['Conceal', 'Cooldown Recovery II']),
@@ -201,7 +201,7 @@ export default {
         G(AMULET, 'Amulet', T('Maximum Energy Shield, „Gain Darkness on Hit with Chaos Skills"', 'Maximum Energy Shield, "Gain Darkness on Hit with Chaos Skills"'), T('Darkness greičiau užpildo Eclipse.', 'Darkness charges Eclipse faster.')),
         G(BELT, 'Belt', T('Coward\'s Legacy', 'Coward\'s Legacy'), T('Laiko tave Low Life, todėl Execute III veikia visada. Tik kai jau esi tvirtas.', 'Keeps you on Low Life, so Execute III always works. Only once you are sturdy.')),
       ],
-      notes: T('Tolesnis žingsnis – Jungroan Ignite versija su Blackflame. Ji brangi ir prašo kito medžio.', 'The next step is Jungroan\'s Ignite version with Blackflame. It is expensive and needs a different tree.'),
+      notes: T('Tolesnis žingsnis – Jungroan Wildfire Crit versija: Ignite su Blackflame, vietoj Archon of Chayula – Weaving Fire, kitas medis. Ji brangi. Moxsy gruodžio 17 d. versijoje (pagal KamiLabs) po vieno Whirling Blades laikomas Blade Vortex, bet jai reikia Winter\'s Bite.', 'The next step is Jungroan\'s Wildfire Crit version: Ignite with Blackflame, Weaving Fire instead of Archon of Chayula, and a different tree. It is expensive. Moxsy\'s December 17 version (per KamiLabs) holds Blade Vortex after one Whirling Blades pass, but it needs Winter\'s Bite.'),
     },
   ],
 };

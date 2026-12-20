@@ -4,7 +4,7 @@
   "class": "Sorceress",
   "ascendancy": "Chronomancer",
   "checkedOn": "2026-12-20",
-  "revision": 1,
+  "revision": 2,
   "style": "boss",
   "ratings": {
     "boss": 5,
@@ -69,8 +69,8 @@
       "en": "Time Freeze lasts half as long each time you use it on the same boss within 30 seconds."
     },
     {
-      "lt": "Su Fireflower pats gauni Fire žalos uždegdamas priešus. Be recoup ir Sacrosanctum ji pavojinga.",
-      "en": "With Fireflower you take fire damage whenever you ignite enemies. Without recoup and Sacrosanctum it is dangerous."
+      "lt": "Su Fireflower pats gauni Fire žalos uždegdamas priešus. Be recoup ir Sacrosanctum ji pavojinga: Ignatius pataria turėti apie 60% recoup. Phased Form čia nepadeda – PaintMasterPoE rašo, kad jis veikia tik priešų smūgiams.",
+      "en": "With Fireflower you take fire damage whenever you ignite enemies. Without recoup and Sacrosanctum it is dangerous: Ignatius advises about 60% recoup. Phased Form does not help here: PaintMasterPoE writes that it only works on enemy hits."
     },
     {
       "lt": "Būrius valo lėčiau už bosus. Greitas variantas, autoriaus skaičiavimu, kainuoja 100+ Divine.",
@@ -101,6 +101,14 @@
         "en": "the same Time Freeze and Incinerate combo for Sekhemas bosses"
       },
       "url": "https://mobalytics.gg/poe-2/profile/gl1tch3d/builds/1-0-sekh-carry-chrono-incinerate"
+    },
+    {
+      "who": "PaintMasterPoE",
+      "what": {
+        "lt": "Phased Form veikia tik priešų smūgiams",
+        "en": "Phased Form only works on enemy hits"
+      },
+      "url": "https://mobalytics.gg/poe-2/builds/paintmaster-lich-comet-recoup"
     },
     {
       "who": "PoE2DB",

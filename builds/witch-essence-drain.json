@@ -4,7 +4,7 @@
   "class": "Witch",
   "ascendancy": "Lich",
   "checkedOn": "2026-12-20",
-  "revision": 1,
+  "revision": 2,
   "style": "clear",
   "ratings": {
     "boss": 3,
@@ -495,7 +495,21 @@
           "supports": [
             "Prolonged Duration I"
           ],
-          "note": ""
+          "note": {
+            "lt": "Kol neturi antro +30 Spirit. Po to išjunk: Blasphemy paima visus 60.",
+            "en": "Until the second +30 Spirit. Then turn it off: Blasphemy takes all 60."
+          }
+        },
+        {
+          "gem": "Blasphemy",
+          "supports": [
+            "Ritualistic Curse"
+          ],
+          "note": {
+            "lt": "Po Ignagduk (+30 Spirit), 60 Spirit. Viduje – Temporal Chains: lėtina visus aplink.",
+            "en": "After Ignagduk (+30 Spirit), 60 Spirit. Put Temporal Chains inside: slows everyone around you."
+          },
+          "fromLevel": 40
         }
       ],
       "gear": [

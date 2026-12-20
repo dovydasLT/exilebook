@@ -4,7 +4,7 @@
   "class": "Ranger",
   "ascendancy": "Deadeye",
   "checkedOn": "2026-12-20",
-  "revision": 1,
+  "revision": 2,
   "style": "boss",
   "ratings": {
     "boss": 5,
@@ -14,8 +14,8 @@
     "budget": 3
   },
   "bossNote": {
-    "lt": "Užšaldai bosą, pastatai kelis Blazing Vortex ir per juos iššauni Snipe: kiekvienas vortex išspjauna strėlės kopijas. ds lily įraše bosai krenta nuo vienos tokios salvės. Tai autorės įrašas, ne nepriklausomas testas, o komentaruose dalis žaidėjų to pakartoti nesugeba. Pinnacle boso laiko neradau.",
-    "en": "You freeze the boss, place a few Blazing Vortices and fire Snipe through them: each vortex spits out copies of the arrow. In ds lily's video bosses drop to one such volley. That is the author's own footage, not an independent test, and some players in the comments cannot repeat it. I found no pinnacle boss time."
+    "lt": "Užšaldai bosą, pastatai kelis Blazing Vortex ir per juos iššauni Snipe: kiekvienas vortex išspjauna strėlės kopijas. ds lily įraše bosai krenta nuo vienos tokios salvės. Tai autorės įrašas, ne nepriklausomas testas, o komentaruose dalis žaidėjų to pakartoti nesugeba. Bet poe.ninja gruodžio 20 d. rodo, kad taip žaidžia dauguma: iš 7480 Deadeye 71% naudoja Snipe ir 69% Blazing Vortex. Pinnacle boso laiko neradau.",
+    "en": "You freeze the boss, place a few Blazing Vortices and fire Snipe through them: each vortex spits out copies of the arrow. In ds lily's video bosses drop to one such volley. That is the author's own footage, not an independent test, and some players in the comments cannot repeat it. Still, poe.ninja on 20 December shows most of the ladder plays it: of 7,480 Deadeyes 71% use Snipe and 69% Blazing Vortex. I found no pinnacle boss time."
   },
   "summary": {
     "lt": "Ice Shot valo ekraną, Snipe nuima bosus. Iki 50 lygio tai paprastas šalčio lankas, nuo 50 lygio unikalus lankas The Flame of Hope padaugina strėles.",
@@ -109,6 +109,14 @@
         "en": "list of 1.0 hotfixes: returning projectiles"
       },
       "url": "https://www.poe-vault.com/poe2/news/path-of-exile-2-1-0-hotfix-tracker"
+    },
+    {
+      "who": "poe.ninja",
+      "what": {
+        "lt": "ką žaidžia Deadeye lyderių lentelėje (2026-12-20)",
+        "en": "what Deadeyes on the ladder play (2026-12-20)"
+      },
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Deadeye"
     }
   ],
   "sourceNote": {
@@ -131,16 +139,16 @@
     {
       "node": "Projectile Proximity Specialisation",
       "choice": {
-        "lt": "artimo atstumo variantas",
-        "en": "the close-range option"
+        "lt": "Point Blank (artimo atstumo variantas)",
+        "en": "Point Blank (the close-range option)"
       },
       "when": {
         "lt": "Trial of Chaos, Act 3",
         "en": "Trial of Chaos, Act 3"
       },
       "why": {
-        "lt": "Snipe naudoja Close Combat II, todėl stosi arti. (Kurį variantą ima ds lily, gide neparašyta – čia mano išvada.)",
-        "en": "Snipe uses Close Combat II, so you stand close. (The guide does not say which option ds lily takes, this is my conclusion.)"
+        "lt": "Snipe naudoja Close Combat II, todėl stosi arti. ds lily gide variantas neparašytas, bet poe.ninja rodo, kad Point Blank turi 86% Deadeye.",
+        "en": "Snipe uses Close Combat II, so you stand close. ds lily's guide does not name the option, but poe.ninja shows 86% of Deadeyes with Point Blank."
       }
     },
     {

@@ -18,7 +18,7 @@ export default {
   class: 'Druid',
   ascendancy: 'Oracle',
   checkedOn: '2026-12-20',
-  revision: 1,
+  revision: 2,
   style: 'boss',
   ratings: { boss: 4, clear: 5, safety: 3, ease: 5, budget: 5 },
   bossNote: T(
@@ -52,8 +52,8 @@ export default {
     { who: 'poe.ninja', what: T('kiek žmonių žaidžia Oracle', 'how many people play Oracle'), url: 'https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Oracle' },
   ],
   sourceNote: T(
-    'Gem\'ai, medis ir etapai – iš Raxxanterax 1.0 gidų. Bosams vieną support\'ą keičiu: Ravenous Swarm laužo boso Armour, todėl Entangle ir Thrashing Vines gauna Exploit Weakness. Pagal gem\'ų skaičius Entangle tada ×2,2 vietoj ×1,5, Thrashing Vines – ×2,8 vietoj ×2,0, bet tik kol Armour sulaužytas. Ravenous Swarm dedu tik tuos support\'us, kuriuos patvirtina žaidimo duomenys, o autoriaus variantą rasi pastabose. Taškų kelią apskaičiavo programa, žaidime build\'as netikrintas.',
-    'Gems, tree and stages come from Raxxanterax\'s 1.0 guides. I change one support for bosses: Ravenous Swarm breaks the boss\'s Armour, so Entangle and Thrashing Vines get Exploit Weakness. By the gem numbers Entangle is then ×2.2 instead of ×1.5 and Thrashing Vines ×2.8 instead of ×2.0, but only while the Armour is broken. On Ravenous Swarm I list only supports the game data confirms; the author\'s choice is in the notes. This app computed the path; the build has not been tested in game.',
+    'Gem\'ai, medis ir etapai – iš Raxxanterax 1.0 gidų (endgame gidas atnaujintas gruodžio 19 d.). Ankstesnėje versijoje čia buvo Exploit Weakness ant Entangle ir Thrashing Vines – išėmiau. Jis sulaužytą Armour sunaudoja, tad bonusą gauna tik vienas smūgis, o augalai muša daug smulkių smūgių. Raxxanterax jį deda tik brangiausioje versijoje ir tik į Thrashing Vines, kai Entangle su Uul-Netol\'s Embrace Armour laužo be perstojo. Dabar abu rinkiniai kaip jo Endgame versijoje, tik Entangle vietoj Corrosion gauna Rapid Casting II: Corrosion reikia nuodų, o jų šitas medis neduoda. Ravenous Swarm dedu tik tuos support\'us, kuriuos patvirtina žaidimo duomenys, o autoriaus variantą rasi pastabose. Taškų kelią apskaičiavo programa, žaidime build\'as netikrintas.',
+    'Gems, tree and stages come from Raxxanterax\'s 1.0 guides (the endgame guide was updated on December 19). An earlier version of this page had Exploit Weakness on Entangle and Thrashing Vines; I took it out. It uses up the broken Armour, so only one hit gets the bonus, and plants deal many small hits. Raxxanterax uses it only in his most expensive version and only on Thrashing Vines, where Entangle with Uul-Netol\'s Embrace keeps breaking Armour. Both sets now match his Endgame version, except that Entangle gets Rapid Casting II instead of Corrosion: Corrosion needs poison, which this tree does not give. On Ravenous Swarm I list only supports the game data confirms; the author\'s choice is in the notes. This app computed the path; the build has not been tested in game.',
   ),
 
   targets: [
@@ -154,7 +154,7 @@ export default {
         S('Entangle', ['Zenith II', 'Accelerated Growth', 'Heft', 'Physical Mastery']),
         S('Thrashing Vines', ['Concentrated Area', 'Rapid Casting II', 'Heft', 'Physical Mastery']),
         S('Cast on Critical', ['Boundless Energy II'], T('100 Spirit: išjunk Ravenous Swarm ir Attrition. Į vidų įdėk Thunderstorm.', '100 Spirit: turn off Ravenous Swarm and Attrition. Put Thunderstorm inside.')),
-        S('Thunderstorm', ['Magnified Area II', 'Shock'], T('Cast on Critical viduje, kartu su savo support\'ais.', 'Inside Cast on Critical, together with its supports.')),
+        S('Thunderstorm', ['Magnified Area II', 'Efficiency II'], T('Cast on Critical viduje, kartu su savo support\'ais. Su Screamcatcher audra nebegali uždėti Shock, todėl vietoj Shock – Efficiency II. Be Screamcatcher palik Shock.', 'Inside Cast on Critical, together with its supports. With Screamcatcher the storm can no longer Shock, so Efficiency II replaces Shock. Without Screamcatcher keep Shock.')),
         S('Vulnerability', ['Heightened Curse', 'Prolonged Duration II', 'Efficiency II']),
       ],
       gear: [
@@ -168,8 +168,8 @@ export default {
     {
       fromLevel: 73, toLevel: 100, title: T('Žemėlapiai: vienas mygtukas', 'Maps: one button'),
       skills: [
-        S('Entangle', ['Accelerated Growth', 'Heft', 'Physical Mastery', 'Brutality II', 'Exploit Weakness'], T('Exploit Weakness veikia tik į sulaužytą Armour. Kol neturi Ravenous Swarm, vietoj jo dėk Rapid Casting II.', 'Exploit Weakness only works on broken Armour. Until you run Ravenous Swarm, use Rapid Casting II instead.')),
-        S('Thrashing Vines', ['Concentrated Area', 'Heft', 'Physical Mastery', 'Brutality II', 'Exploit Weakness'], T('Vienas kartas kas tris Entangle.', 'Once for every three Entangle casts.')),
+        S('Entangle', ['Accelerated Growth', 'Heft', 'Physical Mastery', 'Brutality II', 'Rapid Casting II'], T('Brutality II tinka, kai ant ginklo nėra „Damage as Extra". Jei yra, vietoj jo dėk Zenith II.', 'Brutality II fits when your weapon has no "Damage as Extra". If it has, use Zenith II instead.')),
+        S('Thrashing Vines', ['Concentrated Area', 'Heft', 'Physical Mastery', 'Brutality II', 'Rapid Casting II'], T('Vienas kartas kas tris Entangle. Exploit Weakness čia verta dėti tik turint Uul-Netol\'s Embrace (Lineage) ant Entangle – taip daro Raxxanterax brangiausioje versijoje.', 'Once for every three Entangle casts. Exploit Weakness is only worth it here once Entangle has Uul-Netol\'s Embrace (Lineage), as in Raxxanterax\'s most expensive version.')),
         S('Cast on Critical', ['Boundless Energy II'], T('100 Spirit, viduje Thunderstorm.', '100 Spirit, Thunderstorm inside.')),
         S('Thunderstorm', ['Magnified Area II', 'Efficiency II', 'Zenith II'], T('Cast on Critical viduje. Su Screamcatcher užtenka žemo gem\'o lygio, bus pigiau.', 'Inside Cast on Critical. With Screamcatcher a low gem level is enough and costs less.')),
         S('Align Fate', ['Cooldown Recovery II'], T('Po ketvirto ascendancy.', 'After the fourth ascendancy.'), 78),

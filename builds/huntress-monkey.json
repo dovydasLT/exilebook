@@ -4,7 +4,7 @@
   "class": "Huntress",
   "ascendancy": "Spirit Walker",
   "checkedOn": "2026-12-20",
-  "revision": 1,
+  "revision": 2,
   "style": "allround",
   "ratings": {
     "boss": 4,
@@ -14,8 +14,8 @@
     "budget": 4
   },
   "bossNote": {
-    "lt": "Bosą muša tavo prijaukinta beždžionė, o tu tik uždedi Freezing Mark ir vengi smūgių. Mezuman įveikė Arbiter of Ash 84 lygyje, savo žodžiais, su maždaug 1 Divine vertės daiktais, o Dexykai tuo pačiu ascendancy be vargo ėjo per bosus Hardcore SSF. Tikslaus laiko nei vienas neskelbia.",
-    "en": "Your tamed monkey hits the boss while you only apply Freezing Mark and dodge. Mezuman beat the Arbiter of Ash at level 84 with, in his words, about 1 Divine worth of gear, and Dexykai walked through bosses with the same ascendancy in Hardcore SSF. Neither gives an exact time."
+    "lt": "Bosą muša tavo prijaukinta beždžionė, o tu tik uždedi Freezing Mark ir vengi smūgių. Mezuman įveikė Arbiter of Ash 84 lygyje, savo žodžiais, su maždaug 1 Divine vertės daiktais, o Dexykai tuo pačiu ascendancy be vargo ėjo per bosus Hardcore SSF. Tikslaus laiko nei vienas neskelbia. poe.ninja gruodžio 20 d.: iš 3174 Spirit Walker 79% laiko Zekoa.",
+    "en": "Your tamed monkey hits the boss while you only apply Freezing Mark and dodge. Mezuman beat the Arbiter of Ash at level 84 with, in his words, about 1 Divine worth of gear, and Dexykai walked through bosses with the same ascendancy in Hardcore SSF. Neither gives an exact time. poe.ninja on 20 December: of 3,174 Spirit Walkers 79% run Zekoa."
   },
   "summary": {
     "lt": "Prisijaukini Act 3 bosą Mighty Silverfist ir jis kariauja už tave. Kampanijos pradžioje muši pats su Twister, vėliau beveik nieko nespaudi.",
@@ -111,6 +111,22 @@
       "url": "https://maxroll.gg/poe2/build-guides/minion-army-spirit-walker-build-guide"
     },
     {
+      "who": "poe.ninja",
+      "what": {
+        "lt": "ką laiko Spirit Walker lyderių lentelėje: dvirankė kuoka, Treefingers, Giant's Blood (2026-12-20)",
+        "en": "what Spirit Walkers on the ladder use: two-handed mace, Treefingers, Giant's Blood (2026-12-20)"
+      },
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Spirit+Walker"
+    },
+    {
+      "who": "PoE2DB",
+      "what": {
+        "lt": "Treefingers ir Chober Chaber savybės",
+        "en": "the stats of Treefingers and Chober Chaber"
+      },
+      "url": "https://poe2db.tw/us/Treefingers"
+    },
+    {
       "who": "Dexykai (YouTube)",
       "what": {
         "lt": "Spirit Walker Hardcore SSF prieš bosus",
@@ -120,8 +136,8 @@
     }
   ],
   "sourceNote": {
-    "lt": "Skill'ai iš Mezuman ir imortilize gidų, medis – daugiausia imortilize kryptis, taškų kelią suskaičiavo programa. Žvėrių žalos žaidimo duomenyse nėra, todėl jos patikrinti negalėjau. Support'ai (Rapid Attacks, Rage, Feeding Frenzy, Chaos Attunement) prie Tame Beast tinka tik jau pagavus žvėrį, kai gem'as tampa jo gem'u. Žaidime neišbandyta.",
-    "en": "Skills come from the guides of Mezuman and imortilize, the tree mostly follows imortilize, and the app computed the path. The game data has no damage numbers for beasts, so I could not check them. The supports (Rapid Attacks, Rage, Feeding Frenzy, Chaos Attunement) only fit Tame Beast once you have caught a beast and the gem turns into that beast. Not tested in game."
+    "lt": "Skill'ai iš Mezuman ir imortilize gidų, medis – daugiausia imortilize kryptis, taškų kelią suskaičiavo programa. Žvėrių žalos žaidimo duomenyse nėra, todėl jos patikrinti negalėjau. Support'ai (Rapid Attacks, Rage, Feeding Frenzy, Chaos Attunement) prie Tame Beast tinka tik jau pagavus žvėrį, kai gem'as tampa jo gem'u. Žemėlapių ginklas (dvirankė kuoka, Treefingers, Giant's Blood) – iš poe.ninja lentelės ir Mezuman „Midgame\" varianto. Žaidime neišbandyta.",
+    "en": "Skills come from the guides of Mezuman and imortilize, the tree mostly follows imortilize, and the app computed the path. The game data has no damage numbers for beasts, so I could not check them. The supports (Rapid Attacks, Rage, Feeding Frenzy, Chaos Attunement) only fit Tame Beast once you have caught a beast and the gem turns into that beast. The weapon for maps (two-handed mace, Treefingers, Giant's Blood) comes from the poe.ninja ladder and Mezuman's \"Midgame\" variant. Not tested in game."
   },
   "ascendancySteps": [
     {
@@ -156,8 +172,8 @@
         "en": "Trial after the campaign"
       },
       "why": {
-        "lt": "Žvėrys gauna 60% tavo ieties žalos. Nuo tada ieškok ieties su kuo didesne fizine žala. (Kai kurie gidai dar rašo senu pavadinimu The Catha's Balance.)",
-        "en": "Companions gain 60% of your spear's damage. From then on look for a spear with as much physical damage as possible. (Some guides still use the old name, The Catha's Balance.)"
+        "lt": "Žvėrys gauna 60% tavo pagrindinės rankos ginklo žalos. Nuo tada svarbi jo fizinė žala: iš pradžių ietis, žemėlapiuose – dvirankė kuoka. (Kai kurie gidai dar rašo senu pavadinimu The Catha's Balance.)",
+        "en": "Companions gain 60% of your main-hand weapon's damage. From then on its physical damage matters: a spear at first, a two-handed mace in maps. (Some guides still use the old name, The Catha's Balance.)"
       }
     },
     {
@@ -694,21 +710,22 @@
             "Minion Mastery"
           ],
           "note": {
-            "lt": "Zekoa, the Headcrusher: Rapid Attacks II, Rage III, Feeding Frenzy I, Chaos Attunement ir Minion Mastery. Antram žvėriui su Haste aura – Loyalty ir Meat Shield II.",
-            "en": "Zekoa, the Headcrusher: Rapid Attacks II, Rage III, Feeding Frenzy I, Chaos Attunement and Minion Mastery. Loyalty and Meat Shield II for the second beast with a Haste aura."
+            "lt": "Zekoa, the Headcrusher: Rapid Attacks II, Rage III, Feeding Frenzy I, Chaos Attunement ir Minion Mastery. Antram žvėriui su Haste aura – Loyalty ir Meat Shield II. Lentelėje 90% deda Feeding Frenzy II: pereik prie jo, kai beždžionė nebemiršta.",
+            "en": "Zekoa, the Headcrusher: Rapid Attacks II, Rage III, Feeding Frenzy I, Chaos Attunement and Minion Mastery. Loyalty and Meat Shield II for the second beast with a Haste aura. On the ladder 90% use Feeding Frenzy II: move to it once the monkey stops dying."
           }
         },
         {
           "gem": "Wild Protector",
           "supports": [
-            "Loyalty",
-            "Hulking Minions",
+            "Rapid Attacks II",
+            "Rage III",
             "Feeding Frenzy I",
+            "Hulking Minions",
             "Minion Mastery"
           ],
           "note": {
-            "lt": "Iš arti grasina priešams, ir jie gauna daugiau žalos.",
-            "en": "Intimidates enemies, so they take more damage."
+            "lt": "Lokys irgi daro rimtą žalą, todėl jam tie patys žalos support'ai kaip beždžionei – taip daro ir Mezuman, ir lentelė. Jo riaumojimas uždeda Intimidate.",
+            "en": "The bear deals real damage too, so it gets the same damage supports as the monkey, as Mezuman and the ladder do. Its roar Intimidates enemies."
           }
         },
         {
@@ -771,15 +788,33 @@
         },
         {
           "slot": {
-            "lt": "Ietis",
-            "en": "Spear"
+            "lt": "Pagrindinė ranka",
+            "en": "Main hand"
           },
           "want": {
-            "lt": "Tyranny's Grip arba geltona su kuo didesne fizine žala",
-            "en": "Tyranny's Grip, or a rare one with as much physical damage as possible"
+            "lt": "Dvirankė kuoka su kuo didesne fizine žala; iki tol – ietis",
+            "en": "A two-handed mace with as much physical damage as possible; a spear until then"
           },
-          "note": "",
-          "item": "Spear"
+          "note": {
+            "lt": "poe.ninja: 84% Spirit Walker laiko dvirankę kuoką su skeptru. Tam reikia Giant's Blood medyje (maždaug 99-as taškas): kuoka telpa į vieną ranką, bet ginklo reikalavimai patrigubėja. Mezuman ima Chober Chaber (+2–3 Minion Skills, +50 Spirit) – jam reikia daug Intelligence. Kol neturi kuokos ir Treefingers, Giant's Blood neimk: jis patrigubins ir ieties reikalavimus.",
+            "en": "poe.ninja: 84% of Spirit Walkers hold a two-handed mace with a sceptre. That needs Giant's Blood on the tree (around point 99): the mace fits in one hand, but the weapon's requirements triple. Mezuman uses Chober Chaber (+2–3 Minion Skills, +50 Spirit), which needs a lot of Intelligence. Do not take Giant's Blood before you have the mace and Treefingers: it triples the requirements of your spear too."
+          },
+          "item": "Two Hand Mace,Spear"
+        },
+        {
+          "slot": {
+            "lt": "Pirštinės",
+            "en": "Gloves"
+          },
+          "want": {
+            "lt": "Treefingers",
+            "en": "Treefingers"
+          },
+          "note": {
+            "lt": "Panaikina pagrindinės rankos ginklo Strength reikalavimą. Lentelėje jas mūvi 85% Spirit Walker.",
+            "en": "Ignores the Strength requirement of your main-hand weapon. 85% of Spirit Walkers on the ladder wear them."
+          },
+          "item": "Gloves:str"
         },
         {
           "slot": {
@@ -914,6 +949,18 @@
     "12893",
     "65167",
     "712",
+    "58814",
+    "55802",
+    "2847",
+    "54099",
+    "8493",
+    "64471",
+    "28175",
+    "21762",
+    "51561",
+    "62498",
+    "3446",
+    "32349",
     "29843",
     "20831",
     "64990",
@@ -1040,22 +1087,27 @@
       "name": "Bond of the Ape"
     },
     {
-      "points": 89,
+      "points": 99,
+      "id": "32349",
+      "name": "Giant's Blood"
+    },
+    {
+      "points": 101,
       "id": "20831",
       "name": "Catlike Agility"
     },
     {
-      "points": 92,
+      "points": 104,
       "id": "53185",
       "name": "The Winter Owl"
     },
     {
-      "points": 95,
+      "points": 107,
       "id": "42103",
       "name": "Enduring Deflection"
     },
     {
-      "points": 100,
+      "points": 112,
       "id": "52180",
       "name": "Trained Deflection"
     }

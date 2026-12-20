@@ -17,12 +17,12 @@ export default {
   class: 'Monk',
   ascendancy: 'Martial Artist',
   checkedOn: '2026-12-20',
-  revision: 1,
+  revision: 2,
   style: 'safe',
   ratings: { boss: 4, clear: 3, safety: 5, ease: 3, budget: 5 },
   bossNote: T(
-    'Hollow Form atvaizdai aplink bosą pastato kelias sienas, o tavo smūgis jas visas susprogdina iškart. Everseen rašo hardcore lygoje įveikęs užduoties Arbiter of Divinity vos su +3 buože ir 743 Armour skydu. Jo personažas 1.0 hardcore lygoje jau 97 lygio. Nužudymo laiko jis nenurodo.',
-    'Hollow Form images raise several walls around the boss and your slam shatters them all at once. Everseen writes that he beat the quest Arbiter of Divinity in a hardcore league with only a +3 mace and a 743 Armour shield. His character in the 1.0 hardcore league is already level 97. He gives no kill time.',
+    'Hollow Form atvaizdai aplink bosą pastato kelias sienas, o tavo smūgis jas visas susprogdina iškart. Everseen rašo hardcore lygoje įveikęs užduoties Arbiter of Divinity vos su +3 buože ir 743 Armour skydu. Jo personažas 1.0 hardcore lygoje jau 97 lygio. Tarp stiprybių jis mini ir galimybę nuimti vienu smūgiu, bet nužudymo laiko ar įrašo neduoda.',
+    'Hollow Form images raise several walls around the boss and your slam shatters them all at once. Everseen writes that he beat the quest Arbiter of Divinity in a hardcore league with only a +3 mace and a 743 Armour shield. His character in the 1.0 hardcore league is already level 97. He lists one-shot potential among the strengths, but gives no kill time or footage for it.',
   ),
   summary: T(
     'Monk su buože ir skydu: atvaizdai stato sienas, tu jas sudaužai, ir jos sprogsta. Žala ateina iš skydo Armour, todėl geras skydas svarbiau už ginklą. Labai tvirtas ir pigus, bet žemėlapiuose lėtesnis už kitus.',
@@ -50,8 +50,8 @@ export default {
     { who: 'allthings.how', what: T('kaip skaičiuojama sienų žala (0.5)', 'how wall damage is calculated (0.5)'), url: 'https://allthings.how/path-of-exile-2-how-the-shield-wall-martial-artist-build-works/' },
   ],
   sourceNote: T(
-    'Etapai, gem\'ai ir medžio kryptis – iš everseen 1.0 planner\'io. Dviejose vietose darau kitaip. Bosams vietoj Magnified Area II dedu Concentrated Area: pagal gem\'ų skaičius tai ×1,9 vietoj ×1,5. Vietoj Martial Adept imu Hollow Focus: Martial Adept padeda tik išleidžiant Combo, o po perėjimo jo nebekaupi. Taškų kelią apskaičiavo ši programa, žaidime build\'as netikrintas.',
-    'Stages, gems and the direction of the tree come from everseen\'s 1.0 planner. I differ in two places. For bosses I use Concentrated Area instead of Magnified Area II: by the gem numbers that is ×1.9 instead of ×1.5. I take Hollow Focus instead of Martial Adept: Martial Adept only helps when you spend Combo, and you gather none after the swap. This app computed the path; the build has not been tested in game.',
+    'Etapai, gem\'ai ir medžio kryptis – iš everseen 1.0 planner\'io (atnaujintas gruodžio 20 d.). Ankstesnėje versijoje bosams čia buvo Concentrated Area vietoj Magnified Area II, nes pagal gem\'ų skaičius tai ×1,9 vietoj ×1,5. Grąžinau autoriaus Magnified Area II: jis rašo, kad sienų sprogimai turi persidengti ir tam reikia ploto, o Concentrated Area plotą mažina perpus. Ascendancy skiriasi nuo jo: su Lochtonial Caress jis ima Hollow Form, Way of the Stonefist, Runic Meridians ir du mažus taškus, o aš palieku Hollow Focus dėl varpų. Taškų kelią apskaičiavo ši programa, žaidime build\'as netikrintas.',
+    'Stages, gems and the direction of the tree come from everseen\'s 1.0 planner (updated on December 20). An earlier version of this page used Concentrated Area instead of Magnified Area II for bosses, because by the gem numbers that is ×1.9 instead of ×1.5. I went back to the author\'s Magnified Area II: he writes that the wall explosions have to overlap and need area for that, and Concentrated Area halves the area. The ascendancy differs from his: with Lochtonial Caress he takes Hollow Form, Way of the Stonefist, Runic Meridians and two small points, while I keep Hollow Focus for the bells. This app computed the path; the build has not been tested in game.',
   ),
 
   targets: [
@@ -70,7 +70,7 @@ export default {
     { node: 'Runic Meridians', choice: '', when: T('Bandymas po kampanijos', 'A trial after the campaign'),
       why: T('Penki papildomi runų lizdai atsparumams ir trūkstamiems atributams.', 'Five extra rune sockets for resistances and missing attributes.') },
     { node: 'Way of the Stonefist', choice: '', when: T('Bandymas po kampanijos', 'A trial after the campaign'),
-      why: T('Imk, kai turi Lochtonial Caress: šitos pirštinės ima duoti charges už pataikymą.', 'Take it once you have Lochtonial Caress: these gloves start giving charges on hit.') },
+      why: T('Imk, kai turi Lochtonial Caress: šitos pirštinės ima duoti charges už pataikymą. Kol jų neturi, everseen čia ima Martial Adept.', 'Take it once you have Lochtonial Caress: these gloves start giving charges on hit. Until you own them, everseen takes Martial Adept here.') },
   ],
   attributeRule: T(
     'Attribute taškuose imk Strength: jo prašo buožė, skydas ir support\'ai. Iki perėjimo – tiek Dexterity ir Intelligence, kiek prašo quarterstaff.',
@@ -180,7 +180,7 @@ export default {
       fromLevel: 73, toLevel: 100, title: T('Žemėlapiai: tvirtas kaip siena', 'Maps: solid as a wall'),
       skills: [
         S('Hollow Form', ['Rapid Attacks II']),
-        S('Shield Wall', ['Overabundance II', 'Pure Brutality', 'Concentrated Area'], T('Hollow Form viduje, rinkinys bosams. Žemėlapiuose vietoj Concentrated Area dėk Magnified Area II. Pure Brutality panaikina kitokią žalą, todėl Rend čia nebereikia.', 'Inside Hollow Form, the boss set. In maps use Magnified Area II instead of Concentrated Area. Pure Brutality removes other damage types, so you drop Rend here.')),
+        S('Shield Wall', ['Overabundance II', 'Pure Brutality', 'Magnified Area II'], T('Hollow Form viduje. Didesnis plotas reiškia, kad kelių sienų sprogimai persidengia ant to paties priešo. Concentrated Area popieriuje duoda 30% daugiau, bet plotą mažina perpus – bandyk tik ant didelio boso, žaidime netikrinta. Pure Brutality panaikina kitokią žalą, todėl Rend čia nebereikia.', 'Inside Hollow Form. More area means the explosions of several walls overlap on the same enemy. Concentrated Area gives 30% more on paper but halves the area: try it only on a large boss, it is untested. Pure Brutality removes other damage types, so you drop Rend here.')),
         S('Volcanic Fissure', ['Rage III', 'Rapid Attacks II', 'Jagged Ground', 'Brambleslam', 'Surprise Attack'], T('Gem\'as 7–9 lygio: jis tik daužo sienas.', 'Gem level 7–9: it is only there to break walls.')),
         S('Sunder', ['Rapid Attacks II'], T('Kartą į bosą, kurio Armour visiškai sulaužytas: fizinė žala jam dar padidėja.', 'Once on a boss with fully broken Armour: it then takes even more physical damage.')),
         S('Hollow Focus', ['Cooldown Recovery II', 'Overabundance II', 'Magnified Area II']),

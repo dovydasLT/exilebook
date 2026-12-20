@@ -4,18 +4,18 @@
   "class": "Sorceress",
   "ascendancy": "Stormweaver",
   "checkedOn": "2026-12-20",
-  "revision": 1,
+  "revision": 2,
   "style": "clear",
   "ratings": {
-    "boss": 4,
+    "boss": 3,
     "clear": 5,
     "safety": 4,
     "ease": 3,
     "budget": 2
   },
   "bossNote": {
-    "lt": "Bosui uždedi Elemental Weakness, Frost Bomb ir Firestorm, o Spark visą laiką kviečia Comet. animeprincess video sako, kad su pilna įranga bosai krenta nuo vieno smūgio, bet tai jos pačios teiginys: kovos laiko nepatikrinau.",
-    "en": "You put Elemental Weakness, Frost Bomb and Firestorm on the boss while Spark keeps calling Comets. In her video animeprincess says that with full gear bosses die in one hit, but that is her own claim: I could not check a fight time."
+    "lt": "Bosui uždedi Elemental Weakness, Frost Bomb ir Firestorm, o Spark visą laiką kviečia Comet. animeprincess video sako, kad su pilna įranga bosai krenta nuo vieno smūgio, bet tai jos pačios teiginys: kovos laiko nepatikrinau. Gido komentaruose gruodžio 19–20 d. vaizdas kuklesnis: vienas žaidėjas su vidutine įranga nepraeina T8, kitas po 50 Divine build'ą vertina 6 iš 10. Todėl bosams čia 3, ne 4.",
+    "en": "You put Elemental Weakness, Frost Bomb and Firestorm on the boss while Spark keeps calling Comets. In her video animeprincess says that with full gear bosses die in one hit, but that is her own claim: I could not check a fight time. The guide comments of December 19–20 are more modest: one player on mid gear cannot get past T8, another rates the build 6 out of 10 after spending 50 Divines. That is why bosses get a 3 here, not a 4."
   },
   "summary": {
     "lt": "Nuo Act 1 užšaldai būrį su Ice Nova ir susprogdini su Snap. Žemėlapiuose Spark užšaldo priešus dar už ekrano, o Comet ant jų krenta pati. Greičiausia Sorceress žemėlapiams, tik pilnai versijai reikia brangių daiktų.",
@@ -55,6 +55,10 @@
     {
       "lt": "Cast on Elemental Ailment kainuoja 100 Spirit. Su Mana Remnants ir Atmospheric Mana reikia 160, tad be Spirit ant šarvų ir amuleto neišeis.",
       "en": "Cast on Elemental Ailment costs 100 Spirit. With Mana Remnants and Atmospheric Mana you need 160, so you must have Spirit on body armour and amulet."
+    },
+    {
+      "lt": "Su vidutine įranga žala maža: komentaruose vienas žaidėjas rašo, kad kiti build'ai su puse tiek investicijų padaro dvigubai daugiau. Bosams pigiau ir stipriau – Incinerate.",
+      "en": "On mid gear the damage is low: one commenter writes that other builds do twice as much for half the investment. For bosses Incinerate is cheaper and stronger."
     },
     {
       "lt": "Chaos Inoculation palieka 1 life. Imk ją tik su dideliu Energy Shield, todėl ji medyje paskutinė.",
