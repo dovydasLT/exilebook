@@ -92,7 +92,8 @@ function Overlay() {
   const usable = stage ? stage.skills.filter((s) => from(s) <= character.level) : [];
   const later = stage ? stage.skills.filter((s) => from(s) > character.level).sort((a, b) => from(a) - from(b)) : [];
   const owned = new Set(character.gems ?? []);
-  const weapon = weaponNow(stage, character.level, art);
+  const missing = usable.filter((s) => newGems.includes(s.gem) && !owned.has(gemKey(s.gem))).map((s) => s.gem);
+  const weapon = (live || data.world.zones[go.here]?.town) && weaponNow(stage, character.level, art);
   const [first, ...others] = nextPassives;
   const rest = others.slice(0, 2);
 
@@ -147,7 +148,9 @@ function Overlay() {
     ${stage && html`
       <div class="block">
         <h2>${t('Skill\'ai dabar')} <span>${t('turiu {0} iš {1}', progress.gems.done, progress.gems.total)}</span></h2>
-        ${usable.map((s) => html`
+        ${!live && html`<div class="sk-row">${usable.map((s) => html`<span key=${s.gem} class=${cx(owned.has(gemKey(s.gem)) && 'is-have')}><${GemIcon} art=${art} gem=${gem(s.gem)} name=${s.gem} size=${32} /></span>`)}</div>
+          ${missing.length > 0 && html`<p class="sub">${t('Trūksta: {0}', missing.join(', '))}</p>`}`}
+        ${live && usable.map((s) => html`
           <div class=${cx('sk', owned.has(gemKey(s.gem)) && 'is-have')} key=${s.gem} ...${hover('gem', { name: s.gem })}>
             ${live
               ? html`<input type="checkbox" checked=${owned.has(gemKey(s.gem))} onChange=${() => tickGem(gemKey(s.gem))} aria-label=${`${s.gem} – ${t('Turiu')}`} />`

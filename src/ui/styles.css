@@ -474,6 +474,7 @@ input[type="checkbox"]:disabled { opacity: 0.4; cursor: default; }
 .zone-mark.is-best { background: var(--verd); color: #0d201c; }
 .zone-you { position: absolute; left: 50%; bottom: -9px; transform: translateX(-50%); padding: 0 8px; border-radius: 9px; background: var(--vellum); color: #15161a; font-size: 11px; line-height: 17px; font-weight: 600; white-space: nowrap; }
 .legend .l-loot { background: var(--verd); border-color: var(--verd); }
+.legend .l-some { background: var(--gilt-deep); border-color: var(--gilt-deep); }
 .legend .l-way { width: 16px; height: 0; border-radius: 0; border-width: 2px 0 0; border-style: dashed; border-color: var(--verd); }
 .atlas-h { font: 650 18px/1.2 var(--display); letter-spacing: -0.01em; margin: 0 0 4px; }
 .spot + .atlas-h, .way + .atlas-h { margin-top: 28px; }

@@ -1,6 +1,6 @@
 {
   "name": "exilebook",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Path of Exile 2 build planner with an in-game overlay",
   "private": true,
   "type": "module",

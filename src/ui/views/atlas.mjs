@@ -88,7 +88,7 @@ export function AtlasView({ data, character, areaCode }) {
       ${act !== ENDGAME && html`
         <${ActMap} world=${world} act=${act} here=${go.here} visited=${visited} marks=${marks} way=${way} picked=${picked} onPick=${(c) => setPicked(c === picked ? null : c)} />
         <div class="legend">
-          <span><i class="l-here" />${t('tu čia')}</span><span><i class="l-done" />${t('aplankyta')}</span><span><i class="l-loot" />${t('liko loot\'o')}</span><span><i class="l-way" />${t('maršrutas')}</span>
+          <span><i class="l-here" />${t('tu čia')}</span><span><i class="l-done" />${t('aplankyta')}</span><span><i class="l-loot" />${t('svarbus loot\'as')}</span><span><i class="l-some" />${t('kitas loot\'as')}</span><span><i class="l-way" />${t('maršrutas')}</span>
         </div>`}
 
       <div class="cols">

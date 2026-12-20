@@ -294,8 +294,8 @@
    "kind": "choice",
    "verified": true,
    "what": {
-    "lt": "Užduotis Tribal Medicine: nukauk The Great White One ir nunešk Shark Fin pas Kaimana (Ngakanu arba Karui laive Kingsmarch). Pasirinkimo pakeisti negalima.",
-    "en": "Quest Tribal Medicine: kill The Great White One and bring the Shark Fin to Kaimana (Ngakanu, or the Karui ship in Kingsmarch). The choice cannot be changed."
+    "lt": "Užduotis Tribal Medicine: nukauk The Great White One ir nunešk Shark Fin pas Kaimana (Ngakanu arba Karui laive Kingsmarch). Ar pasirinkimą galima pakeisti vėliau, šaltiniai nesutaria, todėl rinkis taip, lyg nebūtų galima.",
+    "en": "Quest Tribal Medicine: kill The Great White One and bring the Shark Fin to Kaimana (Ngakanu, or the Karui ship in Kingsmarch). Sources disagree on whether you can change the choice later, so pick as if you could not."
    },
    "reward": {
     "lt": "Vienas iš:",
