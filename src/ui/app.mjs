@@ -196,7 +196,7 @@ function Rail({ data, state, builds, errors, problemsOf, character, characterBui
 
         <button class=${cx('btn atlas-btn', page === 'atlas' && 'is-on')} onClick=${() => setPage(page === 'atlas' ? 'build' : 'atlas')}>
           <b>${t('Žemėlapis ir loot\'as')}</b>
-          ${target && html`<small>${t('Dabar: {0}', data.world.zones[placeOf(data.world, target.spot.zone)].name)}</small>`}
+          ${target && html`<small>${t('Dabar: {0}', data.world.zones[placeOf(data.world, target.spot.zone)]?.name ?? target.spot.what)}</small>`}
         </button>
 
         <div class=${cx('sync', !state.logFound && 'is-bad')} title=${t('Lygį, zoną ir pasyvus programa skaito iš žaidimo žurnalo Client.txt. Tas pats rodoma ir overlay.')}>

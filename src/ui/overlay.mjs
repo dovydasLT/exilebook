@@ -6,7 +6,7 @@ import { hover, HoverLayer } from './hover.mjs';
 import { html, render, useEffect, useMemo, useState, cx } from './lib.mjs';
 import { placeOf, reached, spotsOf, whereToGo } from '../core/atlas.mjs';
 import { MiniMap, marksOf, wayText } from './map.mjs';
-import { toggleSpot } from './views/atlas.mjs';
+import { toggleSpot, zoneName } from './views/atlas.mjs';
 import { adviceFor } from '../core/advice.mjs';
 import { progressFor, toggleGem, gemKey } from '../core/progress.mjs';
 import { normaliseBuild } from '../core/build.mjs';
@@ -85,7 +85,6 @@ function Overlay() {
   const { stage, nextPassives, areaNote, newGems } = advice;
   const go = whereToGo(data, character, player.areaCode);
   const spots = spotsOf(data, character);
-  const place = (c) => data.world.zones[placeOf(data.world, c)]?.name ?? c;
   const has = (spot) => api.patchCharacter(character.name, toggleSpot(character, spot));
   const gem = (name) => data.gems.find((g) => g.name === name);
   const needs = new Map(data.gems.map((g) => [g.name, g.reqLevel ?? 1]));
@@ -108,8 +107,8 @@ function Overlay() {
       <${MiniMap} world=${data.world} here=${go.here} visited=${reached(data.world, character.visited)} marks=${marksOf(data.world, spots, placeOf, character.level)} way=${go.target?.way ?? null} />
       ${go.target && html`
         <div class="goto"><h2>${t('Kur eiti dabar')}</h2>
-          <div class="gain">${place(go.target.spot.zone)}: ${go.target.spot.what}</div>
-          <div class="how">${wayText(data.world, go.target.way)}</div>
+          <div class="gain">${zoneName(data, go.target.spot)}${go.target.spot.what}</div>
+          <div class="how">${go.target.way ? wayText(data.world, go.target.way) : go.target.spot.how}</div>
           ${live && go.target.spot.once && html`<p class="acts"><button class="btn" onClick=${() => has(go.target.spot)}>${t('Jau turiu')}</button></p>`}
         </div>`}
     </div>

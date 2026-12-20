@@ -8,6 +8,7 @@ import { toggleReward } from '../../core/player.mjs';
 import { ActMap, marksOf, wayText } from '../map.mjs';
 
 const ENDGAME = 7;
+const ENDGAME_FROM = 65;
 export const kindName = (k) => ({
   reward: t('nuolatinis'), gear: t('daiktai'), currency: 'currency', gems: t('gem\'ai'), runes: t('runos'), jewels: 'jewels', charms: 'charms',
   uniques: t('unikalūs'), xp: 'XP', craft: t('crafting'), vendor: t('prekeivis'),
@@ -39,11 +40,14 @@ export function Spot({ spot, character, world, zone = false }) {
     </div>`;
 }
 
+/** "Keth: " when the spot is in a campaign zone; league zones already carry their name in the text. */
+export const zoneName = (data, spot) => { const z = data.world.zones[placeOf(data.world, spot.zone)]; return z ? `${z.name}: ` : ''; };
+
 export function AtlasView({ data, character, areaCode }) {
   const { world } = data;
   const me = character ?? { level: 1, visited: [] };
   const go = whereToGo(data, me, areaCode);
-  const [act, setAct] = useState(me.level >= 65 && !go.here ? ENDGAME : go.act);
+  const [act, setAct] = useState(me.level >= ENDGAME_FROM && !go.here ? ENDGAME : go.act);
   const [picked, setPicked] = useState(null);
   // Walk into another zone in the game and the page follows, unless you are looking at something yourself.
   useEffect(() => { setPicked(null); if (go.here) setAct(world.zones[go.here].act); }, [areaCode]);
@@ -69,8 +73,8 @@ export function AtlasView({ data, character, areaCode }) {
         <section class="goto">
           <div>
             <div class="now-kind">${t('Kur eiti dabar')}</div>
-            <div class="goto-what">${world.zones[placeOf(world, go.target.spot.zone)].name}: ${go.target.spot.what}</div>
-            <p>${wayText(world, go.target.way)}</p>
+            <div class="goto-what">${zoneName(data, go.target.spot)}${go.target.spot.what}</div>
+            ${go.target.way && html`<p>${wayText(world, go.target.way)}</p>`}
             <p class="muted">${go.target.spot.how}</p>
           </div>
           ${character && go.target.spot.once && html`<button class="btn btn-do" onClick=${() => window.api.patchCharacter(character.name, toggleSpot(character, go.target.spot))}>${t('Jau turiu')}</button>`}
@@ -97,7 +101,7 @@ export function AtlasView({ data, character, areaCode }) {
             ${!inShown.length && html`<p class="muted" style=${{ marginTop: '12px' }}>${t('Apie šitą zoną nieko verto užsukti nežinau.')}</p>`}`}
           ${act === ENDGAME && html`
             <h2 class="atlas-h">${t('Endgame ir lygos zonos')}</h2>
-            ${offMap.map((s) => html`<${Spot} key=${s.id} spot=${s} character=${character} world=${world} />`)}`}
+            ${offMap.filter((s) => me.level < ENDGAME_FROM || s.to >= me.level).map((s) => html`<${Spot} key=${s.id} spot=${s} character=${character} world=${world} />`)}`}
         </section>
         <section>
           ${go.farm && act !== ENDGAME && html`
@@ -107,6 +111,9 @@ export function AtlasView({ data, character, areaCode }) {
           ${go.more.length > 0 && html`
             <h2 class="atlas-h">${t('Dar verta')}</h2>
             ${go.more.map((m) => html`<${Spot} key=${m.spot.id} spot=${m.spot} character=${character} world=${world} zone=${true} />`)}`}
+          ${act !== ENDGAME && go.offMap.length > 0 && html`
+            <h2 class="atlas-h">${t('Ne žemėlapyje, bet tinka tavo lygiui')}</h2>
+            ${go.offMap.slice(0, 5).map((s) => html`<${Spot} key=${s.id} spot=${s} character=${character} world=${world} />`)}`}
           ${go.advice.length > 0 && html`
             <h2 class="atlas-h">${t('Patarimai tavo lygiui')}</h2>
             <ul class="todo">${go.advice.map((a) => html`<li>${a.text}</li>`)}</ul>`}

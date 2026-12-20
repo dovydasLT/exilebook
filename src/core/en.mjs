@@ -157,6 +157,7 @@ export const EN = {
   'Endgame ir lygos zonos': 'Endgame and league zones',
   'Kur kartoti tavo lygiui': 'Where to farm at your level',
   'Dar verta': 'Also worth it',
+  'Ne žemėlapyje, bet tinka tavo lygiui': 'Not on the map, but right for your level',
   'Patarimai tavo lygiui': 'Advice for your level',
   'Dabar: {0}': 'Now: {0}',
 

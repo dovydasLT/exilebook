@@ -85,3 +85,11 @@ test('seeing a closed gate does not count as its waypoint', () => {
   const w = json('world');
   assert.deepEqual(wayTo(w, 'G2_town', 'G2_3', ['G2_town', 'G2_3a', 'G2_10_2'])?.waypoint ?? null, null);
 });
+
+test('league battles off the map are listed for the level, and lead from 65 on', () => {
+  const d = data([spot('battle', 'Conquerors_X', { from: 7, to: 13 }), spot('maps', null, { from: 65, to: 100, once: false }), spot('near', 'e')]);
+  const low = whereToGo(d, me(), 'b');
+  assert.deepEqual([low.offMap.map((s) => s.id), low.target.spot.id], [['battle'], 'near']);
+  const high = whereToGo(d, me({ level: 70 }), null);
+  assert.deepEqual([high.target.spot.id, high.target.way], ['maps', null]);
+});

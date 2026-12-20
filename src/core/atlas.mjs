@@ -3,6 +3,7 @@
 // nobody has walked yet – those are random, and showing one would be cheating.
 
 const CONFIDENCE = { confirmed: 3, single: 1, old: -4 };
+const ENDGAME_LEVEL = 65;
 const LEVELS_AHEAD = 2; // how far above the character a zone may be
 
 /** Some zones exist twice under different codes (The Halani Gates, Arastas…); the map shows one of them. */
@@ -96,12 +97,16 @@ export function whereToGo(data, character, areaCode) {
   }
   elsewhere.sort((a, b) => b.score - a.score || a.spot.id.localeCompare(b.spot.id));
   const farm = elsewhere.filter((e) => !e.spot.once);
+  // Places that are not on the campaign map: league battles, maps, bosses, and things tied to no zone at all.
+  const worth = (s) => s.good * 10 + (CONFIDENCE[s.confidence] ?? 0) + (s.once ? 3 : 0) + (character.level >= s.from ? 2 : 0);
+  const offMap = spots.filter((s) => !at(s) && !(s.zone && placeOf(world, s.zone)) && fits(s)).sort((a, b) => worth(b) - worth(a) || a.from - b.from);
+  if (character.level >= ENDGAME_LEVEL && offMap.length) elsewhere.unshift({ spot: offMap[0], way: null, steps: 0, score: Infinity });
   return {
     act, here, inZone,
     target: elsewhere[0] ?? null,
     more: elsewhere.slice(1, 5),
     farm: farm[0] ?? null,
-    anywhere: spots.filter((s) => !s.zone && fits(s)).sort((a, b) => b.good - a.good),
+    offMap,
     hint: data.loot.hints[areaCode] ?? data.loot.hints[here] ?? null,
     advice: data.loot.advice.filter((a) => character.level >= a.from && character.level <= a.to),
   };
