@@ -9,7 +9,7 @@ import { fitToCharacter } from '../core/planner.mjs';
 import { pickBuildId } from '../core/player.mjs';
 import { gemKey, toggleGem } from '../core/progress.mjs';
 import { describe, situation } from './views/now.mjs';
-import { Verdict } from './verdict.mjs';
+import { Verdict, failText } from './verdict.mjs';
 import { hover, HoverLayer } from './hover.mjs';
 import { MiniMap, marksOf } from './map.mjs';
 import { GemIcon, NodeBadge } from './art.mjs';
@@ -83,6 +83,7 @@ function Overlay() {
   return frame(html`
     ${state.item && html`<${Verdict} copied=${state.item} ctx=${{ loadout: sit.loadout, profile: sit.profile, level: character.level, bases: art.items }}
       wearKey=${hotkeys.wearItem} onWear=${live ? (slot) => api.wearItem(slot) : null} />`}
+    ${state.tip && failText(state.tip.reason) && html`<div class="vd is-bad"><div class="vd-title">${t('Orb\'as nesuveikė')}</div><div class="vd-note">${failText(state.tip.reason)}</div></div>`}
     ${state.scanning && !state.item && html`<div class="vd is-plain"><div class="vd-title">${t('Skaitau užsidėtus daiktus')}</div><div class="vd-note">${t('Ctrl+C ant kiekvieno užsidėto daikto.')}</div></div>`}
     ${main && html`
       <div class="main">

@@ -38,3 +38,8 @@ test('empty, garbage and non-string input give null', () => {
   assert.equal(parseLogLine('!!! not a log line'), null);
   assert.equal(parseLogLine(undefined), null);
 });
+
+test('reads why the game refused a currency item', () => {
+  const e = parseLogLine('2026/12/19 23:21:47 3514921 3ef23181 [INFO Client 5772] : Failed to apply item: Target is not Magic.');
+  assert.deepEqual(e, { type: 'fail', reason: 'Target is not Magic', time: '2026/12/19 23:21:47' });
+});

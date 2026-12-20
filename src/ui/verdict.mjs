@@ -31,6 +31,35 @@ export function issueText(issue) {
   })[issue.key]?.() ?? [issue.key, ''];
 }
 
+/** Why the game refused a currency item, and what to do instead. Keys are the game's own messages. */
+export function failText(reason) {
+  return ({
+    'Target is not Normal Rarity': () => t('Šitas orb\'as veikia tik baltą (normal) daiktą. Tavo daiktas jau mėlynas ar geltonas – jam reikia kito orb\'o.'),
+    'Target is not Magic': () => t('Šitas orb\'as veikia tik mėlyną (magic) daiktą. Baltą pirma paversk mėlynu su Orb of Transmutation.'),
+    'Target is not Rare': () => t('Šitas orb\'as veikia tik geltoną (rare) daiktą. Mėlyną pirma paversk geltonu su Regal Orb.'),
+    'Target is not Normal or Magic': () => t('Šitas daiktas veikia tik baltą arba mėlyną daiktą, o tavo jau geltonas.'),
+    'Item cannot increase in Rarity': () => t('Daiktas jau aukščiausio galimo retumo. Geltonam naujas savybes prideda Exalted Orb.'),
+    'Item has no space for more Mods': () => t('Daiktas pilnas: mėlynas turi 2 savybes, geltonas 6. Mėlyną paversk geltonu su Regal Orb, tada dėk Exalted Orb.'),
+    'Target has no mods to modify': () => t('Daiktas neturi savybių, kurias būtų galima keisti. Pirma suteik jam savybių.'),
+    'Target is already identified': () => t('Daiktas jau identifikuotas.'),
+    'Item cannot be identified': () => t('Šito daikto identifikuoti nereikia.'),
+    'Item has no Sockets': () => t('Runai reikia lizdo. Lizdą prideda Artificer\'s Orb.'),
+    'Item is not a Martial Weapon': () => t('Tai tik ginklams, kuriais mušama (kardai, lankai ir pan.). Šarvų quality kelia Armourer\'s Scrap.'),
+    'Item is not a Wand, Staff or Sceptre': () => t('Tai tik wand, staff ir sceptre. Kardo ar lanko quality kelia Blacksmith\'s Whetstone.'),
+    'Item cannot apply to the target item': () => t('Šitų dviejų daiktų negalima naudoti kartu.'),
+  })[reason]?.() ?? null;
+}
+
+/** The usual way from a white item to a good one. */
+export const craftSteps = () => [
+  t('Rask baltą daiktą ant geros bazės (ginklui – naujausia tavo lygio bazė).'),
+  t('Orb of Transmutation: baltas tampa mėlynu su 1 savybe.'),
+  t('Orb of Augmentation: mėlynam prideda antrą savybę.'),
+  t('Regal Orb: mėlynas tampa geltonu (rare) ir gauna dar vieną savybę.'),
+  t('Exalted Orb: geltonam prideda po savybę, kol jų yra 6.'),
+  t('Lizdui – Artificer\'s Orb, į lizdą – runa. Quality: Blacksmith\'s Whetstone ginklui, Armourer\'s Scrap šarvams.'),
+];
+
 /** The verdict on the item copied last. */
 export function verdictOf(copied, { loadout, profile, level, bases }) {
   const item = parseItem(copied.text, bases);

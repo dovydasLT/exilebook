@@ -8,7 +8,7 @@ import { baseLadder, itemClassesOf } from '../../core/gear.mjs';
 import { SLOTS, physDps, eleDps, printedClass, resistGoal, slotOf, totalsOf } from '../../core/items.mjs';
 import { ItemIcon, Meter, baseStats } from '../art.mjs';
 import { hover } from '../hover.mjs';
-import { Verdict, issueText, slotName } from '../verdict.mjs';
+import { Verdict, craftSteps, failText, issueText, slotName } from '../verdict.mjs';
 
 const api = window.api;
 
@@ -65,6 +65,10 @@ export function GearView({ data, build, character, sit, state }) {
           ${['fire', 'cold', 'lightning'].map((r) => html`
             <div class="res" key=${r}><span>${r[0].toUpperCase()}${r.slice(1)}</span><${Meter} done=${Math.min(total[r], 75)} total=${75} tone=${total[r] >= goal ? 'verd' : 'gilt'} /><b>${total[r]}%</b></div>`)}
           <p class="muted" style=${{ fontSize: '13px', marginTop: '6px' }}>${goal > 0 ? t('Tavo lygiui verta turėti bent {0}%, žemėlapiams – 75%. Skaičiuojama tik iš parodytų daiktų.', goal) : t('Kol kas atsparumai nesvarbūs. Skaičiuojama tik iš parodytų daiktų.')}</p>
+
+          <h2 class="atlas-h" style=${{ marginTop: '30px' }}>${t('Kaip pasigerinti daiktą')}</h2>
+          ${state.tip && failText(state.tip.reason) && html`<p class="way is-shut">${t('Ką tik nesuveikė')}: ${failText(state.tip.reason)}</p>`}
+          <ol class="steps" style=${{ marginTop: '10px' }}>${craftSteps().map((s) => html`<li>${s}</li>`)}</ol>
 
           <h2 class="atlas-h" style=${{ marginTop: '30px' }}>${t('Loot filtras šiam build\'ui')}</h2>
           <p class="spot-how">${t('Paryškina tavo ginklo bazes, gem\'us, runas ir currency, o nereikalingus baltus ir mėlynus daiktus paslepia. Skirtas kampanijai, iki maždaug 65 lygio.')}</p>

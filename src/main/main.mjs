@@ -46,6 +46,7 @@ const live = {
   syncedAt: null, // when the last line of the game log was read
   item: null, // {text, at} – the item the player last copied in the game
   scanning: false, // true while every copied item is saved as worn
+  tip: null, // {reason, at} – why the game just refused a currency item
 };
 
 function snapshot() {
@@ -77,7 +78,16 @@ function saveTracking(event, extra = {}) {
   store.setSettings({ characters: tracking.characters, logAt: event?.time ?? store.getSettings().logAt, logWho: tracking.who, ...extra });
 }
 
+let tipTimer = null;
+
 function onLogEvent(event) {
+  if (event.type === 'fail') {
+    // The game refused a currency item: say why, for a short while.
+    live.tip = { reason: event.reason, at: Date.now() };
+    clearTimeout(tipTimer);
+    tipTimer = setTimeout(() => { live.tip = null; broadcast(); }, ITEM_SHOWN_MS);
+    return;
+  }
   live.player = applyEvent(live.player, event);
   live.syncedAt = Date.now();
   tracking = trackEvent({ ...tracking, characters: store.getSettings().characters }, event, logContext);

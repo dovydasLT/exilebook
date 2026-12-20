@@ -9,6 +9,7 @@ const PASSIVE = /^Successfully (un)?allocated passive skill id: (\S+), name: /;
 const POINTS = /^: You have received (\d+) Passive Skill Points?\.$/;
 const LOGIN = /^Async connecting to \S+\.login\./;
 const DEATH = /^: (.+?) has been slain\.$/;
+const FAIL = /^: Failed to apply item: (.+?)\.?$/;
 const SCENE = /^\[SCENE\] Set Source \[(.+)\]$/;
 
 /**
@@ -20,7 +21,8 @@ const SCENE = /^\[SCENE\] Set Source \[(.+)\]$/;
  *   | {type:'passive', key:string, taken:boolean, time:string}  a point taken or refunded on the tree
  *   | {type:'points', points:number, time:string}               passive points from a quest
  *   | {type:'login', time:string}
- *   | {type:'death', name:string, time:string}}                               another character may be played from here on
+ *   | {type:'death', name:string, time:string}
+ *   | {type:'fail', reason:string, time:string}}   a currency item that could not be used                               another character may be played from here on
  */
 export function parseLogLine(line) {
   if (typeof line !== 'string') return null;
@@ -42,6 +44,9 @@ export function parseLogLine(line) {
   if (m) return { type: 'points', points: Number(m[1]), time };
 
   if (LOGIN.test(body)) return { type: 'login', time };
+
+  m = FAIL.exec(body);
+  if (m) return { type: 'fail', reason: m[1], time };
 
   m = DEATH.exec(body);
   if (m) return { type: 'death', name: m[1], time };
