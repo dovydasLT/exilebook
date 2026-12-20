@@ -4,7 +4,7 @@
   "class": "Shadow",
   "ascendancy": "Assassin",
   "checkedOn": "2026-12-20",
-  "revision": 1,
+  "revision": 2,
   "style": "boss",
   "ratings": {
     "boss": 5,
@@ -1044,8 +1044,8 @@
             "Clarity I"
           ],
           "note": {
-            "lt": "Dar 60 Spirit iš šarvų ar amuleto. Kol jų nėra, praleisk. Scorpius tai vadina geriausia gynyba šitam build'ui.",
-            "en": "Needs 60 more Spirit from body armour or amulet. Skip it until then. Scorpius rates it the best defence for this build."
+            "lt": "Su Clarity I rezervuoja 70 Spirit (be jo – 60), o kampanijos 100 jau užima Grim Bargain ir Jagged Edge. Tiek turi duoti šarvai ar amuletas; kol neduoda, praleisk. Scorpius tai vadina geriausia gynyba šitam build'ui.",
+            "en": "With Clarity I it reserves 70 Spirit (60 without), and Grim Bargain and Jagged Edge already use the 100 from the campaign. Body armour or amulet has to supply that much; skip it until they do. Scorpius rates it the best defence for this build."
           }
         }
       ],

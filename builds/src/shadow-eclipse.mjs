@@ -18,7 +18,7 @@ export default {
   class: 'Shadow',
   ascendancy: 'Assassin',
   checkedOn: '2026-12-20',
-  revision: 1,
+  revision: 2,
   style: 'boss',
   ratings: { boss: 5, clear: 5, safety: 2, ease: 2, budget: 3 },
   bossNote: T(
@@ -211,7 +211,7 @@ export default {
         S('Nightmare', ['Impale', 'Rapid Attacks II', 'Heavy Swing', 'Close Combat II'], T('2 set\'as, tik bosams.', 'Weapon set 2, bosses only.')),
         S('Grim Bargain', ['Precision I']),
         S('Jagged Edge', ['Prolonged Duration II']),
-        S('Cloak of Darkness', ['Clarity I'], T('Dar 60 Spirit iš šarvų ar amuleto. Kol jų nėra, praleisk. Scorpius tai vadina geriausia gynyba šitam build\'ui.', 'Needs 60 more Spirit from body armour or amulet. Skip it until then. Scorpius rates it the best defence for this build.')),
+        S('Cloak of Darkness', ['Clarity I'], T('Su Clarity I rezervuoja 70 Spirit (be jo – 60), o kampanijos 100 jau užima Grim Bargain ir Jagged Edge. Tiek turi duoti šarvai ar amuletas; kol neduoda, praleisk. Scorpius tai vadina geriausia gynyba šitam build\'ui.', 'With Clarity I it reserves 70 Spirit (60 without), and Grim Bargain and Jagged Edge already use the 100 from the campaign. Body armour or amulet has to supply that much; skip it until they do. Scorpius rates it the best defence for this build.')),
       ],
       gear: [
         G(DAGGERS, 'Dagger', T('Plate Piercer (75) ir Ornate Knife (77)', 'Plate Piercer (75) and Ornate Knife (77)'), T('Plate Piercer laužo šarvus, Ornate Knife ambush žala yra Lucky.', 'Plate Piercer breaks armour, Ornate Knife makes ambush damage Lucky.')),

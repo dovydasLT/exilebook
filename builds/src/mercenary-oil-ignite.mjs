@@ -20,7 +20,7 @@ export default {
   class: 'Mercenary',
   ascendancy: 'Gemling Legionnaire',
   checkedOn: '2026-12-20',
-  revision: 1,
+  revision: 2,
   style: 'clear',
   ratings: { boss: 4, clear: 5, safety: 4, ease: 4, budget: 5 },
   bossNote: T(
@@ -28,8 +28,8 @@ export default {
     'You cover the boss in oil, light it with Incendiary Shot and keep throwing grenades. Redviles shows a viewer\'s Arbiter fight where Oil Grenade does, in his words, 4–5 million DPS, even though Incendiary Shot is fired from an Act 1 crossbow. Those are his figures, not independently checked. josiahyeet warns that a good ignite does not always happen on the first try: then repeat the whole thing.',
   ),
   bugNote: T(
-    'Dalis žalos ateina iš keistos sąveikos. Pirma, Oil Grenade su Elemental Focus pagal aprašymą negali padegti, bet jos alyva vis tiek dega (apie tai rašo phandrel, tą patį naudoja josiahyeet ir RaidDex). Antra, Incendiary Shot ignite support\'ai persiduoda ir degančiai alyvai; Redviles tai vadina labai keista sąveika ir pats iki galo nežino, kaip ji skaičiuojama. GGG to nepavadino bug\'u, o pataisose iki 1.0.0c Hotfix 5 nieko apie tai nėra. Paskutinis įrašas, kur tai veikia, – gruodžio 19 d. Jei GGG pakeis, liks tas pats build\'as su mažesne žala: Incendiary Shot ignite ir alyva veiks, tik bosai kris lėčiau.',
-    'Part of the damage comes from an odd interaction. First, by its text Oil Grenade with Elemental Focus cannot ignite, yet its oil still burns (phandrel writes about it, josiahyeet and RaidDex use the same thing). Second, the ignite supports on Incendiary Shot carry over to the burning oil; Redviles calls it a very odd interaction and says he does not know exactly how it is calculated. GGG has not called it a bug, and patches up to 1.0.0c Hotfix 5 say nothing about it. The latest video where it works is from 19 December. If GGG changes it, the same build remains with less damage: the Incendiary Shot ignite and the oil still work, bosses just take longer.',
+    'Dalis žalos ateina iš keistos sąveikos. Pirma, Oil Grenade su Elemental Focus pagal aprašymą negali padegti, bet jos alyva vis tiek dega (apie tai rašo phandrel, tą patį naudoja josiahyeet ir RaidDex). Antra, Incendiary Shot ignite support\'ai persiduoda ir degančiai alyvai; Redviles tai vadina labai keista sąveika ir pats iki galo nežino, kaip ji skaičiuojama. GGG to nepavadino bug\'u, o pataisose iki 1.0.0c Hotfix 5 nieko apie tai nėra. Paskutinis įrašas, kur tai veikia, – gruodžio 19 d. Gruodžio 20 d. Redviles savo gide Elemental Focus iš Oil Grenade išėmė (vietoj jo – Multishot II), josiahyeet tebenaudoja; kodėl Redviles pakeitė, tekste nerašo. Jei GGG pakeis, liks tas pats build\'as su mažesne žala: Incendiary Shot ignite ir alyva veiks, tik bosai kris lėčiau.',
+    'Part of the damage comes from an odd interaction. First, by its text Oil Grenade with Elemental Focus cannot ignite, yet its oil still burns (phandrel writes about it, josiahyeet and RaidDex use the same thing). Second, the ignite supports on Incendiary Shot carry over to the burning oil; Redviles calls it a very odd interaction and says he does not know exactly how it is calculated. GGG has not called it a bug, and patches up to 1.0.0c Hotfix 5 say nothing about it. The latest video where it works is from 19 December. On 20 December Redviles took Elemental Focus out of Oil Grenade in his guide (Multishot II instead), while josiahyeet still uses it; the guide does not say why. If GGG changes it, the same build remains with less damage: the Incendiary Shot ignite and the oil still work, bosses just take longer.',
   ),
   summary: T(
     'Numeti alyvos, padegi ir bėgi toliau mėtydamas granatas: ugnis keliauja kartu su tavimi per visą žemėlapį. Pigus, tvirtas ir greitas. Iki 45 lygio žaidi su šaltais šoviniais, nes granatoms dar trūksta atsikrovimo.',

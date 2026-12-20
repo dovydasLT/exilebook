@@ -1,0 +1,1274 @@
+{
+  "id": "shadow-gas-arrow",
+  "name": "Gas Arrow + Blazing Vortex – Infiltrator",
+  "class": "Shadow",
+  "ascendancy": "Infiltrator",
+  "checkedOn": "2026-12-20",
+  "revision": 1,
+  "style": "clear",
+  "ratings": {
+    "boss": 4,
+    "clear": 5,
+    "safety": 3,
+    "ease": 3,
+    "budget": 3
+  },
+  "bossNote": {
+    "lt": "Bosui nuimi atsparumus su Frost Bomb ir Elemental Weakness, pastatai Blazing Vortex ir šaudai Gas Arrow per jį iš arti: sūkurys strėles padaugina, o dujų debesys sprogsta vienas po kito. Tikslaus boso nužudymo laiko neradau. Fubgun šį build'ą vadina vienu stipriausių žaidime, KamiLabs bosams duoda 4 iš 5. poe.ninja gruodžio 20 d. taip žaidė 6 905 iš 11 778 Infiltrator (85+ lygio) – tai populiariausias Shadow build'as.",
+    "en": "You strip the boss's resistances with Frost Bomb and Elemental Weakness, place Blazing Vortex and fire Gas Arrow through it from close range: the vortex multiplies the arrows and the gas clouds explode one after another. I found no exact boss kill time. Fubgun calls this one of the strongest builds in the game and KamiLabs rates it 4 of 5 on bosses. On poe.ninja on December 20, 6,905 of 11,778 Infiltrators (level 85+) played it, which makes it the most played Shadow build."
+  },
+  "summary": {
+    "lt": "Lankas vietoj durklų. Unikalus lankas The Flame of Hope (50 lygis) duoda Blazing Vortex – ugnies sūkurį, kuris padaugina kiekvieną per jį paleistą strėlę. Gas Arrow debesys sprogsta aplink tave ir išvalo visą ekraną. Iki 50 lygio žaidi paprastu šalčio lanku.",
+    "en": "A bow instead of daggers. The unique bow The Flame of Hope (level 50) grants Blazing Vortex, a fire vortex that multiplies every arrow fired through it. The Gas Arrow clouds explode around you and clear the whole screen. Until level 50 you play an ordinary cold bow."
+  },
+  "playstyle": [
+    {
+      "lt": "Iki 14 lygio: įsmeik kelis Lightning Rod, tada šaudyk Lightning Arrow.",
+      "en": "Before level 14: plant a few Lightning Rods, then shoot Lightning Arrow."
+    },
+    {
+      "lt": "14–49 lygis: Ice Shot būriams, Herald of Ice susprogdina sušalusius. Prieš bosą – Frost Bomb.",
+      "en": "Levels 14–49: Ice Shot for packs, Herald of Ice blows up what is frozen. Frost Bomb before a boss."
+    },
+    {
+      "lt": "Nuo 50 lygio, būriai: Blazing Vortex priešais save ir šaudyk Gas Arrow per jį. Daugiau nieko spausti nereikia.",
+      "en": "From level 50, packs: Blazing Vortex in front of you, then fire Gas Arrow through it. Nothing else to press."
+    },
+    {
+      "lt": "Dodge roll iššaukia Projected Mirage – kopiją, kuri pati šaudo Gas Arrow.",
+      "en": "A dodge roll calls Projected Mirage, a copy that fires Gas Arrow on its own."
+    },
+    {
+      "lt": "Bosai: Elemental Weakness → Frost Bomb → Blazing Vortex → Gas Arrow iš arti. Kai sūkurys ir Frost Bomb vėl paruošti, kartok.",
+      "en": "Bosses: Elemental Weakness → Frost Bomb → Blazing Vortex → Gas Arrow from close range. Repeat when the vortex and Frost Bomb are ready again."
+    }
+  ],
+  "weakPoints": [
+    {
+      "lt": "Be The Flame of Hope šito build'o nėra, o be batų Birth of Fury dujos pačios nesprogsta. Batų lygio ir kainų netikrinau.",
+      "en": "There is no build without The Flame of Hope, and without the Birth of Fury boots the gas does not explode on its own. I did not check the level of the boots or the prices."
+    },
+    {
+      "lt": "Iki 50 lygio tai kitas build'as. Fubgun kampaniją eina su spąstais ir persimeta 50 lygyje; čia parinktas šalčio lankas, kad nereikėtų keisti pasyvų.",
+      "en": "Before level 50 this is a different build. Fubgun runs the campaign with traps and switches at level 50; this plan uses a cold bow so you do not have to refund passives."
+    },
+    {
+      "lt": "The Flame of Hope visą žalą paverčia ugnimi (Avatar of Fire). Šaltis ir žaibas ant daiktų po 50 lygio nieko neduoda.",
+      "en": "The Flame of Hope turns all your damage into fire (Avatar of Fire). Cold and lightning on gear do nothing after level 50."
+    },
+    {
+      "lt": "Frost Bomb ir Elemental Weakness neveikia priešų, kurių lygis per aukštas gem'ui. T15 žemėlapiams abiejų reikia 18 lygio, o tam reikia daug Intelligence.",
+      "en": "Frost Bomb and Elemental Weakness do not work on enemies whose level is too high for the gem. T15 maps need both at level 18, and that takes a lot of Intelligence."
+    },
+    {
+      "lt": "Atributų reikia visų trijų ir abiejuose weapon set'uose. Tai dažniausia bėda komentaruose.",
+      "en": "You need all three attributes, in both weapon sets. This is the most common problem in the comments."
+    },
+    {
+      "lt": "Tai ne vieno šūvio build'as: žala ateina iš daugybės sprogimų, ne iš vieno smūgio. Pavojus lieka, kol bosas gyvas.",
+      "en": "This is not a one-shot build: the damage comes from many explosions, not from one hit. You stay in danger while the boss lives."
+    },
+    {
+      "lt": "GGG jau kartą pakeitė Blazing Vortex (1.0.0c: nebekopijuoja grįžtančių strėlių). Fubgun sako, kad šitam build'ui tai nepakenkė, bet sūkurys gali būti keičiamas vėl.",
+      "en": "GGG already changed Blazing Vortex once (1.0.0c: it no longer copies returning arrows). Fubgun says this build was not hurt, but the vortex may be changed again."
+    }
+  ],
+  "credits": [
+    {
+      "who": "Fubgun",
+      "what": {
+        "lt": "build'o idėja, gem'ai, daiktai, ascendancy eilė",
+        "en": "the build idea, gems, gear, ascendancy order"
+      },
+      "url": "https://mobalytics.gg/poe-2/builds/gas-arrow-shadow"
+    },
+    {
+      "who": "Fubgun (video)",
+      "what": {
+        "lt": "pilnas gidas su sutvarkytu veikėju",
+        "en": "the full guide with an optimised character"
+      },
+      "url": "https://youtu.be/zhEqJPoNNBs"
+    },
+    {
+      "who": "tsunoken",
+      "what": {
+        "lt": "pirmasis parodė Gas Arrow per Blazing Vortex",
+        "en": "first showed Gas Arrow through Blazing Vortex"
+      },
+      "url": "https://www.youtube.com/watch?v=T1He97P44JY"
+    },
+    {
+      "who": "Kami (KamiLabs)",
+      "what": {
+        "lt": "kaip veikia sūkurys ir atsparumų nuėmimas, įvertinimai, silpnos vietos",
+        "en": "how the vortex and the resistance stripping work, ratings, weak points"
+      },
+      "url": "https://kami-labs.fr/path-of-exile-2/builds-path-of-exile-2/build-ombre-gas-arrow-infiltrator-saison-1-0/"
+    },
+    {
+      "who": "poe.ninja",
+      "what": {
+        "lt": "kiek Infiltrator taip žaidžia ir kokius support'us deda",
+        "en": "how many Infiltrators play it and which supports they use"
+      },
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Infiltrator&skills=Gas+Arrow"
+    },
+    {
+      "who": "Waypost",
+      "what": {
+        "lt": "1.0.0c pakeitimas: grįžtančios strėlės",
+        "en": "the 1.0.0c change to returning arrows"
+      },
+      "url": "https://waypost.gg/poe-2/patch-notes"
+    }
+  ],
+  "sourceNote": {
+    "lt": "Endgame dalis (nuo 50 lygio) – iš Fubgun gido. Kampanijos su šalčio lanku niekas iš šaltinių nerodė: ji sudėta čia iš įprasto Ice Shot starto, kad pasyvų nereikėtų keisti. Medžio taškus parinkau pats pagal tai, ką Fubgun mini (Spectral Ward, Subterfuge Mask), ir pagal žaidimo duomenis; jo tikslus medis gali skirtis. Weapon Set taškai sudėti į vieną bendrą eilę. Žaidime nebandyta.",
+    "en": "The endgame part (from level 50) comes from Fubgun's guide. None of the sources showed a campaign with a cold bow: it was put together here from the usual Ice Shot start so that no passives need refunding. I picked the tree points myself from what Fubgun mentions (Spectral Ward, Subterfuge Mask) and from the game data; his exact tree may differ. Weapon Set points are folded into one line. Not tested in game."
+  },
+  "ascendancySteps": [
+    {
+      "node": "Expert Planning",
+      "choice": "",
+      "when": {
+        "lt": "Trial of the Sekhemas, Act 2",
+        "en": "Trial of the Sekhemas, Act 2"
+      },
+      "why": {
+        "lt": "+1 panaudojimas kiekvienam skill'ui su cooldown. Vėliau tai antras Blazing Vortex – dėl to čia ir reikia Infiltrator.",
+        "en": "+1 use for every skill with a cooldown. Later that means a second Blazing Vortex, which is why this build wants Infiltrator."
+      }
+    },
+    {
+      "node": "Target: Cadigan's Forge",
+      "choice": "Remnants of Kalguur",
+      "when": {
+        "lt": "Trial of Chaos, Act 3",
+        "en": "Trial of Chaos, Act 3"
+      },
+      "why": {
+        "lt": "Runic Ward – papildoma gyvybių juosta. Pasirinktas skill'as nerezervuoja Spirit, todėl į Remnants of Kalguur sudėti Spirit support'ai nieko nekainuoja.",
+        "en": "Runic Ward is an extra life bar. The chosen skill reserves no Spirit, so the Spirit supports you put into Remnants of Kalguur cost nothing."
+      }
+    },
+    {
+      "node": "The Grand Heist",
+      "choice": "Cadigan's Masterwork",
+      "when": {
+        "lt": "Bandymas po kampanijos",
+        "en": "Trial after the campaign"
+      },
+      "why": {
+        "lt": "Sargybinis, kiekvienoje zonoje duodantis atsitiktinių runų stiprinimų.",
+        "en": "A sentry that gives random runic bonuses in every area."
+      }
+    },
+    {
+      "node": "Stolen Sight",
+      "choice": "",
+      "when": {
+        "lt": "Bandymas po kampanijos",
+        "en": "Trial after the campaign"
+      },
+      "why": {
+        "lt": "Veikia tik kai šalia yra apakintas priešas. Fubgun tam naudoja jewel'ą, kuris apakina pataikius – be jo šitą žingsnį palik paskutinį.",
+        "en": "Only works while a Blinded enemy is near you. Fubgun uses a jewel that blinds on hit for this; without it, leave this step for last."
+      }
+    }
+  ],
+  "attributeRule": {
+    "lt": "Attribute taškuose imk Dexterity, kol lankas ir gem'ai tenkina. Nuo Act 3 dėk į Intelligence tiek, kiek prašo Frost Bomb ir Elemental Weakness; Strength – tik kiek reikia daiktams.",
+    "en": "Take Dexterity on attribute points while your bow and gems are satisfied. From Act 3 put points into Intelligence as Frost Bomb and Elemental Weakness ask for it; Strength only as much as items need."
+  },
+  "rewardChoices": {
+    "a2-relic-altar": 0,
+    "a3-venom-draught": 2,
+    "a4-tribal-medicine": 0,
+    "a4-tawhoa": 1,
+    "a4-tasalio": 1,
+    "a4-ngamahu": 1,
+    "a4-goddess-of-justice": 0
+  },
+  "areaNotes": {
+    "G1_5": {
+      "lt": "Ginklo atlygiuose rinkis lanką. Durklas reikalingas tik antram set'ui (Shroud).",
+      "en": "Pick the bow in the weapon rewards. A dagger is only needed for the second set (Shroud)."
+    },
+    "G1_12": {
+      "lt": "The King in the Mists: +30 Spirit. Įsijunk Herald of Ice.",
+      "en": "The King in the Mists: +30 Spirit. Turn on Herald of Ice."
+    },
+    "G2_2": {
+      "lt": "Balbala čia duoda Barya – su ja Trial of the Sekhemas. Rinkis Infiltrator.",
+      "en": "Balbala gives you the Barya here for the Trial of the Sekhemas. Choose Infiltrator."
+    },
+    "G2_13": {
+      "lt": "Pirmas ascendancy: Cooldown Recovery Rate → Expert Planning.",
+      "en": "First ascendancy: Cooldown Recovery Rate → Expert Planning."
+    },
+    "G3_5": {
+      "lt": "Xyclucian duoda Ultimatum – su juo Trial of Chaos.",
+      "en": "Xyclucian drops the Ultimatum for the Trial of Chaos."
+    },
+    "G3_7": {
+      "lt": "Ignagduk: +30 Spirit. Įsijunk Wind Dancer šalia Herald of Ice.",
+      "en": "Ignagduk: +30 Spirit. Turn on Wind Dancer next to Herald of Ice."
+    },
+    "G3_10": {
+      "lt": "Antras ascendancy: Target: Cadigan's Forge, pasirink Remnants of Kalguur. Į jį dėk Clarity ir Vitality – Spirit jie nekainuos.",
+      "en": "Second ascendancy: Target: Cadigan's Forge, choose Remnants of Kalguur. Put Clarity and Vitality into it: they will cost no Spirit."
+    },
+    "G5_1": {
+      "lt": "50 lygis: pirk The Flame of Hope ir batus Birth of Fury. Tada pereik prie Gas Arrow.",
+      "en": "Level 50: buy The Flame of Hope and the Birth of Fury boots. Then switch to Gas Arrow."
+    },
+    "G5_8_2": {
+      "lt": "The Blighted: +40 Spirit. Grąžink Wind Dancer šalia Projected Mirage.",
+      "en": "The Blighted: +40 Spirit. Bring Wind Dancer back next to Projected Mirage."
+    }
+  },
+  "stages": [
+    {
+      "fromLevel": 1,
+      "toLevel": 13,
+      "title": {
+        "lt": "Act 1: žaibo lankas",
+        "en": "Act 1: a lightning bow"
+      },
+      "skills": [
+        {
+          "gem": "Lightning Arrow",
+          "supports": [
+            "Elemental Armament I",
+            "Innervate"
+          ],
+          "note": {
+            "lt": "Būriams.",
+            "en": "For packs."
+          }
+        },
+        {
+          "gem": "Lightning Rod",
+          "supports": [
+            "Concentrated Area",
+            "Elemental Armament I"
+          ],
+          "note": {
+            "lt": "Pirma įsmeik kelis: Lightning Arrow žaibai juos susprogdina. Taip muši ir bosus.",
+            "en": "Plant a few first: the beams of Lightning Arrow set them off. This is how you hit bosses too."
+          }
+        },
+        {
+          "gem": "Frost Bomb",
+          "supports": [],
+          "note": {
+            "lt": "Prieš bosą: mažina atsparumus.",
+            "en": "Before a boss: lowers its resistances."
+          }
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Conceal",
+            "Rapid Attacks I"
+          ],
+          "note": {
+            "lt": "Judėjimas. Reikia durklo antrame set'e.",
+            "en": "Movement. Needs a dagger in the second set."
+          }
+        },
+        {
+          "gem": "Herald of Ice",
+          "supports": [
+            "Elemental Armament I"
+          ],
+          "note": {
+            "lt": "Reikia 30 Spirit iš Freythorn.",
+            "en": "Needs the 30 Spirit from Freythorn."
+          },
+          "fromLevel": 11
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Lankas (1 set)",
+            "en": "Bow (set 1)"
+          },
+          "want": {
+            "lt": "Kuo didesnė fizinė žala",
+            "en": "As much physical damage as you can get"
+          },
+          "note": {
+            "lt": "Naujo ieškok kas kelis lygius: beveik visa žala ateina iš lanko.",
+            "en": "Look for a new one every few levels: almost all your damage comes from the bow."
+          },
+          "item": "Bow"
+        },
+        {
+          "slot": {
+            "lt": "Strėlinė",
+            "en": "Quiver"
+          },
+          "want": {
+            "lt": "Pridėta žala atakoms",
+            "en": "Added damage to attacks"
+          },
+          "note": "",
+          "item": "Quiver"
+        },
+        {
+          "slot": {
+            "lt": "Du durklai (2 set)",
+            "en": "Two daggers (set 2)"
+          },
+          "want": {
+            "lt": "Bet kokie",
+            "en": "Any will do"
+          },
+          "note": {
+            "lt": "Tik dėl Shroud. Užtenka ir vieno.",
+            "en": "Only there for Shroud. One is enough."
+          },
+          "item": "Dagger"
+        },
+        {
+          "slot": {
+            "lt": "Batai",
+            "en": "Boots"
+          },
+          "want": {
+            "lt": "Movement Speed",
+            "en": "Movement Speed"
+          },
+          "note": "",
+          "item": "Boots:dex"
+        }
+      ],
+      "notes": {
+        "lt": "Shadow pradeda su durklu, bet lanką gali užsidėti iškart. Pirmą pirk pas pardavėją arba pasiimk iš pirmo ginklo atlygio.",
+        "en": "Shadow starts with a dagger, but you can wear a bow at once. Buy the first one from a vendor or take it from the first weapon reward."
+      }
+    },
+    {
+      "fromLevel": 14,
+      "toLevel": 30,
+      "title": {
+        "lt": "Act 2: Ice Shot",
+        "en": "Act 2: Ice Shot"
+      },
+      "skills": [
+        {
+          "gem": "Ice Shot",
+          "supports": [
+            "Ice Bite I",
+            "Elemental Armament I"
+          ],
+          "note": {
+            "lt": "Pagrindinis skill'as iki 50 lygio.",
+            "en": "Your main skill until level 50."
+          }
+        },
+        {
+          "gem": "Herald of Ice",
+          "supports": [
+            "Magnified Area I",
+            "Elemental Armament I"
+          ],
+          "note": {
+            "lt": "Sušalę priešai sprogsta.",
+            "en": "Frozen enemies explode."
+          }
+        },
+        {
+          "gem": "Frost Bomb",
+          "supports": [
+            "Magnified Area I"
+          ],
+          "note": {
+            "lt": "Prieš bosą.",
+            "en": "Before a boss."
+          }
+        },
+        {
+          "gem": "Freezing Mark",
+          "supports": [
+            "Prolonged Duration I"
+          ],
+          "note": {
+            "lt": "Ant boso: greičiau sušąla.",
+            "en": "On a boss: it freezes faster."
+          },
+          "fromLevel": 22
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Conceal",
+            "Rapid Attacks I"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Lankas (1 set)",
+            "en": "Bow (set 1)"
+          },
+          "want": {
+            "lt": "Fizinė žala, + projectile skill lygiai",
+            "en": "Physical damage, + projectile skill levels"
+          },
+          "note": "",
+          "item": "Bow"
+        },
+        {
+          "slot": {
+            "lt": "Strėlinė",
+            "en": "Quiver"
+          },
+          "want": {
+            "lt": "Attack Speed, pridėta žala",
+            "en": "Attack Speed, added damage"
+          },
+          "note": "",
+          "item": "Quiver"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai, pirštinės",
+            "en": "Rings, gloves"
+          },
+          "want": {
+            "lt": "Pridėta žala atakoms, atsparumai",
+            "en": "Added damage to attacks, resistances"
+          },
+          "note": "",
+          "item": "Ring,Gloves:dex"
+        },
+        {
+          "slot": {
+            "lt": "Batai",
+            "en": "Boots"
+          },
+          "want": {
+            "lt": "15%+ Movement Speed",
+            "en": "15%+ Movement Speed"
+          },
+          "note": "",
+          "item": "Boots:dex"
+        }
+      ],
+      "notes": {
+        "lt": "Trial of the Sekhemas: Infiltrator → Expert Planning.",
+        "en": "Trial of the Sekhemas: Infiltrator → Expert Planning."
+      }
+    },
+    {
+      "fromLevel": 31,
+      "toLevel": 49,
+      "title": {
+        "lt": "Act 3–4: ruošiesi lankui",
+        "en": "Act 3–4: getting ready for the bow"
+      },
+      "skills": [
+        {
+          "gem": "Ice Shot",
+          "supports": [
+            "Ice Bite II",
+            "Elemental Armament II",
+            "Fork",
+            "Rapid Attacks II"
+          ],
+          "note": {
+            "lt": "Būriams. Jei bosas šąla lėtai, vietoj Fork dėk Cold Attunement.",
+            "en": "For packs. If a boss freezes slowly, swap Fork for Cold Attunement."
+          }
+        },
+        {
+          "gem": "Herald of Ice",
+          "supports": [
+            "Magnified Area II",
+            "Elemental Armament II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Frost Bomb",
+          "supports": [
+            "Potent Exposure",
+            "Magnified Area II"
+          ],
+          "note": {
+            "lt": "Kelk jo lygį: vėliau tai pagrindinis atsparumų nuėmėjas.",
+            "en": "Keep levelling it: later it is your main resistance stripper."
+          }
+        },
+        {
+          "gem": "Elemental Weakness",
+          "supports": [
+            "Prolonged Duration II"
+          ],
+          "note": {
+            "lt": "Prakeiksmas bosams. Prašo Intelligence.",
+            "en": "A curse for bosses. Needs Intelligence."
+          }
+        },
+        {
+          "gem": "Remnants of Kalguur",
+          "supports": [
+            "Clarity I",
+            "Vitality I"
+          ],
+          "note": {
+            "lt": "Po antro ascendancy. Spirit nerezervuoja.",
+            "en": "After the second ascendancy. Reserves no Spirit."
+          },
+          "fromLevel": 36
+        },
+        {
+          "gem": "Wind Dancer",
+          "supports": [
+            "Knockback"
+          ],
+          "note": {
+            "lt": "Po antro +30 Spirit (The Azak Bog).",
+            "en": "After the second +30 Spirit (The Azak Bog)."
+          },
+          "fromLevel": 36
+        },
+        {
+          "gem": "Tornado Shot",
+          "supports": [
+            "Durability II",
+            "Overabundance II"
+          ],
+          "note": {
+            "lt": "Šaudyk per jį: išspjauna strėlių kopijas. Pratybos prieš Blazing Vortex.",
+            "en": "Shoot through it: it spits out copies of your arrows. Practice for Blazing Vortex."
+          }
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Conceal",
+            "Rapid Attacks II"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Lankas (1 set)",
+            "en": "Bow (set 1)"
+          },
+          "want": {
+            "lt": "Fizinė žala, + projectile skill lygiai",
+            "en": "Physical damage, + projectile skill levels"
+          },
+          "note": "",
+          "item": "Bow"
+        },
+        {
+          "slot": {
+            "lt": "Du durklai (2 set)",
+            "en": "Two daggers (set 2)"
+          },
+          "want": {
+            "lt": "Attack Speed ir Intelligence",
+            "en": "Attack Speed and Intelligence"
+          },
+          "note": {
+            "lt": "Jų žala nesvarbi. Šiame set'e bus Frost Bomb ir Elemental Weakness.",
+            "en": "Their damage does not matter. Frost Bomb and Elemental Weakness go into this set."
+          },
+          "item": "Dagger"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai, šalmas",
+            "en": "Body armour, helmet"
+          },
+          "want": {
+            "lt": "Evasion, Life, atsparumai",
+            "en": "Evasion, life, resistances"
+          },
+          "note": "",
+          "item": "Body Armour:dex,Helmet:dex"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai, pirštinės",
+            "en": "Rings, gloves"
+          },
+          "want": {
+            "lt": "Pridėta žala atakoms, atsparumai",
+            "en": "Added damage to attacks, resistances"
+          },
+          "note": "",
+          "item": "Ring,Gloves:dex"
+        }
+      ],
+      "notes": {
+        "lt": "Trial of Chaos: Target: Cadigan's Forge. Taupyk valiutą 50 lygiui – tada pirksi The Flame of Hope ir Birth of Fury.",
+        "en": "Trial of Chaos: Target: Cadigan's Forge. Save currency for level 50, when you buy The Flame of Hope and Birth of Fury."
+      }
+    },
+    {
+      "fromLevel": 50,
+      "toLevel": 72,
+      "title": {
+        "lt": "Act 5–6 ir pirmi žemėlapiai: Gas Arrow",
+        "en": "Act 5–6 and first maps: Gas Arrow"
+      },
+      "skills": [
+        {
+          "gem": "Gas Arrow",
+          "supports": [
+            "Fire Attunement",
+            "Elemental Armament II",
+            "Heavy Projectiles II",
+            "Fire Mastery"
+          ],
+          "note": {
+            "lt": "1 set. Šaudyk per Blazing Vortex. Žala ateina iš debesų sprogimų, ne iš strėlės.",
+            "en": "Set 1. Fire it through Blazing Vortex. The damage comes from the cloud explosions, not from the arrow."
+          }
+        },
+        {
+          "gem": "Blazing Vortex",
+          "supports": [
+            "Multishot II",
+            "Cooldown Recovery II",
+            "Concentrated Area",
+            "Durability II"
+          ],
+          "note": {
+            "lt": "Skill'ą duoda pats lankas. Durability II leidžia sūkuriui atlaikyti daugiau strėlių.",
+            "en": "The bow itself grants the skill. Durability II lets the vortex take more arrows before it vanishes."
+          },
+          "fromLevel": 50
+        },
+        {
+          "gem": "Projected Mirage",
+          "supports": [
+            "Concentrated Area",
+            "Cooldown Recovery II",
+            "Elemental Armament II"
+          ],
+          "note": {
+            "lt": "60 Spirit. Į jo lizdą įdėk antrą Gas Arrow: support'ai skirti jam.",
+            "en": "60 Spirit. Socket a second Gas Arrow into it: the supports are for that gem."
+          }
+        },
+        {
+          "gem": "Frost Bomb",
+          "supports": [
+            "Potent Exposure",
+            "Prolonged Duration II",
+            "Magnified Area II"
+          ],
+          "note": {
+            "lt": "2 set. Prieš bosą.",
+            "en": "Set 2. Before a boss."
+          }
+        },
+        {
+          "gem": "Elemental Weakness",
+          "supports": [
+            "Efficiency II",
+            "Prolonged Duration II",
+            "Heightened Curse",
+            "Cursed Ground"
+          ],
+          "note": {
+            "lt": "2 set. Bosas turi stovėti prakeiktoje vietoje.",
+            "en": "Set 2. The boss has to stand in the cursed area."
+          }
+        },
+        {
+          "gem": "Remnants of Kalguur",
+          "supports": [
+            "Precision II",
+            "Herbalism II",
+            "Vitality II",
+            "Clarity II"
+          ],
+          "note": {
+            "lt": "Spirit nekainuoja. Kad įdėtum support'us, trumpam išjunk Projected Mirage.",
+            "en": "Costs no Spirit. To socket the supports, turn Projected Mirage off for a moment."
+          }
+        },
+        {
+          "gem": "Wind Dancer",
+          "supports": [
+            "Knockback"
+          ],
+          "note": {
+            "lt": "Grįžta po +40 Spirit Act 5.",
+            "en": "Comes back after the +40 Spirit in Act 5."
+          },
+          "fromLevel": 58
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Conceal",
+            "Rapid Attacks II"
+          ],
+          "note": {
+            "lt": "Judėjimas, 2 set.",
+            "en": "Movement, set 2."
+          }
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "The Flame of Hope (1 set)",
+            "en": "The Flame of Hope (set 1)"
+          },
+          "want": {
+            "lt": "Svarbus tik Blazing Vortex lygis ir lizdai",
+            "en": "Only the level and sockets of Blazing Vortex matter"
+          },
+          "note": {
+            "lt": "Nuo 50 lygio. 20 lygio skill'o nereikia – tinka bet koks.",
+            "en": "From level 50. You do not need a level 20 skill, any level works."
+          },
+          "item": "Bow"
+        },
+        {
+          "slot": {
+            "lt": "Du durklai (2 set)",
+            "en": "Two daggers (set 2)"
+          },
+          "want": {
+            "lt": "Attack Speed ir Intelligence",
+            "en": "Attack Speed and Intelligence"
+          },
+          "note": {
+            "lt": "Tik tam, kad galėtum naudoti Frost Bomb ir Elemental Weakness.",
+            "en": "Only there so you can use Frost Bomb and Elemental Weakness."
+          },
+          "item": "Dagger"
+        },
+        {
+          "slot": {
+            "lt": "Batai",
+            "en": "Boots"
+          },
+          "want": {
+            "lt": "Birth of Fury",
+            "en": "Birth of Fury"
+          },
+          "note": {
+            "lt": "Be jų dujos pačios nesprogsta.",
+            "en": "Without them the gas does not explode on its own."
+          },
+          "item": "Boots:dex"
+        },
+        {
+          "slot": {
+            "lt": "Strėlinė",
+            "en": "Quiver"
+          },
+          "want": {
+            "lt": "Žala lankui, projectile skill lygiai, Attack Speed",
+            "en": "Bow damage, projectile skill levels, Attack Speed"
+          },
+          "note": "",
+          "item": "Quiver"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai, pirštinės",
+            "en": "Rings, gloves"
+          },
+          "want": {
+            "lt": "Fire Damage atakoms, Life, atsparumai",
+            "en": "Fire damage to attacks, life, resistances"
+          },
+          "note": {
+            "lt": "Attack Speed būna tik ant pirštinių.",
+            "en": "Attack Speed only comes on gloves."
+          },
+          "item": "Ring,Gloves:dex"
+        },
+        {
+          "slot": {
+            "lt": "Šalmas",
+            "en": "Helmet"
+          },
+          "want": {
+            "lt": "Kuo daugiau Energy Shield (400+), Intelligence",
+            "en": "As much Energy Shield as possible (400+), Intelligence"
+          },
+          "note": {
+            "lt": "Subterfuge Mask jo Energy Shield paverčia Evasion.",
+            "en": "Subterfuge Mask turns its Energy Shield into Evasion."
+          },
+          "item": "Helmet:dex_int"
+        }
+      ],
+      "notes": {
+        "lt": "Pereik tik turėdamas ir lanką, ir batus. Iki 58 lygio Spirit užtenka tik Projected Mirage; Herald of Ice išimk – po Avatar of Fire jis nebeveikia.",
+        "en": "Switch only once you have both the bow and the boots. Until level 58 your Spirit only fits Projected Mirage; take out Herald of Ice, it no longer works under Avatar of Fire."
+      }
+    },
+    {
+      "fromLevel": 73,
+      "toLevel": 100,
+      "title": {
+        "lt": "Žemėlapiai: sprogimai per visą ekraną",
+        "en": "Maps: explosions across the screen"
+      },
+      "skills": [
+        {
+          "gem": "Gas Arrow",
+          "supports": [
+            "Fire Attunement",
+            "Elemental Armament II",
+            "Heavy Projectiles II",
+            "Fire Mastery",
+            "Close Combat II"
+          ],
+          "note": {
+            "lt": "Close Combat II – bosams ir Expedition. Atviruose žemėlapiuose Fubgun vietoj jo deda tolimo šūvio support'ą (čia tai Longshot II).",
+            "en": "Close Combat II is for bosses and Expedition. In open maps Fubgun swaps it for a long-range support (Longshot II here)."
+          }
+        },
+        {
+          "gem": "Blazing Vortex",
+          "supports": [
+            "Multishot II",
+            "Cooldown Recovery II",
+            "Concentrated Area",
+            "Durability II",
+            "Rapid Attacks II"
+          ],
+          "note": {
+            "lt": "Visų lizdų neturėsi iki maždaug 90 lygio.",
+            "en": "You will not have every socket until around level 90."
+          }
+        },
+        {
+          "gem": "Projected Mirage",
+          "supports": [
+            "Concentrated Area",
+            "Cooldown Recovery II",
+            "Elemental Armament II",
+            "Heavy Projectiles II"
+          ],
+          "note": {
+            "lt": "60 Spirit. Viduje – antras Gas Arrow.",
+            "en": "60 Spirit. A second Gas Arrow sits inside."
+          }
+        },
+        {
+          "gem": "Frost Bomb",
+          "supports": [
+            "Potent Exposure",
+            "Prolonged Duration II",
+            "Magnified Area II"
+          ],
+          "note": {
+            "lt": "2 set. Bent 18 lygio.",
+            "en": "Set 2. Level 18 at least."
+          }
+        },
+        {
+          "gem": "Elemental Weakness",
+          "supports": [
+            "Efficiency II",
+            "Prolonged Duration II",
+            "Heightened Curse",
+            "Cursed Ground"
+          ],
+          "note": {
+            "lt": "2 set. Bent 18 lygio.",
+            "en": "Set 2. Level 18 at least."
+          }
+        },
+        {
+          "gem": "Remnants of Kalguur",
+          "supports": [
+            "Precision II",
+            "Herbalism II",
+            "Vitality II",
+            "Clarity II",
+            "Cool Headed"
+          ],
+          "note": {
+            "lt": "Penki Spirit support'ai už dyką.",
+            "en": "Five Spirit supports for free."
+          }
+        },
+        {
+          "gem": "Wind Dancer",
+          "supports": [
+            "Knockback"
+          ],
+          "note": {
+            "lt": "30 Spirit.",
+            "en": "30 Spirit."
+          }
+        },
+        {
+          "gem": "Ghost Dance",
+          "supports": [
+            "Cooldown Recovery II"
+          ],
+          "note": {
+            "lt": "30 Spirit. Telpa tik kai amuletas duoda bent 20–30 Spirit.",
+            "en": "30 Spirit. Only fits once your amulet gives 20–30 Spirit."
+          }
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Conceal",
+            "Rapid Attacks II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Mana Remnants",
+          "supports": [
+            "Abundant Remnants II",
+            "Harmonic Remnants II"
+          ],
+          "note": {
+            "lt": "Neprivalomas, dar 30 Spirit. Rečiau geri mana flask.",
+            "en": "Optional, another 30 Spirit. You drink the mana flask less often."
+          }
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "The Flame of Hope (1 set)",
+            "en": "The Flame of Hope (set 1)"
+          },
+          "want": {
+            "lt": "Blazing Vortex su visais lizdais",
+            "en": "Blazing Vortex with every socket"
+          },
+          "note": {
+            "lt": "Brangesnė versija: retas lankas su dideliu fiziniu DPS 1 set'e, o The Flame of Hope – 2 set'e.",
+            "en": "The expensive version: a rare bow with high physical DPS in set 1 and The Flame of Hope in set 2."
+          },
+          "item": "Bow"
+        },
+        {
+          "slot": {
+            "lt": "Strėlinė",
+            "en": "Quiver"
+          },
+          "want": {
+            "lt": "Reta: žala lankui, projectile skill lygiai",
+            "en": "A rare one: bow damage, projectile skill levels"
+          },
+          "note": {
+            "lt": "Vėliau Drillneck.",
+            "en": "Later Drillneck."
+          },
+          "item": "Quiver"
+        },
+        {
+          "slot": {
+            "lt": "Du durklai (2 set)",
+            "en": "Two daggers (set 2)"
+          },
+          "want": {
+            "lt": "Attack Speed ir Intelligence",
+            "en": "Attack Speed and Intelligence"
+          },
+          "note": {
+            "lt": "Frost Bomb, Elemental Weakness ir Shroud.",
+            "en": "Frost Bomb, Elemental Weakness and Shroud."
+          },
+          "item": "Dagger"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai",
+            "en": "Body armour"
+          },
+          "want": {
+            "lt": "Labai daug Evasion arba Evasion + Energy Shield",
+            "en": "Very high Evasion, or Evasion + Energy Shield"
+          },
+          "note": {
+            "lt": "Dėl Spectral Ward. Brangus tikslas – Pragmatism: su charm Beira's Anguish jis sprogdina dujas be Birth of Fury.",
+            "en": "For Spectral Ward. The expensive goal is Pragmatism: with the Beira's Anguish charm it detonates the gas without Birth of Fury."
+          },
+          "item": "Body Armour:dex_int"
+        },
+        {
+          "slot": {
+            "lt": "Šalmas",
+            "en": "Helmet"
+          },
+          "want": {
+            "lt": "400–500 Energy Shield, atsparumai, Intelligence",
+            "en": "400–500 Energy Shield, resistances, Intelligence"
+          },
+          "note": "",
+          "item": "Helmet:dex_int"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas",
+            "en": "Amulet"
+          },
+          "want": {
+            "lt": "+ projectile skill lygiai, atributai, 30+ Spirit",
+            "en": "+ projectile skill levels, attributes, 30+ Spirit"
+          },
+          "note": {
+            "lt": "Fubgun ant jo anoint'ina Honed Blade.",
+            "en": "Fubgun anoints Honed Blade on it."
+          },
+          "item": "Amulet"
+        },
+        {
+          "slot": {
+            "lt": "Diržas",
+            "en": "Belt"
+          },
+          "want": {
+            "lt": "Life, Strength, atsparumai",
+            "en": "Life, Strength, resistances"
+          },
+          "note": "",
+          "item": "Belt"
+        }
+      ],
+      "notes": {
+        "lt": "75% atsparumai prieš pirmą žemėlapį. Tolesni Fubgun etapai (Pragmatism, Headhunter, lineage gem'ai) kainuoja šimtus Divine – čia jie tik paminėti.",
+        "en": "75% resistances before your first map. Fubgun's later steps (Pragmatism, Headhunter, lineage gems) cost hundreds of Divine and are only mentioned here."
+      }
+    }
+  ],
+  "gameVersion": "1.0.0",
+  "tested": false,
+  "passives": [
+    "52980",
+    "44343",
+    "55276",
+    "13411",
+    "34136",
+    "29479",
+    "24825",
+    "16460",
+    "28992",
+    "22795",
+    "42781",
+    "48198",
+    "15975",
+    "62984",
+    "43923",
+    "19104",
+    "29582",
+    "35987",
+    "48401",
+    "10909",
+    "16489",
+    "28556",
+    "59881",
+    "44605",
+    "33053",
+    "4844",
+    "58013",
+    "50795",
+    "17726",
+    "11826",
+    "21336",
+    "49220",
+    "53960",
+    "30555",
+    "4203",
+    "42736",
+    "60685",
+    "1826",
+    "39037",
+    "57710",
+    "56935",
+    "60230",
+    "10192",
+    "3823",
+    "40783",
+    "24035",
+    "60741",
+    "33922",
+    "61312",
+    "21280",
+    "28050",
+    "63888",
+    "26068",
+    "37389",
+    "28061",
+    "35878",
+    "50884",
+    "57039",
+    "11037",
+    "34058",
+    "59376",
+    "46358",
+    "50423",
+    "38856",
+    "49357",
+    "32194",
+    "55933",
+    "37629",
+    "48305",
+    "8406",
+    "35426",
+    "6015",
+    "51248",
+    "39594",
+    "53294",
+    "5702",
+    "24647",
+    "56045",
+    "11604",
+    "17088",
+    "16387",
+    "51741",
+    "57821",
+    "26034",
+    "42805",
+    "56838",
+    "34324",
+    "50469",
+    "32701",
+    "26598",
+    "33366",
+    "10944",
+    "55193",
+    "17367",
+    "12761",
+    "12249",
+    "19156",
+    "53941",
+    "42750",
+    "37691",
+    "56453",
+    "49046",
+    "8569",
+    "8540",
+    "45230",
+    "28229",
+    "50485",
+    "28002",
+    "2955",
+    "28800",
+    "55308"
+  ],
+  "ascendancyPassives": [
+    "36668",
+    "58418",
+    "13317",
+    "15622",
+    "49902",
+    "42151",
+    "1894",
+    "27091"
+  ],
+  "passiveMilestones": [
+    {
+      "points": 9,
+      "id": "28992",
+      "name": "Honed Instincts"
+    },
+    {
+      "points": 11,
+      "id": "42781",
+      "name": "Clean Shot"
+    },
+    {
+      "points": 14,
+      "id": "62984",
+      "name": "Mindful Awareness"
+    },
+    {
+      "points": 24,
+      "id": "44605",
+      "name": "Remorseless"
+    },
+    {
+      "points": 28,
+      "id": "50795",
+      "name": "Careful Aim"
+    },
+    {
+      "points": 30,
+      "id": "11826",
+      "name": "Heavy Ammunition"
+    },
+    {
+      "points": 44,
+      "id": "3823",
+      "name": "Elemental Force"
+    },
+    {
+      "points": 48,
+      "id": "33922",
+      "name": "Stripped Defences"
+    },
+    {
+      "points": 57,
+      "id": "50884",
+      "name": "Primal Sundering"
+    },
+    {
+      "points": 59,
+      "id": "11037",
+      "name": "Volatile Catalyst"
+    },
+    {
+      "points": 75,
+      "id": "53294",
+      "name": "Burn Away"
+    },
+    {
+      "points": 87,
+      "id": "34324",
+      "name": "Spectral Ward"
+    },
+    {
+      "points": 93,
+      "id": "55193",
+      "name": "Subterfuge Mask"
+    },
+    {
+      "points": 97,
+      "id": "19156",
+      "name": "Immaterial"
+    },
+    {
+      "points": 98,
+      "id": "53941",
+      "name": "Shimmering"
+    },
+    {
+      "points": 101,
+      "id": "56453",
+      "name": "Killer Instinct"
+    },
+    {
+      "points": 107,
+      "id": "50485",
+      "name": "Zone of Control"
+    },
+    {
+      "points": 111,
+      "id": "55308",
+      "name": "Sling Shots"
+    }
+  ]
+}

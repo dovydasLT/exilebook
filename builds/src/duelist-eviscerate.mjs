@@ -25,12 +25,12 @@ export default {
   class: 'Duelist',
   ascendancy: 'Master at Arms',
   checkedOn: '2026-12-20',
-  revision: 2,
+  revision: 3,
   style: 'boss',
   ratings: { boss: 5, clear: 4, safety: 3, ease: 2, budget: 3 },
   bossNote: T(
-    'Engage užpildo Frenzy Charges, Eviscerate visas išleidžia vienu pliūpsniu. cArn_ įraše trijų bosų gyvybių juostos ištuštėja maždaug per 2–4 sekundes, bet jis žaidžia su dviem Greatsword ir Giant\'s Blood. Vienas korėjietis kūrėjas video pavadinime rašo apie Arbiter of Divinity per 30 sekundžių, bet kokie jo daiktai – nežinau.',
-    'Engage fills your Frenzy Charges and Eviscerate spends them all in one burst. In cArn_\'s video three boss life bars empty in roughly 2–4 seconds each, but he plays with two Greatswords and Giant\'s Blood. A Korean creator\'s video title claims Arbiter of Divinity in 30 seconds, but I could not check the gear.',
+    'Engage užpildo Frenzy Charges, Eviscerate visas išleidžia vienu pliūpsniu. cArn_ įraše trijų bosų gyvybių juostos ištuštėja maždaug per 2–4 sekundes, bet jis žaidžia su dviem Greatsword ir Giant\'s Blood. Vienas korėjietis kūrėjas video pavadinime rašo apie Arbiter of Divinity per 30 sekundžių, bet kokie jo daiktai – nežinau. poe.ninja gruodžio 20 d.: Eviscerate žaidė 22 712 iš 29 140 Master at Arms (85+ lygio), ir 72% iš jų – su dviem dvirankiais kardais.',
+    'Engage fills your Frenzy Charges and Eviscerate spends them all in one burst. In cArn_\'s video three boss life bars empty in roughly 2–4 seconds each, but he plays with two Greatswords and Giant\'s Blood. A Korean creator\'s video title claims Arbiter of Divinity in 30 seconds, but I could not check the gear. On poe.ninja on December 20, 22,712 of 29,140 Master at Arms characters (level 85+) played Eviscerate, 72% of them with two two-handed swords.',
   ),
   summary: T(
     'Pliūpsnio build\'as bosams: Engage užpildo Frenzy Charges, Eviscerate jas visas iššauna į taikinį. Pagrindinis skill\'as ateina tik 41 lygyje, iki tol muši su Charged Slash ir Perforate.',
@@ -58,6 +58,7 @@ export default {
     { who: 'cArn_', what: T('Eviscerate bosams: gem\'ai, rotacija, įrašas su bosų kovomis', 'Eviscerate for bosses: gems, rotation, footage of boss fights'), url: 'https://www.youtube.com/watch?v=9Uge4VCA2QY' },
     { who: 'Chrix (RaidDex)', what: T('kelias nuo 1 iki 100 lygio, pasyvų eilė, Greentusk paaiškinimas', 'the route from level 1 to 100, order of passives, how Greentusk works'), url: 'https://raiddex.com/en/path-of-exile-2/builds/eviscerate-master-at-arms' },
     { who: 'CyclonDefinitiv (KamiLabs)', what: T('Rending Dash gydymas prieš bosus, ascendancy', 'Rending Dash healing on bosses, ascendancy'), url: 'https://kami-labs.fr/en/path-of-exile-2/builds-path-of-exile-2/build-duelliste-eviscerate-master-at-arms-saison-1-0/' },
+    { who: 'poe.ninja', what: T('kiek Master at Arms žaidžia Eviscerate ir su kokiais ginklais', 'how many Master at Arms characters play Eviscerate and with which weapons'), url: 'https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Master+at+Arms&skills=Eviscerate' },
     { who: 'OnlyFarms.gg', what: T('žinomos bėdos: The Beast, mana', 'known problems: The Beast, mana'), url: 'https://onlyfarms.gg/guides/path-of-exile-2-master-at-arms-eviscerate-build-guide/' },
   ],
   sourceNote: T(
@@ -201,7 +202,7 @@ export default {
         G(T('Amuletas', 'Amulet'), T('+ melee skill lygiai, Life', '+ melee skill levels, life')),
         G(T('Šarvai, šalmas', 'Body armour, helmet'), T('Armour, Life, „Armour also applies to Elemental Damage"', 'Armour, life, "Armour also applies to Elemental Damage"')),
       ],
-      notes: T('75% atsparumai prieš pirmą žemėlapį. Vėliau (RaidDex – apie 85 lygį): keystone Giant\'s Blood ir antras dvirankis kardas. cArn_ bandymuose tai davė maždaug dvigubą Eviscerate žalą, bet atributų reikia trigubai.', '75% resistances before your first map. Later (RaidDex says around level 85): the Giant\'s Blood keystone and a second two-handed sword. In cArn_\'s tests that gave about double Eviscerate damage, but attribute requirements triple.'),
+      notes: T('75% atsparumai prieš pirmą žemėlapį. Vėliau (RaidDex – apie 85 lygį): keystone Giant\'s Blood ir antras dvirankis kardas. cArn_ bandymuose tai davė maždaug dvigubą Eviscerate žalą, bet atributų reikia trigubai. Taip žaidžia dauguma (72% poe.ninja), o cArn_ atnaujintą video pavadino „ONE-SHOTS bosses“. FGKorbyn tam ima Vaal Artefacts: su Manifold Master kardai prašo perpus mažiau atributų.', '75% resistances before your first map. Later (RaidDex says around level 85): the Giant\'s Blood keystone and a second two-handed sword. In cArn_\'s tests that gave about double Eviscerate damage, but attribute requirements triple. Most of the ladder plays it this way (72% on poe.ninja), and cArn_ titled his updated video "ONE-SHOTS bosses". FGKorbyn takes Vaal Artefacts for it: together with Manifold Master the swords ask for half the attributes.'),
     },
   ],
 };

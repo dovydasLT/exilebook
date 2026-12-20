@@ -4,7 +4,7 @@
   "class": "Duelist",
   "ascendancy": "Master at Arms",
   "checkedOn": "2026-12-20",
-  "revision": 2,
+  "revision": 3,
   "style": "boss",
   "ratings": {
     "boss": 5,
@@ -14,8 +14,8 @@
     "budget": 3
   },
   "bossNote": {
-    "lt": "Engage užpildo Frenzy Charges, Eviscerate visas išleidžia vienu pliūpsniu. cArn_ įraše trijų bosų gyvybių juostos ištuštėja maždaug per 2–4 sekundes, bet jis žaidžia su dviem Greatsword ir Giant's Blood. Vienas korėjietis kūrėjas video pavadinime rašo apie Arbiter of Divinity per 30 sekundžių, bet kokie jo daiktai – nežinau.",
-    "en": "Engage fills your Frenzy Charges and Eviscerate spends them all in one burst. In cArn_'s video three boss life bars empty in roughly 2–4 seconds each, but he plays with two Greatswords and Giant's Blood. A Korean creator's video title claims Arbiter of Divinity in 30 seconds, but I could not check the gear."
+    "lt": "Engage užpildo Frenzy Charges, Eviscerate visas išleidžia vienu pliūpsniu. cArn_ įraše trijų bosų gyvybių juostos ištuštėja maždaug per 2–4 sekundes, bet jis žaidžia su dviem Greatsword ir Giant's Blood. Vienas korėjietis kūrėjas video pavadinime rašo apie Arbiter of Divinity per 30 sekundžių, bet kokie jo daiktai – nežinau. poe.ninja gruodžio 20 d.: Eviscerate žaidė 22 712 iš 29 140 Master at Arms (85+ lygio), ir 72% iš jų – su dviem dvirankiais kardais.",
+    "en": "Engage fills your Frenzy Charges and Eviscerate spends them all in one burst. In cArn_'s video three boss life bars empty in roughly 2–4 seconds each, but he plays with two Greatswords and Giant's Blood. A Korean creator's video title claims Arbiter of Divinity in 30 seconds, but I could not check the gear. On poe.ninja on December 20, 22,712 of 29,140 Master at Arms characters (level 85+) played Eviscerate, 72% of them with two two-handed swords."
   },
   "summary": {
     "lt": "Pliūpsnio build'as bosams: Engage užpildo Frenzy Charges, Eviscerate jas visas iššauna į taikinį. Pagrindinis skill'as ateina tik 41 lygyje, iki tol muši su Charged Slash ir Perforate.",
@@ -113,6 +113,14 @@
         "en": "Rending Dash healing on bosses, ascendancy"
       },
       "url": "https://kami-labs.fr/en/path-of-exile-2/builds-path-of-exile-2/build-duelliste-eviscerate-master-at-arms-saison-1-0/"
+    },
+    {
+      "who": "poe.ninja",
+      "what": {
+        "lt": "kiek Master at Arms žaidžia Eviscerate ir su kokiais ginklais",
+        "en": "how many Master at Arms characters play Eviscerate and with which weapons"
+      },
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Master+at+Arms&skills=Eviscerate"
     },
     {
       "who": "OnlyFarms.gg",
@@ -943,8 +951,8 @@
         }
       ],
       "notes": {
-        "lt": "75% atsparumai prieš pirmą žemėlapį. Vėliau (RaidDex – apie 85 lygį): keystone Giant's Blood ir antras dvirankis kardas. cArn_ bandymuose tai davė maždaug dvigubą Eviscerate žalą, bet atributų reikia trigubai.",
-        "en": "75% resistances before your first map. Later (RaidDex says around level 85): the Giant's Blood keystone and a second two-handed sword. In cArn_'s tests that gave about double Eviscerate damage, but attribute requirements triple."
+        "lt": "75% atsparumai prieš pirmą žemėlapį. Vėliau (RaidDex – apie 85 lygį): keystone Giant's Blood ir antras dvirankis kardas. cArn_ bandymuose tai davė maždaug dvigubą Eviscerate žalą, bet atributų reikia trigubai. Taip žaidžia dauguma (72% poe.ninja), o cArn_ atnaujintą video pavadino „ONE-SHOTS bosses“. FGKorbyn tam ima Vaal Artefacts: su Manifold Master kardai prašo perpus mažiau atributų.",
+        "en": "75% resistances before your first map. Later (RaidDex says around level 85): the Giant's Blood keystone and a second two-handed sword. In cArn_'s tests that gave about double Eviscerate damage, but attribute requirements triple. Most of the ladder plays it this way (72% on poe.ninja), and cArn_ titled his updated video \"ONE-SHOTS bosses\". FGKorbyn takes Vaal Artefacts for it: together with Manifold Master the swords ask for half the attributes."
       }
     }
   ],
