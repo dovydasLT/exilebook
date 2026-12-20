@@ -34,7 +34,7 @@ function model({ world, act, way, here }) {
  */
 export function ActMap({ world, act, here, visited, marks, way, picked, onPick }) {
   const { zones, cols, rows, links } = model({ world, act, way, here });
-  const goal = way?.walk.at(-1) ?? null;
+  const goal = way?.walk.at(-1) ?? way?.waypoint ?? null;
   const at = (z) => ({ left: `${((z.x + 0.5) / cols) * 100}%`, top: `${((z.y + 0.5) / rows) * 100}%` });
   return html`
     <div class="actmap" style=${{ height: `${rows * 92}px` }}>
@@ -58,10 +58,10 @@ export function ActMap({ world, act, here, visited, marks, way, picked, onPick }
 
 /** Small version without names: where you are (ring), where loot is left (gold), the way (dashed) and its end. */
 export function MiniMap({ world, here, visited, marks, way, width = 320 }) {
-  const act = world.zones[here]?.act ?? world.zones[way?.walk.at(-1)]?.act;
+  const act = world.zones[here]?.act ?? world.zones[way?.walk.at(-1) ?? way?.waypoint]?.act;
   if (!act) return null;
   const { zones, cols, rows, links } = model({ world, act, way, here });
-  const goal = way?.walk.at(-1) ?? null;
+  const goal = way?.walk.at(-1) ?? way?.waypoint ?? null;
   const next = way?.walk[0] ?? null;
   const cw = (width - 24) / Math.max(1, cols - 1);
   const ch = 22;

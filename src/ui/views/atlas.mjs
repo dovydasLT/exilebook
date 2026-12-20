@@ -51,7 +51,7 @@ export function AtlasView({ data, character, areaCode }) {
   const spots = spotsOf(data, me);
   const visited = reached(world, me.visited);
   const marks = marksOf(world, spots, placeOf, me.level);
-  const shown = picked ?? go.here ?? go.target?.way.walk.at(-1) ?? null;
+  const shown = picked ?? go.here ?? (go.target ? placeOf(world, go.target.spot.zone) : null);
   const zone = shown ? world.zones[shown] : null;
   const way = picked ? wayTo(world, areaCode, picked, me.visited ?? []) : go.target?.way ?? null;
   const inShown = spots.filter((s) => s.zone && placeOf(world, s.zone) === shown).sort((a, b) => Number(a.done) - Number(b.done) || b.good - a.good);
