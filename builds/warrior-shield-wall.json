@@ -1,0 +1,980 @@
+{
+  "id": "warrior-shield-wall",
+  "name": "Shield Wall – Warbringer",
+  "class": "Warrior",
+  "ascendancy": "Warbringer",
+  "checkedOn": "2026-12-20",
+  "revision": 1,
+  "style": "clear",
+  "ratings": {
+    "boss": 3,
+    "clear": 4,
+    "safety": 4,
+    "ease": 3,
+    "budget": 5
+  },
+  "bossNote": {
+    "lt": "Bosams tas pats ritmas: siena, šūksnis, siena, šūksnis. Žaidėjas Faithful su 97 lygio Shield Wall Warbringer hardcore režime nukovė Sevira; pagal jo įrašo skyrius kova trunka apie 50 sekundžių. Patikima, bet ne akimirksniu: Earthshatter Titan bosus muša greičiau.",
+    "en": "The same rhythm works on bosses: wall, warcry, wall, warcry. The player Faithful killed Sevira in hardcore with a level 97 Shield Wall Warbringer; by the chapters of his video the fight takes about 50 seconds. Reliable, but not instant: Earthshatter Titan kills bosses faster."
+  },
+  "summary": {
+    "lt": "Pastatai žemės sieną ir šūksniu ją susprogdini. Warbringer šūksniai neturi cooldown, todėl gali tai kartoti be pertraukos. Žala ateina iš skydo armour, todėl brangaus ginklo nereikia.",
+    "en": "You raise a wall of earth and shatter it with a warcry. Warbringer warcries have no cooldown, so you can repeat that without a break. The damage comes from the armour on your shield, so you do not need an expensive weapon."
+  },
+  "playstyle": [
+    {
+      "lt": "Iki 22 lygio: pirmas Rolling Slam smūgis, tada iškart Boneshatter.",
+      "en": "Before level 22: the first hit of Rolling Slam, then Boneshatter at once."
+    },
+    {
+      "lt": "Nuo 22 lygio: Shield Wall → Infernal Cry → Shield Wall → Infernal Cry.",
+      "en": "From level 22: Shield Wall → Infernal Cry → Shield Wall → Infernal Cry."
+    },
+    {
+      "lt": "Sieną statyk prieš būrį, ne už jo: ji sprogsta į priekį ir aplink save.",
+      "en": "Raise the wall in front of the pack, not behind it: it explodes forward and around itself."
+    },
+    {
+      "lt": "Bosai: War Banner, tada pakaitom Shield Wall ir Fortifying Cry. Kai bosas neteko armour, vienas Sunder.",
+      "en": "Bosses: War Banner, then alternate Shield Wall and Fortifying Cry. Once the boss has lost its armour, one Sunder."
+    },
+    {
+      "lt": "Leap Slam ir Shield Charge irgi susprogdina sienas. Naudok juos ir judėti, ir sprogdinti.",
+      "en": "Leap Slam and Shield Charge also shatter walls. Use them both to move and to detonate."
+    }
+  ],
+  "weakPoints": [
+    {
+      "lt": "Iki 22 lygio Shield Wall neturi, žaidi paprastą kuokos build'ą.",
+      "en": "No Shield Wall before level 22, you play an ordinary mace build."
+    },
+    {
+      "lt": "Vėliau žala auga lėčiau nei kitų build'ų. Apie tai įspėja cArn_ ir lundburgerr (pasak jo, nuo maždaug 90 lygio).",
+      "en": "Later on, damage grows more slowly than in other builds. cArn_ and lundburgerr both warn about this (the latter says from about level 90)."
+    },
+    {
+      "lt": "Du mygtukai visą laiką. Siena be tavo šūksnio ar slam'o daro mažai.",
+      "en": "Two buttons all the time. A wall without your warcry or slam does little."
+    },
+    {
+      "lt": "Shield Wall ir šūksniai suryja daug manos. Reikia mana leech arba manos ant žiedų.",
+      "en": "Shield Wall and warcries eat a lot of mana. You need mana leech or mana on rings."
+    },
+    {
+      "lt": "Senas variantas su Nebuloch ir garantuotais kritais 1.0 nebeveikia. Nekopijuok senų gidų.",
+      "en": "The old version with Nebuloch and guaranteed crits no longer works in 1.0. Do not copy old guides."
+    }
+  ],
+  "credits": [
+    {
+      "who": "cArn_ (Maxroll)",
+      "what": {
+        "lt": "rotacija, ascendancy tvarka, endgame kryptis",
+        "en": "rotation, ascendancy order, endgame direction"
+      },
+      "url": "https://maxroll.gg/poe2/build-guides/shield-wall-warbringer-build-guide"
+    },
+    {
+      "who": "kingkongor",
+      "what": {
+        "lt": "Warbringer kampanija su Shield Wall ir Infernal Cry",
+        "en": "Warbringer campaign with Shield Wall and Infernal Cry"
+      },
+      "url": "https://mobalytics.gg/poe-2/builds/stampede-warrior-kingkongor"
+    },
+    {
+      "who": "lundburgerr",
+      "what": {
+        "lt": "1.0 pakeitimai, pasyvų kryptis, support'ai pagal aktus",
+        "en": "1.0 changes, direction of the passives, supports by act"
+      },
+      "url": "https://mobalytics.gg/poe-2/builds/warrior-league-start-lundburgerr"
+    },
+    {
+      "who": "Chrix (RaidDex)",
+      "what": {
+        "lt": "žaidimo stilius ir silpnos vietos",
+        "en": "playstyle and weak points"
+      },
+      "url": "https://raiddex.com/en/path-of-exile-2/builds/shield-wall-warbringer"
+    },
+    {
+      "who": "Faithful",
+      "what": {
+        "lt": "Sevira kova hardcore režime",
+        "en": "the Sevira fight in hardcore"
+      },
+      "url": "https://www.youtube.com/watch?v=F7bokIQ4blU"
+    }
+  ],
+  "sourceNote": {
+    "lt": "Rotacija ir ascendancy – iš cArn_ gido, kampanija – iš kingkongor ir lundburgerr. Pasyvų kelią suskaičiavo ši programa, tekstai parašyti iš naujo, žaidime build'as netikrintas. Weapon Set taškai sudėti į vieną eilę.",
+    "en": "The rotation and ascendancy come from cArn_'s guide, the campaign from kingkongor and lundburgerr. This app computed the passive path, the texts were written from scratch, and the build has not been tested in game. Weapon Set points are folded into one line."
+  },
+  "ascendancySteps": [
+    {
+      "node": "Warcaller's Bellow",
+      "when": {
+        "lt": "Trial of the Sekhemas, Act 2",
+        "en": "Trial of the Sekhemas, Act 2"
+      },
+      "why": {
+        "lt": "Šūksniai nebeturi cooldown ir sprogdina lavonus. Ant šito laikosi visas build'as.",
+        "en": "Warcries no longer have a cooldown and they explode corpses. The whole build rests on this."
+      }
+    },
+    {
+      "node": "Anvil's Weight",
+      "when": {
+        "lt": "Trial of Chaos, Act 3",
+        "en": "Trial of Chaos, Act 3"
+      },
+      "why": {
+        "lt": "Kiekvienas smūgis laužo armour, atskiro support'o nereikia.",
+        "en": "Every hit breaks armour, no support gem needed."
+      }
+    },
+    {
+      "node": "Imploding Impacts",
+      "when": {
+        "lt": "Bandymas po kampanijos",
+        "en": "A trial after the campaign"
+      },
+      "why": {
+        "lt": "Priešo armour nukrenta žemiau nulio, todėl fizinė žala dar didesnė.",
+        "en": "Enemy armour goes below zero, so physical damage is even higher."
+      }
+    },
+    {
+      "node": "Jade Heritage",
+      "when": {
+        "lt": "Bandymas po kampanijos",
+        "en": "A trial after the campaign"
+      },
+      "why": {
+        "lt": "Kaupi Jade ir gali trumpam apsišarvuoti su Encase in Jade.",
+        "en": "You gather Jade and can cover yourself with Encase in Jade for a moment."
+      }
+    }
+  ],
+  "attributeRule": {
+    "lt": "Attribute taškuose imk Strength. Dexterity ir Intelligence – tik tiek, kiek prašo support gem'ai.",
+    "en": "Take Strength on attribute points. Dexterity and Intelligence only as much as support gems ask for."
+  },
+  "rewardChoices": {
+    "a2-relic-altar": 1,
+    "a3-venom-draught": 0,
+    "a4-tribal-medicine": 0,
+    "a4-tawhoa": 1,
+    "a4-tasalio": 1,
+    "a4-ngamahu": 1,
+    "a4-goddess-of-justice": 0
+  },
+  "areaNotes": {
+    "G1_12": {
+      "lt": "Nukauk The King in the Mists: +30 Spirit. Įsijunk Herald of Ash.",
+      "en": "Kill The King in the Mists: +30 Spirit. Turn on Herald of Ash."
+    },
+    "G2_2": {
+      "lt": "Balbala čia duoda Barya – su ja eik į Trial of the Sekhemas.",
+      "en": "Balbala gives a Barya here. Use it for the Trial of the Sekhemas."
+    },
+    "G2_13": {
+      "lt": "Pirmas ascendancy: Warcaller's Bellow. 22 lygyje pjauk Shield Wall ir užsidėk skydą su daug armour.",
+      "en": "First ascendancy: Warcaller's Bellow. At level 22 cut Shield Wall and put on a shield with a lot of armour."
+    },
+    "G3_5": {
+      "lt": "Xyclucian duoda Ultimatum – su juo eisi į Trial of Chaos.",
+      "en": "Xyclucian gives an Ultimatum. It opens the Trial of Chaos."
+    },
+    "G3_7": {
+      "lt": "Ignagduk: +30 Spirit. Įjunk War Banner.",
+      "en": "Ignagduk: +30 Spirit. Turn on War Banner."
+    },
+    "G3_10": {
+      "lt": "Antras ascendancy: Anvil's Weight.",
+      "en": "Second ascendancy: Anvil's Weight."
+    }
+  },
+  "stages": [
+    {
+      "fromLevel": 1,
+      "toLevel": 21,
+      "title": {
+        "lt": "Iki Shield Wall: Rolling Slam ir Boneshatter",
+        "en": "Before Shield Wall: Rolling Slam and Boneshatter"
+      },
+      "skills": [
+        {
+          "gem": "Rolling Slam",
+          "supports": [
+            "Brink I",
+            "Rapid Attacks I"
+          ],
+          "note": {
+            "lt": "Tik pirmas smūgis, kad priešai būtų paruošti Boneshatter.",
+            "en": "Only the first hit, so enemies are primed for Boneshatter."
+          }
+        },
+        {
+          "gem": "Boneshatter",
+          "supports": [
+            "Impact Shockwave",
+            "Magnified Area I"
+          ],
+          "note": {
+            "lt": "Spausk, kai priešas pažymėtas baltai.",
+            "en": "Press it when the enemy has the white mark."
+          }
+        },
+        {
+          "gem": "Infernal Cry",
+          "supports": [
+            "Tireless"
+          ],
+          "note": {
+            "lt": "Prieš didelį būrį ar bosą.",
+            "en": "Before a big pack or a boss."
+          },
+          "fromLevel": 6
+        },
+        {
+          "gem": "Herald of Ash",
+          "supports": [
+            "Magnified Area I"
+          ],
+          "note": {
+            "lt": "Po Freythorn (+30 Spirit).",
+            "en": "After Freythorn (+30 Spirit)."
+          },
+          "fromLevel": 11
+        },
+        {
+          "gem": "Perfect Strike",
+          "supports": [
+            "Window of Opportunity I",
+            "Fire Attunement"
+          ],
+          "note": {
+            "lt": "Bosams. Paleisk, kai kuoka sužimba.",
+            "en": "For bosses. Release when the mace flashes."
+          },
+          "fromLevel": 14
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Dvirankė kuoka",
+            "en": "Two-handed mace"
+          },
+          "want": {
+            "lt": "Fizinė žala",
+            "en": "Physical damage"
+          },
+          "note": {
+            "lt": "Skydo dar nereikia, bet gerą pasidėk į Stash.",
+            "en": "You do not need a shield yet, but put a good one in your stash."
+          },
+          "item": "Two Hand Mace"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai",
+            "en": "Body armour"
+          },
+          "want": {
+            "lt": "Life ir atsparumai",
+            "en": "Life and resistances"
+          },
+          "note": "",
+          "item": "Body Armour:str"
+        },
+        {
+          "slot": {
+            "lt": "Batai",
+            "en": "Boots"
+          },
+          "want": {
+            "lt": "Movement Speed",
+            "en": "Movement Speed"
+          },
+          "note": "",
+          "item": "Boots:str"
+        }
+      ],
+      "notes": {
+        "lt": "Nuo 18 lygio ieškok skydo, kurio armour kuo didesnis. Nuo jo priklausys visa žala.",
+        "en": "From level 18 look for a shield with as much armour as possible. All your damage will depend on it."
+      }
+    },
+    {
+      "fromLevel": 22,
+      "toLevel": 40,
+      "title": {
+        "lt": "Act 2–3: siena ir šūksnis",
+        "en": "Act 2–3: wall and warcry"
+      },
+      "skills": [
+        {
+          "gem": "Shield Wall",
+          "supports": [
+            "Rapid Attacks I",
+            "Brutality I",
+            "Magnified Area I"
+          ],
+          "note": {
+            "lt": "Pagrindinis skill'as ir būriams, ir bosams.",
+            "en": "The main skill for both packs and bosses."
+          }
+        },
+        {
+          "gem": "Infernal Cry",
+          "supports": [
+            "Raging Cry",
+            "Tireless"
+          ],
+          "note": {
+            "lt": "Susprogdina sieną ir sustiprina kitą ataką.",
+            "en": "Shatters the wall and empowers your next attack."
+          }
+        },
+        {
+          "gem": "Fortifying Cry",
+          "supports": [
+            "Raging Cry",
+            "Brutality I"
+          ],
+          "note": {
+            "lt": "Antras šūksnis: duoda Guard ir pats daro žalą.",
+            "en": "The second warcry: gives Guard and deals damage itself."
+          },
+          "fromLevel": 31
+        },
+        {
+          "gem": "Leap Slam",
+          "supports": [
+            "Rapid Attacks I"
+          ],
+          "note": {
+            "lt": "Judėjimas, taip pat sprogdina sieną.",
+            "en": "Movement, also shatters the wall."
+          }
+        },
+        {
+          "gem": "Resonating Shield",
+          "supports": [
+            "Armour Demolisher I"
+          ],
+          "note": {
+            "lt": "Bosams: laikyk ir laužyk armour, tuo metu blokuoji.",
+            "en": "For bosses: hold it to break armour, you block meanwhile."
+          }
+        },
+        {
+          "gem": "Herald of Ash",
+          "supports": [
+            "Magnified Area I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "War Banner",
+          "supports": [],
+          "note": {
+            "lt": "Po antro +30 Spirit. Statyk bosams.",
+            "en": "After the second +30 Spirit. Place it for bosses."
+          },
+          "fromLevel": 36
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Skydas",
+            "en": "Shield"
+          },
+          "want": {
+            "lt": "Kuo daugiau armour",
+            "en": "As much armour as possible"
+          },
+          "note": {
+            "lt": "Svarbiausias daiktas. Keisk, kai tik randi su didesniu armour.",
+            "en": "The most important item. Change it whenever you find one with more armour."
+          },
+          "item": "TowerShield"
+        },
+        {
+          "slot": {
+            "lt": "Vienarankė kuoka",
+            "en": "One-handed mace"
+          },
+          "want": {
+            "lt": "Attack Speed",
+            "en": "Attack Speed"
+          },
+          "note": {
+            "lt": "Jos žala Shield Wall nerūpi.",
+            "en": "Its damage does not matter for Shield Wall."
+          },
+          "item": "One Hand Mace"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai",
+            "en": "Rings"
+          },
+          "want": {
+            "lt": "Mana, mana leech, atsparumai",
+            "en": "Mana, mana leech, resistances"
+          },
+          "note": "",
+          "item": "Ring"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai, šalmas",
+            "en": "Body armour, helmet"
+          },
+          "want": {
+            "lt": "Armour, Life, atsparumai",
+            "en": "Armour, life, resistances"
+          },
+          "note": "",
+          "item": "Body Armour:str,Helmet:str"
+        }
+      ],
+      "notes": {
+        "lt": "Daug gidų čia siūlo Fire Attunement. Pagal skaičius jis ir Brutality I duoda po +25%, bet su Brutality I viskas lieka fizinė žala, o ją stiprina sulaužytas armour.",
+        "en": "Many guides suggest Fire Attunement here. By the numbers it and Brutality I both give +25%, but with Brutality I everything stays physical, and broken armour boosts that."
+      }
+    },
+    {
+      "fromLevel": 41,
+      "toLevel": 65,
+      "title": {
+        "lt": "Act 4–6: greitesnės sienos",
+        "en": "Act 4–6: faster walls"
+      },
+      "skills": [
+        {
+          "gem": "Shield Wall",
+          "supports": [
+            "Rapid Attacks II",
+            "Brutality II",
+            "Heavy Swing",
+            "Magnified Area II"
+          ],
+          "note": {
+            "lt": "Gali pastatyti dvi sienas iš eilės ir susprogdinti abi vienu šūksniu.",
+            "en": "You can raise two walls in a row and shatter both with one warcry."
+          }
+        },
+        {
+          "gem": "Infernal Cry",
+          "supports": [
+            "Raging Cry",
+            "Tireless",
+            "Cooldown Recovery I"
+          ],
+          "note": {
+            "lt": "Kas kelis šūksnius, kad atakos liktų sustiprintos.",
+            "en": "Every few warcries, to keep your attacks empowered."
+          }
+        },
+        {
+          "gem": "Fortifying Cry",
+          "supports": [
+            "Raging Cry",
+            "Heavy Swing",
+            "Brutality II"
+          ],
+          "note": {
+            "lt": "Visą kitą laiką.",
+            "en": "The rest of the time."
+          }
+        },
+        {
+          "gem": "Sunder",
+          "supports": [
+            "Rage II",
+            "Rapid Attacks II"
+          ],
+          "note": {
+            "lt": "Bosui, kai armour jau sulaužytas. Taip pat sprogdina sieną.",
+            "en": "On a boss once its armour is broken. Also shatters the wall."
+          }
+        },
+        {
+          "gem": "Leap Slam",
+          "supports": [
+            "Rapid Attacks II",
+            "Rage II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Herald of Ash",
+          "supports": [
+            "Magnified Area II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "War Banner",
+          "supports": [
+            "Prolonged Duration II",
+            "Magnified Area II"
+          ],
+          "note": {
+            "lt": "Bosams, kai pilna Glory.",
+            "en": "For bosses, when Glory is full."
+          }
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Skydas",
+            "en": "Shield"
+          },
+          "want": {
+            "lt": "Armour, Life, atsparumai",
+            "en": "Armour, life, resistances"
+          },
+          "note": "",
+          "item": "TowerShield"
+        },
+        {
+          "slot": {
+            "lt": "Vienarankė kuoka",
+            "en": "One-handed mace"
+          },
+          "want": {
+            "lt": "Attack Speed, + melee skill lygiai",
+            "en": "Attack Speed, + melee skill levels"
+          },
+          "note": "",
+          "item": "One Hand Mace"
+        },
+        {
+          "slot": {
+            "lt": "Pirštinės",
+            "en": "Gloves"
+          },
+          "want": {
+            "lt": "Attack Speed, Life",
+            "en": "Attack Speed, life"
+          },
+          "note": "",
+          "item": "Gloves:str"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai, šalmas",
+            "en": "Body armour, helmet"
+          },
+          "want": {
+            "lt": "Armour, Life, artėk prie 75% atsparumų",
+            "en": "Armour, life, get close to 75% resistances"
+          },
+          "note": "",
+          "item": "Body Armour:str,Helmet:str"
+        }
+      ],
+      "notes": {
+        "lt": "Blighted Crypt (Act 5) duoda +40 Spirit: įjunk Magma Barrier, jis prideda block chance.",
+        "en": "Blighted Crypt (Act 5) gives +40 Spirit: turn on Magma Barrier, it adds block chance."
+      }
+    },
+    {
+      "fromLevel": 66,
+      "toLevel": 100,
+      "title": {
+        "lt": "Žemėlapiai",
+        "en": "Maps"
+      },
+      "skills": [
+        {
+          "gem": "Shield Wall",
+          "supports": [
+            "Rapid Attacks II",
+            "Magnified Area II",
+            "Brutality II",
+            "Pure Brutality",
+            "Heavy Swing"
+          ],
+          "note": {
+            "lt": "Su mažiau lizdų išmesk Heavy Swing. Pure Brutality čia nieko neatima, nes visa žala fizinė.",
+            "en": "With fewer sockets drop Heavy Swing. Pure Brutality costs nothing here, because all the damage is physical."
+          }
+        },
+        {
+          "gem": "Fortifying Cry",
+          "supports": [
+            "Raging Cry",
+            "Heavy Swing",
+            "Brutality II",
+            "Magnified Area II"
+          ],
+          "note": {
+            "lt": "Pagrindinis sprogdiklis.",
+            "en": "The main detonator."
+          }
+        },
+        {
+          "gem": "Infernal Cry",
+          "supports": [
+            "Raging Cry",
+            "Tireless",
+            "Cooldown Recovery II"
+          ],
+          "note": {
+            "lt": "Kai baigiasi sustiprintos atakos.",
+            "en": "When you run out of empowered attacks."
+          }
+        },
+        {
+          "gem": "Sunder",
+          "supports": [
+            "Prolonged Duration II",
+            "Rapid Attacks II",
+            "Rage III"
+          ],
+          "note": {
+            "lt": "Vieną kartą bosui be armour.",
+            "en": "Once on a boss without armour."
+          }
+        },
+        {
+          "gem": "Leap Slam",
+          "supports": [
+            "Rapid Attacks II",
+            "Holy Descent",
+            "Rage III"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Shield Charge",
+          "supports": [
+            "Rapid Attacks II",
+            "Rage III"
+          ],
+          "note": {
+            "lt": "Atviroje vietoje: bėgdamas blokuoji.",
+            "en": "In the open: you block while running."
+          }
+        },
+        {
+          "gem": "Herald of Ash",
+          "supports": [
+            "Magnified Area II"
+          ],
+          "note": {
+            "lt": "30 Spirit.",
+            "en": "30 Spirit."
+          }
+        },
+        {
+          "gem": "War Banner",
+          "supports": [
+            "Prolonged Duration II",
+            "Magnified Area II"
+          ],
+          "note": {
+            "lt": "30 Spirit. Bosams.",
+            "en": "30 Spirit. For bosses."
+          }
+        },
+        {
+          "gem": "Magma Barrier",
+          "supports": [],
+          "note": {
+            "lt": "30 Spirit. Daugiau block chance.",
+            "en": "30 Spirit. More block chance."
+          }
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Skydas",
+            "en": "Shield"
+          },
+          "want": {
+            "lt": "Didžiausias armour, Life",
+            "en": "The highest armour, life"
+          },
+          "note": "",
+          "item": "TowerShield"
+        },
+        {
+          "slot": {
+            "lt": "Vienarankė kuoka",
+            "en": "One-handed mace"
+          },
+          "want": {
+            "lt": "+ melee skill lygiai, Attack Speed",
+            "en": "+ melee skill levels, Attack Speed"
+          },
+          "note": "",
+          "item": "One Hand Mace"
+        },
+        {
+          "slot": {
+            "lt": "Pirštinės",
+            "en": "Gloves"
+          },
+          "want": {
+            "lt": "Attack Speed, + melee skill lygiai, Life",
+            "en": "Attack Speed, + melee skill levels, life"
+          },
+          "note": "",
+          "item": "Gloves:str"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas",
+            "en": "Amulet"
+          },
+          "want": {
+            "lt": "+ melee skill lygiai, Life, Armour",
+            "en": "+ melee skill levels, life, armour"
+          },
+          "note": "",
+          "item": "Amulet"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai, šalmas",
+            "en": "Body armour, helmet"
+          },
+          "want": {
+            "lt": "Armour, Life, „Armour also applies to Elemental Damage\"",
+            "en": "Armour, life, \"Armour also applies to Elemental Damage\""
+          },
+          "note": "",
+          "item": "Body Armour:str,Helmet:str"
+        }
+      ],
+      "notes": {
+        "lt": "Didysis tobulinimas – du lineage gem'ai kartu: Ahn's Citadel paverčia sieną fissure, o tada Kaom's Madness prideda dar tris, ir sprogimai uždengia didelę ekrano dalį. Vienas Kaom's Madness be Ahn's Citadel į Shield Wall netinka.",
+        "en": "The big upgrade is two lineage gems together: Ahn's Citadel turns the wall into a fissure, then Kaom's Madness adds three more, and the explosions cover a large part of the screen. Kaom's Madness alone, without Ahn's Citadel, does not fit Shield Wall."
+      }
+    }
+  ],
+  "gameVersion": "1.0.0",
+  "tested": false,
+  "passives": [
+    "3936",
+    "46325",
+    "39581",
+    "6839",
+    "5710",
+    "58528",
+    "45363",
+    "6529",
+    "32416",
+    "27726",
+    "7721",
+    "38323",
+    "22928",
+    "27373",
+    "16725",
+    "54811",
+    "57703",
+    "16845",
+    "63114",
+    "21387",
+    "3988",
+    "12418",
+    "50561",
+    "31373",
+    "38130",
+    "53194",
+    "35876",
+    "53443",
+    "59767",
+    "52298",
+    "4527",
+    "59945",
+    "23307",
+    "53785",
+    "10474",
+    "64443",
+    "64807",
+    "57405",
+    "5642",
+    "51832",
+    "47722",
+    "6514",
+    "53719",
+    "27082",
+    "3446",
+    "58088",
+    "16620",
+    "21161",
+    "10500",
+    "45196",
+    "45751",
+    "62498",
+    "7716",
+    "11786",
+    "29447",
+    "18157",
+    "62216",
+    "26070",
+    "51561",
+    "17999",
+    "63979",
+    "9750",
+    "1169",
+    "59777",
+    "10362",
+    "6153",
+    "44952",
+    "10830",
+    "59589",
+    "53089",
+    "16626",
+    "27296",
+    "59785",
+    "33452",
+    "52796",
+    "30371",
+    "27687",
+    "42111",
+    "26437",
+    "51129",
+    "21762",
+    "28175",
+    "64471",
+    "8493",
+    "54099",
+    "36522",
+    "9737",
+    "42410",
+    "35739",
+    "3949",
+    "39598",
+    "28613"
+  ],
+  "ascendancyPassives": [
+    "1994",
+    "47097",
+    "38769",
+    "58704",
+    "49380",
+    "36659",
+    "18585",
+    "6127"
+  ],
+  "passiveMilestones": [
+    {
+      "points": 5,
+      "id": "5710",
+      "name": "Brutal"
+    },
+    {
+      "points": 7,
+      "id": "45363",
+      "name": "Smash"
+    },
+    {
+      "points": 11,
+      "id": "7721",
+      "name": "Relentless"
+    },
+    {
+      "points": 24,
+      "id": "31373",
+      "name": "Vocal Empowerment"
+    },
+    {
+      "points": 27,
+      "id": "35876",
+      "name": "Admonisher"
+    },
+    {
+      "points": 29,
+      "id": "59767",
+      "name": "Reverberating Impact"
+    },
+    {
+      "points": 36,
+      "id": "64443",
+      "name": "Impact Force"
+    },
+    {
+      "points": 39,
+      "id": "5642",
+      "name": "Behemoth"
+    },
+    {
+      "points": 42,
+      "id": "6514",
+      "name": "Cacophony"
+    },
+    {
+      "points": 49,
+      "id": "10500",
+      "name": "Mighty Tower"
+    },
+    {
+      "points": 51,
+      "id": "45751",
+      "name": "Colossal Shield"
+    },
+    {
+      "points": 56,
+      "id": "18157",
+      "name": "Tempered Defences"
+    },
+    {
+      "points": 58,
+      "id": "26070",
+      "name": "Bolstering Yell"
+    },
+    {
+      "points": 63,
+      "id": "1169",
+      "name": "Urgent Call"
+    },
+    {
+      "points": 67,
+      "id": "44952",
+      "name": "Made to Last"
+    },
+    {
+      "points": 69,
+      "id": "59589",
+      "name": "Heavy Armour"
+    },
+    {
+      "points": 71,
+      "id": "16626",
+      "name": "Impact Area"
+    },
+    {
+      "points": 77,
+      "id": "27687",
+      "name": "Greatest Defence"
+    },
+    {
+      "points": 80,
+      "id": "51129",
+      "name": "Pile On"
+    },
+    {
+      "points": 89,
+      "id": "35739",
+      "name": "Crushing Judgement"
+    },
+    {
+      "points": 92,
+      "id": "28613",
+      "name": "Roaring Cries"
+    }
+  ]
+}

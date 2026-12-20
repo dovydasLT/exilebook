@@ -1,0 +1,1099 @@
+{
+  "id": "warrior-earthshatter",
+  "name": "Earthshatter – Titan",
+  "class": "Warrior",
+  "ascendancy": "Titan",
+  "checkedOn": "2026-12-20",
+  "revision": 1,
+  "style": "boss",
+  "ratings": {
+    "boss": 5,
+    "clear": 4,
+    "safety": 4,
+    "ease": 4,
+    "budget": 4
+  },
+  "bossNote": {
+    "lt": "Vienas Earthshatter pastato kelis stulpus, o Aftershock juos susprogdina be jokio šūksnio. Carnarius sako, kad jau ketvirtą dieną su paprastomis kuokomis sunkiai rado bosą, kuris atlaikytų vieną tokį smūgį, o Palsteron įraše žemėlapio bosas krenta beveik iškart. Tai autorių žodžiai ir įrašai; tikslaus pinnacle boso laiko neradau.",
+    "en": "One Earthshatter raises several pillars and Aftershocks blow them up without any warcry. Carnarius says that on day four, with ordinary maces, he could hardly find a boss that survived one such hit, and in Palsteron's video a map boss drops almost at once. These are the authors' own words and footage; I found no exact pinnacle boss time."
+  },
+  "summary": {
+    "lt": "Daužai žemę, iš jos lenda stulpai ir patys sprogsta. Stiprus tampa tik tada, kai medis duoda fissures ir Aftershock, todėl kampanijoje žaidi su Shield Wall ir Sunder. Žemėlapiuose tai beveik vieno mygtuko build'as.",
+    "en": "You hit the ground, pillars come up and explode on their own. It only gets strong once the tree gives fissures and Aftershocks, so in the campaign you play Shield Wall and Sunder. In maps it is close to a one-button build."
+  },
+  "playstyle": [
+    {
+      "lt": "Iki 22 lygio: pirmas Rolling Slam smūgis, tada iškart Boneshatter. Antro Rolling Slam smūgio nelauk.",
+      "en": "Before level 22: the first hit of Rolling Slam, then Boneshatter at once. Do not wait for the second Rolling Slam hit."
+    },
+    {
+      "lt": "22–40 lygis: Shield Wall, tada Shield Charge į sieną – ji sprogsta. Bosams 2–3 Earthshatter stulpai ir Infernal Cry.",
+      "en": "Levels 22–40: Shield Wall, then Shield Charge into it and it explodes. For bosses, 2–3 Earthshatter pillars and Infernal Cry."
+    },
+    {
+      "lt": "Nuo 41 lygio: Sunder būriams, Earthshatter bosams.",
+      "en": "From level 41: Sunder for packs, Earthshatter for bosses."
+    },
+    {
+      "lt": "Žemėlapiuose: tiesiog spausk Earthshatter, Aftershock padarys kitką.",
+      "en": "In maps: just press Earthshatter and Aftershocks do the rest."
+    },
+    {
+      "lt": "Bosai: Armour Breaker, kol armour sulaužytas → Sunder → Seismic Cry → Earthshatter, kol nukris.",
+      "en": "Bosses: Armour Breaker until the armour is broken → Sunder → Seismic Cry → Earthshatter until it drops."
+    },
+    {
+      "lt": "Taikyk truputį toliau nuo savęs, bet taip, kad stulpai išlįstų po pačiu bosu. Jei pelė visai prie kojų, stulpai kartais susidaro blogai.",
+      "en": "Aim a little away from yourself, so that the pillars come up right under the boss. With the cursor at your feet the pillars sometimes form badly."
+    }
+  ],
+  "weakPoints": [
+    {
+      "lt": "Be medžio taškų Earthshatter silpnas. Palsteron jo nesiūlo maždaug iki 60 lygio, Carnarius pereina apie 40.",
+      "en": "Without its passives Earthshatter is weak. Palsteron does not suggest it before about level 60, Carnarius switches around 40."
+    },
+    {
+      "lt": "Prie sienų ir akmenų stulpai neišlenda. Trauk bosą į atvirą vietą.",
+      "en": "Pillars do not appear next to walls and rocks. Pull the boss into the open."
+    },
+    {
+      "lt": "Pirmas smūgis silpnas, žala ateina su Aftershock po akimirkos. Judrus bosas gali spėti pabėgti.",
+      "en": "The first hit is weak and the damage comes with the Aftershock a moment later. A mobile boss can walk out of it."
+    },
+    {
+      "lt": "GGG gali jį susilpninti. Keli streameriai to tikisi, bet pataisose iki 1.0.0c Hotfix 5 Earthshatter neminimas, o bug'u GGG jo nevadina.",
+      "en": "GGG may tone it down. Several streamers expect that, but patches up to 1.0.0c Hotfix 5 do not mention Earthshatter and GGG has not called it a bug."
+    },
+    {
+      "lt": "Forge Hammer senuose video atrodo stipriau nei dabar: jo Aftershock klaida ištaisyta 1.0.0b.",
+      "en": "Forge Hammer looks stronger in older videos than it is now: its Aftershock bug was fixed in 1.0.0b."
+    },
+    {
+      "lt": "Mana: pasirūpink viena mana leech eilute ant žiedo ar pirštinių.",
+      "en": "Mana: get one mana leech line on a ring or gloves."
+    }
+  ],
+  "credits": [
+    {
+      "who": "Palsteron (Maxroll)",
+      "what": {
+        "lt": "build'o idėja, ascendancy tvarka, kaip veikia stulpai",
+        "en": "the idea of the build, ascendancy order, how the pillars work"
+      },
+      "url": "https://maxroll.gg/poe2/build-guides/earthshatter-titan-build-guide"
+    },
+    {
+      "who": "Palsteron",
+      "what": {
+        "lt": "įrašas su bosu, kada verta pereiti",
+        "en": "footage with a boss, when to switch"
+      },
+      "url": "https://www.youtube.com/watch?v=jQqzPKIVfio"
+    },
+    {
+      "who": "Carnarius",
+      "what": {
+        "lt": "Aftershock ir fissures skaičiavimai",
+        "en": "Aftershock and fissure maths"
+      },
+      "url": "https://www.youtube.com/watch?v=0FuYiVneKEA"
+    },
+    {
+      "who": "Carnarius (Mobalytics)",
+      "what": {
+        "lt": "kampanija, skill'ai ir pasyvai pagal etapus, bosų rotacija",
+        "en": "campaign, skills and passives by stage, boss rotation"
+      },
+      "url": "https://mobalytics.gg/poe-2/builds/carnarius-behemoth-aftershock-armour-stacking-titan"
+    },
+    {
+      "who": "Exile Desk",
+      "what": {
+        "lt": "ką apie šį build'ą sako kiti streameriai",
+        "en": "what other streamers say about this build"
+      },
+      "url": "https://www.youtube.com/watch?v=n0n0yXWi7x0"
+    },
+    {
+      "who": "Waypost",
+      "what": {
+        "lt": "1.0.0b ir 1.0.0c pataisų sąrašas",
+        "en": "list of 1.0.0b and 1.0.0c fixes"
+      },
+      "url": "https://waypost.gg/poe-2/patch-notes"
+    }
+  ],
+  "sourceNote": {
+    "lt": "Kryptis paimta iš Palsteron ir Carnarius. Pasyvų kelias ir skaičiai suskaičiuoti iš žaidimo duomenų, tekstai parašyti iš naujo, žaidime build'as netikrintas. Su visu medžiu išeina apie 4 stulpai vienam smūgiui ir apie 160% Aftershock šanso. Jei visi sprogimai kliudo, 20 lygio gem'as vienu paspaudimu duoda maždaug 3500% ginklo žalos be kitų priedų – tai viršutinė riba, ne tavo DPS. Weapon Set taškai sudėti į vieną eilę.",
+    "en": "The direction comes from Palsteron and Carnarius. The passive path and the numbers were computed from the game data, the texts were written from scratch, and the build has not been tested in game. With the full tree you get about 4 pillars per hit and about 160% Aftershock chance. If every explosion lands, a level 20 gem gives roughly 3500% of weapon damage per press before other bonuses – an upper limit, not your DPS. Weapon Set points are folded into one line."
+  },
+  "ascendancySteps": [
+    {
+      "node": "Earthbreaker",
+      "when": {
+        "lt": "Trial of the Sekhemas, Act 2",
+        "en": "Trial of the Sekhemas, Act 2"
+      },
+      "why": {
+        "lt": "35% šansas, kad slam paleis Aftershock. Tai pagrindinis žalos šaltinis.",
+        "en": "35% chance for a slam to cause an Aftershock. This is the main source of damage."
+      }
+    },
+    {
+      "node": "Crushing Impacts",
+      "when": {
+        "lt": "Trial of Chaos, Act 3",
+        "en": "Trial of Chaos, Act 3"
+      },
+      "why": {
+        "lt": "Bosai lengviau gauna Heavy Stun, o tada gauna 25% daugiau žalos.",
+        "en": "Bosses are easier to Heavy Stun and then take 25% more damage."
+      }
+    },
+    {
+      "node": "Hulking Form",
+      "when": {
+        "lt": "Du bandymai po kampanijos (4 taškai)",
+        "en": "Two trials after the campaign (4 points)"
+      },
+      "why": {
+        "lt": "Maži pasyvai stipresni 50%: daugiau fissures, Aftershock ir armour. Pakeliui Colossal Capacity duoda vietos inventoriuje.",
+        "en": "Small passives are 50% stronger: more fissures, Aftershocks and armour. Colossal Capacity on the way gives inventory space."
+      }
+    }
+  ],
+  "attributeRule": {
+    "lt": "Attribute taškuose imk Strength. Dexterity ir Intelligence – tik tiek, kiek prašo support gem'ai, kurių negali užsidėti.",
+    "en": "Take Strength on attribute points. Dexterity and Intelligence only as much as support gems you cannot equip ask for."
+  },
+  "rewardChoices": {
+    "a2-relic-altar": 1,
+    "a3-venom-draught": 1,
+    "a4-tribal-medicine": 0,
+    "a4-tawhoa": 1,
+    "a4-tasalio": 1,
+    "a4-ngamahu": 1,
+    "a4-goddess-of-justice": 0
+  },
+  "areaNotes": {
+    "G1_12": {
+      "lt": "Nukauk The King in the Mists: +30 Spirit. Įsijunk Herald of Ash.",
+      "en": "Kill The King in the Mists: +30 Spirit. Turn on Herald of Ash."
+    },
+    "G1_15": {
+      "lt": "14 lygyje pjauk Perfect Strike. Su juo Act 1 bosas krenta daug greičiau.",
+      "en": "At level 14 cut Perfect Strike. It makes the Act 1 boss much faster."
+    },
+    "G2_2": {
+      "lt": "Balbala čia duoda Barya – su ja eik į Trial of the Sekhemas.",
+      "en": "Balbala gives a Barya here. Use it for the Trial of the Sekhemas."
+    },
+    "G2_13": {
+      "lt": "Pirmas ascendancy: Earthbreaker. 22 lygyje pjauk Shield Wall ir Earthshatter.",
+      "en": "First ascendancy: Earthbreaker. At level 22 cut Shield Wall and Earthshatter."
+    },
+    "G3_5": {
+      "lt": "Xyclucian duoda Ultimatum – su juo eisi į Trial of Chaos.",
+      "en": "Xyclucian gives an Ultimatum. It opens the Trial of Chaos."
+    },
+    "G3_7": {
+      "lt": "Ignagduk: +30 Spirit. Įjunk Scavenged Plating šalia Herald of Ash.",
+      "en": "Ignagduk: +30 Spirit. Turn on Scavenged Plating next to Herald of Ash."
+    },
+    "G3_10": {
+      "lt": "Antras ascendancy: Crushing Impacts.",
+      "en": "Second ascendancy: Crushing Impacts."
+    }
+  },
+  "stages": [
+    {
+      "fromLevel": 1,
+      "toLevel": 13,
+      "title": {
+        "lt": "Act 1: Rolling Slam ir Boneshatter",
+        "en": "Act 1: Rolling Slam and Boneshatter"
+      },
+      "skills": [
+        {
+          "gem": "Rolling Slam",
+          "supports": [
+            "Brink I",
+            "Rapid Attacks I"
+          ],
+          "note": {
+            "lt": "Tik pirmas smūgis: jis paruošia priešus Boneshatter.",
+            "en": "Only the first hit: it primes enemies for Boneshatter."
+          }
+        },
+        {
+          "gem": "Boneshatter",
+          "supports": [
+            "Impact Shockwave",
+            "Magnified Area I"
+          ],
+          "note": {
+            "lt": "Spausk, kai virš priešo šviečia baltas ženklas.",
+            "en": "Press it when the white mark glows above an enemy."
+          }
+        },
+        {
+          "gem": "Mace Strike",
+          "supports": [
+            "Rage I",
+            "Concentrated Area"
+          ],
+          "note": {
+            "lt": "Paprasta ataka bosams.",
+            "en": "The basic attack, for bosses."
+          }
+        },
+        {
+          "gem": "Infernal Cry",
+          "supports": [
+            "Tireless"
+          ],
+          "note": {
+            "lt": "Prieš stiprų priešą ar bosą.",
+            "en": "Before a strong enemy or a boss."
+          },
+          "fromLevel": 6
+        },
+        {
+          "gem": "Herald of Ash",
+          "supports": [
+            "Magnified Area I"
+          ],
+          "note": {
+            "lt": "Reikia 30 Spirit iš Freythorn.",
+            "en": "Needs 30 Spirit from Freythorn."
+          },
+          "fromLevel": 11
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Dvirankė kuoka",
+            "en": "Two-handed mace"
+          },
+          "want": {
+            "lt": "Didžiausia fizinė žala, kokią randi",
+            "en": "The highest physical damage you can find"
+          },
+          "note": {
+            "lt": "Keisk kas kelis lygius, prekeiviai turi gerų.",
+            "en": "Change it every few levels, vendors have good ones."
+          },
+          "item": "Two Hand Mace"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai",
+            "en": "Body armour"
+          },
+          "want": {
+            "lt": "Life ir atsparumai",
+            "en": "Life and resistances"
+          },
+          "note": "",
+          "item": "Body Armour:str"
+        },
+        {
+          "slot": {
+            "lt": "Batai",
+            "en": "Boots"
+          },
+          "want": {
+            "lt": "Movement Speed",
+            "en": "Movement Speed"
+          },
+          "note": "",
+          "item": "Boots:str"
+        }
+      ],
+      "notes": {
+        "lt": "Infernal Cry kainuoja nemažai manos, todėl saugok jį rimtesniems priešams.",
+        "en": "Infernal Cry costs a fair bit of mana, so keep it for tougher enemies."
+      }
+    },
+    {
+      "fromLevel": 14,
+      "toLevel": 21,
+      "title": {
+        "lt": "Act 2 pradžia: Perfect Strike bosams",
+        "en": "Early Act 2: Perfect Strike for bosses"
+      },
+      "skills": [
+        {
+          "gem": "Rolling Slam",
+          "supports": [
+            "Brink I",
+            "Rapid Attacks I"
+          ],
+          "note": {
+            "lt": "Būriams, vienas smūgis.",
+            "en": "For packs, one hit."
+          }
+        },
+        {
+          "gem": "Boneshatter",
+          "supports": [
+            "Impact Shockwave",
+            "Magnified Area I"
+          ],
+          "note": {
+            "lt": "Iškart po Rolling Slam.",
+            "en": "Right after Rolling Slam."
+          }
+        },
+        {
+          "gem": "Perfect Strike",
+          "supports": [
+            "Window of Opportunity I",
+            "Fire Attunement"
+          ],
+          "note": {
+            "lt": "Bosams. Laikyk ir paleisk tiksliai, kai kuoka sužimba.",
+            "en": "For bosses. Hold it and release exactly when the mace flashes."
+          }
+        },
+        {
+          "gem": "Infernal Cry",
+          "supports": [
+            "Tireless",
+            "Raging Cry"
+          ],
+          "note": {
+            "lt": "Prieš Perfect Strike.",
+            "en": "Before Perfect Strike."
+          }
+        },
+        {
+          "gem": "Herald of Ash",
+          "supports": [
+            "Magnified Area I"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Dvirankė kuoka",
+            "en": "Two-handed mace"
+          },
+          "want": {
+            "lt": "Fizinė žala",
+            "en": "Physical damage"
+          },
+          "note": "",
+          "item": "Two Hand Mace"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai",
+            "en": "Rings"
+          },
+          "want": {
+            "lt": "Fizinė žala atakoms, atsparumai",
+            "en": "Physical damage to attacks, resistances"
+          },
+          "note": "",
+          "item": "Ring"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai, šalmas",
+            "en": "Body armour, helmet"
+          },
+          "want": {
+            "lt": "Armour, Life, atsparumai",
+            "en": "Armour, life, resistances"
+          },
+          "note": "",
+          "item": "Body Armour:str,Helmet:str"
+        }
+      ],
+      "notes": {
+        "lt": "Pasidėk skydą su daug armour ir du Uncut Skill Gem: prireiks 22 lygyje.",
+        "en": "Put aside a shield with a lot of armour and two Uncut Skill Gems: you need them at level 22."
+      }
+    },
+    {
+      "fromLevel": 22,
+      "toLevel": 40,
+      "title": {
+        "lt": "Act 2–3: Shield Wall, kol medis auga",
+        "en": "Act 2–3: Shield Wall while the tree grows"
+      },
+      "skills": [
+        {
+          "gem": "Shield Wall",
+          "supports": [
+            "Rapid Attacks I",
+            "Brutality I",
+            "Magnified Area I"
+          ],
+          "note": {
+            "lt": "Būriams. Žala ateina iš skydo armour.",
+            "en": "For packs. The damage comes from the armour on your shield."
+          }
+        },
+        {
+          "gem": "Shield Charge",
+          "supports": [
+            "Rapid Attacks I",
+            "Rage I"
+          ],
+          "note": {
+            "lt": "Įbėk į sieną, ji iškart sprogsta. Kartu ir judėjimas.",
+            "en": "Run into the wall and it explodes at once. Also your movement."
+          }
+        },
+        {
+          "gem": "Infernal Cry",
+          "supports": [
+            "Raging Cry",
+            "Tireless"
+          ],
+          "note": {
+            "lt": "Susprogdina visas sienas ir stulpus šalia.",
+            "en": "Blows up all walls and pillars nearby."
+          }
+        },
+        {
+          "gem": "Earthshatter",
+          "supports": [
+            "Aftershock I",
+            "Upheaval",
+            "Brutality I"
+          ],
+          "note": {
+            "lt": "Bosams. Upheaval prideda antrą fissure: kol medis jų neduoda, tai apie +28% žalos.",
+            "en": "For bosses. Upheaval adds a second fissure: while the tree gives none, that is about +28% damage."
+          }
+        },
+        {
+          "gem": "Armour Breaker",
+          "supports": [
+            "Armour Demolisher I",
+            "Rapid Attacks I"
+          ],
+          "note": {
+            "lt": "Bosams: 1–2 smūgiai prieš viską kitą.",
+            "en": "For bosses: 1–2 hits before everything else."
+          }
+        },
+        {
+          "gem": "Leap Slam",
+          "supports": [
+            "Rapid Attacks I"
+          ],
+          "note": {
+            "lt": "Šuolis irgi susprogdina sieną.",
+            "en": "The jump also shatters the wall."
+          }
+        },
+        {
+          "gem": "Herald of Ash",
+          "supports": [
+            "Magnified Area I"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Skydas",
+            "en": "Shield"
+          },
+          "want": {
+            "lt": "Kuo daugiau armour",
+            "en": "As much armour as possible"
+          },
+          "note": {
+            "lt": "Reikalingas tik iki 40 lygio.",
+            "en": "Only needed until level 40."
+          },
+          "item": "TowerShield"
+        },
+        {
+          "slot": {
+            "lt": "Vienarankė kuoka",
+            "en": "One-handed mace"
+          },
+          "want": {
+            "lt": "Fizinė žala, Attack Speed",
+            "en": "Physical damage, Attack Speed"
+          },
+          "note": "",
+          "item": "One Hand Mace"
+        },
+        {
+          "slot": {
+            "lt": "Pirštinės",
+            "en": "Gloves"
+          },
+          "want": {
+            "lt": "Attack Speed, mana leech, Life",
+            "en": "Attack Speed, mana leech, life"
+          },
+          "note": "",
+          "item": "Gloves:str"
+        },
+        {
+          "slot": {
+            "lt": "Batai",
+            "en": "Boots"
+          },
+          "want": {
+            "lt": "15%+ Movement Speed",
+            "en": "15%+ Movement Speed"
+          },
+          "note": "",
+          "item": "Boots:str"
+        }
+      ],
+      "notes": {
+        "lt": "Medyje jau renkiesi slam taškus, jie Shield Wall beveik nepadeda. Jei žalos trūksta, pasikeisk skydą į geresnį.",
+        "en": "On the tree you are already taking slam points, which barely help Shield Wall. If you lack damage, get a better shield."
+      }
+    },
+    {
+      "fromLevel": 41,
+      "toLevel": 65,
+      "title": {
+        "lt": "Act 4–6: Sunder būriams, Earthshatter bosams",
+        "en": "Act 4–6: Sunder for packs, Earthshatter for bosses"
+      },
+      "skills": [
+        {
+          "gem": "Sunder",
+          "supports": [
+            "Aftershock II",
+            "Rage II",
+            "Rapid Attacks II"
+          ],
+          "note": {
+            "lt": "Būriams. Bosui – vienas smūgis, kai jo armour jau sulaužytas.",
+            "en": "For packs. On a boss, one hit once its armour is broken."
+          }
+        },
+        {
+          "gem": "Earthshatter",
+          "supports": [
+            "Aftershock II",
+            "Brutality II",
+            "Heavy Swing",
+            "Rapid Attacks II"
+          ],
+          "note": {
+            "lt": "Bosams ir kietiems Rare. Medis jau duoda fissures, todėl Upheaval dabar tik mažintų žalą.",
+            "en": "For bosses and tough rares. The tree now gives fissures, so Upheaval would only lower your damage."
+          }
+        },
+        {
+          "gem": "Seismic Cry",
+          "supports": [
+            "Raging Cry",
+            "Tireless",
+            "Cooldown Recovery I"
+          ],
+          "note": {
+            "lt": "Kitiems slam'ams duoda papildomą Aftershock, jei priešas Heavy Stun.",
+            "en": "Gives your next slams another Aftershock if an enemy is Heavy Stunned."
+          }
+        },
+        {
+          "gem": "Armour Breaker",
+          "supports": [
+            "Armour Demolisher II",
+            "Rapid Attacks II"
+          ],
+          "note": {
+            "lt": "Bosų kovos pradžia.",
+            "en": "The start of a boss fight."
+          }
+        },
+        {
+          "gem": "Hammer of the Gods",
+          "supports": [
+            "Heavy Swing",
+            "Brutality II",
+            "Aftershock I"
+          ],
+          "note": {
+            "lt": "Neprivalomas. Kai bosas gauna Heavy Stun, surenki Glory ir numeti kūjį.",
+            "en": "Optional. When the boss is Heavy Stunned you gain Glory and can drop the hammer."
+          },
+          "fromLevel": 52
+        },
+        {
+          "gem": "Leap Slam",
+          "supports": [
+            "Rapid Attacks II",
+            "Rage II"
+          ],
+          "note": {
+            "lt": "Judėjimas.",
+            "en": "Movement."
+          }
+        },
+        {
+          "gem": "Herald of Ash",
+          "supports": [
+            "Magnified Area II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Scavenged Plating",
+          "supports": [
+            "Prolonged Duration II"
+          ],
+          "note": {
+            "lt": "Sulaužyti priešų šarvai virsta tavo armour.",
+            "en": "Broken enemy armour turns into your own armour."
+          }
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Dvi vienarankės kuokos",
+            "en": "Two one-handed maces"
+          },
+          "want": {
+            "lt": "Fizinė žala, Attack Speed, + melee skill lygiai",
+            "en": "Physical damage, Attack Speed, + melee skill levels"
+          },
+          "note": {
+            "lt": "Earthshatter su dviem kuokomis pagal aprašymą duoda šiek tiek daugiau nei su viena dviranke. Jei turi gerą dvirankę, pasilik ją.",
+            "en": "By its text Earthshatter gains slightly more from two one-handed maces than from one two-hander. If you have a good two-hander, keep it."
+          },
+          "item": "One Hand Mace"
+        },
+        {
+          "slot": {
+            "lt": "Pirštinės",
+            "en": "Gloves"
+          },
+          "want": {
+            "lt": "Attack Speed, leech, Life",
+            "en": "Attack Speed, leech, life"
+          },
+          "note": "",
+          "item": "Gloves:str"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas",
+            "en": "Amulet"
+          },
+          "want": {
+            "lt": "+ melee skill lygiai, Life",
+            "en": "+ melee skill levels, life"
+          },
+          "note": "",
+          "item": "Amulet"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai, šalmas",
+            "en": "Body armour, helmet"
+          },
+          "want": {
+            "lt": "Armour, Life, artėk prie 75% atsparumų",
+            "en": "Armour, life, get close to 75% resistances"
+          },
+          "note": "",
+          "item": "Body Armour:str,Helmet:str"
+        }
+      ],
+      "notes": {
+        "lt": "Blighted Crypt (Act 5) duoda dar +40 Spirit: pakaks trečiam įjungtam skill'ui, pavyzdžiui, Time of Need.",
+        "en": "Blighted Crypt (Act 5) gives another +40 Spirit: enough for a third active buff, for example Time of Need."
+      }
+    },
+    {
+      "fromLevel": 66,
+      "toLevel": 100,
+      "title": {
+        "lt": "Žemėlapiai: vienas mygtukas",
+        "en": "Maps: one button"
+      },
+      "skills": [
+        {
+          "gem": "Earthshatter",
+          "supports": [
+            "Aftershock II",
+            "Brutality II",
+            "Heavy Swing",
+            "Rapid Attacks II",
+            "Magnified Area II"
+          ],
+          "note": {
+            "lt": "Su mažiau lizdų išmesk Magnified Area II. Palsteron čia deda Armour Explosion, bet jam reikia dviejų unikalių daiktų, kurie laužo armour. Be jų Brutality II pagal skaičius duoda daugiau.",
+            "en": "With fewer sockets drop Magnified Area II. Palsteron uses Armour Explosion here, but it needs two unique items that break armour. Without them Brutality II gives more by the numbers."
+          }
+        },
+        {
+          "gem": "Seismic Cry",
+          "supports": [
+            "Echoing Cry",
+            "Raging Cry",
+            "Tireless",
+            "Cooldown Recovery II"
+          ],
+          "note": {
+            "lt": "Su Echoing Cry prieš kiekvieną šūksnį reikia truputį nubėgti.",
+            "en": "With Echoing Cry you have to travel a bit before each warcry."
+          }
+        },
+        {
+          "gem": "Sunder",
+          "supports": [
+            "Aftershock II",
+            "Rage III",
+            "Rapid Attacks II",
+            "Magnified Area II"
+          ],
+          "note": {
+            "lt": "Bosui vieną kartą, kai armour sulaužytas. Jei nori greitesnio valymo, naudok ir būriams.",
+            "en": "On a boss once, when its armour is broken. If you want faster clear, use it on packs too."
+          }
+        },
+        {
+          "gem": "Armour Breaker",
+          "supports": [
+            "Armour Demolisher II",
+            "Rapid Attacks II",
+            "Rage III"
+          ],
+          "note": {
+            "lt": "Bosams ir labai kietiems Rare.",
+            "en": "For bosses and very tough rares."
+          }
+        },
+        {
+          "gem": "Leap Slam",
+          "supports": [
+            "Rapid Attacks II",
+            "Holy Descent",
+            "Rage III"
+          ],
+          "note": {
+            "lt": "Judėjimas.",
+            "en": "Movement."
+          }
+        },
+        {
+          "gem": "Herald of Ash",
+          "supports": [
+            "Magnified Area II",
+            "Fire Attunement"
+          ],
+          "note": {
+            "lt": "30 Spirit.",
+            "en": "30 Spirit."
+          }
+        },
+        {
+          "gem": "Scavenged Plating",
+          "supports": [
+            "Prolonged Duration II"
+          ],
+          "note": {
+            "lt": "30 Spirit.",
+            "en": "30 Spirit."
+          }
+        },
+        {
+          "gem": "Time of Need",
+          "supports": [],
+          "note": {
+            "lt": "30 Spirit. Gydo ir nuima prakeiksmus.",
+            "en": "30 Spirit. Heals and removes curses."
+          }
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Dvi vienarankės kuokos",
+            "en": "Two one-handed maces"
+          },
+          "want": {
+            "lt": "Fizinė žala, Attack Speed, + melee skill lygiai",
+            "en": "Physical damage, Attack Speed, + melee skill levels"
+          },
+          "note": {
+            "lt": "Geriausia eilutė – šansas sukurti papildomą fissure. Pradžiai pigiai tinka unikali Sadist's Mercy.",
+            "en": "The best line is the chance to create an additional fissure. The unique Sadist's Mercy is a cheap start."
+          },
+          "item": "One Hand Mace"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas",
+            "en": "Amulet"
+          },
+          "want": {
+            "lt": "+ melee skill lygiai, Life, Strength",
+            "en": "+ melee skill levels, life, Strength"
+          },
+          "note": "",
+          "item": "Amulet"
+        },
+        {
+          "slot": {
+            "lt": "Pirštinės",
+            "en": "Gloves"
+          },
+          "want": {
+            "lt": "Attack Speed, + melee skill lygiai, Life",
+            "en": "Attack Speed, + melee skill levels, life"
+          },
+          "note": "",
+          "item": "Gloves:str"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai, šalmas",
+            "en": "Body armour, helmet"
+          },
+          "want": {
+            "lt": "Armour, Life, „Armour also applies to Elemental Damage\"",
+            "en": "Armour, life, \"Armour also applies to Elemental Damage\""
+          },
+          "note": "",
+          "item": "Body Armour:str,Helmet:str"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai",
+            "en": "Rings"
+          },
+          "want": {
+            "lt": "Viena mana leech ir viena life leech eilutė, atsparumai",
+            "en": "One mana leech and one life leech line, resistances"
+          },
+          "note": "",
+          "item": "Ring"
+        }
+      ],
+      "notes": {
+        "lt": "75% atsparumai prieš pirmą žemėlapį. Brangus tobulinimas: lineage gem'as Kaom's Madness (3 papildomos fissures) geras būriams, o bosams Palsteron renkasi Vorana's Siege.",
+        "en": "75% resistances before your first map. An expensive upgrade: the lineage gem Kaom's Madness (3 extra fissures) is good for packs, while for bosses Palsteron picks Vorana's Siege."
+      }
+    }
+  ],
+  "gameVersion": "1.0.0",
+  "tested": false,
+  "passives": [
+    "3936",
+    "46325",
+    "39581",
+    "6839",
+    "5710",
+    "58528",
+    "45363",
+    "38323",
+    "22928",
+    "27373",
+    "16725",
+    "54811",
+    "57703",
+    "16845",
+    "63114",
+    "21387",
+    "53719",
+    "59777",
+    "13937",
+    "14693",
+    "13980",
+    "17791",
+    "526",
+    "2645",
+    "27296",
+    "30118",
+    "8987",
+    "21426",
+    "29646",
+    "1155",
+    "43235",
+    "33496",
+    "35220",
+    "52298",
+    "4527",
+    "59945",
+    "23307",
+    "53785",
+    "10474",
+    "64443",
+    "64807",
+    "57405",
+    "5642",
+    "3988",
+    "12418",
+    "15738",
+    "52403",
+    "26278",
+    "53308",
+    "17138",
+    "51903",
+    "55058",
+    "3980",
+    "1466",
+    "10100",
+    "47263",
+    "18448",
+    "30141",
+    "20989",
+    "42984",
+    "21184",
+    "20251",
+    "27082",
+    "3446",
+    "62498",
+    "7716",
+    "11786",
+    "29447",
+    "18157",
+    "10362",
+    "6153",
+    "44952",
+    "10830",
+    "59589",
+    "6529",
+    "32416",
+    "27726",
+    "7721",
+    "53089",
+    "16626",
+    "54232",
+    "16168",
+    "55478",
+    "48006",
+    "19674",
+    "41493",
+    "50253",
+    "4128",
+    "54283",
+    "26324",
+    "27950"
+  ],
+  "ascendancyPassives": [
+    "35453",
+    "42275",
+    "13715",
+    "59372",
+    "19424",
+    "60634",
+    "27418",
+    "30115"
+  ],
+  "passiveMilestones": [
+    {
+      "points": 5,
+      "id": "5710",
+      "name": "Brutal"
+    },
+    {
+      "points": 7,
+      "id": "45363",
+      "name": "Smash"
+    },
+    {
+      "points": 21,
+      "id": "13980",
+      "name": "Split the Earth"
+    },
+    {
+      "points": 24,
+      "id": "2645",
+      "name": "Skullcrusher"
+    },
+    {
+      "points": 30,
+      "id": "1155",
+      "name": "Devastation"
+    },
+    {
+      "points": 33,
+      "id": "35220",
+      "name": "Ruination"
+    },
+    {
+      "points": 40,
+      "id": "64443",
+      "name": "Impact Force"
+    },
+    {
+      "points": 43,
+      "id": "5642",
+      "name": "Behemoth"
+    },
+    {
+      "points": 48,
+      "id": "26278",
+      "name": "Giants Bellow"
+    },
+    {
+      "points": 54,
+      "id": "1466",
+      "name": "Clawed Hammer"
+    },
+    {
+      "points": 62,
+      "id": "20251",
+      "name": "Splitting Ground"
+    },
+    {
+      "points": 69,
+      "id": "18157",
+      "name": "Tempered Defences"
+    },
+    {
+      "points": 72,
+      "id": "44952",
+      "name": "Made to Last"
+    },
+    {
+      "points": 74,
+      "id": "59589",
+      "name": "Heavy Armour"
+    },
+    {
+      "points": 76,
+      "id": "32416",
+      "name": "Sturdy Metal"
+    },
+    {
+      "points": 78,
+      "id": "7721",
+      "name": "Relentless"
+    },
+    {
+      "points": 80,
+      "id": "16626",
+      "name": "Impact Area"
+    },
+    {
+      "points": 84,
+      "id": "48006",
+      "name": "Devastation"
+    },
+    {
+      "points": 87,
+      "id": "50253",
+      "name": "Aftershocks"
+    },
+    {
+      "points": 91,
+      "id": "27950",
+      "name": "Polished Iron"
+    }
+  ]
+}

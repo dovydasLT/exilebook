@@ -1,0 +1,1088 @@
+{
+  "id": "mercenary-permafrag",
+  "name": "Permafrost + Fragmentation – Witchhunter",
+  "class": "Mercenary",
+  "ascendancy": "Witchhunter",
+  "checkedOn": "2026-12-20",
+  "revision": 1,
+  "style": "boss",
+  "ratings": {
+    "boss": 4,
+    "clear": 3,
+    "safety": 3,
+    "ease": 3,
+    "budget": 4
+  },
+  "bossNote": {
+    "lt": "Sušaldai bosą ir iššauni Fragmentation Rounds iš arti. Nuo 1.0 vieną boso freeze galima susprogdinti tris kartus. Dang Yo! savo įraše nukauna pinnacle bosus labai greitai ir sako, kad su gera įranga pakanka vieno freeze. Jis tai rodo su Standard lygos veikėju, tad naujoje lygoje iš pradžių bus lėčiau.",
+    "en": "You freeze the boss and fire Fragmentation Rounds from close range. Since 1.0 one freeze on a boss can be blown up three times. Dang Yo! kills pinnacle bosses very quickly in his video and says one freeze is enough with good gear. He shows it on a Standard league character, so in the new league it will be slower at first."
+  },
+  "summary": {
+    "lt": "Vienas šovinys šaldo, kitas sprogdina sušaldytus. Abu skill'us turi nuo 1 lygio, todėl kampanijoje nieko keisti nereikia. Stiprus prieš bosus, atviruose žemėlapiuose būrius valo vidutiniškai.",
+    "en": "One bolt freezes, the other blows up what is frozen. You have both skills from level 1, so nothing changes during the campaign. Strong on bosses, average clear in open maps."
+  },
+  "playstyle": [
+    {
+      "lt": "Būriai: Permafrost Bolts. Jei kas liko sušalęs, pribaik su Fragmentation Rounds.",
+      "en": "Packs: Permafrost Bolts. If something is left frozen, finish it with Fragmentation Rounds."
+    },
+    {
+      "lt": "Bosai: Explosive Grenade dar prieš kovą → Freezing Mark → Permafrost Bolts, kol sušals → iškart 3 šūviai su Fragmentation Rounds.",
+      "en": "Bosses: Explosive Grenade before the fight → Freezing Mark → Permafrost Bolts until it freezes → 3 shots of Fragmentation Rounds at once."
+    },
+    {
+      "lt": "Šauk prisiartinęs: tada visos skeveldros kliudo tą patį taikinį.",
+      "en": "Shoot from close range: then all fragments hit the same target."
+    },
+    {
+      "lt": "Po freeze bosas kurį laiką šąla sunkiau. Tuo metu mėtyk Explosive Grenade ir Gas Grenade.",
+      "en": "After a freeze the boss is harder to freeze for a while. Throw Explosive Grenade and Gas Grenade in the meantime."
+    },
+    {
+      "lt": "Šaudydamas judėk į šonus: medyje yra taškų, kurie stiprina atakas judant.",
+      "en": "Step sideways while shooting: the tree has points that boost attacks while moving."
+    },
+    {
+      "lt": "Užrakink arbaletą abiem Weapon Set (dešinys klavišas ant set'o numerio) ir priskirk šovinius skirtingiems set'ams – nereikės rankiniu būdu perkrauti.",
+      "en": "Lock the crossbow to both weapon sets (right-click the set number) and assign the ammo to different sets, so you do not have to reload by hand."
+    }
+  ],
+  "weakPoints": [
+    {
+      "lt": "Be freeze žalos mažai. Ritual bosas Bodach pirmoje fazėje nešąla, su juo bus sunku.",
+      "en": "Little damage without a freeze. The Ritual boss Bodach cannot be frozen in his first phase, so he is a hard fight."
+    },
+    {
+      "lt": "Gynyba silpna, kol neturi Sorcery Ward (po kampanijos).",
+      "en": "Weak defence until you get Sorcery Ward (after the campaign)."
+    },
+    {
+      "lt": "Reikia būti arti, o tai pavojinga, jei bosas spėja atsigauti.",
+      "en": "You have to stand close, which is dangerous when the boss recovers."
+    },
+    {
+      "lt": "Greiti arbaletų šoviniai suryja daug manos. GGG žadėjo sumažinti kainą, bet patikros metu tai dar nebuvo įdiegta.",
+      "en": "Fast crossbow ammo eats a lot of mana. GGG promised a lower cost, but at the time of checking it was not live yet."
+    },
+    {
+      "lt": "Pirmomis dienomis Fragmentation Rounds sprogdavo daugiau kartų nei turėjo. Tai ištaisyta 1.0.0b, todėl netikėk senesniais įrašais.",
+      "en": "In the first days Fragmentation Rounds exploded more often than it should. That was fixed in 1.0.0b, so do not trust older videos."
+    }
+  ],
+  "credits": [
+    {
+      "who": "Dang Yo!",
+      "what": {
+        "lt": "endgame versija, Gas Grenade armour laužymas, bosų įrašai",
+        "en": "endgame version, breaking armour with Gas Grenade, boss footage"
+      },
+      "url": "https://www.youtube.com/watch?v=bJ6bxgC70D0"
+    },
+    {
+      "who": "aer0 (Maxroll)",
+      "what": {
+        "lt": "rotacija, Weapon Set triukas, ascendancy tvarka",
+        "en": "rotation, weapon set trick, ascendancy order"
+      },
+      "url": "https://maxroll.gg/poe2/build-guides/permafrost-bolt-witchhunter-build-guide"
+    },
+    {
+      "who": "Pohx",
+      "what": {
+        "lt": "1.0 pakeitimai, pasyvų kryptis, Bodach",
+        "en": "1.0 changes, direction of the passives, Bodach"
+      },
+      "url": "https://mobalytics.gg/poe-2/builds/pohx-shatter-tactician"
+    },
+    {
+      "who": "p4wnyhof",
+      "what": {
+        "lt": "trys sprogimai iš vieno freeze kampanijoje",
+        "en": "three explosions from one freeze in the campaign"
+      },
+      "url": "https://mobalytics.gg/poe-2/profile/p4wnyhof/builds/1-0-crossbow-merc-is-nuts"
+    },
+    {
+      "who": "Waypost",
+      "what": {
+        "lt": "1.0.0b ir 1.0.0c pataisų sąrašas",
+        "en": "list of 1.0.0b and 1.0.0c fixes"
+      },
+      "url": "https://waypost.gg/poe-2/patch-notes"
+    },
+    {
+      "who": "PoExile",
+      "what": {
+        "lt": "GGG paskelbtų pakeitimų santrauka",
+        "en": "summary of the changes GGG announced"
+      },
+      "url": "https://poexile.com/news/2026-12-16-official-what-we-are-working-on/"
+    }
+  ],
+  "sourceNote": {
+    "lt": "Kryptis paimta iš Dang Yo!, aer0 ir Pohx. Pasyvų kelias ir skaičiai suskaičiuoti iš žaidimo duomenų, tekstai parašyti iš naujo, žaidime build'as netikrintas. 20 lygio Fragmentation Rounds sprogimas daro 1429% ginklo žalos, tad trys iš vieno boso freeze – apie 4300%, o su Rhythm of Ice keturi – apie 5700% (be support'ų ir boso atsparumų). Weapon Set taškai sudėti į vieną eilę.",
+    "en": "The direction comes from Dang Yo!, aer0 and Pohx. The passive path and the numbers were computed from the game data, the texts were written from scratch, and the build has not been tested in game. A level 20 Fragmentation Rounds explosion deals 1429% of weapon damage, so three from one boss freeze is about 4300%, and four with Rhythm of Ice about 5700% (before supports and boss resistances). Weapon Set points are folded into one line."
+  },
+  "ascendancySteps": [
+    {
+      "node": "Pitiless Killer",
+      "when": {
+        "lt": "Trial of the Sekhemas, Act 2",
+        "en": "Trial of the Sekhemas, Act 2"
+      },
+      "why": {
+        "lt": "Culling Strike: priešas su mažai gyvybių miršta iškart.",
+        "en": "Culling Strike: an enemy with little life left dies at once."
+      }
+    },
+    {
+      "node": "Judge, Jury, and Executioner",
+      "when": {
+        "lt": "Trial of Chaos, Act 3",
+        "en": "Trial of Chaos, Act 3"
+      },
+      "why": {
+        "lt": "Pirmas smūgis nuima dalį priešo gyvybių. Kartu su Culling Strike bosas trumpėja iš abiejų galų.",
+        "en": "Your first hit removes part of the enemy's life. With Culling Strike the boss gets shorter from both ends."
+      }
+    },
+    {
+      "node": "Obsessive Rituals",
+      "when": {
+        "lt": "Bandymas po kampanijos",
+        "en": "A trial after the campaign"
+      },
+      "why": {
+        "lt": "Duoda Sorcery Ward – skydą nuo elementinės žalos. Jo dydis priklauso nuo tavo Evasion ir Armour, riba 5000.",
+        "en": "Gives Sorcery Ward, a barrier against elemental damage. Its size depends on your Evasion and Armour, up to 5000."
+      }
+    },
+    {
+      "node": "Ceremonial Ablution",
+      "when": {
+        "lt": "Bandymas po kampanijos",
+        "en": "A trial after the campaign"
+      },
+      "why": {
+        "lt": "Sorcery Ward ima saugoti ir nuo fizinės bei chaos žalos.",
+        "en": "Sorcery Ward now also protects from physical and chaos damage."
+      }
+    }
+  ],
+  "attributeRule": {
+    "lt": "Attribute taškuose imk Dexterity ir Strength tiek, kiek prašo arbaletas. Daug support'ų čia mėlyni, todėl nemažai reikės ir Intelligence.",
+    "en": "On attribute points take as much Dexterity and Strength as your crossbow asks for. Many supports here are blue, so you need a fair amount of Intelligence too."
+  },
+  "rewardChoices": {
+    "a2-relic-altar": 1,
+    "a3-venom-draught": 1,
+    "a4-tribal-medicine": 0,
+    "a4-tawhoa": 1,
+    "a4-tasalio": 1,
+    "a4-ngamahu": 1,
+    "a4-goddess-of-justice": 0
+  },
+  "areaNotes": {
+    "G1_12": {
+      "lt": "Nukauk The King in the Mists: +30 Spirit. Įsijunk Herald of Ice.",
+      "en": "Kill The King in the Mists: +30 Spirit. Turn on Herald of Ice."
+    },
+    "G2_2": {
+      "lt": "Balbala čia duoda Barya – su ja eik į Trial of the Sekhemas.",
+      "en": "Balbala gives a Barya here. Use it for the Trial of the Sekhemas."
+    },
+    "G2_13": {
+      "lt": "Pirmas ascendancy: Pitiless Killer. 22 lygyje pjauk Freezing Mark.",
+      "en": "First ascendancy: Pitiless Killer. At level 22 cut Freezing Mark."
+    },
+    "G3_5": {
+      "lt": "Xyclucian duoda Ultimatum – su juo eisi į Trial of Chaos.",
+      "en": "Xyclucian gives an Ultimatum. It opens the Trial of Chaos."
+    },
+    "G3_7": {
+      "lt": "Ignagduk: +30 Spirit. Įjunk Wind Dancer.",
+      "en": "Ignagduk: +30 Spirit. Turn on Wind Dancer."
+    },
+    "G3_10": {
+      "lt": "Antras ascendancy: Judge, Jury, and Executioner.",
+      "en": "Second ascendancy: Judge, Jury, and Executioner."
+    }
+  },
+  "stages": [
+    {
+      "fromLevel": 1,
+      "toLevel": 13,
+      "title": {
+        "lt": "Act 1: sušaldyk ir susprogdink",
+        "en": "Act 1: freeze and blow up"
+      },
+      "skills": [
+        {
+          "gem": "Permafrost Bolts",
+          "supports": [
+            "Ice Bite I",
+            "Double Barrel I"
+          ],
+          "note": {
+            "lt": "Šaldo. Jais šaudai didžiąją laiko dalį.",
+            "en": "Freezes. This is what you shoot most of the time."
+          }
+        },
+        {
+          "gem": "Fragmentation Rounds",
+          "supports": [
+            "Rapid Attacks I",
+            "Concentrated Area"
+          ],
+          "note": {
+            "lt": "Tik į sušalusius. Rapid Attacks padeda spėti iššauti tris kartus.",
+            "en": "Only at frozen enemies. Rapid Attacks helps you fit in three shots."
+          }
+        },
+        {
+          "gem": "Explosive Grenade",
+          "supports": [
+            "Magnified Area I",
+            "Fire Attunement"
+          ],
+          "note": {
+            "lt": "Kieti priešai ir bosai: numesk prieš kovą.",
+            "en": "Tough enemies and bosses: drop it before the fight."
+          }
+        },
+        {
+          "gem": "Frost Bomb",
+          "supports": [],
+          "note": {
+            "lt": "Bosams: mažina atsparumą šalčiui.",
+            "en": "For bosses: lowers their cold resistance."
+          }
+        },
+        {
+          "gem": "Herald of Ice",
+          "supports": [
+            "Magnified Area I"
+          ],
+          "note": {
+            "lt": "Reikia 30 Spirit iš Freythorn.",
+            "en": "Needs 30 Spirit from Freythorn."
+          },
+          "fromLevel": 11
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Arbaletas",
+            "en": "Crossbow"
+          },
+          "want": {
+            "lt": "Fizinė arba šalčio žala",
+            "en": "Physical or cold damage"
+          },
+          "note": {
+            "lt": "Nuo jo priklauso viskas. Keisk kas 5–10 lygių.",
+            "en": "Everything depends on it. Change it every 5–10 levels."
+          },
+          "item": "Crossbow"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai",
+            "en": "Body armour"
+          },
+          "want": {
+            "lt": "Evasion, Life, atsparumai",
+            "en": "Evasion, life, resistances"
+          },
+          "note": "",
+          "item": "Body Armour:dex"
+        },
+        {
+          "slot": {
+            "lt": "Batai",
+            "en": "Boots"
+          },
+          "want": {
+            "lt": "Movement Speed",
+            "en": "Movement Speed"
+          },
+          "note": "",
+          "item": "Boots:dex"
+        }
+      ],
+      "notes": {
+        "lt": "Vieną freeze ant paprasto priešo gali susprogdinti kartą, ant Rare – du, ant boso – tris kartus.",
+        "en": "One freeze can be blown up once on a normal enemy, twice on a rare and three times on a boss."
+      }
+    },
+    {
+      "fromLevel": 14,
+      "toLevel": 30,
+      "title": {
+        "lt": "Act 2: Freezing Mark bosams",
+        "en": "Act 2: Freezing Mark for bosses"
+      },
+      "skills": [
+        {
+          "gem": "Permafrost Bolts",
+          "supports": [
+            "Ice Bite I",
+            "Elemental Armament II",
+            "Double Barrel I"
+          ],
+          "note": {
+            "lt": "1 set.",
+            "en": "Set 1."
+          }
+        },
+        {
+          "gem": "Fragmentation Rounds",
+          "supports": [
+            "Elemental Armament II",
+            "Concentrated Area",
+            "Rapid Attacks I"
+          ],
+          "note": {
+            "lt": "2 set.",
+            "en": "Set 2."
+          }
+        },
+        {
+          "gem": "Freezing Mark",
+          "supports": [
+            "Prolonged Duration I"
+          ],
+          "note": {
+            "lt": "Bosas šąla greičiau, o tu gauni papildomos šalčio žalos.",
+            "en": "The boss freezes faster and you gain extra cold damage."
+          },
+          "fromLevel": 22
+        },
+        {
+          "gem": "Explosive Grenade",
+          "supports": [
+            "Elemental Armament II",
+            "Magnified Area I"
+          ],
+          "note": {
+            "lt": "Kol bosas nešąla.",
+            "en": "While the boss cannot be frozen."
+          }
+        },
+        {
+          "gem": "Gas Grenade",
+          "supports": [
+            "Corrosion"
+          ],
+          "note": {
+            "lt": "Nuodai laužo boso armour.",
+            "en": "The poison breaks the boss's armour."
+          }
+        },
+        {
+          "gem": "Herald of Ice",
+          "supports": [
+            "Magnified Area I",
+            "Cold Attunement"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Arbaletas",
+            "en": "Crossbow"
+          },
+          "want": {
+            "lt": "Fizinė žala; gerai, jei įdeda papildomą šovinį",
+            "en": "Physical damage; good if it loads an additional bolt"
+          },
+          "note": "",
+          "item": "Crossbow"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai",
+            "en": "Rings"
+          },
+          "want": {
+            "lt": "Šalčio ar fizinė žala atakoms, atsparumai",
+            "en": "Cold or physical damage to attacks, resistances"
+          },
+          "note": "",
+          "item": "Ring"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai",
+            "en": "Body armour"
+          },
+          "want": {
+            "lt": "Evasion, Life",
+            "en": "Evasion, life"
+          },
+          "note": "",
+          "item": "Body Armour:dex"
+        }
+      ],
+      "notes": {
+        "lt": "Trial of the Sekhemas: Pitiless Killer.",
+        "en": "Trial of the Sekhemas: Pitiless Killer."
+      }
+    },
+    {
+      "fromLevel": 31,
+      "toLevel": 45,
+      "title": {
+        "lt": "Act 3: daugiau žalos iš vieno freeze",
+        "en": "Act 3: more from one freeze"
+      },
+      "skills": [
+        {
+          "gem": "Permafrost Bolts",
+          "supports": [
+            "Ice Bite II",
+            "Elemental Armament II",
+            "Freeze"
+          ],
+          "note": {
+            "lt": "Jei bosas šąla per lėtai, Freeze palik visada.",
+            "en": "If bosses freeze too slowly, always keep Freeze."
+          }
+        },
+        {
+          "gem": "Fragmentation Rounds",
+          "supports": [
+            "Elemental Armament II",
+            "Elemental Focus",
+            "Concentrated Area"
+          ],
+          "note": {
+            "lt": "Sprogimas visas virsta šalčio žala, todėl tinka abu Elemental gem'ai.",
+            "en": "The whole explosion is cold damage, so both Elemental gems work."
+          }
+        },
+        {
+          "gem": "Freezing Mark",
+          "supports": [
+            "Eternal Mark",
+            "Prolonged Duration I"
+          ],
+          "note": {
+            "lt": "Su Eternal Mark išlieka antram freeze.",
+            "en": "With Eternal Mark it stays for a second freeze."
+          }
+        },
+        {
+          "gem": "Gas Grenade",
+          "supports": [
+            "Corrosion",
+            "Brittle Armour"
+          ],
+          "note": {
+            "lt": "Sulaužytas armour dabar stiprina ir šalčio žalą.",
+            "en": "Broken armour now boosts cold damage too."
+          }
+        },
+        {
+          "gem": "Explosive Grenade",
+          "supports": [
+            "Elemental Armament II",
+            "Magnified Area II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Herald of Ice",
+          "supports": [
+            "Magnified Area II",
+            "Cold Attunement"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Wind Dancer",
+          "supports": [],
+          "note": {
+            "lt": "Po antro +30 Spirit.",
+            "en": "After the second +30 Spirit."
+          },
+          "fromLevel": 36
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Arbaletas",
+            "en": "Crossbow"
+          },
+          "want": {
+            "lt": "Fizinė žala, + projectile skill lygiai",
+            "en": "Physical damage, + projectile skill levels"
+          },
+          "note": "",
+          "item": "Crossbow"
+        },
+        {
+          "slot": {
+            "lt": "Pirštinės",
+            "en": "Gloves"
+          },
+          "want": {
+            "lt": "Mana leech, šalčio žala, Life",
+            "en": "Mana leech, cold damage, life"
+          },
+          "note": "",
+          "item": "Gloves:dex"
+        },
+        {
+          "slot": {
+            "lt": "Šalmas",
+            "en": "Helmet"
+          },
+          "want": {
+            "lt": "Evasion, atsparumai",
+            "en": "Evasion, resistances"
+          },
+          "note": "",
+          "item": "Helmet:dex"
+        },
+        {
+          "slot": {
+            "lt": "Batai",
+            "en": "Boots"
+          },
+          "want": {
+            "lt": "20%+ Movement Speed",
+            "en": "20%+ Movement Speed"
+          },
+          "note": "",
+          "item": "Boots:dex"
+        }
+      ],
+      "notes": {
+        "lt": "Trial of Chaos: Judge, Jury, and Executioner.",
+        "en": "Trial of Chaos: Judge, Jury, and Executioner."
+      }
+    },
+    {
+      "fromLevel": 46,
+      "toLevel": 65,
+      "title": {
+        "lt": "Act 4–6: pigūs unikalūs daiktai",
+        "en": "Act 4–6: cheap unique items"
+      },
+      "skills": [
+        {
+          "gem": "Permafrost Bolts",
+          "supports": [
+            "Ice Bite II",
+            "Elemental Armament II",
+            "Freeze",
+            "Rapid Attacks II"
+          ],
+          "note": {
+            "lt": "1 set.",
+            "en": "Set 1."
+          }
+        },
+        {
+          "gem": "Fragmentation Rounds",
+          "supports": [
+            "Elemental Armament II",
+            "Elemental Focus",
+            "Concentrated Area",
+            "Close Combat I"
+          ],
+          "note": {
+            "lt": "2 set. Close Combat veikia tik iš arti.",
+            "en": "Set 2. Close Combat only works from close range."
+          }
+        },
+        {
+          "gem": "Freezing Mark",
+          "supports": [
+            "Eternal Mark",
+            "Prolonged Duration II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Gas Grenade",
+          "supports": [
+            "Corrosion",
+            "Brittle Armour"
+          ],
+          "note": {
+            "lt": "Bosų pradžioje.",
+            "en": "At the start of a boss fight."
+          }
+        },
+        {
+          "gem": "Explosive Grenade",
+          "supports": [
+            "Elemental Armament II",
+            "Magnified Area II",
+            "Elemental Focus"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Herald of Ice",
+          "supports": [
+            "Magnified Area II",
+            "Elemental Focus"
+          ],
+          "note": {
+            "lt": "Tik 1 set.",
+            "en": "Set 1 only."
+          }
+        },
+        {
+          "gem": "Shard Scavenger",
+          "supports": [
+            "Prolonged Duration II"
+          ],
+          "note": {
+            "lt": "Tik 2 set. Po freeze sprogimo iškart perkrauna arbaletą.",
+            "en": "Set 2 only. Reloads your crossbow at once after you blow up a freeze."
+          }
+        },
+        {
+          "gem": "Wind Dancer",
+          "supports": [],
+          "note": {
+            "lt": "Abiejuose set'uose.",
+            "en": "In both sets."
+          }
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Arbaletas",
+            "en": "Crossbow"
+          },
+          "want": {
+            "lt": "Kuo didesnė fizinė žala, + projectile skill lygiai",
+            "en": "As much physical damage as possible, + projectile skill levels"
+          },
+          "note": "",
+          "item": "Crossbow"
+        },
+        {
+          "slot": {
+            "lt": "Šalmas",
+            "en": "Helmet"
+          },
+          "want": {
+            "lt": "Heatshiver arba Evasion ir Life",
+            "en": "Heatshiver, or evasion and life"
+          },
+          "note": {
+            "lt": "Dang Yo! rekomenduoja Heatshiver, patikros metu jis buvo labai pigus.",
+            "en": "Dang Yo! recommends Heatshiver, and it was very cheap at the time of checking."
+          },
+          "item": "Helmet:dex"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas",
+            "en": "Amulet"
+          },
+          "want": {
+            "lt": "The Pandemonius (nuo 52 lygio)",
+            "en": "The Pandemonius (from level 52)"
+          },
+          "note": {
+            "lt": "Prieš sušalusius priešus apverčia jų atsparumą šalčiui. Prisižiūrėk atributus.",
+            "en": "Inverts the cold resistance of frozen enemies. Watch your attributes."
+          },
+          "item": "Amulet"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai",
+            "en": "Rings"
+          },
+          "want": {
+            "lt": "Atributai, atsparumai, mana leech",
+            "en": "Attributes, resistances, mana leech"
+          },
+          "note": "",
+          "item": "Ring"
+        }
+      ],
+      "notes": {
+        "lt": "Herald of Ice ir Shard Scavenger laikyk skirtinguose set'uose: taip abu telpa į tuos pačius 30 Spirit.",
+        "en": "Keep Herald of Ice and Shard Scavenger in different sets: that way both fit into the same 30 Spirit."
+      }
+    },
+    {
+      "fromLevel": 66,
+      "toLevel": 100,
+      "title": {
+        "lt": "Žemėlapiai: Sorcery Ward",
+        "en": "Maps: Sorcery Ward"
+      },
+      "skills": [
+        {
+          "gem": "Permafrost Bolts",
+          "supports": [
+            "Ice Bite II",
+            "Elemental Armament II",
+            "Rapid Attacks II",
+            "Ricochet II",
+            "Freeze"
+          ],
+          "note": {
+            "lt": "1 set. Ricochet labiausiai padeda siauruose žemėlapiuose.",
+            "en": "Set 1. Ricochet helps most in narrow maps."
+          }
+        },
+        {
+          "gem": "Fragmentation Rounds",
+          "supports": [
+            "Elemental Armament II",
+            "Elemental Focus",
+            "Concentrated Area",
+            "Close Combat II",
+            "Cold Attunement"
+          ],
+          "note": {
+            "lt": "2 set. Rageforged II verta dėti tik tada, kai turi Eternal Rage.",
+            "en": "Set 2. Rageforged II is only worth it once you have Eternal Rage."
+          }
+        },
+        {
+          "gem": "Freezing Mark",
+          "supports": [
+            "Eternal Mark",
+            "Charged Mark",
+            "Prolonged Duration II"
+          ],
+          "note": {
+            "lt": "Charged Mark dar ir palieka Shocked Ground po bosu.",
+            "en": "Charged Mark also leaves Shocked Ground under the boss."
+          }
+        },
+        {
+          "gem": "Gas Grenade",
+          "supports": [
+            "Corrosion",
+            "Brittle Armour"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Explosive Grenade",
+          "supports": [
+            "Elemental Armament II",
+            "Magnified Area II",
+            "Elemental Focus"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Herald of Ice",
+          "supports": [
+            "Magnified Area II",
+            "Elemental Focus",
+            "Elemental Armament II"
+          ],
+          "note": {
+            "lt": "1 set.",
+            "en": "Set 1."
+          }
+        },
+        {
+          "gem": "Overwhelming Presence",
+          "supports": [],
+          "note": {
+            "lt": "1 set. Priešai lengviau šąla.",
+            "en": "Set 1. Enemies freeze more easily."
+          }
+        },
+        {
+          "gem": "Shard Scavenger",
+          "supports": [
+            "Prolonged Duration II"
+          ],
+          "note": {
+            "lt": "2 set.",
+            "en": "Set 2."
+          }
+        },
+        {
+          "gem": "Wind Dancer",
+          "supports": [],
+          "note": {
+            "lt": "Abiejuose set'uose.",
+            "en": "In both sets."
+          }
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Arbaletas",
+            "en": "Crossbow"
+          },
+          "want": {
+            "lt": "Fizinė žala, + projectile skill lygiai, Attack Speed",
+            "en": "Physical damage, + projectile skill levels, Attack Speed"
+          },
+          "note": "",
+          "item": "Crossbow"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas",
+            "en": "Amulet"
+          },
+          "want": {
+            "lt": "The Pandemonius su Rhythm of Ice",
+            "en": "The Pandemonius with Rhythm of Ice"
+          },
+          "note": {
+            "lt": "Rhythm of Ice uždedi pats per Delirium. Bosui tai ketvirtas sprogimas iš to paties freeze.",
+            "en": "You add Rhythm of Ice yourself through Delirium. On a boss it means a fourth explosion from the same freeze."
+          },
+          "item": "Amulet"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai",
+            "en": "Body armour"
+          },
+          "want": {
+            "lt": "Evasion, Life, Deflection",
+            "en": "Evasion, life, Deflection"
+          },
+          "note": {
+            "lt": "Evasion didina Sorcery Ward. Vėliau siek Hyrri's Ire.",
+            "en": "Evasion makes Sorcery Ward bigger. Later aim for Hyrri's Ire."
+          },
+          "item": "Body Armour:dex"
+        },
+        {
+          "slot": {
+            "lt": "Batai",
+            "en": "Boots"
+          },
+          "want": {
+            "lt": "Movement Speed, Evasion, atsparumai",
+            "en": "Movement Speed, evasion, resistances"
+          },
+          "note": "",
+          "item": "Boots:dex"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai",
+            "en": "Rings"
+          },
+          "want": {
+            "lt": "Šalčio ar fizinė žala, atributai, mana leech",
+            "en": "Cold or physical damage, attributes, mana leech"
+          },
+          "note": "",
+          "item": "Ring"
+        }
+      ],
+      "notes": {
+        "lt": "75% atsparumai prieš pirmą žemėlapį. Iš viso reikia 90 Spirit – tiek duoda kampanija.",
+        "en": "75% resistances before your first map. You need 90 Spirit in total, and the campaign gives that much."
+      }
+    }
+  ],
+  "gameVersion": "1.0.0",
+  "tested": false,
+  "passives": [
+    "59779",
+    "42350",
+    "61438",
+    "28510",
+    "10247",
+    "28370",
+    "14997",
+    "47856",
+    "32561",
+    "51825",
+    "9164",
+    "25513",
+    "63526",
+    "48635",
+    "21755",
+    "56608",
+    "54282",
+    "52125",
+    "2847",
+    "55802",
+    "3717",
+    "19998",
+    "44430",
+    "7062",
+    "16680",
+    "48137",
+    "33887",
+    "58814",
+    "51048",
+    "17702",
+    "20952",
+    "34201",
+    "30905",
+    "64140",
+    "3985",
+    "8697",
+    "38895",
+    "24922",
+    "17077",
+    "51463",
+    "4364",
+    "23736",
+    "54127",
+    "30082",
+    "53683",
+    "244",
+    "63731",
+    "37767",
+    "9020",
+    "38463",
+    "30657",
+    "24786",
+    "24287",
+    "34015",
+    "54984",
+    "11825",
+    "47374",
+    "18049",
+    "5802",
+    "60191",
+    "14602",
+    "48116",
+    "2582",
+    "27705",
+    "48773",
+    "44776",
+    "1841",
+    "9405",
+    "59720",
+    "14539",
+    "38728",
+    "51707",
+    "51336",
+    "56818",
+    "43423",
+    "18923",
+    "16484",
+    "10927",
+    "18470",
+    "4447",
+    "3234",
+    "31745",
+    "42250",
+    "27853",
+    "3365",
+    "59289",
+    "22532",
+    "26786",
+    "30820",
+    "25170",
+    "19442"
+  ],
+  "ascendancyPassives": [
+    "43131",
+    "61973",
+    "40719",
+    "17646",
+    "61897",
+    "38601",
+    "34501",
+    "6935"
+  ],
+  "passiveMilestones": [
+    {
+      "points": 12,
+      "id": "25513",
+      "name": "Overwhelm"
+    },
+    {
+      "points": 24,
+      "id": "7062",
+      "name": "Reusable Ammunition"
+    },
+    {
+      "points": 27,
+      "id": "33887",
+      "name": "Full Salvo"
+    },
+    {
+      "points": 35,
+      "id": "3985",
+      "name": "Forces of Nature"
+    },
+    {
+      "points": 37,
+      "id": "38895",
+      "name": "Crystal Elixir"
+    },
+    {
+      "points": 42,
+      "id": "23736",
+      "name": "Spray and Pray"
+    },
+    {
+      "points": 45,
+      "id": "53683",
+      "name": "Efficient Loading"
+    },
+    {
+      "points": 49,
+      "id": "9020",
+      "name": "Giantslayer"
+    },
+    {
+      "points": 59,
+      "id": "5802",
+      "name": "Stand and Deliver"
+    },
+    {
+      "points": 61,
+      "id": "14602",
+      "name": "Specialised Shots"
+    },
+    {
+      "points": 69,
+      "id": "59720",
+      "name": "Beastial Skin"
+    },
+    {
+      "points": 72,
+      "id": "51707",
+      "name": "Enhanced Reflexes"
+    },
+    {
+      "points": 75,
+      "id": "43423",
+      "name": "Emboldened Avatar"
+    },
+    {
+      "points": 82,
+      "id": "31745",
+      "name": "Lockdown"
+    },
+    {
+      "points": 87,
+      "id": "22532",
+      "name": "Fearful Paralysis"
+    },
+    {
+      "points": 91,
+      "id": "19442",
+      "name": "Prolonged Assault"
+    }
+  ]
+}
