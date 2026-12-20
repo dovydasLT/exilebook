@@ -22,7 +22,7 @@ export function CampaignTab({ build, editing, set, data, character }) {
   const all = passiveRewards.reduce((n, r) => n + (r.points ?? 0), 0);
 
   return html`
-    <p class="lede" style=${{ marginTop: '26px' }}>
+    <p class="lede">
       ${t('Nuolatiniai kampanijos atlygiai.')} ${character
         ? t('Žymėk, ką {0} jau pasiėmė. Pasyvų taškų užduotis programa pažymi pati. Surinkta {1} iš {2} taškų.', character.name, got, all)
         : t('Kai programa pamatys tavo veikėją žaidimo žurnale, čia galėsi žymėti, kas jau padaryta.')}
@@ -36,11 +36,11 @@ export function CampaignTab({ build, editing, set, data, character }) {
           ${character && html`<span class="num">${campaign.rewards.filter((r) => r.act === act.act && done.has(r.id)).length} / ${campaign.rewards.filter((r) => r.act === act.act).length}</span>`}
         </div>
         ${campaign.rewards.filter((r) => r.act === act.act).map((r) => html`
-          <div class=${cx('reward', `kind-${r.kind}`, done.has(r.id) && 'is-done')} key=${r.id}>
+          <div class=${cx('reward', `kind-${r.kind}`, done.has(r.id) ? 'is-done' : (character?.visited ?? []).includes(r.areaCode) && 'is-lost')} key=${r.id}>
             <input type="checkbox" checked=${done.has(r.id)} disabled=${!character} onChange=${() => tick(r)} aria-label=${`${r.reward} – ${t('padaryta')}`} />
             <div>
               <div class="reward-gain">${r.reward}</div>
-              <div class="reward-area">${r.area}${!r.verified ? ` (${t('šaltiniai nesutaria')})` : ''}</div>
+              <div class="reward-area">${r.area}${!done.has(r.id) && (character?.visited ?? []).includes(r.areaCode) ? `, ${t('praėjai pro šalį')}` : ''}${!r.verified ? ` (${t('šaltiniai nesutaria')})` : ''}</div>
             </div>
             <div>
               <div class="reward-what">${r.what}</div>

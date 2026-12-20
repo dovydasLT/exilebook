@@ -64,17 +64,16 @@ export function AtlasView({ data, character, areaCode }) {
 
   return html`
     <div class="main-scroll">
-      <header class="atlas-head">
-        <h1>${t('Žemėlapis ir loot\'as')}</h1>
+      <header class="page-head">
+        <h1>${t('Žemėlapis')}</h1>
         <p class="muted">${character ? t('{0}, {1} lygis. Vieta atnaujinama iš žaidimo, kai įeini į zoną.', character.name, character.level) : t('Veikėjo dar nėra – žemėlapis rodo visą kampaniją.')}</p>
       </header>
 
       ${go.target && html`
         <section class="goto">
           <div>
-            <div class="now-kind">${t('Kur eiti dabar')}</div>
             <div class="goto-what">${zoneName(data, go.target.spot)}${go.target.spot.what}</div>
-            ${go.target.way && html`<p>${wayText(world, go.target.way)}</p>`}
+            ${go.target.way && html`<p class="scene-way">${wayText(world, go.target.way)}</p>`}
             <p class="muted">${go.target.spot.how}</p>
             ${go.target.been && html`<p class="muted">${t('Šitoje zonoje jau buvai. Jei pasiėmei, spausk „Jau turiu".')}</p>`}
           </div>

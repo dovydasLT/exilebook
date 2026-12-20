@@ -84,7 +84,7 @@ export function MiniMap({ world, here, visited, marks, way, width = 320 }) {
 export function wayText(world, way) {
   if (!way) return '';
   const walk = way.walk.map((c) => world.zones[c].name).join(' → ');
-  if (!way.waypoint) return way.walk.length === 1 ? t('tiesiai iš čia: {0}', walk) : walk;
+  if (!way.waypoint) return way.walk.length === 1 ? t('Tiesiai iš čia') : walk;
   const wp = t('waypoint\'as į {0}', world.zones[way.waypoint].name);
   return walk ? `${wp}, ${t('tada {0}', walk)}` : wp;
 }

@@ -4,7 +4,7 @@
   "class": "Duelist",
   "ascendancy": "Master at Arms",
   "checkedOn": "2026-12-19",
-  "revision": 4,
+  "revision": 5,
   "style": "allround",
   "ratings": {
     "boss": 3,
@@ -45,10 +45,6 @@
   ],
   "weakPoints": [
     {
-      "lt": "P4wnyhof pastebėjo bug'ą: Rending Dash trečiame weapon set'e kartais praranda žalą. Padeda išimti ir vėl įdėti support'ą arba nusiimti ir užsidėti kardą.",
-      "en": "P4wnyhof noticed a bug: Rending Dash sometimes loses damage in weapon set 3. Taking a support out and back in, or taking the sword off and on, fixes it."
-    },
-    {
       "lt": "Viskas priklauso nuo kardo fizinės žalos. Pasenęs kardas = silpnas build'as; tikrink prekeivius kas kelis lygius.",
       "en": "Everything depends on the physical damage of your sword. An old sword means a weak build, so check vendors every few levels."
     },
@@ -75,6 +71,10 @@
     {
       "lt": "Giant's Blood neimk su vienu kardu: jis trigubina ginklo reikalavimus.",
       "en": "Do not take Giant's Blood with a single sword: it triples the weapon requirements."
+    },
+    {
+      "lt": "P4wnyhof pastebėjo bug'ą: Rending Dash trečiame weapon set'e kartais praranda žalą. Padeda išimti ir vėl įdėti support'ą arba nusiimti ir užsidėti kardą.",
+      "en": "P4wnyhof noticed a bug: Rending Dash sometimes loses damage in weapon set 3. Taking a support out and back in, or taking the sword off and on, fixes it."
     }
   ],
   "credits": [

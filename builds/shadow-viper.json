@@ -4,7 +4,7 @@
   "class": "Shadow",
   "ascendancy": "Assassin",
   "checkedOn": "2026-12-20",
-  "revision": 2,
+  "revision": 3,
   "style": "boss",
   "ratings": {
     "boss": 5,
@@ -53,10 +53,6 @@
   ],
   "weakPoints": [
     {
-      "lt": "Viper's Bite per Eclipse gauna nuodus ir iš kiekvieno Shade smūgio. KingPinUwU spėja, kad GGG to neplanavo, todėl gali pataisyti; build'as veikia ir be to.",
-      "en": "During Eclipse, Viper's Bite also collects poison from every Shade's hit. KingPinUwU suspects GGG did not plan this, so it may be changed; the build works without it."
-    },
-    {
       "lt": "Nuodams reikia laiko. Priešas dar gali smogti, kol miršta, todėl nestovėk vietoje.",
       "en": "Poison needs time. An enemy can still hit you while it dies, so keep moving."
     },
@@ -79,6 +75,10 @@
     {
       "lt": "Cobra Lash veikimas keisis: GGG jį paverčia būrių valymo skill'u. 14–30 lygyje pasitikrink aprašymą žaidime.",
       "en": "Cobra Lash will change: GGG is turning it into a clearing skill. At levels 14–30 check its text in game."
+    },
+    {
+      "lt": "Viper's Bite per Eclipse gauna nuodus ir iš kiekvieno Shade smūgio. KingPinUwU spėja, kad GGG to neplanavo, todėl gali pataisyti; build'as veikia ir be to.",
+      "en": "During Eclipse, Viper's Bite also collects poison from every Shade's hit. KingPinUwU suspects GGG did not plan this, so it may be changed; the build works without it."
     }
   ],
   "credits": [

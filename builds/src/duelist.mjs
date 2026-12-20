@@ -24,7 +24,7 @@ export default {
   class: 'Duelist',
   ascendancy: 'Master at Arms',
   checkedOn: '2026-12-19',
-  revision: 4,
+  revision: 5,
   style: 'allround',
   ratings: { boss: 3, clear: 3, safety: 4, ease: 4, budget: 5 },
   bossNote: T(
@@ -41,7 +41,6 @@ export default {
     T('Rending Dash ant boso spausk tik tada, kai jo gyvybių juostoje matosi tamsesnė dalis (Blood Loss).', 'Use Rending Dash on a boss only when you see a darker part on its life bar (Blood Loss).'),
   ],
   weakPoints: [
-    T('P4wnyhof pastebėjo bug\'ą: Rending Dash trečiame weapon set\'e kartais praranda žalą. Padeda išimti ir vėl įdėti support\'ą arba nusiimti ir užsidėti kardą.', 'P4wnyhof noticed a bug: Rending Dash sometimes loses damage in weapon set 3. Taking a support out and back in, or taking the sword off and on, fixes it.'),
     T('Viskas priklauso nuo kardo fizinės žalos. Pasenęs kardas = silpnas build\'as; tikrink prekeivius kas kelis lygius.', 'Everything depends on the physical damage of your sword. An old sword means a weak build, so check vendors every few levels.'),
     T('Mana: Perforate su 4–5 support\'ais brangus. Reikia vieno daikto su „Physical Attack Damage Leeched as Mana".', 'Mana: Perforate with 4–5 supports is expensive. You need one item with "Physical Attack Damage Leeched as Mana".'),
     T('Elementinė žala: armour nuo jos pats negina. Laiku paimk Tempered Defences ir prieš žemėlapius pakelk atsparumus iki 75%.', 'Elemental damage: armour alone does not protect you from it. Take Tempered Defences on time and get resistances to 75% before maps.'),
@@ -49,6 +48,7 @@ export default {
     T('Herald of Blood neįsijungs, kol neturi 30 Spirit (The King in the Mists, Freythorn).', 'Herald of Blood will not turn on until you have 30 Spirit (The King in the Mists, Freythorn).'),
     T('Weapon Mastery: Conviction veikia tik tam weapon set\'ui, kuriam ją pasirinkai – ten turi būti Perforate.', 'Weapon Mastery: Conviction only works for the weapon set you picked it for. Perforate has to be in that set.'),
     T('Giant\'s Blood neimk su vienu kardu: jis trigubina ginklo reikalavimus.', 'Do not take Giant\'s Blood with a single sword: it triples the weapon requirements.'),
+    T('P4wnyhof pastebėjo bug\'ą: Rending Dash trečiame weapon set\'e kartais praranda žalą. Padeda išimti ir vėl įdėti support\'ą arba nusiimti ir užsidėti kardą.', 'P4wnyhof noticed a bug: Rending Dash sometimes loses damage in weapon set 3. Taking a support out and back in, or taking the sword off and on, fixes it.'),
   ],
   credits: [
     { who: 'P4wnyhof', what: T('kova su Kulemak', 'the Kulemak fight'), url: 'https://www.youtube.com/watch?v=jxYL2MaJeAY' },

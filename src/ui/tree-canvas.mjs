@@ -11,7 +11,7 @@ const RADIUS = { small: 40, attribute: 40, notable: 62, keystone: 90, jewel: 62,
 const SPRITE_FROM_PX = 6; // below this on-screen radius a node is a plain dot
 const INK = {
   idleEdge: '#33312d', idleNode: '#4a4740', idleNotable: '#7d776b',
-  taken: '#d2aa55', route: '#5ec4ae', routeDim: '#2f6b5f', bone: '#ece7db', stone: '#101113', ash: '#8b9099', rust: '#d8674f',
+  taken: '#deb566', route: '#62d0b5', routeDim: '#2f6b5f', bone: '#ece7db', stone: '#0e1518', ash: '#8b9099', rust: '#ec7d62',
 };
 
 // Sprite sheets are loaded once and shared by every canvas.
@@ -248,7 +248,7 @@ export function TreeCanvas({ tree, className, island = null, startNode, route, t
         const iw = icon.fit * 2, ih = iw * (icon.h / icon.w);
         ctx.drawImage(pic, icon.x, icon.y, icon.w, icon.h, n.x - iw / 2, n.y - ih / 2, iw, ih);
       } else if (frame) {
-        ctx.beginPath(); ctx.arc(n.x, n.y, frame[2] * 0.6, 0, Math.PI * 2); ctx.fillStyle = '#0b0b0c'; ctx.fill();
+        ctx.beginPath(); ctx.arc(n.x, n.y, frame[2] * 0.6, 0, Math.PI * 2); ctx.fillStyle = '#0a1012'; ctx.fill();
       }
       if (frame) ctx.drawImage(frames, frame[0], frame[1], frame[2], frame[3], n.x - frame[2], n.y - frame[3], frame[2] * 2, frame[3] * 2);
     }

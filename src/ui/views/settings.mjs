@@ -11,7 +11,19 @@ const KEYS = () => [
 ];
 const CORNERS = () => [['top-right', t('Viršuje dešinėje')], ['top-left', t('Viršuje kairėje')], ['bottom-right', t('Apačioje dešinėje')], ['bottom-left', t('Apačioje kairėje')]];
 
-export function SettingsView({ state }) {
+function AddCharacter({ classes }) {
+  const [name, setName] = useState('');
+  const [cls, setCls] = useState(classes[0]);
+  const add = async (e) => { e.preventDefault(); if (!name.trim()) return; await window.api.addCharacter(name, cls); setName(''); };
+  return html`
+    <form onSubmit=${add} class="row">
+      <input type="text" style=${{ width: '230px' }} placeholder=${t('Veikėjo vardas, kaip žaidime')} value=${name} onInput=${(e) => setName(e.target.value)} aria-label=${t('Veikėjo vardas')} />
+      <select style=${{ width: '140px' }} value=${cls} onChange=${(e) => setCls(e.target.value)} aria-label=${t('Klasė')}>${classes.map((c) => html`<option value=${c}>${c}</option>`)}</select>
+      <button class="btn" type="submit">${t('Pridėti')}</button>
+    </form>`;
+}
+
+export function SettingsView({ state, data }) {
   const api = window.api;
   const [keys, setKeys] = useState(state.hotkeys);
   const overlay = state.overlay;
@@ -20,7 +32,7 @@ export function SettingsView({ state }) {
   return html`
     <div class="main-scroll">
       <div class="settings">
-        <h1>${t('Nustatymai')}</h1>
+        <header class="page-head"><h1>${t('Nustatymai')}</h1></header>
 
         <section class="sec">
           <h2>${t('Kalba')}</h2>
@@ -45,6 +57,12 @@ export function SettingsView({ state }) {
             </div>
           </div>
           <p class="muted" style=${{ maxWidth: '70ch' }}>${t('Programa šį failą tik skaito: iš jo sužino veikėjo lygį, zoną ir kiekvieną paimtą ar grąžintą pasyvą. Į patį žaidimą ji nesikiša.')}</p>
+        </section>
+
+        <section class="sec">
+          <h2>${t('Veikėjai')}</h2>
+          <p class="muted" style=${{ maxWidth: '70ch', marginBottom: '8px' }}>${t('Veikėjai atsiranda patys, kai žaidime pakelia lygį. Pridėk ranka tik jei žurnalo nėra.')}</p>
+          <${AddCharacter} classes=${data.tree.classes.map((c) => c.name)} />
         </section>
 
         <section class="sec">

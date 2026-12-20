@@ -43,7 +43,7 @@ export function wayTo(world, from, to, visited = []) {
     }
     const [zone, cost] = queue[i];
     if (zone === goal) break;
-    for (const n of world.zones[zone].links) if (open(n)) add(n, zone, null, cost + 1);
+    for (const n of world.zones[zone].links) if (open(n) || world.zones[n].needs === zone) add(n, zone, null, cost + 1);
   }
   if (!seen.has(goal)) return null;
   const walk = [];
@@ -104,7 +104,7 @@ export function whereToGo(data, character, areaCode) {
   const offMap = spots.filter((s) => !at(s) && !(s.zone && placeOf(world, s.zone)) && fits(s)).sort((a, b) => worth(b) - worth(a) || a.from - b.from);
   if (character.level >= ENDGAME_LEVEL && offMap.length) elsewhere.unshift({ spot: offMap[0], way: null, steps: 0, score: Infinity });
   return {
-    act, here, inZone,
+    act, here, inZone, inTown: Boolean(here && world.zones[here].town),
     target: elsewhere[0] ?? null,
     more: elsewhere.slice(1, 5),
     farm: farm[0] ?? null,

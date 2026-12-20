@@ -169,7 +169,7 @@ export function AscendancyTab({ build, editing, set, data, character = null }) {
                        <input type="text" placeholder=${t('Pasirinkimas jo viduje (jei yra)')} value=${s.choice ?? ''} onInput=${(e) => setStep(i, { choice: e.target.value })} />
                        <input type="text" placeholder=${t('Kada')} value=${s.when ?? ''} onInput=${(e) => setStep(i, { when: e.target.value })} />
                        <textarea rows="2" placeholder=${t('Kodėl')} value=${s.why ?? ''} onInput=${(e) => setStep(i, { why: e.target.value })} />`
-                : html`<h3><span class="num" style=${{ color: 'var(--gilt)' }}>${i + 1}.</span> ${s.node}</h3>
+                : html`<h3>${character && html`<input type="checkbox" checked=${i < (character.ascDone ?? 0)} onChange=${() => window.api.patchCharacter(character.name, { ascDone: i < (character.ascDone ?? 0) ? i : i + 1 })} aria-label=${t('{0} – paimta', s.node)} />`} ${s.node}</h3>
                        ${s.choice && html`<p>${t('Rinkis')}: <b>${s.choice}</b></p>`}
                        ${s.when && html`<p class="muted">${s.when}</p>`}
                        ${s.why && html`<p>${s.why}</p>`}`}

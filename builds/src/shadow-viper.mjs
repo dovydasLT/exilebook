@@ -18,7 +18,7 @@ export default {
   class: 'Shadow',
   ascendancy: 'Assassin',
   checkedOn: '2026-12-20',
-  revision: 2,
+  revision: 3,
   style: 'boss',
   ratings: { boss: 5, clear: 3, safety: 3, ease: 4, budget: 5 },
   bossNote: T(
@@ -39,13 +39,13 @@ export default {
     T('Niekada nepradėk nuo Viper\'s Bite: jis tik paverčia jau suleistus nuodus.', 'Never open with Viper\'s Bite: it only converts poison that is already there.'),
   ],
   weakPoints: [
-    T('Viper\'s Bite per Eclipse gauna nuodus ir iš kiekvieno Shade smūgio. KingPinUwU spėja, kad GGG to neplanavo, todėl gali pataisyti; build\'as veikia ir be to.', 'During Eclipse, Viper\'s Bite also collects poison from every Shade\'s hit. KingPinUwU suspects GGG did not plan this, so it may be changed; the build works without it.'),
     T('Nuodams reikia laiko. Priešas dar gali smogti, kol miršta, todėl nestovėk vietoje.', 'Poison needs time. An enemy can still hit you while it dies, so keep moving.'),
     T('Trapus pirmuose žemėlapiuose, kol neturi geros Evasion ir Energy Shield.', 'Fragile in the first maps, until your Evasion and Energy Shield are good.'),
     T('Būrius valo vidutiniškai: po 1.0 Herald of Plague plinta silpniau. GGG žada tai pagerinti, bet dar neįdiegė.', 'Average clear: since 1.0 Herald of Plague spreads less. GGG has promised to improve it, but the change is not live yet.'),
     T('Mana baigiasi greitai. Ieškok žiedo su mana leech.', 'Mana runs out fast. Look for a ring with mana leech.'),
     T('Nuomonės skiriasi: Spud the King ir Barczi šį build\'ą giria, o ARPG Meta Assassin vertina žemai – esą nuodai per ilgai kaupiasi.', 'Opinions differ: Spud the King and Barczi praise this build, while ARPG Meta rates Assassin low and says the poison takes too long to ramp up.'),
     T('Cobra Lash veikimas keisis: GGG jį paverčia būrių valymo skill\'u. 14–30 lygyje pasitikrink aprašymą žaidime.', 'Cobra Lash will change: GGG is turning it into a clearing skill. At levels 14–30 check its text in game.'),
+    T('Viper\'s Bite per Eclipse gauna nuodus ir iš kiekvieno Shade smūgio. KingPinUwU spėja, kad GGG to neplanavo, todėl gali pataisyti; build\'as veikia ir be to.', 'During Eclipse, Viper\'s Bite also collects poison from every Shade\'s hit. KingPinUwU suspects GGG did not plan this, so it may be changed; the build works without it.'),
   ],
   credits: [
     { who: 'Spud the King', what: T('endgame build\'as: bosų rotacija, Cospri\'s Will, pigūs durklai', 'endgame build: boss rotation, Cospri\'s Will, cheap daggers'), url: 'https://www.youtube.com/watch?v=OG4cly3qYZE' },
