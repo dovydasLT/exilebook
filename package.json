@@ -4,7 +4,7 @@
   "description": "Path of Exile 2 build planner with an in-game overlay",
   "private": true,
   "updates": {
-    "repo": ""
+    "repo": "dovydasLT/exilebook"
   },
   "type": "module",
   "main": "src/main/main.mjs",
