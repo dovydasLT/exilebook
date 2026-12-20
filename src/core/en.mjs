@@ -2,6 +2,13 @@
 // test/i18n.test.mjs fails when one is missing or left over.
 
 export const EN = {
+  'Tavo ekipuotė': 'Your loadout',
+  'Ginklų setas': 'Weapon set',
+  'Šiame sete build\'as laiko: {0}': 'The build keeps in this set: {0}',
+  'Šiam build\'ui dabar šio seto nereikia.': 'The build does not need this set right now.',
+  'Spalvotas rėmelis – tavo daiktas. Blankus – bazė, kurios build\'as siūlo ieškoti. Raudonas taškas – verta keisti.': 'A coloured frame is your item. A faint one is the base the build tells you to look for. A red dot means it is worth replacing.',
+  'Ginklus į setus programa sudeda pati pagal build\'ą. Jei suklydo:': 'The app sorts weapons into sets by the build. If it got one wrong:',
+  'Perkelti į Set {0}': 'Move to Set {0}',
   // builds and their checks
   'Naujas {0} build\'as': 'New {0} build',
   'Visas žaidimas': 'Whole game',
@@ -445,7 +452,11 @@ export const EN = {
   'Įrašyti filtrą į žaidimą': 'Write the filter into the game',
   'Įrašyta. Žaidime: Options → Game → Item Filter → Exilebook. Jei žaidimas jau atidarytas, spausk ten „Reload".': 'Written. In the game: Options → Game → Item Filter → Exilebook. If the game is already open, press Reload there.',
   'Neradau žaidimo nustatymų aplanko „My Games\\Path of Exile 2". Paleisk žaidimą bent kartą.': 'Could not find the game\'s settings folder "My Games\\Path of Exile 2". Start the game at least once.',
-  'Ką nešioji ir ko ieškoti': 'What you wear and what to look for',
+  'Viskas': 'All',
+  'Pasirinkimai': 'Choices',
+  'Pasyvų taškai': 'Skill points',
+  'Veikėjo stiprinimai': 'Character upgrades',
+  'Rodyti atlygius': 'Show rewards',
   'be svarbių savybių': 'nothing that matters on it',
   'dar neparodyta': 'not shown yet',
   'Ieškok': 'Look for',

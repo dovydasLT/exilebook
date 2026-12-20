@@ -8,12 +8,12 @@ import { parseLogLine } from '../core/logparse.mjs';
 import { applyEvent, emptyPlayer, pickBuildId, replay, stepTaken } from '../core/player.mjs';
 import { freshCharacter, mergeFromLog, passiveKeys, reassign, startTracking, trackEvent } from '../core/track.mjs';
 import { fitToCharacter } from '../core/planner.mjs';
-import { isItemText, parseItem, wearItem } from '../core/items.mjs';
+import { isItemText, parseItem, wearItem, weaponSets } from '../core/items.mjs';
 import { makeFilter } from '../core/filter.mjs';
 import { exportedFile, toGameBuilds } from '../core/gamebuild.mjs';
 import { unzip } from './unzip.mjs';
 import { localise } from '../core/i18n.mjs';
-import { normaliseBuild } from '../core/build.mjs';
+import { normaliseBuild, stageForLevel } from '../core/build.mjs';
 import { setLang, t } from '../core/i18n.mjs';
 import { findLogPath, readTailLines, tailFile } from './logtail.mjs';
 import { createStore } from './store.mjs';
@@ -184,7 +184,7 @@ function onCopied(text) {
   const name = s.activeCharacter;
   if (!parseItem(text)) return;
   live.item = { text, at: Date.now() };
-  if (live.scanning && s.characters[name]) patchOne(name, { loadout: wearItem(s.characters[name].loadout, parseItem(text)) });
+  if (live.scanning && s.characters[name]) patchOne(name, { loadout: wearItem(s.characters[name].loadout, parseItem(text), null, setsOf(s.characters[name])) });
   clearTimeout(itemTimer);
   itemTimer = setTimeout(() => { live.item = null; broadcast(); }, ITEM_SHOWN_MS);
   broadcast();
@@ -201,13 +201,20 @@ function watchClipboard() {
   }, 350).unref?.();
 }
 
+/** The weapon sets the character's build asks for at its level. */
+function setsOf(c) {
+  const { builds } = store.listBuilds();
+  const build = builds.find((b) => b.id === pickBuildId(c, builds));
+  return build ? weaponSets(stageForLevel(build, c.level ?? 1)) : [];
+}
+
 /** "I put this on": the item copied last becomes the worn one in its slot. */
 function wearCopied(slot = null) {
   const s = store.getSettings();
   const c = s.characters[s.activeCharacter];
   const item = live.item && parseItem(live.item.text);
   if (!c || !item) return;
-  patchOne(s.activeCharacter, { loadout: wearItem(c.loadout, item, slot) });
+  patchOne(s.activeCharacter, { loadout: wearItem(c.loadout, item, slot, setsOf(c)) });
   live.item = { ...live.item, worn: true };
   broadcast();
 }
@@ -330,7 +337,7 @@ function registerIpc() {
     if (typeof patch.buildId === 'string' || patch.buildId === null) clean.buildId = patch.buildId;
     if (Array.isArray(patch.taken)) clean.taken = [...new Set(patch.taken.map(String))].filter((id) => data.tree.nodes[id]);
     if (Number.isInteger(patch.level)) clean.level = Math.min(100, Math.max(1, patch.level));
-    if (patch.loadout && typeof patch.loadout === 'object') clean.loadout = Object.fromEntries(Object.entries(patch.loadout).filter(([, v]) => isItemText(v)).slice(0, 12));
+    if (patch.loadout && typeof patch.loadout === 'object') clean.loadout = Object.fromEntries(Object.entries(patch.loadout).filter(([, v]) => isItemText(v)).slice(0, 24));
     if (Array.isArray(patch.lootDone)) clean.lootDone = [...new Set(patch.lootDone.map(String))];
     if (Array.isArray(patch.doneRewards)) clean.doneRewards = patch.doneRewards.map(String);
     if (Array.isArray(patch.gems)) clean.gems = [...new Set(patch.gems.map(String))].slice(0, 400);

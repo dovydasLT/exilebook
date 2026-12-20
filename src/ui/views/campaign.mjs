@@ -11,6 +11,10 @@ export function CampaignTab({ build, editing, set, data, character }) {
   const notes = build.areaNotes ?? {};
   const zoneList = campaignAreas(areas);
   const [newArea, setNewArea] = useState('');
+  const [show, setShow] = useState('all');
+  // The same four views a guide site gives: what you must choose, where the points are, what makes the character stronger.
+  const VIEWS = [['choice', t('Pasirinkimai')], ['passive', t('Pasyvų taškai')], ['upgrade', t('Veikėjo stiprinimai')], ['all', t('Viskas')]];
+  const shown = (r) => show === 'all' || (show === 'upgrade' ? r.kind !== 'choice' && r.kind !== 'passive' : r.kind === show);
 
   const tick = (reward) => {
     if (!character) return;
@@ -28,14 +32,18 @@ export function CampaignTab({ build, editing, set, data, character }) {
         : t('Kai programa pamatys tavo veikėją žaidimo žurnale, čia galėsi žymėti, kas jau padaryta.')}
     </p>
 
-    ${campaign.acts.map((act) => html`
+    <div class="seg-row" role="tablist" aria-label=${t('Rodyti atlygius')} style=${{ marginTop: '16px' }}>
+      ${VIEWS.map(([id, name]) => html`<button key=${id} role="tab" aria-selected=${show === id} class=${cx(show === id && 'is-on')} onClick=${() => setShow(id)}>${name}</button>`)}
+    </div>
+
+    ${campaign.acts.filter((act) => campaign.rewards.some((r) => r.act === act.act && shown(r))).map((act) => html`
       <section class="act" key=${act.act}>
         <div class="act-head">
           <h2>${act.title}</h2>
           <span class="muted">${t('{0}–{1} lygis, miestas {2}, bosas {3}', act.levelFrom, act.levelTo, act.town, act.boss)}</span>
           ${character && html`<span class="num">${campaign.rewards.filter((r) => r.act === act.act && done.has(r.id)).length} / ${campaign.rewards.filter((r) => r.act === act.act).length}</span>`}
         </div>
-        ${campaign.rewards.filter((r) => r.act === act.act).map((r) => html`
+        ${campaign.rewards.filter((r) => r.act === act.act && shown(r)).map((r) => html`
           <div class=${cx('reward', `kind-${r.kind}`, done.has(r.id) ? 'is-done' : (character?.visited ?? []).includes(r.areaCode) && 'is-lost')} key=${r.id}>
             <input type="checkbox" checked=${done.has(r.id)} disabled=${!character} onChange=${() => tick(r)} aria-label=${`${r.reward} – ${t('padaryta')}`} />
             <div>
@@ -55,7 +63,7 @@ export function CampaignTab({ build, editing, set, data, character }) {
             </div>
           </div>`)}
         <ul class="todo" style=${{ marginTop: '10px' }}>
-          ${campaign.steps.filter((s) => s.act === act.act).map((s) => html`<li>${s.text}</li>`)}
+          ${campaign.steps.filter((s) => show === 'all' && s.act === act.act).map((s) => html`<li>${s.text}</li>`)}
         </ul>
       </section>`)}
 

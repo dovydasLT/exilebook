@@ -138,3 +138,27 @@ test('an old life flask is called out', () => {
   assert.equal(checkLoadout(readLoadout({ lifeFlask: flask('Medium Life Flask') }), ctx).find((i) => i.key === 'oldFlask').better, 'Grand');
   assert.ok(!checkLoadout(readLoadout({ lifeFlask: flask('Grand Life Flask') }), ctx).some((i) => i.key === 'oldFlask'));
 });
+
+test('weapon sets: each weapon class the stage names is a set, and a copied weapon lands in its own', async () => {
+  const { weaponSets, weaponSetFor, moveToSet, mainWeapon } = await import('../src/core/items.mjs');
+  const stage = { gear: [{ item: 'One Hand Sword,Two Hand Sword' }, { item: 'Buckler' }, { item: 'Boots:str' }] };
+  const sets = weaponSets(stage);
+  assert.deepEqual(sets, [{ weapons: ['One Hand Swords'], offhands: ['Bucklers'] }, { weapons: ['Two Hand Swords'], offhands: [] }]);
+  const two = parseItem(sword('Big', '31-64'));
+  assert.equal(weaponSetFor(two, sets), 2);
+  assert.equal(weaponSetFor(parseItem(MAUL), sets), 1);
+  const worn = wearItem({}, two, null, sets);
+  assert.deepEqual(Object.keys(worn), ['weapon2']);
+  assert.equal(compareItem(two, {}, { ...profile, sets }, 19).slot, 'weapon2');
+  assert.deepEqual(Object.keys(moveToSet(worn, 'weapon2', 1)), ['weapon']);
+  assert.equal(mainWeapon(readLoadout(worn), profile).slot, 'weapon2');
+  // a weapon in a set that is not in hand does not count as "no weapon"
+  assert.ok(!checkLoadout(readLoadout(worn), { profile, level: 19, build: stages, data }).some((i) => i.key === 'unscanned' && i.slots.includes('weapon')));
+});
+
+test('charms fill three places', () => {
+  const charm = (n) => `Item Class: Charms\nRarity: Magic\nCharm ${n}\n--------\nItem Level: 10`;
+  let worn = {};
+  for (const n of [1, 2, 3]) worn = wearItem(worn, parseItem(charm(n)));
+  assert.deepEqual(Object.keys(worn), ['charm1', 'charm2', 'charm3']);
+});

@@ -5,7 +5,7 @@ import { html, cx } from './lib.mjs';
 import { t } from '../core/i18n.mjs';
 import { compareItem, parseItem } from '../core/items.mjs';
 
-export const slotName = (slot) => ({
+export const slotName = (slot) => (/^(weapon|offhand)[23]$/.test(slot) ? `${slotName(slot.slice(0, -1))}, Set ${slot.at(-1)}` : /^charm\d?$/.test(slot) ? `Charm ${slot.slice(5)}`.trim() : null) ?? ({
   weapon: t('Ginklas'), offhand: t('Antra ranka'), helmet: t('Šalmas'), body: t('Šarvai'), gloves: t('Pirštinės'), boots: t('Batai'),
   belt: t('Diržas'), amulet: t('Amuletas'), lifeFlask: 'Life flask', manaFlask: 'Mana flask', ring: t('Žiedas'), ring1: t('Žiedas 1'), ring2: t('Žiedas 2'),
 })[slot] ?? slot;

@@ -7,7 +7,7 @@ import { baseLadder, itemClassesOf } from './gear.mjs';
 // Item class as printed on an item -> where it is worn.
 const SLOT = {
   Helmets: 'helmet', 'Body Armours': 'body', Gloves: 'gloves', Boots: 'boots', Belts: 'belt', Amulets: 'amulet', Rings: 'ring',
-  'Life Flasks': 'lifeFlask', 'Mana Flasks': 'manaFlask',
+  'Life Flasks': 'lifeFlask', 'Mana Flasks': 'manaFlask', Charms: 'charm',
   Quivers: 'offhand', Foci: 'offhand', 'Tower Shields': 'offhand', Targes: 'offhand', Bucklers: 'offhand', 'Crest Shields': 'offhand',
 };
 const WEAPONS = ['One Hand Swords', 'Two Hand Swords', 'One Hand Axes', 'Two Hand Axes', 'One Hand Maces', 'Two Hand Maces', 'Daggers', 'Claws', 'Spears', 'Flails',
@@ -24,7 +24,40 @@ const DATA_CLASS = {
 export const printedClass = (dataClass) => DATA_CLASS[dataClass] ?? dataClass;
 const dataClassOf = (printed) => Object.keys(DATA_CLASS).find((k) => DATA_CLASS[k] === printed) ?? null;
 
-export const SLOTS = ['weapon', 'offhand', 'helmet', 'body', 'gloves', 'boots', 'belt', 'amulet', 'ring1', 'ring2', 'lifeFlask', 'manaFlask'];
+export const SLOTS = ['weapon', 'offhand', 'weapon2', 'offhand2', 'weapon3', 'offhand3', 'helmet', 'body', 'gloves', 'boots', 'belt', 'amulet', 'ring1', 'ring2',
+  'lifeFlask', 'charm1', 'charm2', 'charm3', 'manaFlask'];
+// Kinds worn more than once, and the places they go.
+const MANY = { ring: ['ring1', 'ring2'], charm: ['charm1', 'charm2', 'charm3'] };
+
+// Weapon sets. The game lets a character carry several and swaps them per skill; set 1 keeps the plain slot names.
+export const WEAPON_SETS = [1, 2, 3];
+export const setSlot = (kind, set = 1) => (set > 1 ? `${kind}${set}` : kind);
+/** { kind: 'weapon', set: 2 } for "weapon2"; null for a slot that does not belong to a weapon set. */
+export const setOfSlot = (slot) => { const m = /^(weapon|offhand)([23])?$/.exec(slot ?? ''); return m ? { kind: m[1], set: Number(m[2] ?? 1) } : null; };
+// Classes that fill both hands. A bow does too, but it still takes a quiver.
+const BOTH_HANDS = new Set(['Two Hand Swords', 'Two Hand Axes', 'Two Hand Maces', 'Quarterstaves', 'Crossbows', 'Staves', 'Talismans']);
+
+/**
+ * The weapon sets a stage asks for, in the order its gear rows name the weapons: every different weapon class is a set of
+ * its own, and an off-hand class joins the first set that has a free hand (a quiver joins the bow).
+ * @returns {{weapons: string[], offhands: string[]}[]}  printed item classes, at most three sets
+ */
+export function weaponSets(stage) {
+  const classes = [...new Set((stage?.gear ?? []).flatMap((row) => itemClassesOf(row)).map((r) => printedClass(r.cls)))];
+  const sets = classes.filter((c) => SLOT[c] === 'weapon').slice(0, WEAPON_SETS.length).map((c) => ({ weapons: [c], offhands: [] }));
+  for (const c of classes.filter((x) => SLOT[x] === 'offhand')) {
+    const home = sets.find((set) => (c === 'Quivers' ? set.weapons[0] === 'Bows' : set.weapons[0] !== 'Bows' && !BOTH_HANDS.has(set.weapons[0])));
+    if (home) home.offhands.push(c);
+  }
+  return sets;
+}
+
+/** Which weapon set (1–3) an item belongs to for this build. An item the build names nowhere goes to set 1. */
+export function weaponSetFor(item, sets = []) {
+  const kind = slotOf(item);
+  const at = sets.findIndex((set) => (kind === 'weapon' ? set.weapons : set.offhands).includes(item.cls));
+  return at < 0 ? 1 : at + 1;
+}
 export const slotOf = (item) => SLOT[item?.cls] ?? null;
 export const isItemText = (text) => typeof text === 'string' && /^Item Class: \S/.test(text.trimStart()) && text.includes('--------');
 
@@ -126,7 +159,7 @@ export function profileFor(build, level, data) {
   const weapons = [...new Set(rows.map((r) => printedClass(r.cls)).filter((c) => SLOT[c] === 'weapon'))];
   const defence = rows.find((r) => r.attr)?.attr ?? null;
   const skillKind = kind === 'minion' ? 'Minion' : kind === 'spell' ? 'Spell' : types.has('Projectile') && !types.has('Melee') ? 'Projectile' : 'Melee';
-  return { kind, physOnly: (main?.supports ?? []).some((s) => /Brutality/.test(s)), weapons, defence, skillKind };
+  return { kind, physOnly: (main?.supports ?? []).some((s) => /Brutality/.test(s)), weapons, defence, skillKind, sets: weaponSets(stage) };
 }
 
 const RES = ['fire', 'cold', 'lightning'];
@@ -163,18 +196,28 @@ export const readLoadout = (saved, bases) => Object.fromEntries(Object.entries(s
 
 const sumRes = (loadout, except = null) => {
   const total = { fire: 0, cold: 0, lightning: 0, chaos: 0, life: 0 };
-  for (const [slot, item] of Object.entries(loadout)) if (slot !== except) for (const k of Object.keys(total)) total[k] += item.stats[k];
+  for (const [slot, item] of Object.entries(loadout)) if (slot !== except && (setOfSlot(slot)?.set ?? 1) === 1) for (const k of Object.keys(total)) total[k] += item.stats[k];
   return total;
 };
 export const totalsOf = (loadout) => sumRes(loadout);
 
-/** Which saved slot a copied item competes with: for rings, the weaker of the two worn. */
+/** Which saved slot a copied item competes with: a weapon goes to its set, a ring or charm to a free place or the weakest worn. */
 export function rivalSlot(item, loadout, profile) {
   const slot = slotOf(item);
-  if (slot !== 'ring') return slot;
-  if (!loadout.ring1) return 'ring1';
-  if (!loadout.ring2) return 'ring2';
-  return scoreItem(loadout.ring1, profile, sumRes(loadout, 'ring1')) <= scoreItem(loadout.ring2, profile, sumRes(loadout, 'ring2')) ? 'ring1' : 'ring2';
+  if (slot === 'weapon' || slot === 'offhand') return setSlot(slot, weaponSetFor(item, profile?.sets));
+  if (!MANY[slot]) return slot;
+  const free = MANY[slot].find((place) => !loadout[place]);
+  if (free) return free;
+  const worth = (place) => scoreItem(loadout[place], profile, sumRes(loadout, place));
+  return MANY[slot].reduce((worst, place) => (worth(place) < worth(worst) ? place : worst));
+}
+
+/** The weapon that does the build's damage: the best one in any set. */
+export function mainWeapon(loadout, profile) {
+  const held = WEAPON_SETS.map((n) => setSlot('weapon', n)).filter((slot) => loadout[slot]);
+  if (!held.length) return null;
+  const slot = held.reduce((best, s) => (scoreItem(loadout[s], profile) > scoreItem(loadout[best], profile) ? s : best));
+  return { slot, item: loadout[slot] };
 }
 
 /**
@@ -186,13 +229,14 @@ export function compareItem(item, loadout, profile, level) {
   const none = { slot, pct: 0, changes: [], worn: null };
   if (!slot) return { ...none, verdict: 'unknown' };
   if (item.unidentified) return { ...none, verdict: 'unknown', unidentified: true };
-  if (slot === 'weapon' && profile.weapons.length && !profile.weapons.includes(item.cls)) return { ...none, verdict: 'wrong', wants: profile.weapons };
+  const isWeapon = setOfSlot(slot)?.kind === 'weapon';
+  if (isWeapon && profile.weapons.length && !profile.weapons.includes(item.cls)) return { ...none, verdict: 'wrong', wants: profile.weapons };
   const worn = loadout[slot] ?? null;
   const rest = sumRes(loadout, slot);
   const changes = [];
   const change = (key, from, to, min = 1) => { if (Math.abs(to - from) >= min) changes.push({ key, from: Math.round(from), to: Math.round(to), diff: Math.round(to - from) }); };
   const old = worn ?? { stats: emptyStats(), phys: null, ele: [], aps: null, sockets: 0, armour: 0, evasion: 0, es: 0 };
-  if (slot === 'weapon') { change('pdps', physDps(old), physDps(item)); change('edps', eleDps(old), eleDps(item)); }
+  if (isWeapon) { change('pdps', physDps(old), physDps(item)); change('edps', eleDps(old), eleDps(item)); }
   for (const key of ['life', 'fire', 'cold', 'lightning', 'chaos', 'move', 'spirit']) change(key, old.stats[key], item.stats[key]);
   change('sockets', old.sockets, item.sockets);
   const needsLevel = item.req.level > level ? item.req.level : undefined;
@@ -239,22 +283,24 @@ export const flaskFor = (level) => { const i = FLASKS.findLastIndex(([from]) => 
 export function checkLoadout(loadout, { profile, level, build, data, bonus = {} }) {
   const issues = [];
   const worn = SLOTS.filter((s) => loadout[s]);
-  const missing = ['weapon', 'helmet', 'body', 'gloves', 'boots'].filter((s) => !loadout[s]);
+  const main = mainWeapon(loadout, profile);
+  const missing = ['weapon', 'helmet', 'body', 'gloves', 'boots'].filter((s) => (s === 'weapon' ? !main : !loadout[s]));
   if (!worn.length) return [{ key: 'empty', weight: 3 }];
   if (missing.length) issues.push({ key: 'unscanned', weight: 1, slots: missing });
-  const { weapon, boots } = loadout;
+  const { boots } = loadout;
+  const weapon = main?.item;
   if (weapon && profile.kind === 'attack') {
     const cls = dataClassOf(weapon.cls);
     const stage = stageForLevel(build, level);
     const row = (stage?.gear ?? []).flatMap((r) => itemClassesOf(r)).find((r) => r.cls === cls);
     const ladder = baseLadder(data.art?.items?.[cls] ?? [], level, row?.attr ?? null);
-    if (profile.weapons.length && !profile.weapons.includes(weapon.cls)) issues.push({ key: 'wrongWeapon', weight: 3, slot: 'weapon', have: weapon.cls, wants: profile.weapons });
+    if (profile.weapons.length && !profile.weapons.includes(weapon.cls)) issues.push({ key: 'wrongWeapon', weight: 3, slot: main.slot, have: weapon.cls, wants: profile.weapons });
     else if (ladder.now) {
       const white = ((ladder.now.dmg[0] + ladder.now.dmg[1]) / 2) * ladder.now.aps;
-      if (physDps(weapon) + eleDps(weapon) * 0.8 < white * 1.15) issues.push({ key: 'weakWeapon', weight: 3, slot: 'weapon', dps: Math.round(physDps(weapon)), white: Math.round(white), base: ladder.now.name });
-      else if (weapon.baseLevel !== null && weapon.baseLevel < ladder.now.level) issues.push({ key: 'oldBase', weight: 2, slot: 'weapon', have: weapon.base, better: ladder.now.name, level: ladder.now.level });
+      if (physDps(weapon) + eleDps(weapon) * 0.8 < white * 1.15) issues.push({ key: 'weakWeapon', weight: 3, slot: main.slot, dps: Math.round(physDps(weapon)), white: Math.round(white), base: ladder.now.name });
+      else if (weapon.baseLevel !== null && weapon.baseLevel < ladder.now.level) issues.push({ key: 'oldBase', weight: 2, slot: main.slot, have: weapon.base, better: ladder.now.name, level: ladder.now.level });
     }
-    if (level >= 20 && weapon.quality === 0 && !weapon.corrupted) issues.push({ key: 'noQuality', weight: 1, slot: 'weapon' });
+    if (level >= 20 && weapon.quality === 0 && !weapon.corrupted) issues.push({ key: 'noQuality', weight: 1, slot: main.slot });
   }
   if (boots && boots.stats.move === 0 && level >= 10) issues.push({ key: 'slowBoots', weight: 2, slot: 'boots' });
   const total = resistNow(loadout, level, bonus);
@@ -274,15 +320,35 @@ export function checkLoadout(loadout, { profile, level, build, data, bonus = {} 
   return issues.sort((a, b) => b.weight - a.weight);
 }
 
-/** Save a copied item as worn. Rings fill the empty finger first, then replace the given one. */
-export function wearItem(saved, item, slot = null) {
+/**
+ * Save a copied item as worn. A weapon goes to the set the build keeps it in (`sets`), or to `slot` when one is given.
+ * Rings and charms fill an empty place first, then replace the given one.
+ */
+export function wearItem(saved, item, slot = null, sets = []) {
   const kind = slotOf(item);
   if (!kind) return saved ?? {};
   const next = { ...(saved ?? {}) };
-  if (kind !== 'ring') { next[kind] = item.text; return next; }
-  if (next.ring1 === item.text || next.ring2 === item.text) return next;
-  const target = slot ?? (!next.ring1 ? 'ring1' : !next.ring2 ? 'ring2' : 'ring1');
-  if (!slot && next.ring1 && next.ring2) next.ring2 = next.ring1; // third ring scanned: the oldest one goes
+  if (kind === 'weapon' || kind === 'offhand') {
+    const target = setOfSlot(slot)?.kind === kind ? slot : setSlot(kind, weaponSetFor(item, sets));
+    for (const n of WEAPON_SETS) if (next[setSlot(kind, n)] === item.text) delete next[setSlot(kind, n)]; // moved, not copied
+    next[target] = item.text;
+    return next;
+  }
+  const places = MANY[kind];
+  if (!places) { next[kind] = item.text; return next; }
+  if (places.some((place) => next[place] === item.text)) return next;
+  const free = places.find((place) => !next[place]);
+  const target = (places.includes(slot) ? slot : null) ?? free ?? places[0];
+  if (!slot && !free) for (let i = places.length - 1; i > 0; i--) next[places[i]] = next[places[i - 1]]; // one more scanned: the oldest goes
   next[target] = item.text;
   return next;
+}
+
+/** Move a worn weapon or off-hand to another set; what was there swaps back. */
+export function moveToSet(saved, slot, set) {
+  const from = setOfSlot(slot);
+  if (!from || !saved?.[slot] || from.set === set) return saved ?? {};
+  const to = setSlot(from.kind, set);
+  const { [slot]: moving, [to]: there, ...rest } = saved;
+  return { ...rest, [to]: moving, ...(there ? { [slot]: there } : {}) };
 }
