@@ -145,6 +145,7 @@ export const EN = {
   'Veikėjo dar nėra – žemėlapis rodo visą kampaniją.': 'No character yet: the map shows the whole campaign.',
   'Kur eiti dabar': 'Where to go now',
   'Jau turiu': 'Have it already',
+  'Šitoje zonoje jau buvai. Jei pasiėmei, spausk „Jau turiu".': 'You have been in this zone. If you took it, press "Have it already".',
   'Aktas': 'Act',
   'aplankyta': 'visited',
   'liko loot\'o': 'loot left',

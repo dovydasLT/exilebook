@@ -76,6 +76,7 @@ export function AtlasView({ data, character, areaCode }) {
             <div class="goto-what">${zoneName(data, go.target.spot)}${go.target.spot.what}</div>
             ${go.target.way && html`<p>${wayText(world, go.target.way)}</p>`}
             <p class="muted">${go.target.spot.how}</p>
+            ${go.target.been && html`<p class="muted">${t('Šitoje zonoje jau buvai. Jei pasiėmei, spausk „Jau turiu".')}</p>`}
           </div>
           ${character && go.target.spot.once && html`<button class="btn btn-do" onClick=${() => window.api.patchCharacter(character.name, toggleSpot(character, go.target.spot))}>${t('Jau turiu')}</button>`}
         </section>`}

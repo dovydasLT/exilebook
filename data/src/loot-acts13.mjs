@@ -55,7 +55,7 @@ export const loot = [
   {
     id: 'a1-grelwood-areagne', zone: 'G1_4', from: 3, to: 10, kind: 'gems', once: true,
     what: T('Uncut Support Gem, Medium Life ir Mana Flask', 'Uncut Support Gem, Medium Life and Mana Flask'),
-    how: T('Witch Hut trobelėje nukauk Areagne, Forgotten Witch ir paspausk katilą. Flask’us gali paimti ir jos nenukovęs.', 'In the Witch Hut, kill Areagne, Forgotten Witch and click the cauldron. You can take the flasks without killing her.'),
+    how: T('Witch Hut trobelėje nukauk Areagne, Forgotten Witch ir paspausk katilą. Flask\'us gali paimti ir jos nenukovęs.', 'In the Witch Hut, kill Areagne, Forgotten Witch and click the cauldron. You can take the flasks without killing her.'),
     good: 3, confidence: 'confirmed', sources: [SEC1, WALK, MLOOT, CC1],
   },
   {
@@ -97,7 +97,7 @@ export const loot = [
   {
     id: 'a1-cemetery-knights-sword', zone: 'G1_7', from: 7, to: 18, kind: 'craft', once: true,
     what: T('Orb of Alchemy ir nauji kariai (lygos turinys)', 'Orb of Alchemy and new troops (league content)'),
-    how: T('Zonoje krenta Knight’s Sword – nunešk jį prie Knight’s Grave statulos toje pačioje zonoje. Orb’ą pasilik 16 lygio ginklui.', 'A Knight’s Sword drops in this zone: return it to the Knight’s Grave statue in the same zone. Keep the orb for your level 16 weapon.'),
+    how: T('Zonoje krenta Knight\'s Sword – nunešk jį prie Knight\'s Grave statulos toje pačioje zonoje. Orb\'ą pasilik 16 lygio ginklui.', 'A Knight\'s Sword drops in this zone: return it to the Knight\'s Grave statue in the same zone. Keep the orb for your level 16 weapon.'),
     good: 2, confidence: 'single', sources: [CCLEAGUE],
   },
   {
@@ -105,12 +105,6 @@ export const loot = [
     what: T('Krūvos aukso ir rare skrynios', 'Piles of gold and rare chests'),
     how: T('Forgotten Riches: paspausk paslėptą jungiklį ant kolonos prie didelio sarkofago ir leiskis žemyn. Naujoje instancijoje (Ctrl + paspaudimas ant waypoint) galima kartoti.', 'Forgotten Riches: press the hidden switch on a pillar by the large sarcophagus and go down. You can repeat it in a fresh instance (Ctrl + click the waypoint).'),
     good: 2, confidence: 'confirmed', sources: [SEC1, WALK, CC1],
-  },
-  {
-    id: 'a1-mausoleum-forge', zone: 'G1_8', from: 8, to: 20, kind: 'craft', once: true,
-    what: T('Varric’s Reforging Bench, rare ginklas ir Sanguar Resin (lygos turinys)', 'Varric’s Reforging Bench, a rare weapon and Sanguar Resin (league content)'),
-    how: T('Quest Forged in Blood: ieškok Rite of Blood ženklo žemėlapyje. Durų nėra – paspausk jungiklį ant kolonos prie pat kambario, nukauk Sanguar Acolyte ir nunešk plaktuką Varric.', 'Quest Forged in Blood: look for the Rite of Blood marker on the map. There is no door: press the switch on the pillar just outside, kill the Sanguar Acolyte and take the hammer to Varric.'),
-    good: 3, confidence: 'single', sources: [CCLEAGUE],
   },
   {
     id: 'a1-consort-trove', zone: 'G1_9', from: 7, to: 14, kind: 'gems', once: true,
@@ -144,8 +138,8 @@ export const loot = [
   },
   {
     id: 'a1-village-blacksmith', zone: 'G1_13_2', from: 10, to: 28, kind: 'runes', once: true,
-    what: T('Artificer’s Orb ir Blank Rune', 'Artificer’s Orb and a Blank Rune'),
-    how: T('Blacksmith’s Chest prie pat Renly įrankių. Runą iškeisk pas Renly į Lesser Storm, Desert, Glacial arba Iron Rune ir dėk į ginklą. Pasiimk ir įrankius – be jų nėra Salvage Bench.', 'The Blacksmith’s Chest is right by Renly’s tools. Trade the rune to Renly for a Lesser Storm, Desert, Glacial or Iron Rune and put it in your weapon. Take the tools too: they unlock the Salvage Bench.'),
+    what: T('Artificer\'s Orb ir Blank Rune', 'Artificer\'s Orb and a Blank Rune'),
+    how: T('Blacksmith\'s Chest prie pat Renly įrankių. Runą iškeisk pas Renly į Lesser Storm, Desert, Glacial arba Iron Rune ir dėk į ginklą. Pasiimk ir įrankius – be jų nėra Salvage Bench.', 'The Blacksmith\'s Chest is right by Renly\'s tools. Trade the rune to Renly for a Lesser Storm, Desert, Glacial or Iron Rune and put it in your weapon. Take the tools too: they unlock the Salvage Bench.'),
     good: 3, confidence: 'confirmed', sources: [WALK, MLOOT, WCRAFT, CC1],
   },
   {
@@ -162,8 +156,8 @@ export const loot = [
   },
   {
     id: 'a1-town-vendors', zone: 'G1_town', from: 5, to: 15, kind: 'vendor', once: false,
-    what: T('Ginklas iš Renly, flask’ai iš Una', 'A weapon from Renly, flasks from Una'),
-    how: T('Užsuk 5 ir 9–10 lygyje: atsiranda naujos ginklų bazės (dvirankiai kardai – Bastard Sword 5, Vampiric Longsword 9 su life leech), o nuo 10 – Greater Flask’ai.', 'Drop by at levels 5 and 9-10: new weapon bases appear (two-hand swords: Bastard Sword at 5, Vampiric Longsword at 9 with life leech) and Greater Flasks from 10.'),
+    what: T('Ginklas iš Renly, flask\'ai iš Una', 'A weapon from Renly, flasks from Una'),
+    how: T('Užsuk 5 ir 9–10 lygyje: atsiranda naujos ginklų bazės (dvirankiai kardai – Bastard Sword 5, Vampiric Longsword 9 su life leech), o nuo 10 – Greater Flask\'ai.', 'Drop by at levels 5 and 9-10: new weapon bases appear (two-hand swords: Bastard Sword at 5, Vampiric Longsword at 9 with life leech) and Greater Flasks from 10.'),
     good: 2, confidence: 'confirmed', sources: [LEVEL, CCTIPS, DB2H],
   },
 
@@ -182,8 +176,8 @@ export const loot = [
   },
   {
     id: 'a2-town-flasks', zone: 'G2_town', from: 16, to: 32, kind: 'vendor', once: false,
-    what: T('Geresni flask’ai ir papuošalai iš Zarka', 'Better flasks and jewellery from Zarka'),
-    how: T('Grand Flask nuo 16, Giant nuo 23, Colossal nuo 30 lygio. Prieš Dreadnought nusipirk Colossal; gerai, jei flask’as pats gauna charges.', 'Grand Flasks from 16, Giant from 23, Colossal from level 30. Buy Colossal before the Dreadnought; a flask that gains charges by itself is best.'),
+    what: T('Geresni flask\'ai ir papuošalai iš Zarka', 'Better flasks and jewellery from Zarka'),
+    how: T('Grand Flask nuo 16, Giant nuo 23, Colossal nuo 30 lygio. Prieš Dreadnought nusipirk Colossal; gerai, jei flask\'as pats gauna charges.', 'Grand Flasks from 16, Giant from 23, Colossal from level 30. Buy Colossal before the Dreadnought; a flask that gains charges by itself is best.'),
     good: 2, confidence: 'confirmed', sources: [LEVEL, CCRUN, GTD2],
   },
   {
@@ -200,14 +194,14 @@ export const loot = [
   },
   {
     id: 'a2-quarry-cache', zone: 'G2_10_1', from: 14, to: 30, kind: 'craft', once: true,
-    what: T('Artificer’s Orb', 'Artificer’s Orb'),
-    how: T('Faridun War Cache: skrynia prie checkpoint, vos perėjus tiltą. Orb’as prideda lizdą runai – pirmiausia į ginklą.', 'Faridun War Cache: a chest near a checkpoint just past a bridge. The orb adds a rune socket: weapon first.'),
+    what: T('Artificer\'s Orb', 'Artificer\'s Orb'),
+    how: T('Faridun War Cache: skrynia prie checkpoint, vos perėjus tiltą. Orb\'as prideda lizdą runai – pirmiausia į ginklą.', 'Faridun War Cache: a chest near a checkpoint just past a bridge. The orb adds a rune socket: weapon first.'),
     good: 3, confidence: 'confirmed', sources: [WALK, MLOOT, GTD2, CC2],
   },
   {
     id: 'a2-quarry-quality', zone: 'G2_10_1', from: 14, to: 20, kind: 'craft', once: false,
-    what: T('Whetstone’ai ir Armourer’s Scrap’ai', 'Whetstones and Armourer’s Scraps'),
-    how: T('Pakeliui per karjerą dairykis quality currency. Whetstone’us pasilik gerai sucraftintam ginklui.', 'Watch for quality currency on the way through the quarry. Keep the Whetstones for a weapon you have crafted well.'),
+    what: T('Whetstone\'ai ir Armourer\'s Scrap\'ai', 'Whetstones and Armourer\'s Scraps'),
+    how: T('Pakeliui per karjerą dairykis quality currency. Whetstone\'us pasilik gerai sucraftintam ginklui.', 'Watch for quality currency on the way through the quarry. Keep the Whetstones for a weapon you have crafted well.'),
     good: 1, confidence: 'single', sources: [GTD2],
   },
   {
@@ -225,25 +219,25 @@ export const loot = [
   {
     id: 'a2-passage-bellchest', zone: 'G2_2', from: 16, to: 27, kind: 'gems', once: true,
     what: T('Uncut Skill Gem (6 lygio)', 'Uncut Skill Gem (level 6)'),
-    how: T('Atidaryk Bell Chest – rare skrynią Traitor’s Passage urvuose.', 'Open the Bell Chest, a rare chest in the Traitor’s Passage caves.'),
+    how: T('Atidaryk Bell Chest – rare skrynią Traitor\'s Passage urvuose.', 'Open the Bell Chest, a rare chest in the Traitor\'s Passage caves.'),
     good: 3, confidence: 'confirmed', sources: [WALK, MLOOT, GTD2, CCTIPS],
   },
   {
     id: 'a2-passage-goldtrail', zone: 'G2_2', from: 16, to: 22, kind: 'currency', once: false,
     what: T('Aukso takelis ir rare skrynia', 'A gold trail and a rare chest'),
-    how: T('Sek aukso krūveles prie checkpoint. Loot’as tik atsitiktinis, tad specialiai neieškok.', 'Follow the gold piles near a checkpoint. The loot is only random, so do not search for it on purpose.'),
+    how: T('Sek aukso krūveles prie checkpoint. Loot\'as tik atsitiktinis, tad specialiai neieškok.', 'Follow the gold piles near a checkpoint. The loot is only random, so do not search for it on purpose.'),
     good: 1, confidence: 'confirmed', sources: [SEC2, CC2],
   },
   {
     id: 'a2-halani-jamanra-gem', zone: 'G2_3', from: 17, to: 29, kind: 'gems', once: true,
     what: T('Uncut Skill Gem (7 lygio) – tinka Cyclone', 'Uncut Skill Gem (level 7): enough for Cyclone'),
-    how: T('Įveik Jamanra, the Risen King, nueik iki smėlio audros ir grįžk pas Zarka. Cyclone veikia su dvirankiu kardu ir reikalauja 22 lygio, tad gem’ą gali pasilikti jam.', 'Beat Jamanra, the Risen King, walk to the sandstorm and return to Zarka. Cyclone works with a two-hand sword and needs level 22, so you can keep the gem for it.'),
+    how: T('Įveik Jamanra, the Risen King, nueik iki smėlio audros ir grįžk pas Zarka. Cyclone veikia su dvirankiu kardu ir reikalauja 22 lygio, tad gem\'ą gali pasilikti jam.', 'Beat Jamanra, the Risen King, walk to the sandstorm and return to Zarka. Cyclone works with a two-hand sword and needs level 22, so you can keep the gem for it.'),
     good: 3, confidence: 'confirmed', sources: [WALK, LEVEL, GTD2, DUEL],
   },
   {
     id: 'a2-halani-lim', zone: 'G2_3', from: 17, to: 25, kind: 'gems', once: true,
     what: T('Uncut Skill Gem (6 lygio)', 'Uncut Skill Gem (level 6)'),
-    how: T('Pakeliui nukauk neprivalomą L’im the Impaler.', 'Kill the optional L’im the Impaler on the way.'),
+    how: T('Pakeliui nukauk neprivalomą L\'im the Impaler.', 'Kill the optional L\'im the Impaler on the way.'),
     good: 2, confidence: 'single', sources: [LEVEL],
   },
   {
@@ -261,7 +255,7 @@ export const loot = [
   {
     id: 'a2-keth-kabala-gem', zone: 'G2_4_1', from: 19, to: 30, kind: 'gems', once: true,
     what: T('Uncut Skill Gem (6–7 lygio)', 'Uncut Skill Gem (level 6-7)'),
-    how: T('Be taškų knygos, iš Kabala krenta ir skill gem. Jei Keth eini antrą ar trečią iš trijų užduočių, gem’as bus 7 lygio.', 'Besides the passive book, Kabala drops a skill gem. If Keth is your second or third of the three quests, the gem is level 7.'),
+    how: T('Be taškų knygos, iš Kabala krenta ir skill gem. Jei Keth eini antrą ar trečią iš trijų užduočių, gem\'as bus 7 lygio.', 'Besides the passive book, Kabala drops a skill gem. If Keth is your second or third of the three quests, the gem is level 7.'),
     good: 2, confidence: 'single', sources: [GTD2],
   },
   {
@@ -315,7 +309,7 @@ export const loot = [
   {
     id: 'a2-grotto-sword', zone: 'G2_7', from: 21, to: 34, kind: 'runes', once: true,
     what: T('Lesser Rune', 'A Lesser Rune'),
-    how: T('Titan’s Sword: paspausk milžinišką kardą, įsmeigtą į kritusį titaną, šalia checkpoint. Iron Rune labai tinka physical dvirankiam kardui.', 'Titan’s Sword: click the giant sword stuck in a fallen titan, near a checkpoint. An Iron Rune suits a physical two-hand sword well.'),
+    how: T('Titan\'s Sword: paspausk milžinišką kardą, įsmeigtą į kritusį titaną, šalia checkpoint. Iron Rune labai tinka physical dvirankiam kardui.', 'Titan\'s Sword: click the giant sword stuck in a fallen titan, near a checkpoint. An Iron Rune suits a physical two-hand sword well.'),
     good: 2, confidence: 'confirmed', sources: [SEC2, WALK, MLOOT, GTD2],
   },
   {
@@ -326,7 +320,7 @@ export const loot = [
   },
   {
     id: 'a2-deshar-unremembered', zone: 'G2_8', from: 23, to: 40, kind: 'craft', once: true,
-    what: T('Artificer’s Orb', 'Artificer’s Orb'),
+    what: T('Artificer\'s Orb', 'Artificer\'s Orb'),
     how: T('The Unremembered: paspausk skeletą prie checkpoint zonos pakraštyje, pirmoje zonos pusėje.', 'The Unremembered: click the skeleton by a checkpoint at the edge of the zone, in its first half.'),
     good: 3, confidence: 'confirmed', sources: [SEC2, WALK, MLOOT, GTD2],
   },
@@ -363,15 +357,15 @@ export const loot = [
   {
     id: 'a2-league-treasuries', zone: 'G2_town', from: 19, to: 34, kind: 'gear', once: true,
     what: T('Lygos mūšių lobynai: auksas, daiktai, craftinimo medžiagos', 'League battle treasuries: gold, items and crafting materials'),
-    how: T('Zonose rink Supplies iš saugomų slėptuvių ir kalbėk su Varric. Mūšiai: Bandit Caravan (20), Fortified Gate (23), Serpent Clan Stronghold (24), Arid Reservoir (32). Vado raktą pakelk iškart – žuvęs jį prarasi.', 'Collect Supplies from guarded caches in the zones and talk to Varric. Battles: Bandit Caravan (20), Fortified Gate (23), Serpent Clan Stronghold (24), Arid Reservoir (32). Pick up the commander’s key at once, it is lost if you die.'),
+    how: T('Zonose rink Supplies iš saugomų slėptuvių ir kalbėk su Varric. Mūšiai: Bandit Caravan (20), Fortified Gate (23), Serpent Clan Stronghold (24), Arid Reservoir (32). Vado raktą pakelk iškart – žuvęs jį prarasi.', 'Collect Supplies from guarded caches in the zones and talk to Varric. Battles: Bandit Caravan (20), Fortified Gate (23), Serpent Clan Stronghold (24), Arid Reservoir (32). Pick up the commander\'s key at once, it is lost if you die.'),
     good: 2, confidence: 'single', sources: [CCLEAGUE, PN10],
   },
 
   // ---------------------------------------------------------------- Act 3
   {
     id: 'a3-marsh-orok', zone: 'G3_1', from: 28, to: 45, kind: 'gems', once: true,
-    what: T('Lesser Jeweller’s Orb – trečias support lizdas skill gem’ui', 'Lesser Jeweller’s Orb: a third support socket for a skill'),
-    how: T('Orok Campfire stovykloje nukauk du rare (Ranbu ir Garkam) ir atidaryk krepšį. Naudok pagrindiniam skill’ui, kurio nekeisi.', 'At the Orok Campfire kill the two rares (Ranbu and Garkam) and open the basket. Use it on a main skill you will keep.'),
+    what: T('Lesser Jeweller\'s Orb – trečias support lizdas skill gem\'ui', 'Lesser Jeweller\'s Orb: a third support socket for a skill'),
+    how: T('Orok Campfire stovykloje nukauk du rare (Ranbu ir Garkam) ir atidaryk krepšį. Naudok pagrindiniam skill\'ui, kurio nekeisi.', 'At the Orok Campfire kill the two rares (Ranbu and Garkam) and open the basket. Use it on a main skill you will keep.'),
     good: 3, confidence: 'confirmed', sources: [SEC3, WALK, MLOOT, CC3],
   },
   {
@@ -388,7 +382,7 @@ export const loot = [
   },
   {
     id: 'a3-town-vendors', zone: 'G3_town', from: 30, to: 45, kind: 'vendor', once: false,
-    what: T('33 lygio ginklas iš Oswald, flask’ai iš Servi', 'A level 33 weapon from Oswald, flasks from Servi'),
+    what: T('33 lygio ginklas iš Oswald, flask\'ai iš Servi', 'A level 33 weapon from Oswald, flasks from Servi'),
     how: T('33 lygyje didelis šuolis: Flourished Longsword, 37 – Saw Blade, 45 – Arming Longsword. Nuo 33 ieškok ir 20% movement speed batų, nuo 40 – Gargantuan Flask.', 'Level 33 is a big jump: Flourished Longsword, then Saw Blade at 37 and Arming Longsword at 45. Also look for 20% movement speed boots from 33 and Gargantuan Flasks from 40.'),
     good: 3, confidence: 'confirmed', sources: [DB2H, LEVEL, WCRAFT],
   },
@@ -401,13 +395,13 @@ export const loot = [
   {
     id: 'a3-ruins-gloves', zone: 'G3_3', from: 29, to: 45, kind: 'gear', once: true,
     what: T('Rare pirštinės', 'Rare gloves'),
-    how: T('Atidaryk visas skrynias Gwendolyn stovykloje (Troubled Camp) – vienoje jos garantuotos.', 'Open all the chests in Gwendolyn’s camp (Troubled Camp): one of them always has them.'),
+    how: T('Atidaryk visas skrynias Gwendolyn stovykloje (Troubled Camp) – vienoje jos garantuotos.', 'Open all the chests in Gwendolyn\'s camp (Troubled Camp): one of them always has them.'),
     good: 2, confidence: 'confirmed', sources: [SEC3, CCTIPS, CC3],
   },
   {
     id: 'a3-crypts-orb', zone: 'G3_4', from: 29, to: 45, kind: 'craft', once: true,
-    what: T('Artificer’s Orb', 'Artificer’s Orb'),
-    how: T('Servi jį duoda kartu su buff’u už Corpse-snake Venom (quest The Slithering Dead).', 'Servi gives it together with the buff for the Corpse-snake Venom (quest The Slithering Dead).'),
+    what: T('Artificer\'s Orb', 'Artificer\'s Orb'),
+    how: T('Servi jį duoda kartu su buff\'u už Corpse-snake Venom (quest The Slithering Dead).', 'Servi gives it together with the buff for the Corpse-snake Venom (quest The Slithering Dead).'),
     good: 3, confidence: 'confirmed', sources: [WALK, MLOOT, CC3],
   },
   {
@@ -425,7 +419,7 @@ export const loot = [
   {
     id: 'a3-barrens-boots', zone: 'G3_2_1', from: 30, to: 45, kind: 'gear', once: true,
     what: T('Rare batai', 'Rare boots'),
-    how: T('Skrynia Sebastian stovykloje. Patikrink, ar yra movement speed.', 'A chest in Sebastian’s camp. Check them for movement speed.'),
+    how: T('Skrynia Sebastian stovykloje. Patikrink, ar yra movement speed.', 'A chest in Sebastian\'s camp. Check them for movement speed.'),
     good: 2, confidence: 'confirmed', sources: [SEC3, LEVEL, CCTIPS],
   },
   {
@@ -449,7 +443,7 @@ export const loot = [
   {
     id: 'a3-machinarium-vault', zone: 'G3_6_1', from: 32, to: 42, kind: 'currency', once: false,
     what: T('Auksas ir rare skrynios už užrakintų durų', 'Gold and rare chests behind a locked door'),
-    how: T('Atlikusiu Small Soul Core atrakink lobyną. Pirma panaudok po vieną Blackjaw durims ir išėjimui.', 'Unlock the vault with a spare Small Soul Core. First use one for Blackjaw’s door and one for the exit.'),
+    how: T('Atlikusiu Small Soul Core atrakink lobyną. Pirma panaudok po vieną Blackjaw durims ir išėjimui.', 'Unlock the vault with a spare Small Soul Core. First use one for Blackjaw\'s door and one for the exit.'),
     good: 1, confidence: 'confirmed', sources: [SEC3, WALK, LEVEL],
   },
   {
@@ -461,13 +455,13 @@ export const loot = [
   {
     id: 'a3-sanctum-altar', zone: 'G3_6_2', from: 33, to: 45, kind: 'craft', once: true,
     what: T('Nemokamas corrupt vienam daiktui', 'One free corruption'),
-    how: T('Paquate’s Mechanism už įėjimo veikia kaip Vaal Orb. Tinka atsarginei skill gem kopijai (gali gauti lizdą), bet nedėk ginklo, be kurio neapsieisi.', 'Paquate’s Mechanism behind the entrance works like a Vaal Orb. Good for a spare copy of a skill gem (it may gain a socket), but never put in a weapon you cannot replace.'),
+    how: T('Paquate\'s Mechanism už įėjimo veikia kaip Vaal Orb. Tinka atsarginei skill gem kopijai (gali gauti lizdą), bet nedėk ginklo, be kurio neapsieisi.', 'Paquate\'s Mechanism behind the entrance works like a Vaal Orb. Good for a spare copy of a skill gem (it may gain a socket), but never put in a weapon you cannot replace.'),
     good: 1, confidence: 'confirmed', sources: [SEC3, MLOOT, WALK, CC3],
   },
   {
     id: 'a3-waterways-narag', zone: 'G3_2_2', from: 34, to: 45, kind: 'gear', once: true,
     what: T('Rare ginklas', 'A rare weapon'),
-    how: T('Narag’s Hut: nukauk Narag of the Vile Word. Jos meteoras krenta ilgai, spėsi pasitraukti. Ginklo tipas atsitiktinis.', 'Narag’s Hut: kill Narag of the Vile Word. Her meteor takes long to cast, so you have time to move. The weapon type is random.'),
+    how: T('Narag\'s Hut: nukauk Narag of the Vile Word. Jos meteoras krenta ilgai, spėsi pasitraukti. Ginklo tipas atsitiktinis.', 'Narag\'s Hut: kill Narag of the Vile Word. Her meteor takes long to cast, so you have time to move. The weapon type is random.'),
     good: 2, confidence: 'confirmed', sources: [SEC3, WALK, CC3],
   },
   {
@@ -484,7 +478,7 @@ export const loot = [
   },
   {
     id: 'a3-bog-farm', zone: 'G3_7', from: 30, to: 41, kind: 'xp', once: false,
-    what: T('Geriausias Act 3 XP ir Item Rarity buff’as', 'The best Act 3 XP and an Item Rarity buff'),
+    what: T('Geriausias Act 3 XP ir Item Rarity buff\'as', 'The best Act 3 XP and an Item Rarity buff'),
     how: T('Didelėje atviroje vietoje uždek visus Flameskin Ritual stulpus – gausi Fire Resistance ir Rarity. Išvalyk, spausk Respawn at Checkpoint ir kartok, kol pasiveji lygį.', 'In the big open area light every Flameskin Ritual effigy for Fire Resistance and Rarity. Clear it, press Respawn at Checkpoint and repeat until your level catches up.'),
     good: 3, confidence: 'single', sources: [EXP, SEC3, CCRUN],
   },
@@ -496,7 +490,7 @@ export const loot = [
   },
   {
     id: 'a3-vault-mektul', zone: 'G3_9', from: 36, to: 50, kind: 'craft', once: true,
-    what: T('Forgemaster’s Bench, Artificer’s Orb, Uncut Skill Gem (10 lygio)', 'Forgemaster’s Bench, Artificer’s Orb, Uncut Skill Gem (level 10)'),
+    what: T('Forgemaster\'s Bench, Artificer\'s Orb, Uncut Skill Gem (10 lygio)', 'Forgemaster\'s Bench, Artificer\'s Orb, Uncut Skill Gem (level 10)'),
     how: T('Nukauk Mektul per maždaug 4 minutes ir nunešk plaktuką Oswald. Jei trūksta damage, pasiimk waypoint ir grįžk po Act 3. Suolas iš 3 vienodų daiktų daro 1 naują.', 'Kill Mektul within about 4 minutes and take the hammer to Oswald. If your damage is low, grab the waypoint and return after Act 3. The bench turns 3 identical items into 1 new one.'),
     good: 2, confidence: 'confirmed', sources: [WALK, MLOOT, SEC3, CC3],
   },
@@ -509,13 +503,13 @@ export const loot = [
   {
     id: 'a3-apex-mushrooms', zone: 'G3_11', from: 36, to: 47, kind: 'gear', once: true,
     what: T('Life ir Mana Flask su quality', 'Life and Mana Flasks with quality'),
-    how: T('Surink raudoną, žalią ir mėlyną grybą ir įmesk į Cauldron Keeper katilą.', 'Collect the red, green and blue mushrooms and put them in the Cauldron Keeper’s cauldron.'),
+    how: T('Surink raudoną, žalią ir mėlyną grybą ir įmesk į Cauldron Keeper katilą.', 'Collect the red, green and blue mushrooms and put them in the Cauldron Keeper\'s cauldron.'),
     good: 2, confidence: 'confirmed', sources: [SEC3, WALK, CC3],
   },
   {
     id: 'a3-kopec-ketzuli', zone: 'G3_12', from: 37, to: 48, kind: 'gems', once: true,
     what: T('Uncut Skill Gem (11 lygio) – tinka Worldcutter', 'Uncut Skill Gem (level 11): enough for Worldcutter'),
-    how: T('Krenta iš Ketzuli, High Priest of the Sun. Worldcutter – dvirankio kardo skill’as bosams, reikalauja 41 lygio.', 'Drops from Ketzuli, High Priest of the Sun. Worldcutter is a two-hand sword skill for bosses and needs level 41.'),
+    how: T('Krenta iš Ketzuli, High Priest of the Sun. Worldcutter – dvirankio kardo skill\'as bosams, reikalauja 41 lygio.', 'Drops from Ketzuli, High Priest of the Sun. Worldcutter is a two-hand sword skill for bosses and needs level 41.'),
     good: 3, confidence: 'single', sources: [MLOOT, DUEL],
   },
   {
@@ -533,7 +527,7 @@ export const loot = [
   {
     id: 'a3-league-treasuries', zone: 'G3_town', from: 33, to: 46, kind: 'gear', once: true,
     what: T('Lygos mūšių lobynai: auksas, daiktai, craftinimo medžiagos', 'League battle treasuries: gold, items and crafting materials'),
-    how: T('Varric mūšiai: Azak Village (38), Menacing Ritual Site (40), Foreboding Village (44). Upgrading Forgemark’us naudok iškart – virš 35 item level jie nebeveikia.', 'Varric’s battles: Azak Village (38), Menacing Ritual Site (40), Foreboding Village (44). Use Upgrading Forgemarks right away: they stop working above item level 35.'),
+    how: T('Varric mūšiai: Azak Village (38), Menacing Ritual Site (40), Foreboding Village (44). Upgrading Forgemark\'us naudok iškart – virš 35 item level jie nebeveikia.', 'Varric\'s battles: Azak Village (38), Menacing Ritual Site (40), Foreboding Village (44). Use Upgrading Forgemarks right away: they stop working above item level 35.'),
     good: 2, confidence: 'single', sources: [CCLEAGUE, PN10],
   },
 ];
@@ -551,8 +545,8 @@ export const hints = {
   G1_9: { text: T('Asinia dažniausiai zonos viršuje: eik koridoriais per vidurį aukštyn. Siauras koridorius su checkpoint ir skrynia – pasala su support gem.', 'Asinia is usually at the top: take the corridors through the middle and up. A narrow corridor with a checkpoint and a chest is the ambush with the support gem.'), confidence: 'single', sources: [LAY1, SEC1] },
   G1_11: { text: T('Svarbios vietos paprastai prie kampų, tad eik pakraščiu. Kelio ženklai veda į Ogham Farmlands, kruvini pėdsakai – pas The Crowbell (mediniai varteliai ir duobė), o skėriai po Ritual – į Freythorn.', 'Places of interest are usually near the corners, so follow the edge. Signposts lead to Ogham Farmlands, bloody tracks to The Crowbell (wooden swing gate and a pit), and the locusts after the Ritual to Freythorn.'), confidence: 'confirmed', sources: [LAY1, LEVEL, CCRUN] },
   G1_12: { text: T('Užbaigus kiekvieną Ritual, tamsos ar skėrių pėdsakas rodo į kitą. Boso altorius dažnai priešais įėjimą, kitame gale.', 'After each Ritual a trail of darkness or locusts points to the next one. The boss altar is often opposite the entrance.'), confidence: 'confirmed', sources: [LAY1, CCRUN] },
-  G1_13_1: { text: T('Išėjimas į Ogham Village paprastai priešingoje sienoje nuo įėjimo. Eik pagrindiniu keliu iki vežimų užtvaros – Una’s Lute trobelėje už jos, reikia apeiti.', 'The exit to Ogham Village is usually on the wall opposite the entrance. Follow the main road to the blocking carts: Una’s Lute is in a hut behind them, walk around.'), confidence: 'confirmed', sources: [LAY1, CCRUN, LEVEL] },
-  G1_13_2: { text: T('Laikykis dešinės sienos ir eik į šiaurę – ten paprastai The Executioner. Renly įrankiai dideliame pastate su priekalo iškaba, prie durų checkpoint.', 'Hug the right wall and go north, where The Executioner usually is. Renly’s tools are in a large building with an anvil sign and a checkpoint at the door.'), confidence: 'confirmed', sources: [LAY1, SEC1, CCRUN] },
+  G1_13_1: { text: T('Išėjimas į Ogham Village paprastai priešingoje sienoje nuo įėjimo. Eik pagrindiniu keliu iki vežimų užtvaros – Una\'s Lute trobelėje už jos, reikia apeiti.', 'The exit to Ogham Village is usually on the wall opposite the entrance. Follow the main road to the blocking carts: Una\'s Lute is in a hut behind them, walk around.'), confidence: 'confirmed', sources: [LAY1, CCRUN, LEVEL] },
+  G1_13_2: { text: T('Laikykis dešinės sienos ir eik į šiaurę – ten paprastai The Executioner. Renly įrankiai dideliame pastate su priekalo iškaba, prie durų checkpoint.', 'Hug the right wall and go north, where The Executioner usually is. Renly\'s tools are in a large building with an anvil sign and a checkpoint at the door.'), confidence: 'confirmed', sources: [LAY1, SEC1, CCRUN] },
   G1_14: { text: T('Zona paprastai U formos: eik lanku iki Ogham Manor. The Gallows – prie išorinės sienos maždaug pusiaukelėje, šalia checkpoint.', 'The zone is usually U-shaped: follow the curve to Ogham Manor. The Gallows are on an outer wall about halfway, near a checkpoint.'), confidence: 'confirmed', sources: [LAY1, SEC1, WALK] },
   G1_15: { text: T('Kiekviename aukšte eik priešinga kryptimi nuo įėjimo, per tiltą. Candlemass – pirmame aukšte, paprastai prie šiaurinės sienos. Count Geonor – paskutiniame, nusileidus liftu.', 'On each floor go away from the entrance and across the bridge. Candlemass is on the first floor, usually by the north wall. Count Geonor is on the last floor, down the lift.'), confidence: 'confirmed', sources: [LAY1, CCRUN, SEC1] },
 
@@ -564,13 +558,13 @@ export const hints = {
   G2_3: { text: T('Beveik tiesus kelias: trys vartai iš eilės, tarp jų tiltai. Prie pirmų iškviesk Asala, trečius rasi sulaužytus – už jų Jamanra.', 'Nearly a straight path: three gates in a row with bridges between. Summon Asala at the first; the third is broken and Jamanra is behind it.'), confidence: 'confirmed', sources: [LAY2, GTD2, CCRUN] },
   G2_5_1: { text: T('Aiškaus modelio nėra: pasirink vieną išorinę sieną ir sek ją. Pakeliui paprastai rasi Lightless Passage, toliau ta pačia siena – The Bone Pits.', 'No clear pattern: pick one outer wall and follow it. You usually pass the Lightless Passage, then The Bone Pits along the same wall.'), confidence: 'confirmed', sources: [LAY2, GTD2, CCRUN] },
   G2_5_2: { text: T('Boso kambarys paprastai beveik tiesiai priešais įėjimą, kitame gale. Sek sieną su checkpoint. Mušk hienas, kol iškris Sun Clan Relic.', 'The boss room is usually almost straight across from the entrance. Follow the wall with the checkpoint. Kill hyenas until the Sun Clan Relic drops.'), confidence: 'confirmed', sources: [LAY2, GTD2, CCRUN] },
-  G2_4_1: { text: T('Eik ta kryptimi, į kurią žiūri įėjimas. Kabala duobė su checkpoint – prie didelio pusiau užpustyto apvalaus pastato, o The Lost City paprastai priešingame kampe, už didelio tilto.', 'Head the way the entrance faces. Kabala’s pit with a checkpoint is by a large half-buried round building; The Lost City is usually in the opposite corner, past a big bridge.'), confidence: 'confirmed', sources: [LAY2, GTD2, LEVEL, CCRUN] },
+  G2_4_1: { text: T('Eik ta kryptimi, į kurią žiūri įėjimas. Kabala duobė su checkpoint – prie didelio pusiau užpustyto apvalaus pastato, o The Lost City paprastai priešingame kampe, už didelio tilto.', 'Head the way the entrance faces. Kabala\'s pit with a checkpoint is by a large half-buried round building; The Lost City is usually in the opposite corner, past a big bridge.'), confidence: 'confirmed', sources: [LAY2, GTD2, LEVEL, CCRUN] },
   G2_4_2: { text: T('Dvi didelės dalys, sujungtos V formos tiltu – jis paprastai pirmos dalies kairiame arba dešiniame krašte. Už jo eik iki tolimos sienos: ten išėjimas į Buried Shrines, jo plytelė sparnų formos.', 'Two large halves joined by a V-shaped bridge, usually at the far left or far right of the first half. Past it go to the far wall: the Buried Shrines exit has a wing-like shape.'), confidence: 'single', sources: [LAY2] },
   G2_4_3: { text: T('Vėl dvi dalys su dviem tiltais. Perėjęs tiltą aukštyn, boso paprastai ieškok šiauriausiame taške, žemyn – rytuose. Žiedų kambarys turi checkpoint ir lore knygą.', 'Again two halves joined by two bridges. If you cross a bridge going up, the boss is usually at the far north; going down, in the east. The ring room has a checkpoint and a lore book.'), confidence: 'single', sources: [LAY2] },
   G2_6: { text: T('Titan Grotto vartai paprastai beveik tiesiai nuo įėjimo. Tris Ancient Seals rasi eidamas išoriniu kraštu, prie titanų statulų ir checkpoint. Relic Altar – prie waypoint.', 'The Titan Grotto gate is usually almost straight ahead from the entrance. Find the three Ancient Seals along the outer edge, by titan statues and checkpoints. The Relic Altar is near the waypoint.'), confidence: 'confirmed', sources: [LAY2, WALK, CCRUN] },
   G2_7: { text: T('Nepaisant vingių, laikykis krypties į priešingą pusę nuo įėjimo: ten paprastai ilgi laiptai pas Zalmarath.', 'Ignore the twists and keep heading to the side opposite the entrance: long stairs there usually lead to Zalmarath.'), confidence: 'single', sources: [LAY2] },
-  G2_8: { text: T('Final Letter ieškok prie apvalių pastatų papėdės antroje zonos pusėje. Plytomis grįstas takas veda į Path of Mourning, paprastai tolimiausiame krašte. Artificer’s Orb skeletas – prie išorinės sienos pirmoje pusėje.', 'Look for the Final Letter at the foot of the round buildings in the second half. A brick path leads to the Path of Mourning, usually at the far edge. The Artificer’s Orb skeleton is by an outer wall in the first half.'), confidence: 'confirmed', sources: [GTD2, LAY2, LEVEL, WCRAFT] },
-  G2_9_1: { text: T('Apvalūs pastatai, sujungti siaurais tiltais. Išėjimas paprastai priešingoje pusėje nuo įėjimo; šuolio ar dash skill’as sutaupo daug laiko.', 'Round buildings joined by narrow bridges. The exit is usually on the side opposite the entrance; a leap or dash skill saves a lot of time.'), confidence: 'confirmed', sources: [LAY2, GTD2, CCRUN] },
+  G2_8: { text: T('Final Letter ieškok prie apvalių pastatų papėdės antroje zonos pusėje. Plytomis grįstas takas veda į Path of Mourning, paprastai tolimiausiame krašte. Artificer\'s Orb skeletas – prie išorinės sienos pirmoje pusėje.', 'Look for the Final Letter at the foot of the round buildings in the second half. A brick path leads to the Path of Mourning, usually at the far edge. The Artificer\'s Orb skeleton is by an outer wall in the first half.'), confidence: 'confirmed', sources: [GTD2, LAY2, LEVEL, WCRAFT] },
+  G2_9_1: { text: T('Apvalūs pastatai, sujungti siaurais tiltais. Išėjimas paprastai priešingoje pusėje nuo įėjimo; šuolio ar dash skill\'as sutaupo daug laiko.', 'Round buildings joined by narrow bridges. The exit is usually on the side opposite the entrance; a leap or dash skill saves a lot of time.'), confidence: 'confirmed', sources: [LAY2, GTD2, CCRUN] },
   G2_9_2: { text: T('Tor Gul paprastai tiesiai priešais įėjimą, kitame gale. Laikykis tos linijos, o išsišakojime rinkis pusę su checkpoint – ten dažniau Sisters of Garukhan. Paspaudus šventyklą atgyja statulos.', 'Tor Gul is usually straight across from the entrance. Stay on that line and at a fork take the side with the checkpoint, where the Sisters of Garukhan tend to be. Clicking the shrine wakes the statues.'), confidence: 'confirmed', sources: [LAY2, GTD2, CCRUN] },
   G2_11: { text: T('Paprastai tiesus kelias: eik tolyn nuo įėjimo iki Dreadnought.', 'Usually a straight path: keep moving away from the entrance to the Dreadnought.'), confidence: 'old', sources: [LAY2] },
   G2_12: { text: T('Vagonai eina viena linija – judėk tik pirmyn. Nuo 0.5 bosas Jamanra yra čia pat, atskiros Vanguard zonos nebėra. Paskutinis checkpoint prieš jį – gera vieta XP.', 'The wagons form one line, just move forward. Since 0.5 the boss Jamanra is in this zone, there is no separate Vanguard. The last checkpoint before him is a good XP spot.'), confidence: 'confirmed', sources: [PN05, LAY2, LEVEL] },
@@ -580,10 +574,10 @@ export const hints = {
   G3_3: { text: T('Išėjimas į Infested Barrens paprastai prie išorinio krašto, priešais miestą. The Venom Crypts durys – prie waypoint. Silverfist – tarp akmeninių griuvėsių. Pakalbink Gwendolyn: ji gali parodyti išėjimą žemėlapyje.', 'The Infested Barrens exit is usually on an outer edge opposite the town. The Venom Crypts door is by the waypoint. Silverfist is among stone ruins. Talk to Gwendolyn: she may mark the exit on your map.'), confidence: 'confirmed', sources: [LEVEL, LAY3, CCRUN] },
   G3_4: { text: T('Dėsningumo šaltiniai nerado. Ieškok Den of the Serpent Priestess – ten lavonas su Corpse-snake Venom – ir grįžk portalu.', 'Sources found no fixed pattern. Look for the Den of the Serpent Priestess, where the corpse with the Corpse-snake Venom lies, and portal out.'), confidence: 'confirmed', sources: [SEC3, LEVEL, LAY3] },
   G3_2_1: { text: T('Laikykis išorinės sienos – prie jos paprastai išėjimas į Chimeral Wetlands. Waypoint prie akmeninės platformos šalia vandens. Į The Azak Bog iš čia nebepateksi, eik per The Matlan Waterways.', 'Hug the outer wall: the exit to the Chimeral Wetlands is usually on it. The waypoint is by a stone platform near the water. You can no longer reach The Azak Bog from here, go through The Matlan Waterways.'), confidence: 'confirmed', sources: [LEVEL, LAY3, CCRUN, WALK] },
-  G3_5: { text: T('Sek išorinę sieną. Temple of Chaos paprastai zonos viršuje, o Xyclucian arena (už jos Jiquani’s Machinarium) – atsukta į vakarus.', 'Follow the outer wall. The Temple of Chaos is usually at the top, and Xyclucian’s arena (with Jiquani’s Machinarium behind it) faces west.'), confidence: 'single', sources: [LAY3] },
-  G3_6_1: { text: T('Pirmas Small Soul Core – viename iš dviejų šoninių kambarių prie įėjimo. Toliau centrinis koridorius paprastai tiesiai veda į Jiquani’s Sanctum, o Blackjaw būna toli kairėje arba dešinėje.', 'The first Small Soul Core is in one of the two side rooms by the entrance. Then the central corridor usually runs straight to Jiquani’s Sanctum; Blackjaw is far left or far right.'), confidence: 'confirmed', sources: [LEVEL, LAY3, CCRUN] },
+  G3_5: { text: T('Sek išorinę sieną. Temple of Chaos paprastai zonos viršuje, o Xyclucian arena (už jos Jiquani\'s Machinarium) – atsukta į vakarus.', 'Follow the outer wall. The Temple of Chaos is usually at the top, and Xyclucian\'s arena (with Jiquani\'s Machinarium behind it) faces west.'), confidence: 'single', sources: [LAY3] },
+  G3_6_1: { text: T('Pirmas Small Soul Core – viename iš dviejų šoninių kambarių prie įėjimo. Toliau centrinis koridorius paprastai tiesiai veda į Jiquani\'s Sanctum, o Blackjaw būna toli kairėje arba dešinėje.', 'The first Small Soul Core is in one of the two side rooms by the entrance. Then the central corridor usually runs straight to Jiquani\'s Sanctum; Blackjaw is far left or far right.'), confidence: 'confirmed', sources: [LEVEL, LAY3, CCRUN] },
   G3_6_2: { text: T('Du beveik veidrodiniai sparnai, kiekvieno gale po generatorių. Jei nerandi Medium Soul Core, spausk Respawn at Checkpoint prie generatoriaus – jis gali atsirasti arčiau (nešamą core prarasi).', 'Two nearly mirrored wings, each with a generator at the back. If you cannot find a Medium Soul Core, use Respawn at Checkpoint by the generator: it may appear closer (you lose any core you carry).'), confidence: 'confirmed', sources: [LAY3, LEVEL, CCRUN] },
-  G3_2_2: { text: T('Lipk ant plokščių ir nuleisk vandenį. Waypoint paprastai už pusės kelio, būtinai paimk: nuo jo pasieksi The Azak Bog. Narag’s Hut – džiunglių takas po arka su kaukolėmis.', 'Step on the plates to drain the water. The waypoint is usually a bit past halfway, be sure to take it for The Azak Bog. Narag’s Hut is down a jungle path under an arch with skulls.'), confidence: 'confirmed', sources: [LEVEL, SEC3, CCRUN] },
+  G3_2_2: { text: T('Lipk ant plokščių ir nuleisk vandenį. Waypoint paprastai už pusės kelio, būtinai paimk: nuo jo pasieksi The Azak Bog. Narag\'s Hut – džiunglių takas po arka su kaukolėmis.', 'Step on the plates to drain the water. The waypoint is usually a bit past halfway, be sure to take it for The Azak Bog. Narag\'s Hut is down a jungle path under an arch with skulls.'), confidence: 'confirmed', sources: [LEVEL, SEC3, CCRUN] },
   G3_7: { text: T('Ignagduk dažniausiai zonos viršutiniame dešiniame ketvirtyje. Prieš ją – didelė atvira vieta su ritualo stulpais.', 'Ignagduk is usually in the top right quarter of the zone. Before her there is a big open area with ritual effigies.'), confidence: 'single', sources: [LAY3, CCRUN] },
   G3_8: { text: T('Du dideli kvartalai, tarp jų siaura vieta su pasala. Už jos suk į kairę arba dešinę – ten Apex of Filth. The Molten Vault paprastai pirmo kvartalo gale arba antro šone. Laikykis sienos.', 'Two big blocks with a narrow ambush spot between. Past it turn left or right for the Apex of Filth. The Molten Vault is usually at the end of the first block or the side of the second. Hug a wall.'), confidence: 'single', sources: [LAY3, LEVEL] },
   G3_9: { text: T('Patrauk svertą ir sek ištekėjusį auksą – jis veda pas Mektul. Užblokuotus kelius atveria Frost Core iš šoninių kambarių.', 'Pull the lever and follow the molten gold: it leads to Mektul. Frost Cores from the side rooms clear the blocked paths.'), confidence: 'single', sources: [WALK] },
@@ -595,21 +589,21 @@ export const hints = {
 };
 
 export const advice = [
-  { from: 1, to: 15, text: T('Regal, Exalted ir Alchemy Orb’us taupyk 16 lygio ginklui. Act 1 užtenka Transmutation ir Augmentation, pirmiausia ant naujo ginklo ir batų.', 'Save Regal, Exalted and Alchemy Orbs for your level 16 weapon. In Act 1 Transmutation and Augmentation are enough, first on a new weapon and boots.'), sources: [WCRAFT, CCWEAP, LEVEL] },
-  { from: 1, to: 12, text: T('Iš pradžių daiktus parduok už auksą (flask’ams, ginklui), vėliau magic ir rare disenchant’ink: gausi Transmutation ir Regal shard’ų.', 'Sell items for gold at first (flasks, weapon), later disenchant magic and rare ones for Transmutation and Regal shards.'), sources: [LEVEL] },
+  { from: 1, to: 15, text: T('Regal, Exalted ir Alchemy Orb\'us taupyk 16 lygio ginklui. Act 1 užtenka Transmutation ir Augmentation, pirmiausia ant naujo ginklo ir batų.', 'Save Regal, Exalted and Alchemy Orbs for your level 16 weapon. In Act 1 Transmutation and Augmentation are enough, first on a new weapon and boots.'), sources: [WCRAFT, CCWEAP, LEVEL] },
+  { from: 1, to: 12, text: T('Iš pradžių daiktus parduok už auksą (flask\'ams, ginklui), vėliau magic ir rare disenchant\'ink: gausi Transmutation ir Regal shard\'ų.', 'Sell items for gold at first (flasks, weapon), later disenchant magic and rare ones for Transmutation and Regal shards.'), sources: [LEVEL] },
   { from: 4, to: 20, text: T('Ginklus lygink pagal damage, o ne spalvą: magic ant naujos bazės dažnai lenkia seną rare.', 'Compare weapons by damage, not colour: a magic weapon on a new base often beats an old rare.'), sources: [LEVEL, CCWEAP] },
-  { from: 10, to: 45, text: T('Visus nereikalingus daiktus su lizdais ar quality ardyk Salvage Bench: gausi Artificer’s Shard’ų (iš jų susideda Artificer’s Orb) ir quality currency.', 'Salvage all spare items with sockets or quality at the Salvage Bench: you get Artificer’s Shards (they combine into an Artificer’s Orb) and quality currency.'), sources: [LEVEL, SEC1, CCTIPS] },
-  { from: 13, to: 45, text: T('Lizdams yra penki garantuoti Artificer’s Orb’ai: Ogham Village, Mawdun Quarry, Deshar, The Venom Crypts quest’as ir The Molten Vault. Pirmuosius dėk į ginklą.', 'There are five guaranteed Artificer’s Orbs for sockets: Ogham Village, Mawdun Quarry, Deshar, The Venom Crypts quest and The Molten Vault. Use the first ones on your weapon.'), sources: [WALK, MLOOT, GTD2] },
-  { from: 16, to: 22, text: T('Svarbiausias Act 2 darbas – 16 lygio ginklas. Dvirankiam kardui tai Rippled Longsword: pirk magic su stipriu physical ar flat damage, tada Lesser Essence of Abrasion arba Regal, po to Exalted, runos ir Whetstone’ai.', 'The key job in Act 2 is a level 16 weapon. For a two-hand sword that is the Rippled Longsword: get a magic one with strong physical or flat damage, then a Lesser Essence of Abrasion or a Regal, then Exalted Orbs, runes and Whetstones.'), sources: [WCRAFT, CCWEAP, DB2H] },
-  { from: 16, to: 45, text: T('Vendor’ius tikrink po kiekvieno lygio, o būtinai – kai atsiranda nauja dvirankio kardo bazė: 16, 23, 27, 33, 37 ir 45 lygyje.', 'Check vendors after each level, and always when a new two-hand sword base unlocks: at levels 16, 23, 27, 33, 37 and 45.'), sources: [DB2H, CCTIPS, LEVEL] },
+  { from: 10, to: 45, text: T('Visus nereikalingus daiktus su lizdais ar quality ardyk Salvage Bench: gausi Artificer\'s Shard\'ų (iš jų susideda Artificer\'s Orb) ir quality currency.', 'Salvage all spare items with sockets or quality at the Salvage Bench: you get Artificer\'s Shards (they combine into an Artificer\'s Orb) and quality currency.'), sources: [LEVEL, SEC1, CCTIPS] },
+  { from: 13, to: 45, text: T('Lizdams yra penki garantuoti Artificer\'s Orb\'ai: Ogham Village, Mawdun Quarry, Deshar, The Venom Crypts quest\'as ir The Molten Vault. Pirmuosius dėk į ginklą.', 'There are five guaranteed Artificer\'s Orbs for sockets: Ogham Village, Mawdun Quarry, Deshar, The Venom Crypts quest and The Molten Vault. Use the first ones on your weapon.'), sources: [WALK, MLOOT, GTD2] },
+  { from: 16, to: 22, text: T('Svarbiausias Act 2 darbas – 16 lygio ginklas. Dvirankiam kardui tai Rippled Longsword: pirk magic su stipriu physical ar flat damage, tada Lesser Essence of Abrasion arba Regal, po to Exalted, runos ir Whetstone\'ai.', 'The key job in Act 2 is a level 16 weapon. For a two-hand sword that is the Rippled Longsword: get a magic one with strong physical or flat damage, then a Lesser Essence of Abrasion or a Regal, then Exalted Orbs, runes and Whetstones.'), sources: [WCRAFT, CCWEAP, DB2H] },
+  { from: 16, to: 45, text: T('Vendor\'ius tikrink po kiekvieno lygio, o būtinai – kai atsiranda nauja dvirankio kardo bazė: 16, 23, 27, 33, 37 ir 45 lygyje.', 'Check vendors after each level, and always when a new two-hand sword base unlocks: at levels 16, 23, 27, 33, 37 and 45.'), sources: [DB2H, CCTIPS, LEVEL] },
   { from: 16, to: 40, text: T('Ant ginklo ieškok physical ir flat damage, attack speed ir „Level of all Melee Skills“. Accuracy kol kas beveik nieko neduoda.', 'On a weapon look for physical and flat damage, attack speed and "Level of all Melee Skills". Accuracy does almost nothing for you yet.'), sources: [WCRAFT, CCWEAP, DUEL] },
   { from: 10, to: 45, text: T('Ginklas su dviem lizdais ir bet kokiomis damage runomis – pigiausias damage šuolis. Physical kardui dažniausiai tinka Iron Rune, kitiems – Storm Rune. Trūkstamus resistances taisyk runomis šarvuose.', 'A weapon with two sockets and any damage runes is the cheapest damage jump. Iron Rune usually suits a physical sword, otherwise Storm Rune. Fix missing resistances with runes in armour.'), sources: [LEVEL, WCRAFT] },
   { from: 16, to: 33, text: T('Batai su movement speed: 10% nuo pradžių, 15% nuo 16, 20% nuo 33 lygio. Act 2 dar gali iškristi unikalūs Beetlebite batai (reikia 16 lygio).', 'Boots with movement speed: 10% from the start, 15% from level 16, 20% from 33. The unique Beetlebite boots can also drop in Act 2 (they need level 16).'), sources: [LEVEL, PN10, CC2] },
   { from: 17, to: 27, text: T('Tris dykumos užduotis daryk tokia tvarka: Mastodon Badlands ir The Bone Pits, tada Keth, galiausiai Valley of the Titans – tuomet abi relikvijas padėsi iškart.', 'Do the three desert quests in this order: Mastodon Badlands and The Bone Pits, then Keth, then Valley of the Titans, so you can place both relics at once.'), sources: [GTD2, CC2, WALK] },
   { from: 18, to: 24, text: T('Pasilik vieną 7 lygio Uncut Skill Gem: 22 lygyje iš jo išpjausi Cyclone, kuris veikia ir su dvirankiu kardu.', 'Keep one level 7 Uncut Skill Gem: at level 22 you can cut Cyclone from it, and it works with a two-hand sword.'), sources: [DUEL, DB2H] },
   { from: 20, to: 32, text: T('Nuo Buried Shrines stebėk lygį. Orientyrai įeinant: Buried Shrines ~21, Deshar ~24, Dreadnought ~26, Act 3 – bent 28–29. Per daug atsilikus XP smarkiai krenta.', 'Watch your level from the Buried Shrines on. Targets on entry: Buried Shrines about 21, Deshar 24, Dreadnought 26, Act 3 at least 28-29. XP drops sharply if you fall too far behind.'), sources: [EXP, CCRUN] },
-  { from: 16, to: 45, text: T('Rare rink visus: arba nešiok, arba disenchant’ink į Regal shard’us. Iš magic imk tik tai, ko reikia: papuošalus, batus, dvirankius kardus ir flask’us.', 'Pick up all rares: wear them or disenchant them into Regal shards. Of the magic items take only what you need: jewellery, boots, two-hand swords and flasks.'), sources: [LEVEL] },
-  { from: 28, to: 38, text: T('Regal ir Exalted Orb’us vėl kaupk 33 lygio ginklui (Flourished Longsword). Lesser Essence’ai tam lygiui jau per silpni – naudok paprastus.', 'Save Regal and Exalted Orbs again for a level 33 weapon (Flourished Longsword). Lesser Essences are too weak by then, use the normal ones.'), sources: [WCRAFT, CCWEAP, DB2H] },
+  { from: 16, to: 45, text: T('Rare rink visus: arba nešiok, arba disenchant\'ink į Regal shard\'us. Iš magic imk tik tai, ko reikia: papuošalus, batus, dvirankius kardus ir flask\'us.', 'Pick up all rares: wear them or disenchant them into Regal shards. Of the magic items take only what you need: jewellery, boots, two-hand swords and flasks.'), sources: [LEVEL] },
+  { from: 28, to: 38, text: T('Regal ir Exalted Orb\'us vėl kaupk 33 lygio ginklui (Flourished Longsword). Lesser Essence\'ai tam lygiui jau per silpni – naudok paprastus.', 'Save Regal and Exalted Orbs again for a level 33 weapon (Flourished Longsword). Lesser Essences are too weak by then, use the normal ones.'), sources: [WCRAFT, CCWEAP, DB2H] },
   { from: 30, to: 45, text: T('Act 3 turi tris paslėptus pardavėjus: Gwendolyn (šarvai, Jungle Ruins), Sebastian (ginklai, Infested Barrens) ir Cauldron Keeper (papuošalai, Apex of Filth). Aplankyk po kiekvieno lygio.', 'Act 3 has three hidden vendors: Gwendolyn (armour, Jungle Ruins), Sebastian (weapons, Infested Barrens) and the Cauldron Keeper (jewellery, Apex of Filth). Visit them after each level.'), sources: [SEC3, CC3, LEVEL] },
   { from: 33, to: 45, text: T('Antroje Act 3 pusėje daug bosų degina. Prieš Ignagduk, Mektul ir Ketzuli susitvarkyk Fire Resistance: Ruby Ring, Ruby Charm arba Desert Rune šarvuose.', 'Many bosses in the second half of Act 3 deal fire damage. Fix your Fire Resistance before Ignagduk, Mektul and Ketzuli: a Ruby Ring, a Ruby Charm or Desert Runes in armour.'), sources: [CC3, LEVEL, WALK] },
 ];

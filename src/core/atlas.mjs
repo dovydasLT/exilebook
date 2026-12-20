@@ -3,6 +3,7 @@
 // nobody has walked yet – those are random, and showing one would be cheating.
 
 const CONFIDENCE = { confirmed: 3, single: 1, old: -4 };
+const SEEN = 8;
 const ENDGAME_LEVEL = 65;
 const LEVELS_AHEAD = 2; // how far above the character a zone may be
 
@@ -91,9 +92,10 @@ export function whereToGo(data, character, areaCode) {
     if (!zone || zone.town || zone.act > act || zone.level > character.level + LEVELS_AHEAD) continue;
     const way = wayTo(world, areaCode, s.zone, visited);
     if (!way) continue;
+    const been = s.once && !s.reward && visited.includes(s.zone); // walked through already: most likely picked up, only not ticked
     const steps = way.walk.length + (way.waypoint ? 1 : 0);
-    const score = s.good * 10 + (CONFIDENCE[s.confidence] ?? 0) + (s.once ? 3 : 0) - steps * 2 - Math.max(0, character.level - zone.level) * 0.4;
-    elsewhere.push({ spot: s, way, steps, score });
+    const score = s.good * 10 + (CONFIDENCE[s.confidence] ?? 0) + (s.once ? 3 : 0) - (been ? SEEN : 0) - steps * 2 - Math.max(0, character.level - zone.level) * 0.4;
+    elsewhere.push({ spot: s, way, steps, score, been: s.once && visited.includes(s.zone) });
   }
   elsewhere.sort((a, b) => b.score - a.score || a.spot.id.localeCompare(b.spot.id));
   const farm = elsewhere.filter((e) => !e.spot.once);

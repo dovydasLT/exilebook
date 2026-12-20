@@ -93,3 +93,9 @@ test('league battles off the map are listed for the level, and lead from 65 on',
   const high = whereToGo(d, me({ level: 70 }), null);
   assert.deepEqual([high.target.spot.id, high.target.way], ['maps', null]);
 });
+
+test('loot in a zone already walked through gives way to loot in a new one', () => {
+  const r = whereToGo(data([spot('old', 'c'), spot('new', 'd')]), me(), 'b');
+  assert.equal(r.target.spot.id, 'new');
+  assert.equal(r.more[0].been, true);
+});
