@@ -1,0 +1,1253 @@
+{
+  "id": "monk-decay",
+  "name": "Decay Detonation – Acolyte of Chayula",
+  "class": "Monk",
+  "ascendancy": "Acolyte of Chayula",
+  "checkedOn": "2026-12-20",
+  "revision": 1,
+  "style": "boss",
+  "ratings": {
+    "boss": 5,
+    "clear": 4,
+    "safety": 3,
+    "ease": 2,
+    "budget": 3
+  },
+  "bossNote": {
+    "lt": "Kiekvienas pataikymas palieka Decay, o Dreamer's Wrath jį visą susprogdina vienu kartu. Jungroan sako, kad jo brangi versija vienu sprogimu nuima net šešių žaidėjų bosus, Moxsy – kad bosai krenta nuo vienos detonacijos. Tai pačių autorių teiginiai, nepriklausomai išmatuoto laiko neradau.",
+    "en": "Every hit leaves Decay, and Dreamer's Wrath blows all of it up at once. Jungroan says his expensive version one-shots even six-player bosses, and Moxsy says bosses fall to a single detonation. These are the authors' own claims; I found no independent kill times."
+  },
+  "summary": {
+    "lt": "Apmėtai bosą peiliais, prikaupi Decay ir viską susprogdini vienu mygtuku. Svarbu ne durklo žala, o kiek kartų pataikai, todėl pradėti gali pigiai. Build'as atsiveria po pirmo ascendancy, o tikra jėga ateina 22 lygyje su Whirling Blades.",
+    "en": "You pelt the boss with knives, stack Decay and blow it all up with one button. What counts is how often you hit, not how hard the dagger hits, so starting is cheap. The build opens up after the first ascendancy, and the real power comes at level 22 with Whirling Blades."
+  },
+  "playstyle": [
+    {
+      "lt": "Iki pirmo bandymo: Shroud, tada Viper Strike iš Stealth. Bosams pridėk Ethereal Knives.",
+      "en": "Before the first trial: Shroud, then Viper Strike from Stealth. Add Ethereal Knives for bosses."
+    },
+    {
+      "lt": "Po bandymo: Shroud ir Whirling Blades per būrį. Pirmas miręs priešas susprogdina kitus.",
+      "en": "After the trial: Shroud, then Whirling Blades through the pack. The first enemy to die blows up the rest."
+    },
+    {
+      "lt": "Priešas tvirtesnis? Kelis kartus Whirling Blades ir Dreamer's Wrath – tai Herald of Chayula mygtukas.",
+      "en": "A tougher enemy? A few Whirling Blades, then Dreamer's Wrath: that is the button of Herald of Chayula."
+    },
+    {
+      "lt": "Bosai: Despair → War Banner → Eclipse, kai pilna Glory → Whirling Blades → Dreamer's Wrath.",
+      "en": "Bosses: Despair → War Banner → Eclipse when Glory is full → Whirling Blades → Dreamer's Wrath."
+    },
+    {
+      "lt": "Jei Eclipse dar neužpildytas, pirma kelis kartus mesk Ethereal Knives.",
+      "en": "If Eclipse is not charged yet, throw Ethereal Knives a few times first."
+    },
+    {
+      "lt": "Susprogdinai per anksti? Nieko baisaus, kaupk iš naujo.",
+      "en": "Detonated too early? No harm done, stack it again."
+    }
+  ],
+  "weakPoints": [
+    {
+      "lt": "Daug mygtukų: boso rotacijoje jų penki ar šeši.",
+      "en": "Many buttons: the boss rotation has five or six."
+    },
+    {
+      "lt": "Trapus, kol neturi Energy Shield. Apostle of Decay dar atima 10% life ir 10% Energy Shield.",
+      "en": "Fragile until you have Energy Shield. Apostle of Decay also takes 10% of your life and 10% of your Energy Shield."
+    },
+    {
+      "lt": "Iki pirmo ascendancy tai paprastas durklų build'as, Decay dar nėra.",
+      "en": "Until the first ascendancy this is a plain dagger build with no Decay."
+    },
+    {
+      "lt": "Autorių įrašuose – brangūs daiktai: Jungroan turi Mageblood, Moxsy – Winter's Bite ir Benevolence. Pigi versija bosų vienu sprogimu iškart nenuims.",
+      "en": "The authors' videos use expensive items: Jungroan has Mageblood, Moxsy has Winter's Bite and Benevolence. A cheap version will not one-shot bosses right away."
+    },
+    {
+      "lt": "Archon of Chayula atsirakina tik endgame, pabaigus Breach užduotį.",
+      "en": "Archon of Chayula only unlocks in the endgame, after the Breach questline."
+    },
+    {
+      "lt": "Chaos Inoculation neimk per anksti. Moxsy perėjo turėdamas apie 4000 Energy Shield, ramiai jautėsi nuo 5500.",
+      "en": "Do not take Chaos Inoculation too early. Moxsy switched at about 4,000 Energy Shield and felt safe from 5,500."
+    }
+  ],
+  "credits": [
+    {
+      "who": "Jungroan",
+      "what": {
+        "lt": "Acolyte of Decay endgame: gem'ai, medis, boso rotacija",
+        "en": "Acolyte of Decay endgame: gems, tree, boss rotation"
+      },
+      "url": "https://mobalytics.gg/poe-2/builds/acolyte-of-decay-whirling-blades"
+    },
+    {
+      "who": "Moxsy (KamiLabs)",
+      "what": {
+        "lt": "kampanija, perėjimas prie Decay, Herald of Chayula support'ai",
+        "en": "campaign, the switch to Decay, Herald of Chayula supports"
+      },
+      "url": "https://kami-labs.fr/en/path-of-exile-2/builds-path-of-exile-2/build-moine-decay-stacking-chayula-saison-1-0/"
+    },
+    {
+      "who": "Jungroan (KamiLabs)",
+      "what": {
+        "lt": "Wildfire Crit versija, jos kaina ir teiginiai apie bosus",
+        "en": "the Wildfire Crit version, its cost and boss claims"
+      },
+      "url": "https://kami-labs.fr/en/path-of-exile-2/builds-path-of-exile-2/build-moine-acolyte-of-decay-saison-1-0/"
+    },
+    {
+      "who": "CaptainLance9",
+      "what": {
+        "lt": "kampanija su durklais žaidžiant Monk, Archon of Chayula užduotis",
+        "en": "the campaign with daggers as a Monk, the Archon of Chayula quest"
+      },
+      "url": "https://mobalytics.gg/poe-2/builds/chaos-dagger-chayula-shade-master"
+    },
+    {
+      "who": "ARPG Meta",
+      "what": {
+        "lt": "Acolyte of Chayula vieta tarp 1.0 build'ų",
+        "en": "where Acolyte of Chayula stands among 1.0 builds"
+      },
+      "url": "https://arpgmeta.com/poe-2-builds-tier-list"
+    },
+    {
+      "who": "poe.ninja",
+      "what": {
+        "lt": "kiek žmonių žaidžia šią ascendancy (apie 14%)",
+        "en": "how many people play this ascendancy (about 14%)"
+      },
+      "url": "https://poe.ninja/poe2/builds"
+    }
+  ],
+  "sourceNote": {
+    "lt": "Decay skaičiai – iš žaidimo duomenų: 20 lygio Herald of Chayula duoda 108 Decay už pataikymą, o sprogimas daro 1 žalos už kiekvieną Decay. Su šito medžio Decay taškais išeina apie 318 už pataikymą. Bosams pakeičiau Herald of Chayula support'us: kai sąlygos tenkinamos, mano rinkinys duoda ×3,4, Moxsy – ×2,8, ir nereikia Lineage gem'o. Ignite dalį išėmiau, nes jai reikia Blackflame. Žaidime build'as netikrintas.",
+    "en": "The Decay numbers come from the game data: Herald of Chayula at level 20 gives 108 Decay per hit, and the explosion deals 1 damage per Decay. With the Decay points in this tree that is about 318 per hit. I changed the Herald of Chayula supports for bosses: when the conditions are met my set gives ×3.4 against ×2.8 for Moxsy's, and it needs no Lineage gem. I left out the Ignite part because it needs Blackflame. The build has not been tested in game."
+  },
+  "ascendancySteps": [
+    {
+      "node": "Herald of the Dreamer",
+      "choice": "",
+      "when": {
+        "lt": "Trial of the Sekhemas, Act 2",
+        "en": "Trial of the Sekhemas, Act 2"
+      },
+      "why": {
+        "lt": "Duoda Herald of Chayula. Nuo čia prasideda tikras build'as.",
+        "en": "Grants Herald of Chayula. The real build starts here."
+      }
+    },
+    {
+      "node": "Waking Dream",
+      "choice": "",
+      "when": {
+        "lt": "Trial of Chaos, Act 3",
+        "en": "Trial of Chaos, Act 3"
+      },
+      "why": {
+        "lt": "Into the Breach: aplink tave atsiranda liepsnos. Violetinės duoda papildomos Chaos žalos.",
+        "en": "Into the Breach: flames appear around you. The purple ones give extra Chaos damage."
+      }
+    },
+    {
+      "node": "Lucid Dreaming",
+      "choice": {
+        "lt": "Choice of Power: tik violetinės liepsnos",
+        "en": "Choice of Power: purple flames only"
+      },
+      "when": {
+        "lt": "Bandymas po kampanijos",
+        "en": "A trial after the campaign"
+      },
+      "why": {
+        "lt": "Liepsnos 50% stipresnės ir pasiimamos iš toliau.",
+        "en": "The flames are 50% stronger and you pick them up from further away."
+      }
+    },
+    {
+      "node": "Archon of Chayula",
+      "choice": "",
+      "when": {
+        "lt": "Bandymas po kampanijos, kai pabaigta Breach užduotis",
+        "en": "A trial after the campaign, once the Breach questline is done"
+      },
+      "why": {
+        "lt": "20% daugiau Chaos žalos ir viesulai, kurie patys uždeda Decay.",
+        "en": "20% more Chaos damage and tornadoes that apply Decay on their own."
+      }
+    }
+  ],
+  "attributeRule": {
+    "lt": "Attribute taškuose imk Intelligence, o Dexterity – kiek prašo durklai. Strength tik tiek, kiek trūksta support'ams. (Mano išvada iš gem'ų reikalavimų.)",
+    "en": "Take Intelligence on attribute points, and Dexterity as much as daggers ask for. Strength only for supports you cannot socket. (My conclusion from the gem requirements.)"
+  },
+  "rewardChoices": {
+    "a2-relic-altar": 1,
+    "a3-venom-draught": 0,
+    "a4-tribal-medicine": 0,
+    "a4-tawhoa": 1,
+    "a4-tasalio": 1,
+    "a4-ngamahu": 1,
+    "a4-goddess-of-justice": 1
+  },
+  "areaNotes": {
+    "G1_12": {
+      "lt": "The King in the Mists: +30 Spirit. Įsijunk Jagged Edge.",
+      "en": "The King in the Mists: +30 Spirit. Turn on Jagged Edge."
+    },
+    "G2_2": {
+      "lt": "Balbala čia duoda Barya. Trial of the Sekhemas šitam build'ui svarbiausias: be jo nėra Decay.",
+      "en": "Balbala gives a Barya here. The Trial of the Sekhemas matters most for this build: no trial, no Decay."
+    },
+    "G2_13": {
+      "lt": "Pirmas ascendancy: Chaos Damage → Herald of the Dreamer. Iškart įsijunk Herald of Chayula.",
+      "en": "First ascendancy: Chaos Damage → Herald of the Dreamer. Turn on Herald of Chayula right away."
+    },
+    "G3_5": {
+      "lt": "Xyclucian duoda Ultimatum – su juo eisi į Trial of Chaos.",
+      "en": "Xyclucian drops an Ultimatum. It opens the Trial of Chaos."
+    },
+    "G3_7": {
+      "lt": "Ignagduk: +30 Spirit. Įsijunk Ghost Dance.",
+      "en": "Ignagduk: +30 Spirit. Turn on Ghost Dance."
+    },
+    "G3_10": {
+      "lt": "Antras ascendancy: Skill Speed → Waking Dream.",
+      "en": "Second ascendancy: Skill Speed → Waking Dream."
+    },
+    "G5_8_2": {
+      "lt": "The Blighted: +40 Spirit. Įsijunk Convalescence.",
+      "en": "The Blighted: +40 Spirit. Turn on Convalescence."
+    }
+  },
+  "stages": [
+    {
+      "fromLevel": 1,
+      "toLevel": 13,
+      "title": {
+        "lt": "Act 1: durklai ir Stealth",
+        "en": "Act 1: daggers and Stealth"
+      },
+      "skills": [
+        {
+          "gem": "Viper Strike",
+          "supports": [
+            "Lightning Attunement",
+            "Innervate"
+          ],
+          "note": {
+            "lt": "Pagrindinis smūgis. Iš Stealth nušoki prie taikinio.",
+            "en": "Your main hit. From Stealth you dash to the target."
+          }
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Conceal",
+            "Volatile Shades"
+          ],
+          "note": {
+            "lt": "Judėjimas ir Stealth.",
+            "en": "Movement and Stealth."
+          }
+        },
+        {
+          "gem": "Ethereal Knives",
+          "supports": [
+            "Rapid Attacks I",
+            "Retreat I"
+          ],
+          "note": {
+            "lt": "Bosams, iš Stealth.",
+            "en": "For bosses, from Stealth."
+          }
+        },
+        {
+          "gem": "Blade of Night",
+          "supports": [
+            "Magnified Area I",
+            "Lightning Attunement"
+          ],
+          "note": {
+            "lt": "Būriams, iš Stealth.",
+            "en": "For packs, from Stealth."
+          },
+          "fromLevel": 6
+        },
+        {
+          "gem": "Jagged Edge",
+          "supports": [
+            "Prolonged Duration I"
+          ],
+          "note": {
+            "lt": "Nuolatinis, 30 Spirit iš Freythorn.",
+            "en": "Persistent, 30 Spirit from Freythorn."
+          },
+          "fromLevel": 11
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Durklai",
+            "en": "Daggers"
+          },
+          "want": {
+            "lt": "Du durklai su pridėtine žala",
+            "en": "Two daggers with added damage"
+          },
+          "note": {
+            "lt": "Monk durklų pradžioje negauna: pirk iš prekeivio arba atsinešk iš Shadow per stash.",
+            "en": "A Monk does not start with daggers: buy them or bring them from a Shadow through the stash."
+          },
+          "item": "Dagger"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai",
+            "en": "Rings"
+          },
+          "want": {
+            "lt": "Pridėtinė žala atakoms",
+            "en": "Added damage to attacks"
+          },
+          "note": "",
+          "item": "Ring"
+        },
+        {
+          "slot": {
+            "lt": "Batai",
+            "en": "Boots"
+          },
+          "want": {
+            "lt": "Movement Speed",
+            "en": "Movement Speed"
+          },
+          "note": "",
+          "item": "Boots:dex_int"
+        }
+      ],
+      "notes": {
+        "lt": "Čia durklo žala dar svarbi, nes Decay neturi.",
+        "en": "Dagger damage still matters here because you have no Decay yet."
+      }
+    },
+    {
+      "fromLevel": 14,
+      "toLevel": 30,
+      "title": {
+        "lt": "Act 2: pirmas ascendancy ir Decay",
+        "en": "Act 2: first ascendancy and Decay"
+      },
+      "skills": [
+        {
+          "gem": "Ethereal Knives",
+          "supports": [
+            "Rapid Attacks I",
+            "Ricochet I"
+          ],
+          "note": {
+            "lt": "Po ascendancy krauk Decay su juo, kol gausi Whirling Blades.",
+            "en": "After the ascendancy stack Decay with this until you get Whirling Blades."
+          }
+        },
+        {
+          "gem": "Viper Strike",
+          "supports": [
+            "Lightning Attunement",
+            "Innervate"
+          ],
+          "note": {
+            "lt": "Kol neturi Herald of Chayula.",
+            "en": "Until you have Herald of Chayula."
+          }
+        },
+        {
+          "gem": "Herald of Chayula",
+          "supports": [
+            "Deadly Herald",
+            "Magnified Area I"
+          ],
+          "note": {
+            "lt": "Iš Herald of the Dreamer. Jo mygtukas Dreamer's Wrath susprogdina Decay.",
+            "en": "From Herald of the Dreamer. Its button, Dreamer's Wrath, detonates the Decay."
+          },
+          "fromLevel": 22
+        },
+        {
+          "gem": "Whirling Blades",
+          "supports": [
+            "Rapid Attacks I",
+            "Ricochet I",
+            "Chain I"
+          ],
+          "note": {
+            "lt": "Nuo 22 lygio pagrindinis. Su dviem durklais išmeta 27 peilius.",
+            "en": "Your main skill from level 22. With two daggers it throws 27 knives."
+          },
+          "fromLevel": 22
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Conceal",
+            "Volatile Shades"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Jagged Edge",
+          "supports": [
+            "Prolonged Duration I"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Durklai",
+            "en": "Daggers"
+          },
+          "want": {
+            "lt": "Attack Speed ir + Level of all Attack Skills",
+            "en": "Attack Speed and + Level of all Attack Skills"
+          },
+          "note": {
+            "lt": "Po ascendancy paties durklo žala beveik nebesvarbi.",
+            "en": "After the ascendancy the damage on the dagger hardly matters."
+          },
+          "item": "Dagger"
+        },
+        {
+          "slot": {
+            "lt": "Pirštinės",
+            "en": "Gloves"
+          },
+          "want": {
+            "lt": "Attack Speed, life",
+            "en": "Attack Speed, life"
+          },
+          "note": "",
+          "item": "Gloves:dex_int"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai",
+            "en": "Body armour"
+          },
+          "want": {
+            "lt": "Life ir atsparumai",
+            "en": "Life and resistances"
+          },
+          "note": "",
+          "item": "Body Armour:dex_int"
+        }
+      ],
+      "notes": {
+        "lt": "Whirling Blades tau duoda pataikymus, ne žalą. Nedėk į jį support'ų, kurie tik didina žalą.",
+        "en": "Whirling Blades gives you hits, not damage. Do not put supports on it that only raise damage."
+      }
+    },
+    {
+      "fromLevel": 31,
+      "toLevel": 51,
+      "title": {
+        "lt": "Act 3–5: Despair ir liepsnos",
+        "en": "Act 3–5: Despair and flames"
+      },
+      "skills": [
+        {
+          "gem": "Whirling Blades",
+          "supports": [
+            "Rapid Attacks II",
+            "Ricochet II",
+            "Chain II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Herald of Chayula",
+          "supports": [
+            "Deadly Herald",
+            "Close Combat II",
+            "Magnified Area II"
+          ],
+          "note": {
+            "lt": "Nuo 1.0.0c Close Combat II turėtų veikti ir šitą sprogimą.",
+            "en": "Since 1.0.0c Close Combat II should work on this explosion too."
+          }
+        },
+        {
+          "gem": "Despair",
+          "supports": [
+            "Heightened Curse",
+            "Prolonged Duration II"
+          ],
+          "note": {
+            "lt": "Prieš bosą: mažina jo Chaos Resistance.",
+            "en": "Before a boss: lowers its Chaos Resistance."
+          }
+        },
+        {
+          "gem": "Ethereal Knives",
+          "supports": [
+            "Rapid Attacks II",
+            "Ricochet II"
+          ],
+          "note": {
+            "lt": "Kai bosas toli.",
+            "en": "When the boss is far away."
+          }
+        },
+        {
+          "gem": "Whispers of the Damned",
+          "supports": [
+            "Tireless",
+            "Echoing Cry"
+          ],
+          "note": {
+            "lt": "Prieš didelį būrį. Stealth nenutraukia.",
+            "en": "Before a big pack. Does not break Stealth."
+          }
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Conceal",
+            "Cooldown Recovery I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Jagged Edge",
+          "supports": [
+            "Prolonged Duration I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Ghost Dance",
+          "supports": [
+            "Cooldown Recovery I"
+          ],
+          "note": {
+            "lt": "30 Spirit po The Azak Bog. Grąžina Energy Shield.",
+            "en": "30 Spirit after The Azak Bog. Brings Energy Shield back."
+          },
+          "fromLevel": 36
+        },
+        {
+          "gem": "Into the Breach",
+          "supports": [
+            "Harmonic Remnants I",
+            "Abundant Remnants I"
+          ],
+          "note": {
+            "lt": "Iš antro ascendancy. Rink violetines liepsnas.",
+            "en": "From the second ascendancy. Pick up the purple flames."
+          },
+          "fromLevel": 38
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Durklai",
+            "en": "Daggers"
+          },
+          "want": {
+            "lt": "Attack Speed, + Level of all Attack Skills",
+            "en": "Attack Speed, + Level of all Attack Skills"
+          },
+          "note": "",
+          "item": "Dagger"
+        },
+        {
+          "slot": {
+            "lt": "Šalmas, šarvai, batai",
+            "en": "Helmet, body armour, boots"
+          },
+          "want": {
+            "lt": "Evasion/Energy Shield bazės su life ir atsparumais",
+            "en": "Evasion/Energy Shield bases with life and resistances"
+          },
+          "note": "",
+          "item": "Helmet:dex_int,Body Armour:dex_int,Boots:dex_int"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas",
+            "en": "Amulet"
+          },
+          "want": {
+            "lt": "Skill'ų lygiai, Energy Shield",
+            "en": "Skill levels, Energy Shield"
+          },
+          "note": "",
+          "item": "Amulet"
+        },
+        {
+          "slot": {
+            "lt": "Žiedas",
+            "en": "Ring"
+          },
+          "want": {
+            "lt": "Mana leech",
+            "en": "Mana leech"
+          },
+          "note": {
+            "lt": "Whirling Blades suryja daug manos.",
+            "en": "Whirling Blades eats a lot of mana."
+          },
+          "item": "Ring"
+        }
+      ],
+      "notes": {
+        "lt": "Herald of Chayula lygis labai svarbus: 11 lygyje – 34 Decay už pataikymą, 20 lygyje – 108.",
+        "en": "The level of Herald of Chayula matters a lot: 34 Decay per hit at level 11, 108 at level 20."
+      }
+    },
+    {
+      "fromLevel": 52,
+      "toLevel": 72,
+      "title": {
+        "lt": "Act 6 ir pirmi žemėlapiai: Eclipse",
+        "en": "Act 6 and first maps: Eclipse"
+      },
+      "skills": [
+        {
+          "gem": "Whirling Blades",
+          "supports": [
+            "Rapid Attacks II",
+            "Ricochet II",
+            "Chain III",
+            "Fork"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Herald of Chayula",
+          "supports": [
+            "Deadly Herald",
+            "Close Combat II",
+            "Execute III",
+            "Magnified Area II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Eclipse",
+          "supports": [
+            "Glorious Carnage",
+            "Mobility",
+            "Rapid Casting II"
+          ],
+          "note": {
+            "lt": "Kol veikia, kiekviena ataka skaitosi iš Stealth, o Whirling Blades meta daug daugiau peilių.",
+            "en": "While it lasts every attack counts as made from Stealth, and Whirling Blades throws far more knives."
+          }
+        },
+        {
+          "gem": "Despair",
+          "supports": [
+            "Heightened Curse",
+            "Prolonged Duration II",
+            "Expand"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "War Banner",
+          "supports": [
+            "Prolonged Duration II"
+          ],
+          "note": {
+            "lt": "30 Spirit vietoj Jagged Edge. Statyk prieš bosą.",
+            "en": "30 Spirit, replaces Jagged Edge. Place it before a boss."
+          }
+        },
+        {
+          "gem": "Into the Breach",
+          "supports": [
+            "Harmonic Remnants II",
+            "Abundant Remnants II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Ethereal Knives",
+          "supports": [
+            "Rapid Attacks II",
+            "Ricochet II",
+            "Chain III"
+          ],
+          "note": {
+            "lt": "Padeda greičiau užpildyti Eclipse.",
+            "en": "Helps to charge Eclipse faster."
+          }
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Conceal",
+            "Cooldown Recovery II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Ghost Dance",
+          "supports": [
+            "Cooldown Recovery II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Convalescence",
+          "supports": [
+            "Cooldown Recovery II"
+          ],
+          "note": {
+            "lt": "30 Spirit po Act 5. Spausk, kai baigiasi Energy Shield.",
+            "en": "30 Spirit after Act 5. Press it when Energy Shield runs low."
+          },
+          "fromLevel": 58
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Durklai",
+            "en": "Daggers"
+          },
+          "want": {
+            "lt": "Attack Speed, + Level of all Attack Skills, Critical Hit Chance",
+            "en": "Attack Speed, + Level of all Attack Skills, Critical Hit Chance"
+          },
+          "note": "",
+          "item": "Dagger"
+        },
+        {
+          "slot": {
+            "lt": "Šalmas, šarvai, batai",
+            "en": "Helmet, body armour, boots"
+          },
+          "want": {
+            "lt": "Energy Shield ir 75% Fire, Cold, Lightning",
+            "en": "Energy Shield and 75% Fire, Cold, Lightning"
+          },
+          "note": "",
+          "item": "Helmet:dex_int,Body Armour:int,Boots:dex_int"
+        },
+        {
+          "slot": {
+            "lt": "Diržas",
+            "en": "Belt"
+          },
+          "want": {
+            "lt": "Shavronne's Satchel",
+            "en": "Shavronne's Satchel"
+          },
+          "note": {
+            "lt": "Moxsy jį nešioja, kol build'as dar trapus.",
+            "en": "Moxsy wears it while the build is still fragile."
+          },
+          "item": "Belt"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai",
+            "en": "Rings"
+          },
+          "want": {
+            "lt": "Mana leech, Chaos Damage, atsparumai",
+            "en": "Mana leech, Chaos Damage, resistances"
+          },
+          "note": "",
+          "item": "Ring"
+        }
+      ],
+      "notes": {
+        "lt": "War Banner, Ghost Dance ir Convalescence kartu ima 90 Spirit.",
+        "en": "War Banner, Ghost Dance and Convalescence take 90 Spirit together."
+      }
+    },
+    {
+      "fromLevel": 73,
+      "toLevel": 100,
+      "title": {
+        "lt": "Žemėlapiai: viena detonacija",
+        "en": "Maps: one detonation"
+      },
+      "skills": [
+        {
+          "gem": "Whirling Blades",
+          "supports": [
+            "Rapid Attacks II",
+            "Ricochet II",
+            "Chain III",
+            "Fork",
+            "Living Lightning II"
+          ],
+          "note": {
+            "lt": "Living Lightning II prideda pataikymų, bet reikia Lightning žalos ant žiedo ar pirštinių.",
+            "en": "Living Lightning II adds hits, but you need Lightning damage on a ring or gloves."
+          }
+        },
+        {
+          "gem": "Herald of Chayula",
+          "supports": [
+            "Deadly Herald",
+            "Close Combat II",
+            "Execute III",
+            "Deliberation",
+            "Concentrated Area"
+          ],
+          "note": {
+            "lt": "Rinkinys bosams. Žemėlapiuose vietoj Concentrated Area dėk Magnified Area II, kad sprogimai pasiektų kitus.",
+            "en": "The boss set. In maps use Magnified Area II instead of Concentrated Area so the explosions reach others."
+          }
+        },
+        {
+          "gem": "Eclipse",
+          "supports": [
+            "Glorious Carnage",
+            "Mobility",
+            "Rapid Casting II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Archon of Chayula",
+          "supports": [
+            "Magnified Area II",
+            "Prolonged Duration II",
+            "Execute III"
+          ],
+          "note": {
+            "lt": "Po ketvirto ascendancy.",
+            "en": "After the fourth ascendancy."
+          },
+          "fromLevel": 78
+        },
+        {
+          "gem": "Despair",
+          "supports": [
+            "Heightened Curse",
+            "Prolonged Duration II",
+            "Expand"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "War Banner",
+          "supports": [
+            "Prolonged Duration II",
+            "Reprieve"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Into the Breach",
+          "supports": [
+            "Harmonic Remnants II",
+            "Abundant Remnants II",
+            "Remnant Resonance"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Ethereal Knives",
+          "supports": [
+            "Rapid Attacks II",
+            "Ricochet II",
+            "Chain III",
+            "Living Lightning II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Conceal",
+            "Cooldown Recovery II",
+            "Reprieve"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Ghost Dance",
+          "supports": [
+            "Cooldown Recovery II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Convalescence",
+          "supports": [
+            "Cooldown Recovery II"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Durklai",
+            "en": "Daggers"
+          },
+          "want": {
+            "lt": "Attack Speed, + Level of all Attack Skills, Critical Hit Chance",
+            "en": "Attack Speed, + Level of all Attack Skills, Critical Hit Chance"
+          },
+          "note": {
+            "lt": "Moxsy pirmą durklą keičia į Winter's Bite: jis užšaldo bosą.",
+            "en": "Moxsy swaps the first dagger for Winter's Bite: it freezes the boss."
+          },
+          "item": "Dagger"
+        },
+        {
+          "slot": {
+            "lt": "Šalmas, šarvai, batai",
+            "en": "Helmet, body armour, boots"
+          },
+          "want": {
+            "lt": "Kuo daugiau Energy Shield, atsparumai",
+            "en": "As much Energy Shield as possible, resistances"
+          },
+          "note": "",
+          "item": "Helmet:dex_int,Body Armour:int,Boots:dex_int"
+        },
+        {
+          "slot": {
+            "lt": "Pirštinės",
+            "en": "Gloves"
+          },
+          "want": {
+            "lt": "Attack Speed, Critical Hit Chance, Lightning žala",
+            "en": "Attack Speed, Critical Hit Chance, Lightning damage"
+          },
+          "note": "",
+          "item": "Gloves:dex_int"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas",
+            "en": "Amulet"
+          },
+          "want": {
+            "lt": "Maximum Energy Shield, „Gain Darkness on Hit with Chaos Skills\"",
+            "en": "Maximum Energy Shield, \"Gain Darkness on Hit with Chaos Skills\""
+          },
+          "note": {
+            "lt": "Darkness greičiau užpildo Eclipse.",
+            "en": "Darkness charges Eclipse faster."
+          },
+          "item": "Amulet"
+        },
+        {
+          "slot": {
+            "lt": "Diržas",
+            "en": "Belt"
+          },
+          "want": {
+            "lt": "Coward's Legacy",
+            "en": "Coward's Legacy"
+          },
+          "note": {
+            "lt": "Laiko tave Low Life, todėl Execute III veikia visada. Tik kai jau esi tvirtas.",
+            "en": "Keeps you on Low Life, so Execute III always works. Only once you are sturdy."
+          },
+          "item": "Belt"
+        }
+      ],
+      "notes": {
+        "lt": "Tolesnis žingsnis – Jungroan Ignite versija su Blackflame. Ji brangi ir prašo kito medžio.",
+        "en": "The next step is Jungroan's Ignite version with Blackflame. It is expensive and needs a different tree."
+      }
+    }
+  ],
+  "gameVersion": "1.0.0",
+  "tested": false,
+  "passives": [
+    "10364",
+    "42857",
+    "7576",
+    "33866",
+    "49220",
+    "14725",
+    "34233",
+    "21336",
+    "62984",
+    "15975",
+    "48198",
+    "32545",
+    "61196",
+    "56045",
+    "11604",
+    "17088",
+    "42750",
+    "37691",
+    "56453",
+    "16387",
+    "51741",
+    "57821",
+    "31765",
+    "59538",
+    "47976",
+    "14446",
+    "53756",
+    "21377",
+    "45922",
+    "2226",
+    "61403",
+    "48736",
+    "3251",
+    "10131",
+    "46554",
+    "62677",
+    "59362",
+    "29009",
+    "5314",
+    "14543",
+    "49512",
+    "15885",
+    "11679",
+    "8480",
+    "3437",
+    "46643",
+    "58329",
+    "31950",
+    "8569",
+    "47177",
+    "42064",
+    "56176",
+    "33104",
+    "14799",
+    "722",
+    "3419",
+    "20429",
+    "28797",
+    "632",
+    "56366",
+    "35755",
+    "54058",
+    "62001",
+    "42999",
+    "4925",
+    "19779",
+    "63891",
+    "63074",
+    "50755",
+    "39567",
+    "11672",
+    "48030",
+    "62436",
+    "3215",
+    "23046",
+    "36290",
+    "21227",
+    "52971",
+    "17367",
+    "53941",
+    "39037",
+    "517",
+    "9642",
+    "14666",
+    "2254",
+    "4748",
+    "17973",
+    "19355",
+    "62230",
+    "50635",
+    "25971",
+    "22613",
+    "32399",
+    "40166",
+    "56349",
+    "10382",
+    "4059",
+    "18744",
+    "60324",
+    "1506",
+    "39987",
+    "18913",
+    "12419",
+    "56063"
+  ],
+  "ascendancyPassives": [
+    "32771",
+    "34817",
+    "1347",
+    "50098",
+    "11771",
+    "52395",
+    "60251",
+    "34567"
+  ],
+  "passiveMilestones": [
+    {
+      "points": 5,
+      "id": "49220",
+      "name": "Flow Like Water"
+    },
+    {
+      "points": 7,
+      "id": "34233",
+      "name": "Flow State"
+    },
+    {
+      "points": 9,
+      "id": "62984",
+      "name": "Mindful Awareness"
+    },
+    {
+      "points": 11,
+      "id": "48198",
+      "name": "Step Like Mist"
+    },
+    {
+      "points": 19,
+      "id": "56453",
+      "name": "Killer Instinct"
+    },
+    {
+      "points": 27,
+      "id": "53756",
+      "name": "Decay"
+    },
+    {
+      "points": 28,
+      "id": "21377",
+      "name": "Decay"
+    },
+    {
+      "points": 29,
+      "id": "45922",
+      "name": "Decay"
+    },
+    {
+      "points": 30,
+      "id": "2226",
+      "name": "Apostle of Decay"
+    },
+    {
+      "points": 44,
+      "id": "8480",
+      "name": "Decay"
+    },
+    {
+      "points": 45,
+      "id": "3437",
+      "name": "Decay"
+    },
+    {
+      "points": 46,
+      "id": "46643",
+      "name": "Decay"
+    },
+    {
+      "points": 51,
+      "id": "42064",
+      "name": "Decay"
+    },
+    {
+      "points": 52,
+      "id": "56176",
+      "name": "Decay"
+    },
+    {
+      "points": 53,
+      "id": "33104",
+      "name": "Decay"
+    },
+    {
+      "points": 54,
+      "id": "14799",
+      "name": "Necrolyte"
+    },
+    {
+      "points": 60,
+      "id": "56366",
+      "name": "Perandus Heirloom"
+    },
+    {
+      "points": 63,
+      "id": "62001",
+      "name": "Sharpened Storm"
+    },
+    {
+      "points": 68,
+      "id": "63074",
+      "name": "Dark Entries"
+    },
+    {
+      "points": 70,
+      "id": "39567",
+      "name": "Ingenuity"
+    },
+    {
+      "points": 74,
+      "id": "3215",
+      "name": "Melding"
+    },
+    {
+      "points": 78,
+      "id": "52971",
+      "name": "The Soul Meridian"
+    },
+    {
+      "points": 80,
+      "id": "53941",
+      "name": "Shimmering"
+    },
+    {
+      "points": 83,
+      "id": "9642",
+      "name": "Dampening Shield"
+    },
+    {
+      "points": 85,
+      "id": "2254",
+      "name": "Pure Energy"
+    },
+    {
+      "points": 87,
+      "id": "17973",
+      "name": "Rapid Recharge"
+    },
+    {
+      "points": 89,
+      "id": "62230",
+      "name": "Patient Barrier"
+    },
+    {
+      "points": 91,
+      "id": "25971",
+      "name": "Tenfold Attacks"
+    },
+    {
+      "points": 94,
+      "id": "40166",
+      "name": "Deep Trance"
+    },
+    {
+      "points": 95,
+      "id": "56349",
+      "name": "Chaos Inoculation"
+    },
+    {
+      "points": 100,
+      "id": "1506",
+      "name": "Remnant Attraction"
+    },
+    {
+      "points": 104,
+      "id": "56063",
+      "name": "Lingering Horror"
+    }
+  ]
+}

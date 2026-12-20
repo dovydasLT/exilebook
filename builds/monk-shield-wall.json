@@ -1,0 +1,1195 @@
+{
+  "id": "monk-shield-wall",
+  "name": "Hollow Form Shield Wall – Martial Artist",
+  "class": "Monk",
+  "ascendancy": "Martial Artist",
+  "checkedOn": "2026-12-20",
+  "revision": 1,
+  "style": "safe",
+  "ratings": {
+    "boss": 4,
+    "clear": 3,
+    "safety": 5,
+    "ease": 3,
+    "budget": 5
+  },
+  "bossNote": {
+    "lt": "Hollow Form atvaizdai aplink bosą pastato kelias sienas, o tavo smūgis jas visas susprogdina iškart. Everseen rašo hardcore lygoje įveikęs užduoties Arbiter of Divinity vos su +3 buože ir 743 Armour skydu. Jo personažas 1.0 hardcore lygoje jau 97 lygio. Nužudymo laiko jis nenurodo.",
+    "en": "Hollow Form images raise several walls around the boss and your slam shatters them all at once. Everseen writes that he beat the quest Arbiter of Divinity in a hardcore league with only a +3 mace and a 743 Armour shield. His character in the 1.0 hardcore league is already level 97. He gives no kill time."
+  },
+  "summary": {
+    "lt": "Monk su buože ir skydu: atvaizdai stato sienas, tu jas sudaužai, ir jos sprogsta. Žala ateina iš skydo Armour, todėl geras skydas svarbiau už ginklą. Labai tvirtas ir pigus, bet žemėlapiuose lėtesnis už kitus.",
+    "en": "A Monk with a mace and shield: your images raise walls, you smash them and they explode. The damage comes from the Armour on your shield, so a good shield matters more than the weapon. Very sturdy and cheap, but slower in maps than most."
+  },
+  "playstyle": [
+    {
+      "lt": "Iki Act 4 žaisk su quarterstaff: Frozen Locus būriams, Falling Thunder bosams.",
+      "en": "Play with a quarterstaff until Act 4: Frozen Locus for packs, Falling Thunder for bosses."
+    },
+    {
+      "lt": "Po perėjimo: trumpai palaikyk Hollow Form, kol atvaizdai pastatys sienas.",
+      "en": "After the swap: hold Hollow Form briefly until the images have raised walls."
+    },
+    {
+      "lt": "Tada Volcanic Fissure. Smūgis sudaužo visas sienas iškart, o tavo paties sudaužyta siena daro dvigubą žalą.",
+      "en": "Then Volcanic Fissure. The slam shatters every wall at once, and a wall you break yourself deals double damage."
+    },
+    {
+      "lt": "Nelaikyk Hollow Form be perstojo: kol jis veikia, Power Charges negauni.",
+      "en": "Do not hold Hollow Form all the time: you gain no Power Charges while it runs."
+    },
+    {
+      "lt": "Bosai: Rend dėl papildomos Lightning žalos, tada ratu sienos ir Volcanic Fissure.",
+      "en": "Bosses: Rend for extra Lightning damage, then walls and Volcanic Fissure in a loop."
+    },
+    {
+      "lt": "Sienos stabdo ir šūvius. Pavojuje statyk jas tarp savęs ir priešo.",
+      "en": "The walls also stop projectiles. In danger, put them between you and the enemy."
+    }
+  ],
+  "weakPoints": [
+    {
+      "lt": "Žemėlapius valo lėčiau nei dauguma, tai pripažįsta ir autorius.",
+      "en": "Clears maps slower than most builds. The author says so himself."
+    },
+    {
+      "lt": "Maždaug 33 lygyje reikia perdėlioti pasyvus. Turėk 30–40 tūkst. Gold.",
+      "en": "Around level 33 you have to respec. Have 30–40k Gold ready."
+    },
+    {
+      "lt": "Buožei, skydui ir gem'ams reikia Strength, kurio Monk neturi. Rink jį iš žiedų ir runų.",
+      "en": "The mace, the shield and the gems want Strength, which a Monk lacks. Get it from rings and runes."
+    },
+    {
+      "lt": "Suryja daug manos. Volcanic Fissure ir Sunder nekelk aukščiau 9 lygio.",
+      "en": "It eats a lot of mana. Do not level Volcanic Fissure and Sunder past 9."
+    },
+    {
+      "lt": "Su Lochtonial Caress tavo paties sienos duoda charges, jei Hollow Form atleidi laiku. 1.0 aprašymas sako, kad jo metu Power Charges negauni, tad GGG šitą kelią gali uždaryti. Build'as veikia ir be jo, tik atvaizdų bus mažiau.",
+      "en": "With Lochtonial Caress your own walls give you charges if you let go of Hollow Form in time. The 1.0 text says you gain no Power Charges during the skill, so GGG may close this route. The build works without it, only with fewer images."
+    }
+  ],
+  "credits": [
+    {
+      "who": "everseen",
+      "what": {
+        "lt": "visas build'as nuo Act 1 iki 97 lygio, charges triukas, Arbiter",
+        "en": "the whole build from Act 1 to level 97, the charge trick, Arbiter"
+      },
+      "url": "https://mobalytics.gg/poe-2/profile/everseen/builds/everseen-s-hollow-form-shield-wall-martial-artist-for-hcssf"
+    },
+    {
+      "who": "WesteyWest",
+      "what": {
+        "lt": "build'o idėja, kaip nurodo everseen",
+        "en": "the idea of the build, as credited by everseen"
+      },
+      "url": "https://mobalytics.gg/poe-2/profile/grim-flower-rcg8fc/builds/6284ed8d-2726-46a8-953c-1cc4b2f80b30"
+    },
+    {
+      "who": "Ulfhednar",
+      "what": {
+        "lt": "brangi versija su Nebuloch (0.5)",
+        "en": "the expensive version with Nebuloch (0.5)"
+      },
+      "url": "https://mobalytics.gg/poe-2/builds/ulf-s-shield-wall-hollow-form-monk"
+    },
+    {
+      "who": "allthings.how",
+      "what": {
+        "lt": "kaip skaičiuojama sienų žala (0.5)",
+        "en": "how wall damage is calculated (0.5)"
+      },
+      "url": "https://allthings.how/path-of-exile-2-how-the-shield-wall-martial-artist-build-works/"
+    }
+  ],
+  "sourceNote": {
+    "lt": "Etapai, gem'ai ir medžio kryptis – iš everseen 1.0 planner'io. Dviejose vietose darau kitaip. Bosams vietoj Magnified Area II dedu Concentrated Area: pagal gem'ų skaičius tai ×1,9 vietoj ×1,5. Vietoj Martial Adept imu Hollow Focus: Martial Adept padeda tik išleidžiant Combo, o po perėjimo jo nebekaupi. Taškų kelią apskaičiavo ši programa, žaidime build'as netikrintas.",
+    "en": "Stages, gems and the direction of the tree come from everseen's 1.0 planner. I differ in two places. For bosses I use Concentrated Area instead of Magnified Area II: by the gem numbers that is ×1.9 instead of ×1.5. I take Hollow Focus instead of Martial Adept: Martial Adept only helps when you spend Combo, and you gather none after the swap. This app computed the path; the build has not been tested in game."
+  },
+  "ascendancySteps": [
+    {
+      "node": "Hollow Focus Technique",
+      "choice": "",
+      "when": {
+        "lt": "Trial of the Sekhemas, Act 2",
+        "en": "Trial of the Sekhemas, Act 2"
+      },
+      "why": {
+        "lt": "Aplink tave atsiranda varpai, kuriuos sudaužo bet koks smūgis. Su Killing Palm iš jų gauni Power Charges.",
+        "en": "Bells appear around you and any hit breaks them. Killing Palm turns them into Power Charges."
+      }
+    },
+    {
+      "node": "Hollow Form Technique",
+      "choice": "",
+      "when": {
+        "lt": "Trial of Chaos, Act 3",
+        "en": "Trial of Chaos, Act 3"
+      },
+      "why": {
+        "lt": "Be jo nėra build'o: į Hollow Form įdėsi Shield Wall.",
+        "en": "There is no build without it: Shield Wall goes inside Hollow Form."
+      }
+    },
+    {
+      "node": "Runic Meridians",
+      "choice": "",
+      "when": {
+        "lt": "Bandymas po kampanijos",
+        "en": "A trial after the campaign"
+      },
+      "why": {
+        "lt": "Penki papildomi runų lizdai atsparumams ir trūkstamiems atributams.",
+        "en": "Five extra rune sockets for resistances and missing attributes."
+      }
+    },
+    {
+      "node": "Way of the Stonefist",
+      "choice": "",
+      "when": {
+        "lt": "Bandymas po kampanijos",
+        "en": "A trial after the campaign"
+      },
+      "why": {
+        "lt": "Imk, kai turi Lochtonial Caress: šitos pirštinės ima duoti charges už pataikymą.",
+        "en": "Take it once you have Lochtonial Caress: these gloves start giving charges on hit."
+      }
+    }
+  ],
+  "attributeRule": {
+    "lt": "Attribute taškuose imk Strength: jo prašo buožė, skydas ir support'ai. Iki perėjimo – tiek Dexterity ir Intelligence, kiek prašo quarterstaff.",
+    "en": "Take Strength on attribute points: the mace, the shield and the supports ask for it. Before the swap, as much Dexterity and Intelligence as your quarterstaff needs."
+  },
+  "rewardChoices": {
+    "a2-relic-altar": 0,
+    "a3-venom-draught": 0,
+    "a4-tribal-medicine": 1,
+    "a4-tawhoa": 1,
+    "a4-tasalio": 1,
+    "a4-ngamahu": 0,
+    "a4-goddess-of-justice": 1
+  },
+  "areaNotes": {
+    "G1_12": {
+      "lt": "The King in the Mists: +30 Spirit. Įsijunk Herald of Ice.",
+      "en": "The King in the Mists: +30 Spirit. Turn on Herald of Ice."
+    },
+    "G2_2": {
+      "lt": "Balbala čia duoda Barya – su ja eik į Trial of the Sekhemas.",
+      "en": "Balbala gives a Barya here. Use it for the Trial of the Sekhemas."
+    },
+    "G2_13": {
+      "lt": "Pirmas ascendancy: Area of Effect → Hollow Focus Technique.",
+      "en": "First ascendancy: Area of Effect → Hollow Focus Technique."
+    },
+    "G3_5": {
+      "lt": "Xyclucian duoda Ultimatum – su juo eisi į Trial of Chaos.",
+      "en": "Xyclucian drops an Ultimatum. It opens the Trial of Chaos."
+    },
+    "G3_7": {
+      "lt": "Ignagduk: +30 Spirit. Po perėjimo užteks ir Magma Barrier, ir Wind Dancer.",
+      "en": "Ignagduk: +30 Spirit. After the swap you can run both Magma Barrier and Wind Dancer."
+    },
+    "G3_10": {
+      "lt": "Antras ascendancy: Additional Power Charge Chance → Hollow Form Technique.",
+      "en": "Second ascendancy: Additional Power Charge Chance → Hollow Form Technique."
+    },
+    "G4_1_1": {
+      "lt": "Čia pereik į buožę ir skydą. Reikės Uncut Skill Gem (Shield Wall, Volcanic Fissure) ir 30–40 tūkst. Gold.",
+      "en": "Swap to mace and shield here. You need Uncut Skill Gems (Shield Wall, Volcanic Fissure) and 30–40k Gold."
+    },
+    "G5_8_2": {
+      "lt": "The Blighted: +40 Spirit. Įsijunk Ghost Dance.",
+      "en": "The Blighted: +40 Spirit. Turn on Ghost Dance."
+    }
+  },
+  "stages": [
+    {
+      "fromLevel": 1,
+      "toLevel": 13,
+      "title": {
+        "lt": "Act 1: quarterstaff ir ledas",
+        "en": "Act 1: quarterstaff and ice"
+      },
+      "skills": [
+        {
+          "gem": "Quarterstaff Strike",
+          "supports": [
+            "Rage I",
+            "Rapid Attacks I"
+          ],
+          "note": {
+            "lt": "Pavieniams priešams.",
+            "en": "For single enemies."
+          }
+        },
+        {
+          "gem": "Frozen Locus",
+          "supports": [
+            "Ice Bite I",
+            "Elemental Armament I"
+          ],
+          "note": {
+            "lt": "Būriams: pastatyk kristalą ir sudaužyk.",
+            "en": "For packs: place the crystal and break it."
+          }
+        },
+        {
+          "gem": "Falling Thunder",
+          "supports": [
+            "Lightning Attunement",
+            "Elemental Armament I"
+          ],
+          "note": {
+            "lt": "Stiprus smūgis, kai turi Power Charges.",
+            "en": "A heavy hit when you have Power Charges."
+          }
+        },
+        {
+          "gem": "Killing Palm",
+          "supports": [],
+          "note": {
+            "lt": "Pribaik silpną priešą ir gausi Power Charge.",
+            "en": "Finish a weak enemy to gain a Power Charge."
+          }
+        },
+        {
+          "gem": "Tempest Bell",
+          "supports": [
+            "Concentrated Area"
+          ],
+          "note": {
+            "lt": "Bosams, kai susikaupia Combo.",
+            "en": "For bosses, once Combo is built."
+          },
+          "fromLevel": 6
+        },
+        {
+          "gem": "Herald of Ice",
+          "supports": [
+            "Magnified Area I"
+          ],
+          "note": {
+            "lt": "30 Spirit iš Freythorn. Sudužę priešai sprogsta.",
+            "en": "30 Spirit from Freythorn. Shattered enemies explode."
+          },
+          "fromLevel": 11
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Quarterstaff",
+            "en": "Quarterstaff"
+          },
+          "want": {
+            "lt": "Kuo daugiau bet kokios žalos",
+            "en": "As much damage of any kind as possible"
+          },
+          "note": "",
+          "item": "Warstaff"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai",
+            "en": "Rings"
+          },
+          "want": {
+            "lt": "Pridėtinė žala atakoms",
+            "en": "Added damage to attacks"
+          },
+          "note": "",
+          "item": "Ring"
+        },
+        {
+          "slot": {
+            "lt": "Batai",
+            "en": "Boots"
+          },
+          "want": {
+            "lt": "Movement Speed",
+            "en": "Movement Speed"
+          },
+          "note": "",
+          "item": "Boots:dex_int"
+        }
+      ],
+      "notes": {
+        "lt": "Frozen Locus palik žemo lygio, kad kristalą sudaužytum vienu smūgiu.",
+        "en": "Keep Frozen Locus at a low level so one hit breaks the crystal."
+      }
+    },
+    {
+      "fromLevel": 14,
+      "toLevel": 32,
+      "title": {
+        "lt": "Act 2–3: Storm Wave ir varpai",
+        "en": "Act 2–3: Storm Wave and bells"
+      },
+      "skills": [
+        {
+          "gem": "Falling Thunder",
+          "supports": [
+            "Lightning Attunement",
+            "Elemental Armament II"
+          ],
+          "note": {
+            "lt": "Bosams, su trimis Power Charges.",
+            "en": "For bosses, with three Power Charges."
+          }
+        },
+        {
+          "gem": "Frozen Locus",
+          "supports": [
+            "Ice Bite I",
+            "Elemental Armament II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Tempest Bell",
+          "supports": [
+            "Concentrated Area"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Killing Palm",
+          "supports": [
+            "Charge Profusion I"
+          ],
+          "note": {
+            "lt": "Mušk Hollow Focus varpus: iš kiekvieno gauni charge.",
+            "en": "Hit the Hollow Focus bells: each one gives a charge."
+          }
+        },
+        {
+          "gem": "Herald of Ice",
+          "supports": [
+            "Magnified Area I",
+            "Cold Attunement"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Storm Wave",
+          "supports": [
+            "Shock",
+            "Rage I"
+          ],
+          "note": {
+            "lt": "Nuo 22 lygio: banga per visą būrį.",
+            "en": "From level 22: a wave through the whole pack."
+          },
+          "fromLevel": 22
+        },
+        {
+          "gem": "Siphoning Strike",
+          "supports": [
+            "Concentrated Area",
+            "Elemental Armament II"
+          ],
+          "note": {
+            "lt": "Bosams, kai jie Shocked.",
+            "en": "For bosses while they are Shocked."
+          },
+          "fromLevel": 22
+        },
+        {
+          "gem": "Hollow Focus",
+          "supports": [
+            "Cooldown Recovery I"
+          ],
+          "note": {
+            "lt": "Iš pirmo ascendancy.",
+            "en": "From the first ascendancy."
+          },
+          "fromLevel": 22
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Quarterstaff",
+            "en": "Quarterstaff"
+          },
+          "want": {
+            "lt": "Elementinė žala, + Level of all Melee Skills",
+            "en": "Elemental damage, + Level of all Melee Skills"
+          },
+          "note": "",
+          "item": "Warstaff"
+        },
+        {
+          "slot": {
+            "lt": "Pirštinės",
+            "en": "Gloves"
+          },
+          "want": {
+            "lt": "Pridėtinė žala, Attack Speed",
+            "en": "Added damage, Attack Speed"
+          },
+          "note": "",
+          "item": "Gloves:dex_int"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai",
+            "en": "Body armour"
+          },
+          "want": {
+            "lt": "Life ir atsparumai",
+            "en": "Life and resistances"
+          },
+          "note": "",
+          "item": "Body Armour:dex_int"
+        }
+      ],
+      "notes": {
+        "lt": "Jau dabar atsidėk vienarankę buožę ir skydą su daug Armour.",
+        "en": "Start saving a one-handed mace and a shield with a lot of Armour now."
+      }
+    },
+    {
+      "fromLevel": 33,
+      "toLevel": 57,
+      "title": {
+        "lt": "Act 4–5: Shield Wall",
+        "en": "Act 4–5: Shield Wall"
+      },
+      "skills": [
+        {
+          "gem": "Hollow Form",
+          "supports": [
+            "Rapid Attacks II"
+          ],
+          "note": {
+            "lt": "Į vidų įdėk Shield Wall ir jo support'us. Laikyk trumpai.",
+            "en": "Socket Shield Wall and its supports inside it. Hold it briefly."
+          }
+        },
+        {
+          "gem": "Shield Wall",
+          "supports": [
+            "Overabundance I"
+          ],
+          "note": {
+            "lt": "Eina į Hollow Form kartu su support'ais, pats jo nespaudi.",
+            "en": "Goes into Hollow Form together with its supports; you never press it yourself."
+          }
+        },
+        {
+          "gem": "Volcanic Fissure",
+          "supports": [
+            "Rage I",
+            "Rapid Attacks II"
+          ],
+          "note": {
+            "lt": "Sudaužo sienas. Gem'ą laikyk žemo lygio, kad kainuotų mažiau manos.",
+            "en": "Breaks the walls. Keep the gem at a low level so it costs less mana."
+          }
+        },
+        {
+          "gem": "Hollow Focus",
+          "supports": [
+            "Cooldown Recovery II",
+            "Overabundance II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Shockwave Totem",
+          "supports": [
+            "Prolonged Duration I",
+            "Overabundance I"
+          ],
+          "note": {
+            "lt": "Daužo sienas už tave, kai negali stovėti šalia.",
+            "en": "Breaks walls for you when you cannot stand close."
+          }
+        },
+        {
+          "gem": "Rend",
+          "supports": [
+            "Prolonged Duration II",
+            "Heightened Charges"
+          ],
+          "note": {
+            "lt": "2 set'as, Talisman. Už Power Charge gauni 50% žalos kaip Lightning.",
+            "en": "Set 2, Talisman. For a Power Charge you gain 50% of damage as Lightning."
+          }
+        },
+        {
+          "gem": "Magma Barrier",
+          "supports": [],
+          "note": {
+            "lt": "30 Spirit, gynybai su skydu.",
+            "en": "30 Spirit, defence with a shield."
+          }
+        },
+        {
+          "gem": "Wind Dancer",
+          "supports": [
+            "Maim",
+            "Surprise Attack"
+          ],
+          "note": {
+            "lt": "30 Spirit, po The Azak Bog.",
+            "en": "30 Spirit, after The Azak Bog."
+          },
+          "fromLevel": 36
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Buožė ir skydas",
+            "en": "Mace and shield"
+          },
+          "want": {
+            "lt": "Skydas su kuo daugiau Armour, buožė su + Level of all Melee Skills",
+            "en": "A shield with as much Armour as possible, a mace with + Level of all Melee Skills"
+          },
+          "note": {
+            "lt": "Kas 15 skydo Armour prideda 5–7 žalos. Pačios buožės žala nesvarbi.",
+            "en": "Every 15 Armour on the shield adds 5–7 damage. The damage on the mace itself does not matter."
+          },
+          "item": "One Hand Mace,TowerShield"
+        },
+        {
+          "slot": {
+            "lt": "2 set'as",
+            "en": "Weapon set 2"
+          },
+          "want": {
+            "lt": "Bet koks Talisman",
+            "en": "Any Talisman"
+          },
+          "note": {
+            "lt": "Tik dėl Rend.",
+            "en": "Only for Rend."
+          },
+          "item": "Talisman"
+        },
+        {
+          "slot": {
+            "lt": "Šalmas, šarvai, batai",
+            "en": "Helmet, body armour, boots"
+          },
+          "want": {
+            "lt": "Evasion/Energy Shield bazės, life, atsparumai",
+            "en": "Evasion/Energy Shield bases, life, resistances"
+          },
+          "note": "",
+          "item": "Helmet:dex_int,Body Armour:dex_int,Boots:dex_int"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai",
+            "en": "Rings"
+          },
+          "want": {
+            "lt": "Strength, mana leech",
+            "en": "Strength, mana leech"
+          },
+          "note": "",
+          "item": "Ring"
+        }
+      ],
+      "notes": {
+        "lt": "Jei naują sieną per pusę sekundės sudaužo priešas, jos žala krenta 80%. Daužyk pats ir iškart.",
+        "en": "If an enemy breaks a new wall within half a second, its damage drops by 80%. Break it yourself, right away."
+      }
+    },
+    {
+      "fromLevel": 58,
+      "toLevel": 72,
+      "title": {
+        "lt": "Act 6 ir pirmi žemėlapiai",
+        "en": "Act 6 and first maps"
+      },
+      "skills": [
+        {
+          "gem": "Hollow Form",
+          "supports": [
+            "Rapid Attacks II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Shield Wall",
+          "supports": [
+            "Overabundance II",
+            "Heft"
+          ],
+          "note": {
+            "lt": "Hollow Form viduje. Su Overabundance II vienu metu stovi trys sienos.",
+            "en": "Inside Hollow Form. With Overabundance II three walls stand at once."
+          }
+        },
+        {
+          "gem": "Volcanic Fissure",
+          "supports": [
+            "Rage I",
+            "Rapid Attacks II",
+            "Surprise Attack"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Hollow Focus",
+          "supports": [
+            "Cooldown Recovery II",
+            "Overabundance II",
+            "Surprise Attack"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Shockwave Totem",
+          "supports": [
+            "Prolonged Duration II",
+            "Overabundance II",
+            "Efficiency II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Rend",
+          "supports": [
+            "Prolonged Duration II",
+            "Heightened Charges"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Devour",
+          "supports": [
+            "Charge Profusion II",
+            "Magnified Area II"
+          ],
+          "note": {
+            "lt": "2 set'as. Power Charges iš lavonų ir varpų.",
+            "en": "Set 2. Power Charges from corpses and bells."
+          }
+        },
+        {
+          "gem": "Ghost Dance",
+          "supports": [
+            "Cooldown Recovery II",
+            "Clarity II"
+          ],
+          "note": {
+            "lt": "30 Spirit po Act 5.",
+            "en": "30 Spirit after Act 5."
+          }
+        },
+        {
+          "gem": "Magma Barrier",
+          "supports": [
+            "Clarity I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Wind Dancer",
+          "supports": [
+            "Maim",
+            "Surprise Attack"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Buožė ir skydas",
+            "en": "Mace and shield"
+          },
+          "want": {
+            "lt": "Skydas su 700+ Armour, buožė su +3 Melee Skills ir Attack Speed",
+            "en": "A shield with 700+ Armour, a mace with +3 Melee Skills and Attack Speed"
+          },
+          "note": {
+            "lt": "Tokių užteko everseen prieš užduoties Arbiter of Divinity.",
+            "en": "That was enough for everseen against the quest Arbiter of Divinity."
+          },
+          "item": "One Hand Mace,TowerShield"
+        },
+        {
+          "slot": {
+            "lt": "2 set'as",
+            "en": "Weapon set 2"
+          },
+          "want": {
+            "lt": "Bet koks Talisman",
+            "en": "Any Talisman"
+          },
+          "note": "",
+          "item": "Talisman"
+        },
+        {
+          "slot": {
+            "lt": "Šalmas, šarvai, batai",
+            "en": "Helmet, body armour, boots"
+          },
+          "want": {
+            "lt": "Evasion/Energy Shield, 75% Fire, Cold, Lightning",
+            "en": "Evasion/Energy Shield, 75% Fire, Cold, Lightning"
+          },
+          "note": "",
+          "item": "Helmet:dex_int,Body Armour:dex_int,Boots:dex_int"
+        },
+        {
+          "slot": {
+            "lt": "Runos",
+            "en": "Runes"
+          },
+          "want": {
+            "lt": "Atsparumai ir Strength per Runic Meridians",
+            "en": "Resistances and Strength through Runic Meridians"
+          },
+          "note": ""
+        }
+      ],
+      "notes": {
+        "lt": "Pradžioje venk žemėlapių su Elemental Penetration ir mažesniu maksimaliu atsparumu.",
+        "en": "At first avoid maps with elemental penetration and lower maximum resistances."
+      }
+    },
+    {
+      "fromLevel": 73,
+      "toLevel": 100,
+      "title": {
+        "lt": "Žemėlapiai: tvirtas kaip siena",
+        "en": "Maps: solid as a wall"
+      },
+      "skills": [
+        {
+          "gem": "Hollow Form",
+          "supports": [
+            "Rapid Attacks II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Shield Wall",
+          "supports": [
+            "Overabundance II",
+            "Pure Brutality",
+            "Concentrated Area"
+          ],
+          "note": {
+            "lt": "Hollow Form viduje, rinkinys bosams. Žemėlapiuose vietoj Concentrated Area dėk Magnified Area II. Pure Brutality panaikina kitokią žalą, todėl Rend čia nebereikia.",
+            "en": "Inside Hollow Form, the boss set. In maps use Magnified Area II instead of Concentrated Area. Pure Brutality removes other damage types, so you drop Rend here."
+          }
+        },
+        {
+          "gem": "Volcanic Fissure",
+          "supports": [
+            "Rage III",
+            "Rapid Attacks II",
+            "Jagged Ground",
+            "Brambleslam",
+            "Surprise Attack"
+          ],
+          "note": {
+            "lt": "Gem'as 7–9 lygio: jis tik daužo sienas.",
+            "en": "Gem level 7–9: it is only there to break walls."
+          }
+        },
+        {
+          "gem": "Sunder",
+          "supports": [
+            "Rapid Attacks II"
+          ],
+          "note": {
+            "lt": "Kartą į bosą, kurio Armour visiškai sulaužytas: fizinė žala jam dar padidėja.",
+            "en": "Once on a boss with fully broken Armour: it then takes even more physical damage."
+          }
+        },
+        {
+          "gem": "Hollow Focus",
+          "supports": [
+            "Cooldown Recovery II",
+            "Overabundance II",
+            "Magnified Area II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Devour",
+          "supports": [
+            "Charge Profusion II",
+            "Magnified Area II"
+          ],
+          "note": {
+            "lt": "2 set'as. Kol neturi Lochtonial Caress, charges imk iš čia.",
+            "en": "Set 2. Your source of charges until you have Lochtonial Caress."
+          }
+        },
+        {
+          "gem": "Ghost Dance",
+          "supports": [
+            "Cooldown Recovery II",
+            "Clarity II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Magma Barrier",
+          "supports": [
+            "Clarity I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Wind Dancer",
+          "supports": [
+            "Maim",
+            "Magnified Area II"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Buožė ir skydas",
+            "en": "Mace and shield"
+          },
+          "want": {
+            "lt": "Skydas su 1000+ Armour, buožė su Melee Skills lygiais ir Armour Break",
+            "en": "A shield with 1,000+ Armour, a mace with Melee Skill levels and Armour Break"
+          },
+          "note": "",
+          "item": "One Hand Mace,TowerShield"
+        },
+        {
+          "slot": {
+            "lt": "Pirštinės",
+            "en": "Gloves"
+          },
+          "want": {
+            "lt": "Lochtonial Caress",
+            "en": "Lochtonial Caress"
+          },
+          "note": {
+            "lt": "Su Way of the Stonefist duoda charges už pataikymą, net į savo sienas.",
+            "en": "With Way of the Stonefist it gives charges on hit, even on your own walls."
+          },
+          "item": "Gloves"
+        },
+        {
+          "slot": {
+            "lt": "Šalmas, šarvai, batai",
+            "en": "Helmet, body armour, boots"
+          },
+          "want": {
+            "lt": "Daug Evasion ir Energy Shield",
+            "en": "High Evasion and Energy Shield"
+          },
+          "note": "",
+          "item": "Helmet:dex_int,Body Armour:dex_int,Boots:dex_int"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas",
+            "en": "Amulet"
+          },
+          "want": {
+            "lt": "Melee Skills lygiai, anoint Combat Prowess",
+            "en": "Melee Skill levels, Combat Prowess anoint"
+          },
+          "note": "",
+          "item": "Amulet"
+        },
+        {
+          "slot": {
+            "lt": "Mana flask",
+            "en": "Mana flask"
+          },
+          "want": {
+            "lt": "Lavianga's Spirits",
+            "en": "Lavianga's Spirits"
+          },
+          "note": {
+            "lt": "Išsprendžia manos bėdą.",
+            "en": "Solves the mana problem."
+          }
+        }
+      ],
+      "notes": {
+        "lt": "Chaos Inoculation imk tik turėdamas bent 5000 Energy Shield.",
+        "en": "Take Chaos Inoculation only with at least 5,000 Energy Shield."
+      }
+    }
+  ],
+  "gameVersion": "1.0.0",
+  "tested": false,
+  "passives": [
+    "10364",
+    "42857",
+    "7576",
+    "33866",
+    "49220",
+    "14725",
+    "34233",
+    "32545",
+    "61196",
+    "56045",
+    "24647",
+    "43691",
+    "21746",
+    "46782",
+    "53698",
+    "20916",
+    "32701",
+    "43877",
+    "47895",
+    "56493",
+    "11604",
+    "17088",
+    "7054",
+    "47009",
+    "37250",
+    "1420",
+    "42750",
+    "50635",
+    "25971",
+    "37691",
+    "56453",
+    "16387",
+    "16705",
+    "25851",
+    "52695",
+    "60138",
+    "51741",
+    "57821",
+    "25070",
+    "32903",
+    "25361",
+    "38676",
+    "27910",
+    "53938",
+    "36931",
+    "29408",
+    "31888",
+    "34300",
+    "42379",
+    "4552",
+    "17215",
+    "17668",
+    "29306",
+    "21336",
+    "62984",
+    "15975",
+    "48198",
+    "26598",
+    "33366",
+    "10944",
+    "55193",
+    "31765",
+    "722",
+    "15775",
+    "15343",
+    "60239",
+    "49356",
+    "58692",
+    "26556",
+    "59657",
+    "42078",
+    "3463",
+    "4328",
+    "24165",
+    "8908",
+    "13711",
+    "30562",
+    "26034",
+    "42805",
+    "56838",
+    "34324",
+    "17367",
+    "53941",
+    "12761",
+    "12249",
+    "19156",
+    "37695",
+    "11813",
+    "30456",
+    "44628",
+    "20820",
+    "40166",
+    "32399",
+    "22613",
+    "52971",
+    "25557",
+    "4059",
+    "10382",
+    "41645",
+    "6490",
+    "14082",
+    "8831",
+    "48736",
+    "3251",
+    "10131",
+    "50755",
+    "19355",
+    "62230",
+    "61403",
+    "56349"
+  ],
+  "ascendancyPassives": [
+    "34081",
+    "19370",
+    "36643",
+    "1739",
+    "20437",
+    "39552",
+    "52295",
+    "39595"
+  ],
+  "passiveMilestones": [
+    {
+      "points": 5,
+      "id": "49220",
+      "name": "Flow Like Water"
+    },
+    {
+      "points": 7,
+      "id": "34233",
+      "name": "Flow State"
+    },
+    {
+      "points": 16,
+      "id": "20916",
+      "name": "Blinding Strike"
+    },
+    {
+      "points": 20,
+      "id": "56493",
+      "name": "Agile Succession"
+    },
+    {
+      "points": 26,
+      "id": "1420",
+      "name": "Dizzying Sweep"
+    },
+    {
+      "points": 29,
+      "id": "25971",
+      "name": "Tenfold Attacks"
+    },
+    {
+      "points": 31,
+      "id": "56453",
+      "name": "Killer Instinct"
+    },
+    {
+      "points": 36,
+      "id": "60138",
+      "name": "Stylebender"
+    },
+    {
+      "points": 41,
+      "id": "25361",
+      "name": "Resolute Reach"
+    },
+    {
+      "points": 45,
+      "id": "36931",
+      "name": "Concussive Attack"
+    },
+    {
+      "points": 48,
+      "id": "34300",
+      "name": "Conservative Casting"
+    },
+    {
+      "points": 53,
+      "id": "29306",
+      "name": "Chakra of Thought"
+    },
+    {
+      "points": 55,
+      "id": "62984",
+      "name": "Mindful Awareness"
+    },
+    {
+      "points": 57,
+      "id": "48198",
+      "name": "Step Like Mist"
+    },
+    {
+      "points": 61,
+      "id": "55193",
+      "name": "Subterfuge Mask"
+    },
+    {
+      "points": 67,
+      "id": "49356",
+      "name": "First Principle of the Hollow"
+    },
+    {
+      "points": 70,
+      "id": "59657",
+      "name": "First Teachings of the Keeper"
+    },
+    {
+      "points": 71,
+      "id": "42078",
+      "name": "The Hollowkeeper"
+    },
+    {
+      "points": 77,
+      "id": "30562",
+      "name": "Inner Faith"
+    },
+    {
+      "points": 81,
+      "id": "34324",
+      "name": "Spectral Ward"
+    },
+    {
+      "points": 83,
+      "id": "53941",
+      "name": "Shimmering"
+    },
+    {
+      "points": 86,
+      "id": "19156",
+      "name": "Immaterial"
+    },
+    {
+      "points": 89,
+      "id": "30456",
+      "name": "High Alert"
+    },
+    {
+      "points": 92,
+      "id": "40166",
+      "name": "Deep Trance"
+    },
+    {
+      "points": 95,
+      "id": "52971",
+      "name": "The Soul Meridian"
+    },
+    {
+      "points": 102,
+      "id": "8831",
+      "name": "Tempered Mind"
+    },
+    {
+      "points": 108,
+      "id": "62230",
+      "name": "Patient Barrier"
+    },
+    {
+      "points": 110,
+      "id": "56349",
+      "name": "Chaos Inoculation"
+    }
+  ]
+}

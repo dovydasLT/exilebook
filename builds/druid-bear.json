@@ -1,0 +1,1149 @@
+{
+  "id": "druid-bear",
+  "name": "Rampage Bear – Shaman",
+  "class": "Druid",
+  "ascendancy": "Shaman",
+  "checkedOn": "2026-12-20",
+  "revision": 1,
+  "style": "clear",
+  "ratings": {
+    "boss": 3,
+    "clear": 5,
+    "safety": 4,
+    "ease": 3,
+    "budget": 4
+  },
+  "bossNote": {
+    "lt": "Bosams įsijungi Walking Calamity – aplink tave krenta meteorai – ir daužai su Maul bei Furious Slam. Ronarray tai vadina neblogu, ne išskirtiniu bosų build'u. Savo brangiausiai versijai jis duoda įrašą su Arbiter, bet nužudymo laiko nenurodo. Jei nori bosų, imk Plant Caster.",
+    "en": "For bosses you turn on Walking Calamity, which rains meteors around you, and hit with Maul and Furious Slam. Ronarray calls it decent at bosses, not outstanding. He links Arbiter footage for his most expensive version but gives no kill time. If bosses are your goal, take the Plant Caster."
+  },
+  "summary": {
+    "lt": "Pavirsti meška ir tiesiog bėgi per žemėlapį: Rampage trypia viską aplink, o Herald of Ice sprogdina sušalusius. Su gerais daiktais judi daugiau nei dvigubai greičiau. Pakankamai tvirtas, bet reikia sekti Rage.",
+    "en": "You turn into a bear and simply run through the map: Rampage tramples everything around you and Herald of Ice blows up the frozen. With good gear you move more than twice as fast. Sturdy enough, but you have to watch your Rage."
+  },
+  "playstyle": [
+    {
+      "lt": "Iki 41 lygio: Maul kaupia Rage, Furious Slam jį išleidžia.",
+      "en": "Before level 41: Maul builds Rage, Furious Slam spends it."
+    },
+    {
+      "lt": "Nuo 41 lygio: susikrauk Rage, laikyk Rampage ir bėk šalia priešų, ne į juos.",
+      "en": "From level 41: build Rage, hold Rampage and run past enemies, not into them."
+    },
+    {
+      "lt": "Baigėsi Rage? Kelis kartus Maul arba Ferocious Roar, ir vėl bėk.",
+      "en": "Out of Rage? A few Maul hits or Ferocious Roar, then run again."
+    },
+    {
+      "lt": "Bosai nuo 52 lygio: užpildyk Rage → Walking Calamity → Maul → Furious Slam. Liks laiko – apibėk bosą su Rampage.",
+      "en": "Bosses from level 52: fill Rage → Walking Calamity → Maul → Furious Slam. If there is time, run around the boss with Rampage."
+    },
+    {
+      "lt": "Lunar Assault priskirk 2 set'ui: užšaldyk vieną priešą ir gausi Cold žalos. Po to Maul, kad vėl būtum meška.",
+      "en": "Bind Lunar Assault to set 2: freeze one enemy and you gain Cold damage. Then Maul, to become a bear again."
+    }
+  ],
+  "weakPoints": [
+    {
+      "lt": "Bosams vidutinis, kol neturi gero Talisman.",
+      "en": "Average on bosses until you have a good Talisman."
+    },
+    {
+      "lt": "Rampage nutrūksta atsitrenkus į priešą ar sieną. Siaurose vietose nepatogu.",
+      "en": "Rampage stops when you run into an enemy or a wall. Narrow places are awkward."
+    },
+    {
+      "lt": "Be mana leech ant žiedo mana greitai dingsta.",
+      "en": "Without mana leech on a ring your mana disappears quickly."
+    },
+    {
+      "lt": "Walking Calamity veikia tik meškos pavidalu. Kas paverčia tave vilku, tas jį sustabdo.",
+      "en": "Walking Calamity only works in bear form. Anything that turns you into a wolf pauses it."
+    },
+    {
+      "lt": "Ronarray gidas dar nebaigtas atnaujinti 1.0. Vienas komentatorius skundžiasi spragomis, kitas T15 žemėlapiuose jaučiasi ramiai.",
+      "en": "Ronarray's guide is not fully updated for 1.0. One commenter complains about gaps, another is comfortable in T15 maps."
+    }
+  ],
+  "credits": [
+    {
+      "who": "Ronarray",
+      "what": {
+        "lt": "Rampage Bear: gem'ai, medis, daiktai, bosų rotacija",
+        "en": "Rampage Bear: gems, tree, gear, boss rotation"
+      },
+      "url": "https://mobalytics.gg/poe-2/builds/bear-druid-build-league-starter-to-endgame"
+    },
+    {
+      "who": "poe.ninja",
+      "what": {
+        "lt": "kiek žmonių žaidžia Shaman",
+        "en": "how many people play Shaman"
+      },
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Shaman"
+    },
+    {
+      "who": "allthings.how",
+      "what": {
+        "lt": "1.0.0c pataisų sąrašas",
+        "en": "the list of 1.0.0c fixes"
+      },
+      "url": "https://allthings.how/path-of-exile-2-1-0-0c-patch-notes/"
+    }
+  ],
+  "sourceNote": {
+    "lt": "Etapai, gem'ai ir medis – iš Ronarray 1.0 planner'io. Walking Calamity vietoj Execute II dedu Deliberation: jis duoda 20% visada, o ne tik kai priešas baigia mirti. Bosams Furious Slam palieku Heft, nes Cold Attunement perpus sumažintų Walking Calamity duodamą Fire žalą. Lord of the Wilds su Sceptre praleidau: jam reikia brangaus Sceptre. Taškų kelią apskaičiavo programa, žaidime build'as netikrintas.",
+    "en": "Stages, gems and tree come from Ronarray's 1.0 planner. On Walking Calamity I use Deliberation instead of Execute II: it gives 20% all the time, not only when the enemy is nearly dead. On Furious Slam I keep Heft for bosses, because Cold Attunement would halve the Fire damage you gain from Walking Calamity. I left out Lord of the Wilds with a Sceptre, as it needs an expensive Sceptre. This app computed the path; the build has not been tested in game."
+  },
+  "ascendancySteps": [
+    {
+      "node": "Druidic Champion",
+      "choice": "",
+      "when": {
+        "lt": "Trial of the Sekhemas, Act 2",
+        "en": "Trial of the Sekhemas, Act 2"
+      },
+      "why": {
+        "lt": "Pats meškai nieko neduoda (stiprina burtus), bet tai vienintelis kelias į Furious Wellspring.",
+        "en": "It does nothing for the bear itself (it boosts spells), but it is the only way to Furious Wellspring."
+      }
+    },
+    {
+      "node": "Furious Wellspring",
+      "choice": "",
+      "when": {
+        "lt": "Trial of Chaos, Act 3",
+        "en": "Trial of Chaos, Act 3"
+      },
+      "why": {
+        "lt": "Rage nebedingsta pats ir pildosi nuo Mana Regeneration Rate. Rampage laikosi daug ilgiau.",
+        "en": "Rage no longer fades and refills with Mana Regeneration Rate. Rampage lasts much longer."
+      }
+    },
+    {
+      "node": "Turning of the Seasons",
+      "choice": "",
+      "when": {
+        "lt": "Bandymas po kampanijos",
+        "en": "A trial after the campaign"
+      },
+      "why": {
+        "lt": "10% papildomos elementinės žalos, o priešai aplink tave gauna Exposure.",
+        "en": "10% extra elemental damage, and enemies around you get Exposure."
+      }
+    },
+    {
+      "node": "Reactive Growth",
+      "choice": "",
+      "when": {
+        "lt": "Bandymas po kampanijos",
+        "en": "A trial after the campaign"
+      },
+      "why": {
+        "lt": "10% mažiau elementinės žalos, ir dar mažiau tos, kuri tave ką tik kliudė.",
+        "en": "10% less elemental damage taken, and even less of the type that has just hit you."
+      }
+    }
+  ],
+  "attributeRule": {
+    "lt": "Attribute taškuose imk Strength. Intelligence – tik kiek prašo Talisman ir gem'ai.",
+    "en": "Take Strength on attribute points. Intelligence only as much as your Talisman and gems ask for."
+  },
+  "rewardChoices": {
+    "a2-relic-altar": 0,
+    "a3-venom-draught": 0,
+    "a4-tribal-medicine": 0,
+    "a4-tawhoa": 1,
+    "a4-tasalio": 1,
+    "a4-ngamahu": 1,
+    "a4-goddess-of-justice": 1
+  },
+  "areaNotes": {
+    "G1_12": {
+      "lt": "The King in the Mists: +30 Spirit. Įsijunk Herald of Ash.",
+      "en": "The King in the Mists: +30 Spirit. Turn on Herald of Ash."
+    },
+    "G2_2": {
+      "lt": "Balbala čia duoda Barya – su ja eik į Trial of the Sekhemas.",
+      "en": "Balbala gives a Barya here. Use it for the Trial of the Sekhemas."
+    },
+    "G2_13": {
+      "lt": "Pirmas ascendancy: Maximum Rage → Druidic Champion.",
+      "en": "First ascendancy: Maximum Rage → Druidic Champion."
+    },
+    "G3_5": {
+      "lt": "Xyclucian duoda Ultimatum – su juo eisi į Trial of Chaos.",
+      "en": "Xyclucian drops an Ultimatum. It opens the Trial of Chaos."
+    },
+    "G3_7": {
+      "lt": "Ignagduk: +30 Spirit. Pravers Charge Regulation nuo 58 lygio.",
+      "en": "Ignagduk: +30 Spirit. You will use it for Charge Regulation from level 58."
+    },
+    "G3_10": {
+      "lt": "Antras ascendancy: Maximum Rage → Furious Wellspring. Ieškok Mana Regeneration Rate.",
+      "en": "Second ascendancy: Maximum Rage → Furious Wellspring. Look for Mana Regeneration Rate."
+    }
+  },
+  "stages": [
+    {
+      "fromLevel": 1,
+      "toLevel": 13,
+      "title": {
+        "lt": "Act 1: meška nuo pirmo lygio",
+        "en": "Act 1: a bear from level one"
+      },
+      "skills": [
+        {
+          "gem": "Maul",
+          "supports": [
+            "Rapid Attacks I",
+            "Rage I"
+          ],
+          "note": {
+            "lt": "Pagrindinis smūgis, kaupia Rage.",
+            "en": "Your main hit, builds Rage."
+          }
+        },
+        {
+          "gem": "Furious Slam",
+          "supports": [
+            "Fist of War I",
+            "Cold Attunement"
+          ],
+          "note": {
+            "lt": "Būriams ir bosams. Turint 10 Rage, banga didesnė.",
+            "en": "For packs and bosses. With 10 Rage the wave is bigger."
+          }
+        },
+        {
+          "gem": "Volcano",
+          "supports": [
+            "Overabundance I",
+            "Considered Casting"
+          ],
+          "note": {
+            "lt": "Pastatyk po bosu ir daužyk su Furious Slam: kiekvienas smūgis paleidžia lavą.",
+            "en": "Place it under a boss and hit it with Furious Slam: every slam sprays lava."
+          }
+        },
+        {
+          "gem": "Shockwave Totem",
+          "supports": [
+            "Overabundance I",
+            "Urgent Totems I"
+          ],
+          "note": {
+            "lt": "Papildoma žala bosams.",
+            "en": "Extra damage on bosses."
+          },
+          "fromLevel": 6
+        },
+        {
+          "gem": "Pounce",
+          "supports": [
+            "Rapid Attacks I"
+          ],
+          "note": {
+            "lt": "Šuolis judėjimui.",
+            "en": "A leap for moving around."
+          },
+          "fromLevel": 6
+        },
+        {
+          "gem": "Herald of Ash",
+          "supports": [
+            "Magnified Area I"
+          ],
+          "note": {
+            "lt": "30 Spirit iš Freythorn.",
+            "en": "30 Spirit from Freythorn."
+          },
+          "fromLevel": 11
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Talisman",
+            "en": "Talisman"
+          },
+          "want": {
+            "lt": "Kuo didesnė fizinė žala",
+            "en": "As much physical damage as possible"
+          },
+          "note": {
+            "lt": "Naują ieškok kas kelis lygius.",
+            "en": "Look for a new one every few levels."
+          },
+          "item": "Talisman"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai",
+            "en": "Rings"
+          },
+          "want": {
+            "lt": "Pridėtinė fizinė žala atakoms",
+            "en": "Added physical damage to attacks"
+          },
+          "note": "",
+          "item": "Ring"
+        },
+        {
+          "slot": {
+            "lt": "Batai",
+            "en": "Boots"
+          },
+          "want": {
+            "lt": "Movement Speed",
+            "en": "Movement Speed"
+          },
+          "note": "",
+          "item": "Boots:str"
+        }
+      ],
+      "notes": {
+        "lt": "Talisman žala čia svarbiausia: visi meškos smūgiai skaičiuojami nuo jo.",
+        "en": "Talisman damage matters most: every bear hit is based on it."
+      }
+    },
+    {
+      "fromLevel": 14,
+      "toLevel": 40,
+      "title": {
+        "lt": "Act 2–4: Rage ir smūgiai",
+        "en": "Act 2–4: Rage and slams"
+      },
+      "skills": [
+        {
+          "gem": "Maul",
+          "supports": [
+            "Rapid Attacks I",
+            "Rage I",
+            "Cold Attunement"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Furious Slam",
+          "supports": [
+            "Fist of War I",
+            "Cold Attunement",
+            "Rapid Attacks I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Volcano",
+          "supports": [
+            "Overabundance I",
+            "Considered Casting"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Shockwave Totem",
+          "supports": [
+            "Overabundance I",
+            "Urgent Totems I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Pounce",
+          "supports": [
+            "Rapid Attacks I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Herald of Ash",
+          "supports": [
+            "Magnified Area II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Ferocious Roar",
+          "supports": [
+            "Raging Cry",
+            "Tireless"
+          ],
+          "note": {
+            "lt": "Šūksnis: iškart grąžina Rage.",
+            "en": "A roar that brings Rage back at once."
+          },
+          "fromLevel": 22
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Talisman",
+            "en": "Talisman"
+          },
+          "want": {
+            "lt": "Fizinė žala, + Level of all Attack Skills",
+            "en": "Physical damage, + Level of all Attack Skills"
+          },
+          "note": "",
+          "item": "Talisman"
+        },
+        {
+          "slot": {
+            "lt": "Pirštinės",
+            "en": "Gloves"
+          },
+          "want": {
+            "lt": "+ Level of all Melee Skills",
+            "en": "+ Level of all Melee Skills"
+          },
+          "note": {
+            "lt": "Ronarray +2 pirštinių ieško jau kampanijoje.",
+            "en": "Ronarray looks for +2 gloves already in the campaign."
+          },
+          "item": "Gloves:str"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai, šalmas",
+            "en": "Body armour, helmet"
+          },
+          "want": {
+            "lt": "Armour, life, atsparumai",
+            "en": "Armour, life, resistances"
+          },
+          "note": "",
+          "item": "Body Armour:str,Helmet:str"
+        },
+        {
+          "slot": {
+            "lt": "Batai",
+            "en": "Boots"
+          },
+          "want": {
+            "lt": "Movement Speed",
+            "en": "Movement Speed"
+          },
+          "note": "",
+          "item": "Boots:str"
+        }
+      ],
+      "notes": {
+        "lt": "Su Furious Wellspring Mana Regeneration Rate pildo ir Rage.",
+        "en": "With Furious Wellspring, Mana Regeneration Rate also refills Rage."
+      }
+    },
+    {
+      "fromLevel": 41,
+      "toLevel": 57,
+      "title": {
+        "lt": "Act 4–5: Rampage",
+        "en": "Act 4–5: Rampage"
+      },
+      "skills": [
+        {
+          "gem": "Rampage",
+          "supports": [
+            "Momentum",
+            "Efficiency II",
+            "Cold Attunement"
+          ],
+          "note": {
+            "lt": "Pagrindinis būriams. Laikyk nuspaudęs ir bėk.",
+            "en": "Your main skill for packs. Hold it and run."
+          }
+        },
+        {
+          "gem": "Maul",
+          "supports": [
+            "Rapid Attacks II",
+            "Cold Attunement",
+            "Rage III"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Furious Slam",
+          "supports": [
+            "Rapid Attacks II",
+            "Fist of War II",
+            "Heft"
+          ],
+          "note": {
+            "lt": "Bosams.",
+            "en": "For bosses."
+          }
+        },
+        {
+          "gem": "Ferocious Roar",
+          "supports": [
+            "Raging Cry",
+            "Tireless"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Herald of Ash",
+          "supports": [
+            "Magnified Area II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Pounce",
+          "supports": [
+            "Rapid Attacks I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Walking Calamity",
+          "supports": [
+            "Elemental Armament II",
+            "Concentrated Area",
+            "Prolonged Duration II"
+          ],
+          "note": {
+            "lt": "Glory kaupiasi, kai gauni Rage, o jis jau pilnas.",
+            "en": "Glory builds when you gain Rage while it is already full."
+          },
+          "fromLevel": 52
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Talisman",
+            "en": "Talisman"
+          },
+          "want": {
+            "lt": "Fizinė žala, „Gain Damage as Extra Physical\"",
+            "en": "Physical damage, \"Gain Damage as Extra Physical\""
+          },
+          "note": "",
+          "item": "Talisman"
+        },
+        {
+          "slot": {
+            "lt": "Batai",
+            "en": "Boots"
+          },
+          "want": {
+            "lt": "Movement Speed, life",
+            "en": "Movement Speed, life"
+          },
+          "note": {
+            "lt": "Movement Speed greitina ir Rampage.",
+            "en": "Movement Speed makes Rampage faster too."
+          },
+          "item": "Boots:str"
+        },
+        {
+          "slot": {
+            "lt": "Žiedas",
+            "en": "Ring"
+          },
+          "want": {
+            "lt": "Mana leech, fizinė žala",
+            "en": "Mana leech, physical damage"
+          },
+          "note": {
+            "lt": "Be mana leech bus sunku.",
+            "en": "You will struggle without mana leech."
+          },
+          "item": "Ring"
+        },
+        {
+          "slot": {
+            "lt": "Šalmas, šarvai, batai",
+            "en": "Helmet, body armour, boots"
+          },
+          "want": {
+            "lt": "Armour, life, atsparumai",
+            "en": "Armour, life, resistances"
+          },
+          "note": "",
+          "item": "Helmet:str,Body Armour:str,Boots:str"
+        }
+      ],
+      "notes": {
+        "lt": "Pirmas 2,5 sekundės Rampage Rage nenaudoja.",
+        "en": "For the first 2.5 seconds Rampage uses no Rage."
+      }
+    },
+    {
+      "fromLevel": 58,
+      "toLevel": 72,
+      "title": {
+        "lt": "Act 6 ir pirmi žemėlapiai: ledo sprogimai",
+        "en": "Act 6 and first maps: ice explosions"
+      },
+      "skills": [
+        {
+          "gem": "Rampage",
+          "supports": [
+            "Momentum",
+            "Efficiency II",
+            "Cold Attunement",
+            "Aftershock II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Walking Calamity",
+          "supports": [
+            "Elemental Armament II",
+            "Elemental Focus",
+            "Concentrated Area",
+            "Prolonged Duration II"
+          ],
+          "note": {
+            "lt": "Priskirk 2 set'ui. Ten pasiimk pasyvus trukmei, ir veiks ilgiau.",
+            "en": "Bind it to set 2. Take duration passives there and it lasts longer."
+          }
+        },
+        {
+          "gem": "Furious Slam",
+          "supports": [
+            "Fist of War II",
+            "Heft",
+            "Close Combat II",
+            "Heavy Swing"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Maul",
+          "supports": [
+            "Rapid Attacks II",
+            "Rage III",
+            "Mana Leech"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Lunar Assault",
+          "supports": [
+            "Freeze",
+            "Elemental Armament II"
+          ],
+          "note": {
+            "lt": "2 set'as. Užšaldo, kad Herald of Ice turėtų ką sprogdinti.",
+            "en": "Set 2. Freezes enemies so Herald of Ice has something to blow up."
+          }
+        },
+        {
+          "gem": "Herald of Ice",
+          "supports": [
+            "Magnified Area II",
+            "Cold Attunement"
+          ],
+          "note": {
+            "lt": "30 Spirit vietoj Herald of Ash.",
+            "en": "30 Spirit, replaces Herald of Ash."
+          }
+        },
+        {
+          "gem": "Charge Regulation",
+          "supports": [],
+          "note": {
+            "lt": "30 Spirit. Stiprėja nuo turimų charges.",
+            "en": "30 Spirit. Gets stronger with the charges you hold."
+          }
+        },
+        {
+          "gem": "Ferocious Roar",
+          "supports": [
+            "Raging Cry",
+            "Tireless"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Talisman",
+            "en": "Talisman"
+          },
+          "want": {
+            "lt": "Fizinė žala, „Gain Damage as Extra Physical\", Attack Skills lygiai",
+            "en": "Physical damage, \"Gain Damage as Extra Physical\", Attack Skill levels"
+          },
+          "note": "",
+          "item": "Talisman"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai",
+            "en": "Rings"
+          },
+          "want": {
+            "lt": "Polcirkeln ir žiedas su mana leech",
+            "en": "Polcirkeln and a ring with mana leech"
+          },
+          "note": {
+            "lt": "Polcirkeln reikalingas Herald of Ice sprogimams.",
+            "en": "Polcirkeln is needed for the Herald of Ice explosions."
+          },
+          "item": "Ring"
+        },
+        {
+          "slot": {
+            "lt": "Šalmas, šarvai, batai",
+            "en": "Helmet, body armour, boots"
+          },
+          "want": {
+            "lt": "Life, 75% Fire, Cold, Lightning",
+            "en": "Life, 75% Fire, Cold, Lightning"
+          },
+          "note": "",
+          "item": "Helmet:str,Body Armour:str,Boots:str"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas",
+            "en": "Amulet"
+          },
+          "want": {
+            "lt": "Melee Skills lygiai, Mana Regeneration Rate",
+            "en": "Melee Skill levels, Mana Regeneration Rate"
+          },
+          "note": "",
+          "item": "Amulet"
+        }
+      ],
+      "notes": {
+        "lt": "Herald of Ice neveikia be Cold žalos. Ieškok jos ant žiedų ir pirštinių.",
+        "en": "Herald of Ice does nothing without Cold damage. Look for it on rings and gloves."
+      }
+    },
+    {
+      "fromLevel": 73,
+      "toLevel": 100,
+      "title": {
+        "lt": "Žemėlapiai: bėk ir viskas sprogsta",
+        "en": "Maps: run and everything explodes"
+      },
+      "skills": [
+        {
+          "gem": "Rampage",
+          "supports": [
+            "Momentum",
+            "Efficiency II",
+            "Burgeon II",
+            "Aftershock II",
+            "Cold Attunement"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Walking Calamity",
+          "supports": [
+            "Elemental Armament II",
+            "Elemental Focus",
+            "Concentrated Area",
+            "Prolonged Duration II",
+            "Deliberation"
+          ],
+          "note": {
+            "lt": "2 set'as.",
+            "en": "Set 2."
+          }
+        },
+        {
+          "gem": "Furious Slam",
+          "supports": [
+            "Fist of War II",
+            "Heft",
+            "Aftershock II",
+            "Close Combat II",
+            "Heavy Swing"
+          ],
+          "note": {
+            "lt": "Bosams, kol veikia Walking Calamity.",
+            "en": "For bosses while Walking Calamity is active."
+          }
+        },
+        {
+          "gem": "Maul",
+          "supports": [
+            "Rapid Attacks II",
+            "Rage III",
+            "Mana Leech",
+            "Life Leech III",
+            "Cold Attunement"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Lunar Assault",
+          "supports": [
+            "Bhatair's Vengeance",
+            "Freeze",
+            "Rapid Attacks II",
+            "Elemental Armament II"
+          ],
+          "note": {
+            "lt": "2 set'as. Bhatair's Vengeance (Lineage) už Rage duoda Cold žalos: užšaldyk vieną priešą ir bėk.",
+            "en": "Set 2. Bhatair's Vengeance (Lineage) turns your Rage into Cold damage: freeze one enemy, then run."
+          }
+        },
+        {
+          "gem": "Herald of Ice",
+          "supports": [
+            "Magnified Area II",
+            "Cold Attunement",
+            "Elemental Armament II",
+            "Embitter"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Charge Regulation",
+          "supports": [
+            "Clarity II",
+            "Precision I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Ferocious Roar",
+          "supports": [
+            "Raging Cry",
+            "Tireless"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Talisman",
+            "en": "Talisman"
+          },
+          "want": {
+            "lt": "Didelė fizinė žala, „Gain Damage as Extra Physical\", Attack Skills lygiai",
+            "en": "High physical damage, \"Gain Damage as Extra Physical\", Attack Skill levels"
+          },
+          "note": "",
+          "item": "Talisman"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas",
+            "en": "Amulet"
+          },
+          "want": {
+            "lt": "Defiance of Destiny",
+            "en": "Defiance of Destiny"
+          },
+          "note": {
+            "lt": "Ronarray pagrindinė gynyba. Pigiau – amuletas su +Melee Skills ir life.",
+            "en": "Ronarray's main defence. Cheaper: an amulet with +Melee Skills and life."
+          },
+          "item": "Amulet"
+        },
+        {
+          "slot": {
+            "lt": "Pirštinės",
+            "en": "Gloves"
+          },
+          "want": {
+            "lt": "+2 Melee Skills, Attack Speed, Cold žala",
+            "en": "+2 Melee Skills, Attack Speed, Cold damage"
+          },
+          "note": "",
+          "item": "Gloves:str"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai",
+            "en": "Rings"
+          },
+          "want": {
+            "lt": "Polcirkeln ir žiedas su fizine žala, mana ir life leech",
+            "en": "Polcirkeln and a ring with physical damage, mana and life leech"
+          },
+          "note": "",
+          "item": "Ring"
+        },
+        {
+          "slot": {
+            "lt": "Šalmas, šarvai, batai",
+            "en": "Helmet, body armour, boots"
+          },
+          "want": {
+            "lt": "Life, „Armour also applies to Elemental Damage\", 35% Movement Speed",
+            "en": "Life, \"Armour also applies to Elemental Damage\", 35% Movement Speed"
+          },
+          "note": "",
+          "item": "Helmet:str,Body Armour:str,Boots:str"
+        }
+      ],
+      "notes": {
+        "lt": "Toliau: Heart of the Well su Extra Cold, paskui Headhunter.",
+        "en": "Next: Heart of the Well with Extra Cold, then Headhunter."
+      }
+    }
+  ],
+  "gameVersion": "1.0.0",
+  "tested": false,
+  "passives": [
+    "50084",
+    "28446",
+    "12430",
+    "17584",
+    "6898",
+    "17517",
+    "13233",
+    "19873",
+    "28950",
+    "48305",
+    "8406",
+    "35426",
+    "48631",
+    "22616",
+    "14654",
+    "6222",
+    "57608",
+    "61703",
+    "9037",
+    "32353",
+    "17260",
+    "58295",
+    "47263",
+    "60068",
+    "55925",
+    "37290",
+    "28892",
+    "6015",
+    "38323",
+    "5710",
+    "58528",
+    "45363",
+    "1170",
+    "41126",
+    "64443",
+    "22928",
+    "27373",
+    "16725",
+    "34210",
+    "64939",
+    "30123",
+    "26092",
+    "52392",
+    "54811",
+    "57703",
+    "16845",
+    "63114",
+    "18073",
+    "36027",
+    "45090",
+    "18505",
+    "22975",
+    "27439",
+    "8600",
+    "61490",
+    "38876",
+    "31903",
+    "37258",
+    "28304",
+    "52556",
+    "16347",
+    "52373",
+    "37276",
+    "60064",
+    "3027",
+    "54228",
+    "64240",
+    "4128",
+    "54283",
+    "26324",
+    "27950",
+    "21762",
+    "51561",
+    "62498",
+    "7716",
+    "11786",
+    "29447",
+    "18157",
+    "21286",
+    "45992",
+    "17029",
+    "6529",
+    "32416",
+    "18448",
+    "30141",
+    "20874",
+    "28982",
+    "31295",
+    "9352",
+    "32071",
+    "9918",
+    "16626",
+    "15427",
+    "57379",
+    "52298",
+    "31805",
+    "44461",
+    "54998",
+    "38103",
+    "25429",
+    "53405",
+    "31419",
+    "35787",
+    "42813",
+    "37612",
+    "13279",
+    "2864",
+    "32564",
+    "37519",
+    "55131",
+    "17655",
+    "64299"
+  ],
+  "ascendancyPassives": [
+    "54512",
+    "56933",
+    "35920",
+    "35762",
+    "28022",
+    "62523",
+    "61722",
+    "58646"
+  ],
+  "passiveMilestones": [
+    {
+      "points": 5,
+      "id": "6898",
+      "name": "Guardian of the Wilds"
+    },
+    {
+      "points": 7,
+      "id": "13233",
+      "name": "Radial Force"
+    },
+    {
+      "points": 9,
+      "id": "28950",
+      "name": "Bastion of the Forest"
+    },
+    {
+      "points": 18,
+      "id": "61703",
+      "name": "Sharpened Claw"
+    },
+    {
+      "points": 20,
+      "id": "32353",
+      "name": "Swift Claw"
+    },
+    {
+      "points": 21,
+      "id": "17260",
+      "name": "Piercing Claw"
+    },
+    {
+      "points": 27,
+      "id": "28892",
+      "name": "Primal Rage"
+    },
+    {
+      "points": 30,
+      "id": "5710",
+      "name": "Brutal"
+    },
+    {
+      "points": 32,
+      "id": "45363",
+      "name": "Smash"
+    },
+    {
+      "points": 35,
+      "id": "64443",
+      "name": "Impact Force"
+    },
+    {
+      "points": 43,
+      "id": "52392",
+      "name": "Singular Purpose"
+    },
+    {
+      "points": 51,
+      "id": "18505",
+      "name": "Crushing Verdict"
+    },
+    {
+      "points": 63,
+      "id": "37276",
+      "name": "Battle Trance"
+    },
+    {
+      "points": 67,
+      "id": "64240",
+      "name": "Battle Fever"
+    },
+    {
+      "points": 71,
+      "id": "27950",
+      "name": "Polished Iron"
+    },
+    {
+      "points": 78,
+      "id": "18157",
+      "name": "Tempered Defences"
+    },
+    {
+      "points": 81,
+      "id": "17029",
+      "name": "Blade Catcher"
+    },
+    {
+      "points": 83,
+      "id": "32416",
+      "name": "Sturdy Metal"
+    },
+    {
+      "points": 90,
+      "id": "32071",
+      "name": "Primal Growth"
+    },
+    {
+      "points": 92,
+      "id": "16626",
+      "name": "Impact Area"
+    },
+    {
+      "points": 94,
+      "id": "57379",
+      "name": "In Your Face"
+    },
+    {
+      "points": 98,
+      "id": "54998",
+      "name": "Protraction"
+    },
+    {
+      "points": 100,
+      "id": "25429",
+      "name": "Grounded in the Earth"
+    },
+    {
+      "points": 104,
+      "id": "42813",
+      "name": "Tides of Change"
+    },
+    {
+      "points": 110,
+      "id": "55131",
+      "name": "Light on your Feet"
+    },
+    {
+      "points": 112,
+      "id": "64299",
+      "name": "Harbinger of Disaster"
+    }
+  ]
+}

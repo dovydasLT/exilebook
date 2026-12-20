@@ -1,0 +1,1075 @@
+{
+  "id": "druid-plants",
+  "name": "Plant Caster – Oracle",
+  "class": "Druid",
+  "ascendancy": "Oracle",
+  "checkedOn": "2026-12-20",
+  "revision": 1,
+  "style": "boss",
+  "ratings": {
+    "boss": 4,
+    "clear": 5,
+    "safety": 3,
+    "ease": 5,
+    "budget": 5
+  },
+  "bossNote": {
+    "lt": "Po bosu užaugini Thrashing Vines ir beri Entangle, o Thunderstorm augalus palaisto pats. Raxxanterax rašo, kad su vidutiniais daiktais T15 žemėlapio bosas krenta per 3 sekundes. Kad brangiausia versija pinnacle Arbiter nuimtų per kelias sekundes, jis kol kas tik apskaičiavo, įrašo neradau.",
+    "en": "You grow Thrashing Vines under the boss and keep casting Entangle, while Thunderstorm waters the plants on its own. Raxxanterax writes that with average gear a T15 map boss falls in 3 seconds. That the most expensive version kills the pinnacle Arbiter in seconds is only his calculation so far; I found no footage."
+  },
+  "summary": {
+    "lt": "Lengviausias Druid build'as: pagrindinį skill'ą Entangle turi nuo pirmo lygio ir spaudi iki pat galo. Augalai sulaiko priešus, o tu stovi iš tolo. Po antro ascendancy kiekvienas smūgis kritinis, o nuo 58 lygio audra kviečiasi pati.",
+    "en": "The easiest Druid build: you have the main skill, Entangle, from level one and press it to the very end. Plants hold enemies while you stay at range. After the second ascendancy every hit is critical, and from level 58 the storm calls itself."
+  },
+  "playstyle": [
+    {
+      "lt": "Bėk pirmyn ir po kojomis mesk Entangle. Priešai patys subėga į augalus.",
+      "en": "Run forward and cast Entangle in front of you. Enemies walk into the plants by themselves."
+    },
+    {
+      "lt": "Nuo 14 lygio prieš stiprius priešus mesk Thunderstorm ant savo augalų: palaistyti jie daug stipresni.",
+      "en": "From level 14 cast Thunderstorm on your plants against strong enemies: watered plants are much stronger."
+    },
+    {
+      "lt": "Bosai: vieną kartą Thrashing Vines po bosu, tris kartus Entangle, ir vėl iš pradžių.",
+      "en": "Bosses: Thrashing Vines under the boss once, Entangle three times, then repeat."
+    },
+    {
+      "lt": "Nespausk vien Thrashing Vines: žalos mažiau, o mana dingsta.",
+      "en": "Do not spam Thrashing Vines: less damage, and your mana disappears."
+    },
+    {
+      "lt": "Prieš bosą uždėk Vulnerability ir stovėk gana arti, kad jį pasiektų Ravenous Swarm (apie 4 metrus).",
+      "en": "Curse the boss with Vulnerability and stand fairly close so Ravenous Swarm reaches it (about 4 metres)."
+    }
+  ],
+  "weakPoints": [
+    {
+      "lt": "Ilgose kovose baigiasi mana. Verta turėti Lavianga's Spirits.",
+      "en": "Mana runs out in long fights. Lavianga's Spirits is worth having."
+    },
+    {
+      "lt": "Tvirtumas priklauso nuo daiktų: kol mažai Energy Shield ir Chaos Resistance, krisi greitai.",
+      "en": "How sturdy you are depends on gear: with little Energy Shield and Chaos Resistance you die fast."
+    },
+    {
+      "lt": "1.0 susilpnino Forced Outcome: už kiekvieną nepavykusį bandymą netenki 50% kritinės žalos bonuso (buvo 30%). Todėl Critical Hit Chance ant daiktų labai svarbus.",
+      "en": "1.0 weakened Forced Outcome: every missed roll costs 50% of your critical damage bonus (it was 30%). That makes Critical Hit Chance on gear very important."
+    },
+    {
+      "lt": "Cast on Critical ima 100 Spirit. Kol amuletas ar šarvai neduoda dar 30, Ravenous Swarm teks išjungti.",
+      "en": "Cast on Critical takes 100 Spirit. Until an amulet or body armour gives 30 more, you have to turn Ravenous Swarm off."
+    },
+    {
+      "lt": "1.0.0c pataisė Ravenous Swarm: jie nebesikaupia. Senesniuose įrašuose žala gali būti didesnė, nei gausi dabar.",
+      "en": "1.0.0c fixed Ravenous Swarm: they no longer stack. Older videos may show more damage than you get now."
+    },
+    {
+      "lt": "Oracle 1.0 žaidžia mažai kas: poe.ninja sąraše – apie 700 personažų iš 124 tūkst.",
+      "en": "Few people play Oracle in 1.0: about 700 of the 124,000 characters on poe.ninja."
+    }
+  ],
+  "credits": [
+    {
+      "who": "Raxxanterax",
+      "what": {
+        "lt": "endgame: gem'ai, medis, daiktai, bosų rotacija",
+        "en": "endgame: gems, tree, gear, boss rotation"
+      },
+      "url": "https://mobalytics.gg/poe-2/builds/plant-druid-oracle-endgame-guide"
+    },
+    {
+      "who": "Raxxanterax",
+      "what": {
+        "lt": "kampanija pagal aktus",
+        "en": "the campaign act by act"
+      },
+      "url": "https://mobalytics.gg/poe-2/builds/plant-oracle-druid-leveling-build-guide"
+    },
+    {
+      "who": "p4wnyhof",
+      "what": {
+        "lt": "Forced Outcome ir Cast on Critical pakeitimai 1.0",
+        "en": "the 1.0 changes to Forced Outcome and Cast on Critical"
+      },
+      "url": "https://mobalytics.gg/poe-2/profile/p4wnyhof/builds/plant-druid-perfected"
+    },
+    {
+      "who": "KamiLabs",
+      "what": {
+        "lt": "gruodžio 12–17 d. pataisos, Ravenous Swarm",
+        "en": "the December 12–17 fixes, Ravenous Swarm"
+      },
+      "url": "https://kami-labs.fr/en/path-of-exile-2/builds-de-poe2-correctifs-de-la-semaine/"
+    },
+    {
+      "who": "poe.ninja",
+      "what": {
+        "lt": "kiek žmonių žaidžia Oracle",
+        "en": "how many people play Oracle"
+      },
+      "url": "https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Oracle"
+    }
+  ],
+  "sourceNote": {
+    "lt": "Gem'ai, medis ir etapai – iš Raxxanterax 1.0 gidų. Bosams vieną support'ą keičiu: Ravenous Swarm laužo boso Armour, todėl Entangle ir Thrashing Vines gauna Exploit Weakness. Pagal gem'ų skaičius Entangle tada ×2,2 vietoj ×1,5, Thrashing Vines – ×2,8 vietoj ×2,0, bet tik kol Armour sulaužytas. Ravenous Swarm dedu tik tuos support'us, kuriuos patvirtina žaidimo duomenys, o autoriaus variantą rasi pastabose. Taškų kelią apskaičiavo programa, žaidime build'as netikrintas.",
+    "en": "Gems, tree and stages come from Raxxanterax's 1.0 guides. I change one support for bosses: Ravenous Swarm breaks the boss's Armour, so Entangle and Thrashing Vines get Exploit Weakness. By the gem numbers Entangle is then ×2.2 instead of ×1.5 and Thrashing Vines ×2.8 instead of ×2.0, but only while the Armour is broken. On Ravenous Swarm I list only supports the game data confirms; the author's choice is in the notes. This app computed the path; the build has not been tested in game."
+  },
+  "ascendancySteps": [
+    {
+      "node": "The Lesser Harm",
+      "choice": "",
+      "when": {
+        "lt": "Trial of the Sekhemas, Act 2",
+        "en": "Trial of the Sekhemas, Act 2"
+      },
+      "why": {
+        "lt": "Priešų žala ir kritiniai smūgiai prieš tave tampa Unlucky. Gera gynyba visam žaidimui.",
+        "en": "Enemy damage and critical hits against you become Unlucky. Good defence for the whole game."
+      }
+    },
+    {
+      "node": "Forced Outcome",
+      "choice": "",
+      "when": {
+        "lt": "Trial of Chaos, Act 3",
+        "en": "Trial of Chaos, Act 3"
+      },
+      "why": {
+        "lt": "Kiekvienas smūgis galiausiai kritinis. Be šito Cast on Critical neveiktų taip gerai.",
+        "en": "Every hit ends up critical. Cast on Critical would not work this well without it."
+      }
+    },
+    {
+      "node": "The Unseen Path",
+      "choice": "",
+      "when": {
+        "lt": "Bandymas po kampanijos",
+        "en": "A trial after the campaign"
+      },
+      "why": {
+        "lt": "Atveria slaptus medžio taškus. Pirmas tikslas – Comradery, 30% daugiau žalos.",
+        "en": "Opens hidden points on the tree. First goal: Comradery, 30% increased damage."
+      }
+    },
+    {
+      "node": "Fateful Vision",
+      "choice": "",
+      "when": {
+        "lt": "Bandymas po kampanijos",
+        "en": "A trial after the campaign"
+      },
+      "why": {
+        "lt": "Align Fate: tavo atspindžiai patys meta burtus, o pataikęs tą patį burtą gauni 30% daugiau žalos. Raxxanterax ima jį vietoj susilpninto Entwined Realities.",
+        "en": "Align Fate: visages of you cast your spells, and matching the same spell gives 30% more damage. Raxxanterax takes it instead of the weakened Entwined Realities."
+      }
+    }
+  ],
+  "attributeRule": {
+    "lt": "Attribute taškuose imk Intelligence, kol gali kelti Entangle. Strength – kiek prašo gem'ai ir Brutality, likusius taškus dėk į Strength dėl life.",
+    "en": "Take Intelligence on attribute points until you can level Entangle. Strength as gems and Brutality ask for it; spare points go to Strength for life."
+  },
+  "rewardChoices": {
+    "a2-relic-altar": 1,
+    "a3-venom-draught": 2,
+    "a4-tribal-medicine": 0,
+    "a4-tawhoa": 1,
+    "a4-tasalio": 1,
+    "a4-ngamahu": 1,
+    "a4-goddess-of-justice": 1
+  },
+  "areaNotes": {
+    "G1_12": {
+      "lt": "The King in the Mists: +30 Spirit. Įsijunk Ravenous Swarm. Charm atlygiui rinkis apsaugą nuo šalčio.",
+      "en": "The King in the Mists: +30 Spirit. Turn on Ravenous Swarm. Take the cold protection charm as the reward."
+    },
+    "G2_2": {
+      "lt": "Balbala čia duoda Barya – su ja eik į Trial of the Sekhemas.",
+      "en": "Balbala gives a Barya here. Use it for the Trial of the Sekhemas."
+    },
+    "G2_13": {
+      "lt": "Pirmas ascendancy: The Lesser Harm.",
+      "en": "First ascendancy: The Lesser Harm."
+    },
+    "G3_5": {
+      "lt": "Xyclucian duoda Ultimatum – su juo eisi į Trial of Chaos.",
+      "en": "Xyclucian drops an Ultimatum. It opens the Trial of Chaos."
+    },
+    "G3_7": {
+      "lt": "Ignagduk: +30 Spirit. Įsijunk Attrition.",
+      "en": "Ignagduk: +30 Spirit. Turn on Attrition."
+    },
+    "G3_10": {
+      "lt": "Antras ascendancy: Forced Outcome. Nuo šiol ieškok Critical Hit Chance.",
+      "en": "Second ascendancy: Forced Outcome. From now on look for Critical Hit Chance."
+    },
+    "G5_8_2": {
+      "lt": "The Blighted: +40 Spirit, iš viso 100. Nuo 58 lygio tiek reikia Cast on Critical.",
+      "en": "The Blighted: +40 Spirit, 100 in total. That is what Cast on Critical needs from level 58."
+    }
+  },
+  "stages": [
+    {
+      "fromLevel": 1,
+      "toLevel": 13,
+      "title": {
+        "lt": "Act 1: Entangle ir Volcano",
+        "en": "Act 1: Entangle and Volcano"
+      },
+      "skills": [
+        {
+          "gem": "Entangle",
+          "supports": [
+            "Brutality I",
+            "Rapid Casting I"
+          ],
+          "note": {
+            "lt": "Pirmas gem'as, lieka iki galo. Raxxanterax vietoj Rapid Casting I deda Unleash.",
+            "en": "Your first gem, it stays to the end. Raxxanterax uses Unleash instead of Rapid Casting I."
+          }
+        },
+        {
+          "gem": "Contagion",
+          "supports": [
+            "Swift Affliction I"
+          ],
+          "note": {
+            "lt": "Ant silpno priešo, tada Entangle: užkratas pereina visam būriui.",
+            "en": "On a weak enemy, then Entangle: it spreads to the whole pack."
+          }
+        },
+        {
+          "gem": "Volcano",
+          "supports": [
+            "Burgeon I",
+            "Controlled Destruction"
+          ],
+          "note": {
+            "lt": "Bosams. Laikyk, kol pasieks pilną galią.",
+            "en": "For bosses. Hold it until it reaches full power."
+          }
+        },
+        {
+          "gem": "Frost Bomb",
+          "supports": [],
+          "note": {
+            "lt": "Bosams, kai tik atsistato.",
+            "en": "For bosses, whenever it is ready."
+          }
+        },
+        {
+          "gem": "Ravenous Swarm",
+          "supports": [],
+          "note": {
+            "lt": "30 Spirit iš Freythorn. Laužo Armour, kai stovi arti. Raxxanterax prideda Armour Demolisher I.",
+            "en": "30 Spirit from Freythorn. Breaks Armour when you stand close. Raxxanterax adds Armour Demolisher I."
+          },
+          "fromLevel": 11
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Staff",
+            "en": "Staff"
+          },
+          "want": {
+            "lt": "+ Level of all Spell arba Physical Spell Skills, Spell Damage",
+            "en": "+ Level of all Spell or Physical Spell Skills, Spell Damage"
+          },
+          "note": {
+            "lt": "Tinka ir Wand su Focus. Tikrink prekeivius kas kelis lygius.",
+            "en": "A Wand with a Focus works too. Check vendors every few levels."
+          },
+          "item": "Staff"
+        },
+        {
+          "slot": {
+            "lt": "Batai",
+            "en": "Boots"
+          },
+          "want": {
+            "lt": "Movement Speed",
+            "en": "Movement Speed"
+          },
+          "note": "",
+          "item": "Boots:str_int"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai",
+            "en": "Rings"
+          },
+          "want": {
+            "lt": "Mana, Cold Resistance",
+            "en": "Mana, Cold Resistance"
+          },
+          "note": {
+            "lt": "Cold Resistance – Act 1 bosui.",
+            "en": "Cold Resistance for the Act 1 boss."
+          },
+          "item": "Ring"
+        }
+      ],
+      "notes": {
+        "lt": "Entangle žala auga nuo gem'o lygio ir Spell Damage. Ginklo fizinė žala jam nieko neduoda.",
+        "en": "Entangle grows with gem level and Spell Damage. Physical damage on the weapon does nothing for it."
+      }
+    },
+    {
+      "fromLevel": 14,
+      "toLevel": 30,
+      "title": {
+        "lt": "Act 2: laistyk augalus",
+        "en": "Act 2: water your plants"
+      },
+      "skills": [
+        {
+          "gem": "Entangle",
+          "supports": [
+            "Zenith I",
+            "Accelerated Growth"
+          ],
+          "note": {
+            "lt": "Accelerated Growth: palaistytas augalas pražysta ir sprogsta.",
+            "en": "Accelerated Growth: a watered plant blooms and explodes."
+          }
+        },
+        {
+          "gem": "Thunderstorm",
+          "supports": [
+            "Magnified Area I",
+            "Shock"
+          ],
+          "note": {
+            "lt": "Mesk ant savo augalų.",
+            "en": "Cast it on your plants."
+          }
+        },
+        {
+          "gem": "Bonestorm",
+          "supports": [
+            "Burgeon I",
+            "Controlled Destruction"
+          ],
+          "note": {
+            "lt": "Bosams vietoj Volcano.",
+            "en": "For bosses, replaces Volcano."
+          }
+        },
+        {
+          "gem": "Contagion",
+          "supports": [
+            "Swift Affliction I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Ravenous Swarm",
+          "supports": [
+            "Feeding Frenzy I"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Staff",
+            "en": "Staff"
+          },
+          "want": {
+            "lt": "+ Level of all Spell Skills, Spell Damage, Cast Speed",
+            "en": "+ Level of all Spell Skills, Spell Damage, Cast Speed"
+          },
+          "note": "",
+          "item": "Staff"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai, šalmas",
+            "en": "Body armour, helmet"
+          },
+          "want": {
+            "lt": "Life, Energy Shield, atsparumai",
+            "en": "Life, Energy Shield, resistances"
+          },
+          "note": "",
+          "item": "Body Armour:str_int,Helmet:str_int"
+        },
+        {
+          "slot": {
+            "lt": "Batai",
+            "en": "Boots"
+          },
+          "want": {
+            "lt": "Movement Speed ir atsparumai",
+            "en": "Movement Speed and resistances"
+          },
+          "note": "",
+          "item": "Boots:str_int"
+        }
+      ],
+      "notes": {
+        "lt": "Wildsurge Incantation medyje: augalai ir audros daro 50% daugiau žalos ir kainuoja perpus mažiau, bet laikosi trumpiau.",
+        "en": "Wildsurge Incantation on the tree: plants and storms deal 50% more damage and cost half, but last a shorter time."
+      }
+    },
+    {
+      "fromLevel": 31,
+      "toLevel": 57,
+      "title": {
+        "lt": "Act 3–5: Thrashing Vines",
+        "en": "Act 3–5: Thrashing Vines"
+      },
+      "skills": [
+        {
+          "gem": "Entangle",
+          "supports": [
+            "Zenith II",
+            "Accelerated Growth",
+            "Considered Casting"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Thrashing Vines",
+          "supports": [
+            "Accelerated Growth",
+            "Concentrated Area",
+            "Rapid Casting II"
+          ],
+          "note": {
+            "lt": "Bosams vietoj Bonestorm. Vienas laukas vienu metu.",
+            "en": "For bosses, replaces Bonestorm. One patch at a time."
+          }
+        },
+        {
+          "gem": "Thunderstorm",
+          "supports": [
+            "Magnified Area II",
+            "Shock"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Vulnerability",
+          "supports": [
+            "Efficiency I",
+            "Prolonged Duration II"
+          ],
+          "note": {
+            "lt": "Bosams ir stipriems priešams.",
+            "en": "For bosses and strong enemies."
+          }
+        },
+        {
+          "gem": "Ravenous Swarm",
+          "supports": [
+            "Feeding Frenzy II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Attrition",
+          "supports": [],
+          "note": {
+            "lt": "30 Spirit po The Azak Bog.",
+            "en": "30 Spirit after The Azak Bog."
+          },
+          "fromLevel": 36
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Staff",
+            "en": "Staff"
+          },
+          "want": {
+            "lt": "+ Level of all Spell Skills, Critical Hit Chance for Spells",
+            "en": "+ Level of all Spell Skills, Critical Hit Chance for Spells"
+          },
+          "note": "",
+          "item": "Staff"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas",
+            "en": "Amulet"
+          },
+          "want": {
+            "lt": "+ Level of all Spell Skills, Spirit",
+            "en": "+ Level of all Spell Skills, Spirit"
+          },
+          "note": "",
+          "item": "Amulet"
+        },
+        {
+          "slot": {
+            "lt": "Šalmas, šarvai, batai",
+            "en": "Helmet, body armour, boots"
+          },
+          "want": {
+            "lt": "Energy Shield, life, atsparumai",
+            "en": "Energy Shield, life, resistances"
+          },
+          "note": "",
+          "item": "Helmet:str_int,Body Armour:str_int,Boots:str_int"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai",
+            "en": "Rings"
+          },
+          "want": {
+            "lt": "Cast Speed, mana, atsparumai",
+            "en": "Cast Speed, mana, resistances"
+          },
+          "note": "",
+          "item": "Ring"
+        }
+      ],
+      "notes": {
+        "lt": "Po Forced Outcome kritinė žala tampa vertinga. Iki tol jos nerink.",
+        "en": "After Forced Outcome critical damage becomes valuable. Do not collect it before that."
+      }
+    },
+    {
+      "fromLevel": 58,
+      "toLevel": 72,
+      "title": {
+        "lt": "Act 6 ir pirmi žemėlapiai: audra pati",
+        "en": "Act 6 and first maps: the storm casts itself"
+      },
+      "skills": [
+        {
+          "gem": "Entangle",
+          "supports": [
+            "Zenith II",
+            "Accelerated Growth",
+            "Heft",
+            "Physical Mastery"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Thrashing Vines",
+          "supports": [
+            "Concentrated Area",
+            "Rapid Casting II",
+            "Heft",
+            "Physical Mastery"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Cast on Critical",
+          "supports": [
+            "Boundless Energy II"
+          ],
+          "note": {
+            "lt": "100 Spirit: išjunk Ravenous Swarm ir Attrition. Į vidų įdėk Thunderstorm.",
+            "en": "100 Spirit: turn off Ravenous Swarm and Attrition. Put Thunderstorm inside."
+          }
+        },
+        {
+          "gem": "Thunderstorm",
+          "supports": [
+            "Magnified Area II",
+            "Shock"
+          ],
+          "note": {
+            "lt": "Cast on Critical viduje, kartu su savo support'ais.",
+            "en": "Inside Cast on Critical, together with its supports."
+          }
+        },
+        {
+          "gem": "Vulnerability",
+          "supports": [
+            "Heightened Curse",
+            "Prolonged Duration II",
+            "Efficiency II"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Staff",
+            "en": "Staff"
+          },
+          "want": {
+            "lt": "Screamcatcher",
+            "en": "Screamcatcher"
+          },
+          "note": {
+            "lt": "Pigus: gruodžio 12 d. kainavo vieną Chaos Orb. Atima elementinę žalą, bet fiziniams augalams ji nereikalinga.",
+            "en": "Cheap: one Chaos Orb on December 12. It removes elemental damage, which physical plants do not need."
+          },
+          "item": "Staff"
+        },
+        {
+          "slot": {
+            "lt": "Šalmas, šarvai, batai",
+            "en": "Helmet, body armour, boots"
+          },
+          "want": {
+            "lt": "Energy Shield, 75% Fire, Cold, Lightning",
+            "en": "Energy Shield, 75% Fire, Cold, Lightning"
+          },
+          "note": "",
+          "item": "Helmet:int,Body Armour:int,Boots:int"
+        },
+        {
+          "slot": {
+            "lt": "Pirštinės",
+            "en": "Gloves"
+          },
+          "want": {
+            "lt": "Critical Hit Chance, Critical Damage Bonus",
+            "en": "Critical Hit Chance, Critical Damage Bonus"
+          },
+          "note": "",
+          "item": "Gloves:int"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas",
+            "en": "Amulet"
+          },
+          "want": {
+            "lt": "+ Level of all Spell Skills",
+            "en": "+ Level of all Spell Skills"
+          },
+          "note": "",
+          "item": "Amulet"
+        }
+      ],
+      "notes": {
+        "lt": "Kol Cast on Critical kaupiasi per lėtai, Thunderstorm mesk ranka. Trūksta Critical Hit Chance – ieškok jo ant staff, šalmo ir pirštinių.",
+        "en": "While Cast on Critical charges too slowly, cast Thunderstorm by hand. Short on Critical Hit Chance? Look for it on staff, helmet and gloves."
+      }
+    },
+    {
+      "fromLevel": 73,
+      "toLevel": 100,
+      "title": {
+        "lt": "Žemėlapiai: vienas mygtukas",
+        "en": "Maps: one button"
+      },
+      "skills": [
+        {
+          "gem": "Entangle",
+          "supports": [
+            "Accelerated Growth",
+            "Heft",
+            "Physical Mastery",
+            "Brutality II",
+            "Exploit Weakness"
+          ],
+          "note": {
+            "lt": "Exploit Weakness veikia tik į sulaužytą Armour. Kol neturi Ravenous Swarm, vietoj jo dėk Rapid Casting II.",
+            "en": "Exploit Weakness only works on broken Armour. Until you run Ravenous Swarm, use Rapid Casting II instead."
+          }
+        },
+        {
+          "gem": "Thrashing Vines",
+          "supports": [
+            "Concentrated Area",
+            "Heft",
+            "Physical Mastery",
+            "Brutality II",
+            "Exploit Weakness"
+          ],
+          "note": {
+            "lt": "Vienas kartas kas tris Entangle.",
+            "en": "Once for every three Entangle casts."
+          }
+        },
+        {
+          "gem": "Cast on Critical",
+          "supports": [
+            "Boundless Energy II"
+          ],
+          "note": {
+            "lt": "100 Spirit, viduje Thunderstorm.",
+            "en": "100 Spirit, Thunderstorm inside."
+          }
+        },
+        {
+          "gem": "Thunderstorm",
+          "supports": [
+            "Magnified Area II",
+            "Efficiency II",
+            "Zenith II"
+          ],
+          "note": {
+            "lt": "Cast on Critical viduje. Su Screamcatcher užtenka žemo gem'o lygio, bus pigiau.",
+            "en": "Inside Cast on Critical. With Screamcatcher a low gem level is enough and costs less."
+          }
+        },
+        {
+          "gem": "Align Fate",
+          "supports": [
+            "Cooldown Recovery II"
+          ],
+          "note": {
+            "lt": "Po ketvirto ascendancy.",
+            "en": "After the fourth ascendancy."
+          },
+          "fromLevel": 78
+        },
+        {
+          "gem": "Ravenous Swarm",
+          "supports": [
+            "Feeding Frenzy II",
+            "Uruk's Smelting"
+          ],
+          "note": {
+            "lt": "Reikia dar 30 Spirit iš amuleto ar šarvų. Uruk's Smelting yra Lineage gem'as, jo gali kol kas neturėti. Raxxanterax dar deda Excision ir Rapid Attacks II.",
+            "en": "Needs 30 more Spirit from an amulet or body armour. Uruk's Smelting is a Lineage gem, you can do without it for now. Raxxanterax also uses Excision and Rapid Attacks II."
+          }
+        },
+        {
+          "gem": "Vulnerability",
+          "supports": [
+            "Heightened Curse",
+            "Prolonged Duration II",
+            "Efficiency II"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Staff",
+            "en": "Staff"
+          },
+          "want": {
+            "lt": "+ Level of all Spell Skills, Spell Damage, Critical Hit Chance",
+            "en": "+ Level of all Spell Skills, Spell Damage, Critical Hit Chance"
+          },
+          "note": {
+            "lt": "Screamcatcher tinka ilgai. Į lizdą – Jiquani's Soul Core of Abundance.",
+            "en": "Screamcatcher lasts a long time. Socket Jiquani's Soul Core of Abundance."
+          },
+          "item": "Staff"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas",
+            "en": "Amulet"
+          },
+          "want": {
+            "lt": "+3 Spell Skills, 30+ Spirit, Cast Speed",
+            "en": "+3 Spell Skills, 30+ Spirit, Cast Speed"
+          },
+          "note": "",
+          "item": "Amulet"
+        },
+        {
+          "slot": {
+            "lt": "Šalmas, šarvai, batai",
+            "en": "Helmet, body armour, boots"
+          },
+          "want": {
+            "lt": "Energy Shield, Critical Hit Chance ant šalmo, atsparumai",
+            "en": "Energy Shield, Critical Hit Chance on the helmet, resistances"
+          },
+          "note": "",
+          "item": "Helmet:int,Body Armour:int,Boots:int"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai",
+            "en": "Rings"
+          },
+          "want": {
+            "lt": "Chaos Resistance, Cast Speed, mana",
+            "en": "Chaos Resistance, Cast Speed, mana"
+          },
+          "note": "",
+          "item": "Ring"
+        },
+        {
+          "slot": {
+            "lt": "Mana flask",
+            "en": "Mana flask"
+          },
+          "want": {
+            "lt": "Lavianga's Spirits",
+            "en": "Lavianga's Spirits"
+          },
+          "note": {
+            "lt": "Nebereikia spausti mana flask.",
+            "en": "You no longer have to press the mana flask."
+          }
+        }
+      ],
+      "notes": {
+        "lt": "Energy Shield tavo pagrindinė gynyba: Raxxanterax su vidutiniais daiktais turi apie 4000.",
+        "en": "Energy Shield is your main defence: Raxxanterax has about 4,000 with average gear."
+      }
+    }
+  ],
+  "gameVersion": "1.0.0",
+  "tested": false,
+  "passives": [
+    "50084",
+    "28446",
+    "12430",
+    "17584",
+    "6898",
+    "17517",
+    "17655",
+    "64299",
+    "12462",
+    "50558",
+    "32194",
+    "29652",
+    "6008",
+    "58096",
+    "15180",
+    "61444",
+    "28002",
+    "49938",
+    "30494",
+    "21568",
+    "11248",
+    "48387",
+    "34415",
+    "55422",
+    "54640",
+    "44872",
+    "46628",
+    "49363",
+    "20848",
+    "16721",
+    "34187",
+    "7128",
+    "32239",
+    "9009",
+    "35831",
+    "904",
+    "28578",
+    "27388",
+    "20499",
+    "34327",
+    "32078",
+    "16940",
+    "15782",
+    "1433",
+    "31238",
+    "48552",
+    "44495",
+    "50104",
+    "32745",
+    "40276",
+    "60241",
+    "58183",
+    "47168",
+    "54521",
+    "45885",
+    "59362",
+    "62677",
+    "46554",
+    "10131",
+    "3251",
+    "61905",
+    "8938",
+    "4810",
+    "48805",
+    "7782",
+    "48736",
+    "10382",
+    "13696",
+    "32367",
+    "15287",
+    "57178",
+    "5284",
+    "15580",
+    "61977",
+    "61471",
+    "49153",
+    "29009",
+    "5314",
+    "14543",
+    "46819",
+    "3472",
+    "26682",
+    "10398",
+    "11741",
+    "39131",
+    "55596",
+    "45569",
+    "2672",
+    "28267",
+    "34840",
+    "29148",
+    "11679",
+    "61042",
+    "37608",
+    "53524",
+    "32727",
+    "12851",
+    "32507",
+    "7424",
+    "1823",
+    "36994",
+    "27491",
+    "25363",
+    "34531",
+    "44733",
+    "28087",
+    "46572",
+    "52977",
+    "30979",
+    "12610",
+    "4873",
+    "12683",
+    "41645",
+    "6490",
+    "14082",
+    "8831"
+  ],
+  "ascendancyPassives": [
+    "25092",
+    "34313",
+    "378",
+    "55135",
+    "11335",
+    "5571",
+    "39659",
+    "37782"
+  ],
+  "passiveMilestones": [
+    {
+      "points": 5,
+      "id": "6898",
+      "name": "Guardian of the Wilds"
+    },
+    {
+      "points": 8,
+      "id": "64299",
+      "name": "Harbinger of Disaster"
+    },
+    {
+      "points": 14,
+      "id": "58096",
+      "name": "Lasting Incantations"
+    },
+    {
+      "points": 16,
+      "id": "61444",
+      "name": "Wasting Casts"
+    },
+    {
+      "points": 25,
+      "id": "54640",
+      "name": "Constricting"
+    },
+    {
+      "points": 28,
+      "id": "49363",
+      "name": "Wildsurge Incantation"
+    },
+    {
+      "points": 32,
+      "id": "7128",
+      "name": "Dangerous Blossom"
+    },
+    {
+      "points": 34,
+      "id": "9009",
+      "name": "Return to Nature"
+    },
+    {
+      "points": 38,
+      "id": "27388",
+      "name": "Aspiring Genius"
+    },
+    {
+      "points": 42,
+      "id": "16940",
+      "name": "Arcane Nature"
+    },
+    {
+      "points": 52,
+      "id": "58183",
+      "name": "Ossification"
+    },
+    {
+      "points": 63,
+      "id": "4810",
+      "name": "Crypt Keeper"
+    },
+    {
+      "points": 65,
+      "id": "7782",
+      "name": "Touch of the Grave"
+    },
+    {
+      "points": 70,
+      "id": "15287",
+      "name": "Might of the Ossuary"
+    },
+    {
+      "points": 72,
+      "id": "5284",
+      "name": "Shredding Force"
+    },
+    {
+      "points": 76,
+      "id": "49153",
+      "name": "Comradery"
+    },
+    {
+      "points": 83,
+      "id": "10398",
+      "name": "Sudden Escalation"
+    },
+    {
+      "points": 89,
+      "id": "28267",
+      "name": "Desensitisation"
+    },
+    {
+      "points": 98,
+      "id": "32507",
+      "name": "Cut to the Bone"
+    },
+    {
+      "points": 100,
+      "id": "1823",
+      "name": "Illuminated Crown"
+    },
+    {
+      "points": 102,
+      "id": "27491",
+      "name": "Heavy Buffer"
+    },
+    {
+      "points": 104,
+      "id": "34531",
+      "name": "Hallowed"
+    },
+    {
+      "points": 108,
+      "id": "52977",
+      "name": "Excruciation"
+    },
+    {
+      "points": 112,
+      "id": "12683",
+      "name": "Power of the Storm"
+    },
+    {
+      "points": 116,
+      "id": "8831",
+      "name": "Tempered Mind"
+    }
+  ]
+}
