@@ -76,10 +76,16 @@ h1 { margin: 0; font: 600 25px/1.08 var(--display); letter-spacing: -0.01em; tex
 .next-pt { display: flex; align-items: center; gap: 12px; min-width: 0; }
 .next-pt b { display: block; font: 600 17px/1.15 var(--display); color: var(--vellum); }
 .next-pt small { display: block; margin-top: 2px; font-size: 12.5px; line-height: 1.35; color: var(--ash); }
-.gems { display: flex; flex-wrap: wrap; gap: 8px; }
-.gems button { background: none; border: 0; padding: 0; border-radius: 22%; opacity: 0.62; }
-.gems button.is-have { opacity: 1; }
-.gems .is-have .gem-icon { box-shadow: 0 0 0 1.5px var(--gilt); }
+.gems { display: grid; gap: 9px; }
+.gem { display: inline-flex; align-items: center; gap: 10px; min-width: 0; padding: 0; background: none; border: 0; color: var(--vellum); font: 600 16px/1.15 var(--display); text-align: left; text-shadow: inherit; }
+.gem:disabled { color: var(--vellum); }
+.gem.is-have .gem-icon { box-shadow: 0 0 0 1.5px var(--gilt); }
+.gem-icon.is-support { border-radius: 50%; }
+/* The supports tuck in beside the icon, under the skill's name. */
+.gems li > .gem:not(:only-child) { align-items: flex-start; }
+.sups { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: -14px 0 0 44px; position: relative; }
+.sups .gem { gap: 6px; font: 13px/1.35 var(--body); color: #dfe4e2; }
+.sups .gem-dot { margin: 0 5px; }
 .hint { margin-top: 7px; font-size: 12px; color: var(--ash); }
 .foot { margin-top: 14px; padding-top: 9px; border-top: 1px solid var(--hair); color: var(--ash); font-size: 12px; text-align: center; }
 
@@ -103,3 +109,6 @@ input[type="checkbox"]:checked::after { content: ""; width: 7px; height: 4px; bo
 .list { margin-top: 4px; font-size: 12.5px; color: #d3dad9; } .list li { position: relative; padding: 1px 0 1px 13px; }
 .list li::before { content: ""; position: absolute; left: 1px; top: 8px; width: 5px; height: 5px; border-radius: 50%; background: var(--gilt); }
 .btn-s { font-size: 12px; }
+
+/* On a low screen the skills matter more than the picture of the map; the zone names stay. */
+@media (max-height: 1150px) { .minimap { display: none; } .tips p { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; } }

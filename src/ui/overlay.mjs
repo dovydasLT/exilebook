@@ -80,6 +80,14 @@ function Overlay() {
   const gemOf = (name) => data.gems.find((g) => g.name === name);
   const needs = (s) => s.fromLevel ?? gemOf(s.gem)?.reqLevel ?? 1;
   const usable = (stage?.skills ?? []).filter((s) => needs(s) <= character.level);
+  // One gem with its name written out. A support sits under its skill.
+  const socket = (skill, support, size) => {
+    const name = support ?? skill;
+    const key = gemKey(skill, support);
+    return html`<button key=${key} class=${cx('gem', owned.has(key) && 'is-have')} disabled=${!live} aria-pressed=${owned.has(key)}
+      onClick=${() => api.patchCharacter(character.name, { gems: toggleGem(character, key).gems })} ...${hover('gem', { name })}>
+      <${GemIcon} art=${art} gem=${gemOf(name)} name=${name} size=${size} /><span>${name}</span></button>`;
+  };
   const note = build.areaNotes?.[player.areaCode];
   // The way on the map belongs to the first thing that needs walking, whether or not it is the one shown large.
   const travel = [first, ...rest].find((m) => m?.type === 'travel');
@@ -108,19 +116,19 @@ function Overlay() {
     ${rest.length > 0 && html`<${Section} title=${t('Paskui')}><ol class="rest">${rest.slice(0, live ? 5 : 3).map((m, i) => { const d = describe(m, ctx); return html`
       <li key=${i}><span>${d.title}</span>${live && d.done && html`<button class="btn" onClick=${d.onDone}>${d.done}</button>`}</li>`; })}</ol><//>`}
 
+    ${usable.length > 0 && html`<${Section} title=${t('Tavo skill\'ai dabar')}>
+      <ul class="gems">${usable.map((s) => html`<li key=${s.gem}>
+        ${socket(s.gem, null, 34)}
+        ${(s.supports ?? []).length > 0 && html`<div class="sups">${s.supports.map((name) => socket(s.gem, name, 18))}</div>`}</li>`)}</ul>
+      ${usable.some((s) => !owned.has(gemKey(s.gem)) || (s.supports ?? []).some((n) => !owned.has(gemKey(s.gem, n)))) && html`<p class="hint">${t('Auksinis rėmelis – jau turi. Be rėmelio – dar reikia įsidėti.')}</p>`}<//>`}
+
     ${world.zones[go.here] && html`<${Section} title=${t('Kur esi')}>
       <p class="where"><b>${world.zones[go.here].name}</b>${goal && goal !== go.here && html`<span class="to">${world.zones[goal]?.name}</span>`}</p>
       <${MiniMap} world=${world} here=${go.here} visited=${reached(world, character.visited)} marks=${marksOf(world, spots, placeOf, character.level)} way=${travel?.way ?? null} width=${336} /><//>`}
 
     ${point && first?.type !== 'passive' && html`<${Section} title=${t('Kitas pasyvų taškas')}>
       <div class="next-pt" ...${hover('node', { node: point, state: 'next' })}><${NodeBadge} art=${art} node=${point} state="next" size=${40} />
-        <span><b>${point.name}</b>${point.stats?.[0] && html`<small>${point.stats[0]}</small>`}</span></div><//>`}
-
-    ${usable.length > 0 && html`<${Section} title=${t('Tavo skill\'ai dabar')}>
-      <div class="gems">${usable.map((s) => html`
-        <button key=${s.gem} class=${cx(owned.has(gemKey(s.gem)) && 'is-have')} disabled=${!live} aria-pressed=${owned.has(gemKey(s.gem))} aria-label=${s.gem}
-          onClick=${() => api.patchCharacter(character.name, { gems: toggleGem(character, gemKey(s.gem)).gems })} ...${hover('gem', { name: s.gem })}><${GemIcon} art=${art} gem=${gemOf(s.gem)} name=${s.gem} size=${36} /></button>`)}</div>
-      ${usable.some((s) => !owned.has(gemKey(s.gem))) && html`<p class="hint">${t('Auksinis rėmelis – jau turi. Be rėmelio – dar reikia įsidėti.')}</p>`}<//>`}`);
+        <span><b>${point.name}</b>${point.stats?.[0] && html`<small>${point.stats[0]}</small>`}</span></div><//>`}`);
 }
 
 render(html`<${Overlay} />`, document.getElementById('root'));
