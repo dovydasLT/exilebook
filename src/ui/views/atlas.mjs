@@ -60,6 +60,7 @@ export function AtlasView({ data, character, areaCode }) {
   const way = picked ? wayTo(world, areaCode, picked, me.visited ?? []) : go.target?.way ?? null;
   const inShown = spots.filter((s) => s.zone && placeOf(world, s.zone) === shown).sort((a, b) => Number(a.done) - Number(b.done) || b.good - a.good);
   const hint = data.loot.hints[shown];
+  const bossTips = (data.bosses ?? []).filter((b) => placeOf(world, b.zone) === shown);
   const offMap = spots.filter((s) => !s.zone || !placeOf(world, s.zone)).sort((a, b) => a.from - b.from || b.good - a.good);
 
   return html`
@@ -97,6 +98,7 @@ export function AtlasView({ data, character, areaCode }) {
             ${picked && way && html`<p class="way">${t('Kelias')}: ${wayText(world, way) || t('tu jau čia')}</p>`}
             ${picked && !way && zone.needs && html`<p class="way is-shut">${t('Dar uždaryta. Pirma pereik {0}.', world.zones[zone.needs].name)}</p>`}
             ${hint && html`<div class="note-box"><b>${t('Kaip rasti kelią')}</b><p>${hint.text}</p></div>`}
+            ${bossTips.map((b) => html`<div class="note-box boss" key=${b.name}><b>${b.name}${b.story ? '' : `, ${t('neprivalomas')}`}${b.resist ? html`<span class="tag">${b.resist}</span>` : ''}</b><p>${b.danger}</p><p>${b.tip}</p>${b.prepare && html`<p class="muted">${b.prepare}</p>`}</div>`)}
             ${inShown.map((s) => html`<${Spot} key=${s.id} spot=${s} character=${character} world=${world} />`)}
             ${!inShown.length && html`<p class="muted" style=${{ marginTop: '12px' }}>${t('Apie šitą zoną nieko verto užsukti nežinau.')}</p>`}`}
           ${act === ENDGAME && html`

@@ -99,3 +99,12 @@ test('loot in a zone already walked through gives way to loot in a new one', () 
   assert.equal(r.target.spot.id, 'new');
   assert.equal(r.more[0].been, true);
 });
+
+test('boss tips are in both languages and belong to zones on the map', () => {
+  const w = json('world');
+  for (const b of json('bosses')) {
+    assert.ok(placeOf(w, b.zone), `${b.name}: ${b.zone}`);
+    for (const k of ['danger', 'tip']) { assert.ok(b[k].lt && b[k].en, `${b.name} ${k}`); assert.doesNotMatch(b[k].en, /[ąčęėįšųūž]/i, b.name); }
+    assert.ok(b.sources.length && b.sources.every((u) => u.startsWith('https://')), b.name);
+  }
+});

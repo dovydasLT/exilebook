@@ -129,6 +129,7 @@ export const EN = {
   'Kelias': 'Way',
   'tu jau čia': 'you are already here',
   'Kaip rasti kelią': 'Finding the way',
+  'neprivalomas': 'optional',
   'Apie šitą zoną nieko verto užsukti nežinau.': 'Nothing here that I know to be worth a visit.',
   'Endgame ir lygos zonos': 'Endgame and league zones',
   'Kur kartoti tavo lygiui': 'Where to farm at your level',
