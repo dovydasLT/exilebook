@@ -8,6 +8,7 @@ import { newBuild, normaliseBuild as normalise, validateBuild } from '../core/bu
 import { fitToCharacter } from '../core/planner.mjs';
 import { pickBuildId } from '../core/player.mjs';
 import { encodeBuild, decodeBuild } from '../core/share.mjs';
+import { assembleBuild, decodePob, isGameBuildText, isPobCode, parseGameBuild, variantFromPob } from '../core/gamebuild.mjs';
 import { BuildPage } from './views/build.mjs';
 import { NowView, situation } from './views/now.mjs';
 import { GearView } from './views/gear.mjs';
@@ -96,17 +97,47 @@ function App() {
       say(t('Ištrinta.'));
     },
     exportCode: async () => { await api.copyText(encodeBuild(build)); say(t('Build\'o kodas nukopijuotas. Įklijuok jį draugui.')); },
+    toGame: async () => {
+      const r = await api.writePlanner(build.id);
+      if (r?.ok) say(t('Įrašyta į žaidimą: {0} etapai. Žaidime atsidaryk Build Planner ir pasirink „{1}".', r.count, r.first));
+      else say(r?.folder ? t('Neradau žaidimo nustatymų aplanko „My Games\\Path of Exile 2". Paleisk žaidimą bent kartą.') : t('Pirma išsaugok build\'ą.'), true);
+    },
+  };
+
+  // A build made from other people's formats opens as a draft, with a word on what could not be read.
+  const openImported = (variants) => {
+    const { build: b, notes } = assembleBuild(variants, data);
+    startDraft({ ...normalise(localise(b, lang)), tested: false, edited: true });
+    say([t('Build\'as įkeltas. Peržiūrėk ir spausk „Išsaugoti".'), ...notes].join(' '), notes.length > 0);
   };
 
   const importCode = async () => {
     if (!leaveDraft()) return;
+    const text = String(await api.readClipboard() ?? '').trim();
+    const codes = text.split(/\s+/).filter(Boolean);
     try {
-      const b = normalise(decodeBuild(await api.readClipboard()));
+      if (isGameBuildText(text)) return openImported([parseGameBuild(text, data)]);
+      if (codes.length && codes.every(isPobCode)) return openImported(await Promise.all(codes.map(async (c) => variantFromPob(await decodePob(c), data))));
+    } catch (e) {
+      return say(e.message, true);
+    }
+    try {
+      const b = normalise(decodeBuild(text));
       startDraft({ ...b, id: builds.some((x) => x.id === b.id) || !b.id ? freshId(b.class) : b.id, tested: false, edited: true });
       say(t('Build\'as įkeltas. Peržiūrėk ir spausk „Išsaugoti".'));
     } catch {
-      say(t('Iškarpinėje nėra build\'o kodo. Nukopijuok kodą, kuris prasideda „EXB1:".'), true);
+      say(t('Iškarpinėje nėra build\'o kodo. Tinka Path of Building kodas, žaidimo .build failo tekstas arba kodas, kuris prasideda „EXB1:".'), true);
     }
+  };
+
+  const importFiles = async () => {
+    if (!leaveDraft()) return;
+    const files = await api.choosePlannerFiles();
+    if (!files) return;
+    const variants = [];
+    for (const f of files) { try { variants.push(parseGameBuild(f.text, data)); } catch { /* not a planner file */ } }
+    if (!variants.length) return say(t('Tuose failuose neradau nė vieno žaidimo Build Planner build\'o.'), true);
+    try { openImported(variants); } catch (e) { say(e.message, true); }
   };
 
   const followed = character ? fitToCharacter(builds.find((b) => b.id === characterBuildId), character, data.tree) ?? null : null;
@@ -142,7 +173,7 @@ function App() {
           : html`<div class="blank"><h1>${t('Pasirink build\'ą')}</h1><p style=${{ marginTop: '16px' }}><button class="btn btn-main" onClick=${() => go('library')}>${t('Rinktis build\'ą')}</button></p></div>`)}
         ${page === 'atlas' && html`<${AtlasView} data=${data} character=${character} areaCode=${state.player.areaCode} />`}
         ${page === 'library' && html`<${LibraryView} data=${data} builds=${builds} errors=${lib.errors} problemsOf=${problemsOf} character=${character} followedId=${characterBuildId}
-          onOpen=${(id) => { setSelected(id); setPage('overview'); }} onFollow=${follow} onNew=${(cls) => startDraft(newBuild(cls))} onImport=${importCode} />`}
+          onOpen=${(id) => { setSelected(id); setPage('overview'); }} onFollow=${follow} onNew=${(cls) => startDraft(newBuild(cls))} onImport=${importCode} onImportFiles=${importFiles} />`}
         ${page === 'settings' && html`<${SettingsView} state=${state} data=${data} />`}
         ${BUILD_PAGES.includes(page) && build && knownClass && html`
           <${BuildPage} key=${build.id} page=${page} setPage=${setPage} build=${build} editing=${editing} onChange=${setDraft} problems=${problems} data=${data}

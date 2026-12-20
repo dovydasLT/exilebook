@@ -1,8 +1,8 @@
 // Electron main process: windows, hotkeys and file I/O. All decisions live in src/core.
 
 import { app, BrowserWindow, clipboard, dialog, globalShortcut, ipcMain, Menu, screen, shell } from 'electron';
-import { existsSync, readFileSync, writeFileSync } from 'node:fs';
-import { dirname, join } from 'node:path';
+import { existsSync, mkdirSync, readdirSync, readFileSync, statSync, unlinkSync, writeFileSync } from 'node:fs';
+import { basename, dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseLogLine } from '../core/logparse.mjs';
 import { applyEvent, emptyPlayer, pickBuildId, replay, stepTaken } from '../core/player.mjs';
@@ -10,6 +10,8 @@ import { freshCharacter, mergeFromLog, passiveKeys, reassign, startTracking, tra
 import { fitToCharacter } from '../core/planner.mjs';
 import { isItemText, parseItem, wearItem } from '../core/items.mjs';
 import { makeFilter } from '../core/filter.mjs';
+import { exportedFile, toGameBuilds } from '../core/gamebuild.mjs';
+import { unzip } from './unzip.mjs';
 import { localise } from '../core/i18n.mjs';
 import { normaliseBuild } from '../core/build.mjs';
 import { setLang, t } from '../core/i18n.mjs';
@@ -211,6 +213,42 @@ function wearCopied(slot = null) {
 }
 
 function filterFolder() { return join(app.getPath('documents'), 'My Games', 'Path of Exile 2'); }
+/** Where the game's own Build Planner looks for build files. */
+function plannerFolder() { return join(filterFolder(), 'BuildPlanner'); }
+
+/** Writes one build as planner files, one per stage, replacing the ones written for it before. */
+function writePlanner(buildId) {
+  const found = store.listBuilds().builds.find((b) => b.id === buildId);
+  if (!found) return { ok: false };
+  if (!existsSync(filterFolder())) return { ok: false, folder: filterFolder() };
+  const folder = plannerFolder();
+  mkdirSync(folder, { recursive: true });
+  const mine = exportedFile(found.id);
+  for (const f of readdirSync(folder)) if (mine.test(f)) unlinkSync(join(folder, f));
+  const files = toGameBuilds(normaliseBuild(localise(found, 'en')), data);
+  for (const f of files) writeFileSync(join(folder, f.fileName), JSON.stringify(f.content));
+  return { ok: true, folder, count: files.length, first: files[0]?.content.name ?? '' };
+}
+
+/** The player picks planner files, or the zip a guide site gave them; returns their texts. */
+async function choosePlannerFiles() {
+  const r = await dialog.showOpenDialog(mainWin, {
+    title: t('Parink build\'o failus (.build) arba jų zip'),
+    defaultPath: existsSync(plannerFolder()) ? plannerFolder() : app.getPath('downloads'),
+    properties: ['openFile', 'multiSelections'], filters: [{ name: 'Build Planner', extensions: ['build', 'zip'] }],
+  });
+  if (r.canceled) return null;
+  const out = [];
+  for (const path of r.filePaths) {
+    try {
+      if (statSync(path).size > 20 * 1024 * 1024) continue;
+      if (/\.zip$/i.test(path)) {
+        for (const f of unzip(readFileSync(path))) if (/\.build$/i.test(f.name)) out.push({ name: basename(f.name), text: f.data.toString('utf8') });
+      } else out.push({ name: basename(path), text: readFileSync(path, 'utf8') });
+    } catch { /* an unreadable file is simply not offered */ }
+  }
+  return out;
+}
 
 function setOverlayVisible(visible) {
   live.overlayVisible = visible;
@@ -341,6 +379,8 @@ function registerIpc() {
     writeFileSync(file, makeFilter({ build, art: data.art, date: new Date().toISOString().slice(0, 10) }));
     return { ok: true, file };
   });
+  handle('planner:write', (buildId) => writePlanner(String(buildId)));
+  handle('planner:choose', () => choosePlannerFiles());
   handle('link:open', (url) => { if (/^https:\/\//.test(String(url))) shell.openExternal(String(url)); });
   handle('overlay:setVisible', (v) => setOverlayVisible(Boolean(v)));
   handle('overlay:setMouse', (v) => setOverlayMouse(Boolean(v)));

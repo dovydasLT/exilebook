@@ -20,6 +20,8 @@ contextBridge.exposeInMainWorld('api', {
   dismissItem: call('item:dismiss'),
   scanItems: call('item:scan'),
   writeFilter: call('filter:write'),
+  writePlanner: call('planner:write'),
+  choosePlannerFiles: call('planner:choose'),
   addCharacter: call('character:add'),
   patchSettings: call('settings:patch'),
   chooseLog: call('log:choose'),

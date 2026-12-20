@@ -7,7 +7,7 @@ import { localise, setLang, t } from '../src/core/i18n.mjs';
 const root = new URL('../src/', import.meta.url);
 const files = ['core', 'main', 'ui', 'ui/views'].flatMap((d) => readdirSync(new URL(`${d}/`, root)).filter((f) => f.endsWith('.mjs') && f !== 'en.mjs').map((f) => `${d}/${f}`));
 const sources = files.map((f) => [f, readFileSync(new URL(f, root), 'utf8').replace(/^\s*(\/\/|\*|\/\*).*$/gm, '')]);
-const CALL = /\bt\('((?:[^'\\]|\\.)*)'/g;
+const CALL = /\bt{1,2}\('((?:[^'\\]|\\.)*)'/g; // t() for the screen, tt() for text saved in both languages
 const unescape = (s) => s.replace(/\\(.)/g, '$1');
 const used = new Map();
 for (const [f, src] of sources) for (const m of src.matchAll(CALL)) used.set(unescape(m[1]), f);

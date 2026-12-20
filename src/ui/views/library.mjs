@@ -14,7 +14,7 @@ const ascIdOf = (data, b) => data.tree.classes.find((c) => c.name === b.class)?.
 export const Scores = ({ ratings }) => html`<div class="scores">${ratingNames().map(([k, label]) => html`
   <div class="score" key=${k}><span>${label}</span><span class="score-bar" role="img" aria-label=${`${label}: ${ratings[k]} / 5`}>${[1, 2, 3, 4, 5].map((i) => html`<i class=${cx(i <= ratings[k] && 'is-on')} />`)}</span></div>`)}</div>`;
 
-export function LibraryView({ data, builds, errors, problemsOf, character, followedId, onOpen, onFollow, onNew, onImport }) {
+export function LibraryView({ data, builds, errors, problemsOf, character, followedId, onOpen, onFollow, onNew, onImport, onImportFiles }) {
   const classes = data.tree.classes.map((c) => c.name);
   const [cls, setCls] = useState(character && classes.includes(character.cls) ? character.cls : classes[0]);
   useEffect(() => { if (character && classes.includes(character.cls)) setCls(character.cls); }, [character?.cls]);
@@ -25,7 +25,7 @@ export function LibraryView({ data, builds, errors, problemsOf, character, follo
   return html`
     <div class="main-scroll">
       <header class="page-head"><h1>${t('Build\'ai')}</h1>
-        <div class="page-acts"><button class="btn" onClick=${onImport}>${t('Įklijuoti build\'o kodą')}</button><button class="btn" onClick=${() => onNew(cls)}>${t('Naujas {0} build\'as', cls)}</button></div></header>
+        <div class="page-acts"><button class="btn" title=${t('Path of Building kodas iš Mobalytics, Maxroll ar poe.ninja, arba Exilebook kodas')} onClick=${onImport}>${t('Įklijuoti build\'o kodą')}</button><button class="btn" title=${t('Žaidimo Build Planner failai (.build) arba jų zip iš gidų svetainės')} onClick=${onImportFiles}>${t('Įkelti iš failų')}</button><button class="btn" onClick=${() => onNew(cls)}>${t('Naujas {0} build\'as', cls)}</button></div></header>
       <div class="classes" role="group" aria-label=${t('Klasė')}>
         ${classes.map((c) => html`
           <button key=${c} class=${cx(c === cls && 'is-on')} aria-pressed=${c === cls} onClick=${() => setCls(c)}>

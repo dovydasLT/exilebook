@@ -81,6 +81,7 @@ export function BuildPage({ page, setPage, build: saved, editing, onChange, prob
             <footer class="over-foot">
               <button class="btn" onClick=${actions.edit}>${t('Redaguoti')}</button>
               <button class="btn" onClick=${actions.duplicate}>${t('Kopijuoti')}</button>
+              <button class="btn btn-main" title=${t('Įrašo build\'ą į žaidimo Build Planner: medis, skill\'ai ir daiktai matysis pačiame žaidime')} onClick=${actions.toGame}>${t('Į žaidimą')}</button>
               <button class="btn" onClick=${actions.exportCode}>${t('Kopijuoti kodą')}</button>
               <button class="btn btn-danger" onClick=${actions.remove}>${t('Ištrinti')}</button>
             </footer>`}`}

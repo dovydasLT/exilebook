@@ -15,6 +15,10 @@ export function t(text, ...values) {
   return values.length ? s.replace(/\{(\d)\}/g, (_, i) => String(values[i] ?? '')) : s;
 }
 
+const fill = (s, values) => (values.length ? s.replace(/\{(\d)\}/g, (_, i) => String(values[i] ?? '')) : s);
+/** The sentence in both languages, as { lt, en }: for text that is saved into a build and read later in either. */
+export const tt = (text, ...values) => ({ lt: fill(text, values), en: fill(EN[text] ?? text, values) });
+
 const isText = (v) => typeof v.lt === 'string' && typeof v.en === 'string' && Object.keys(v).length === 2;
 
 /** A copy of `value` in which every { lt, en } is replaced by the text of one language. */

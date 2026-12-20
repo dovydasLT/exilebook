@@ -139,6 +139,7 @@ export function convertGems(gemsLua, descriptions) {
     if (!support && g.gemType && !tags.includes(g.gemType)) tags.unshift(g.gemType);
     gems.push({
       name: g.name,
+      id: g.gameId ?? null, // the game's own id, used by the in-game Build Planner files
       kind: support ? 'support' : 'skill',
       spirit: Boolean(g.tags?.persistent),
       tags,
