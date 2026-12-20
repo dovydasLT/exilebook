@@ -7,7 +7,7 @@ import { compareItem, parseItem } from '../core/items.mjs';
 
 export const slotName = (slot) => ({
   weapon: t('Ginklas'), offhand: t('Antra ranka'), helmet: t('Šalmas'), body: t('Šarvai'), gloves: t('Pirštinės'), boots: t('Batai'),
-  belt: t('Diržas'), amulet: t('Amuletas'), ring: t('Žiedas'), ring1: t('Žiedas 1'), ring2: t('Žiedas 2'),
+  belt: t('Diržas'), amulet: t('Amuletas'), lifeFlask: 'Life flask', manaFlask: 'Mana flask', ring: t('Žiedas'), ring1: t('Žiedas 1'), ring2: t('Žiedas 2'),
 })[slot] ?? slot;
 const slotList = (slots) => slots.map(slotName).join(', ');
 const CHANGE = { pdps: () => t('fizinis DPS'), edps: () => t('elementinis DPS'), life: () => 'Life', fire: () => 'Fire Resistance', cold: () => 'Cold Resistance', lightning: () => 'Lightning Resistance',
@@ -24,9 +24,10 @@ export function issueText(issue) {
     weakWeapon: () => [t('Keisk ginklą'), t('Tavo ginklas duoda {0} DPS. Net paprasta balta {1} duoda {2}.', issue.dps, issue.base, issue.white)],
     oldBase: () => [t('Ieškok naujos ginklo bazės: {0}', issue.better), t('Nešioji {0}. Nuo {1} lygio krenta stipresnė bazė.', issue.have, issue.level)],
     slowBoots: () => [t('Batai be Movement Speed'), t('Greitis yra ir saugumas, ir tempas. Ieškok batų bent su 10%.')],
-    lowRes: () => [t('Trūksta atsparumų: {0}', issue.low.map((r) => CHANGE[r]()).join(', ')), t('Iš daiktų turi Fire {0}%, Cold {1}%, Lightning {2}%. Tavo lygiui verta turėti bent {3}%.', total.fire, total.cold, total.lightning, issue.goal)],
+    lowRes: () => [t('Trūksta atsparumų: {0}', issue.low.map((r) => CHANGE[r]()).join(', ')), t('Dabar turi Fire {0}%, Cold {1}%, Lightning {2}% (zonos jau atima {4}%). Verta turėti bent {3}%: su 50% gauni dvigubai daugiau žalos nei su 75%.', total.fire, total.cold, total.lightning, issue.goal, issue.penalty)],
     emptySockets: () => [t('Tušti lizdai: {0}', slotList(issue.slots)), t('Įdėk runą: ginkle ji duoda žalos, šarvuose – atsparumų.')],
     noQuality: () => [t('Ginklas be quality'), t('Panaudok Blacksmith\'s Whetstone – tai pigi žala.')],
+    oldFlask: () => [t('Pasenęs life flask\'as'), t('Nešioji {0}, o tavo lygiui jau yra {1} Life Flask. Pirk pas prekeivį: naujas pradeda tuščias, tad keisk mieste.', issue.have, issue.better)],
     noLife: () => [t('Be Life: {0}', slotList(issue.slots)), t('Kiekvienas šarvo gabalas turėtų duoti Life.')],
   })[issue.key]?.() ?? [issue.key, ''];
 }

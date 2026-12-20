@@ -5,7 +5,7 @@ import { html, useState, cx } from '../lib.mjs';
 import { t } from '../../core/i18n.mjs';
 import { stageForLevel } from '../../core/build.mjs';
 import { baseLadder, itemClassesOf } from '../../core/gear.mjs';
-import { SLOTS, physDps, eleDps, printedClass, resistGoal, slotOf, totalsOf } from '../../core/items.mjs';
+import { SLOTS, physDps, eleDps, printedClass, resistGoal, resistNow, resistPenalty, slotOf } from '../../core/items.mjs';
 import { ItemIcon, Meter, baseStats } from '../art.mjs';
 import { hover } from '../hover.mjs';
 import { Verdict, craftSteps, failText, issueText, slotName } from '../verdict.mjs';
@@ -33,7 +33,8 @@ export function GearView({ data, build, character, sit, state }) {
   const { loadout, gear, profile } = sit;
   const [filter, setFilter] = useState(null);
   const stage = stageForLevel(build, character.level);
-  const total = totalsOf(loadout);
+  const total = resistNow(loadout, character.level, sit.bonus);
+  const penalty = resistPenalty(character.level);
   const goal = resistGoal(character.level);
   const remove = (slot) => { const { [slot]: _, ...rest } = character.loadout ?? {}; api.patchCharacter(character.name, { loadout: rest }); };
   const ctx = { loadout, profile, level: character.level, bases: art.items };
@@ -61,10 +62,10 @@ export function GearView({ data, build, character, sit, state }) {
           ${gear.length === 0 && html`<p class="muted">${t('Nieko skubaus: tai, ką parodei, tinka tavo lygiui.')}</p>`}
           <ul class="know">${gear.map((issue) => { const [title, why] = issueText(issue); return html`<li key=${issue.key} class=${cx(issue.weight >= 2 && 'is-lost')}><b>${title}</b>${why}</li>`; })}</ul>
 
-          <h2 class="atlas-h" style=${{ marginTop: '30px' }}>${t('Atsparumai iš daiktų')}</h2>
+          <h2 class="atlas-h" style=${{ marginTop: '30px' }}>${t('Tavo atsparumai dabar')}</h2>
           ${['fire', 'cold', 'lightning'].map((r) => html`
-            <div class="res" key=${r}><span>${r[0].toUpperCase()}${r.slice(1)}</span><${Meter} done=${Math.min(total[r], 75)} total=${75} tone=${total[r] >= goal ? 'verd' : 'gilt'} /><b>${total[r]}%</b></div>`)}
-          <p class="muted" style=${{ fontSize: '13px', marginTop: '6px' }}>${goal > 0 ? t('Tavo lygiui verta turėti bent {0}%, žemėlapiams – 75%. Skaičiuojama tik iš parodytų daiktų.', goal) : t('Kol kas atsparumai nesvarbūs. Skaičiuojama tik iš parodytų daiktų.')}</p>
+            <div class="res" key=${r}><span>${r[0].toUpperCase()}${r.slice(1)}</span><${Meter} done=${Math.max(0, total[r])} total=${75} tone=${total[r] >= goal ? 'verd' : 'gilt'} /><b>${total[r]}%</b></div>`)}
+          <p class="muted" style=${{ fontSize: '13px', marginTop: '6px' }}>${penalty > 0 ? t('Tavo lygio zonos atima {0}%. Jau įskaičiuota: parodyti daiktai ir pažymėti kampanijos atlygiai. Tikslas – bent {1}%, riba 75%.', penalty, goal) : t('Iki 16 lygio zonos atsparumų neatima. Skaičiuojama iš parodytų daiktų ir pažymėtų kampanijos atlygių.')}</p>
 
           <h2 class="atlas-h" style=${{ marginTop: '30px' }}>${t('Kaip pasigerinti daiktą')}</h2>
           ${state.tip && failText(state.tip.reason) && html`<p class="way is-shut">${t('Ką tik nesuveikė')}: ${failText(state.tip.reason)}</p>`}

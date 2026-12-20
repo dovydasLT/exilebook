@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { checkLoadout, compareItem, isItemText, parseItem, physDps, eleDps, profileFor, readLoadout, slotOf, totalsOf, wearItem } from '../src/core/items.mjs';
+import { flaskFor, resistNow, resistPenalty, rewardRes, checkLoadout, compareItem, isItemText, parseItem, physDps, eleDps, profileFor, readLoadout, slotOf, wearItem } from '../src/core/items.mjs';
 
 const json = (f) => JSON.parse(readFileSync(new URL(`../${f}.json`, import.meta.url), 'utf8'));
 const data = { art: json('data/art'), skills: json('data/skills'), gems: json('data/gems') };
@@ -119,5 +119,22 @@ test('the loadout check names what costs the most first', () => {
   assert.ok(issues.some((i) => i.key === 'unscanned' && i.slots.includes('helmet')));
   const fine = readLoadout({ weapon: sword('Good', '60-110').replace('Rippled Longsword', 'Ritual Sword').replace('Sockets: S S\r\n--------\r\n', '') + 'x', boots: boots('15% increased Movement Speed') }, data.art.items);
   assert.ok(!checkLoadout(fine, ctx).some((i) => ['weakWeapon', 'oldBase', 'slowBoots', 'emptySockets'].includes(i.key)));
-  assert.equal(totalsOf(readLoadout({ ring1: RING })).cold, 23);
+});
+
+test('resistances are what is left after the penalty of the level, with campaign rewards added', () => {
+  assert.deepEqual([1, 16, 33, 45, 54, 60, 65].map(resistPenalty), [0, 10, 20, 30, 40, 50, 60]);
+  const loadout = readLoadout({ ring1: RING });
+  assert.deepEqual(resistNow(loadout, 19, { cold: 10 }), { fire: -2, cold: 23, lightning: -2 });
+  const campaign = { rewards: [{ id: 'a', kind: 'resist', reward: { lt: 'x', en: '+10% to Cold Resistance' } }, { id: 'b', kind: 'resist', reward: '+10% to Fire Resistance' }] };
+  assert.deepEqual(rewardRes({ doneRewards: ['a'] }, campaign), { fire: 0, cold: 10, lightning: 0 });
+  const issue = checkLoadout(readLoadout({ ring1: RING, weapon: sword('x', '60-110'), helmet: boots('').replace('Boots', 'Helmets'), body: boots('').replace('Boots', 'Body Armours'), gloves: boots('').replace('Boots', 'Gloves') }, data.art.items), { profile, level: 19, build: stages, data }).find((i) => i.key === 'lowRes');
+  assert.deepEqual([issue.low, issue.goal, issue.penalty, issue.weight], [['fire', 'lightning', 'cold'], 30, 10, 3]);
+});
+
+test('an old life flask is called out', () => {
+  assert.deepEqual([flaskFor(19).now[1], flaskFor(19).next], ['Grand', [23, 'Giant']]);
+  const flask = (name) => `Item Class: Life Flasks\nRarity: Normal\n${name}\n--------\nRecovers 90 Life over 3 Seconds\n--------\nItem Level: 5`;
+  const ctx = { profile, level: 19, build: stages, data };
+  assert.equal(checkLoadout(readLoadout({ lifeFlask: flask('Medium Life Flask') }), ctx).find((i) => i.key === 'oldFlask').better, 'Grand');
+  assert.ok(!checkLoadout(readLoadout({ lifeFlask: flask('Grand Life Flask') }), ctx).some((i) => i.key === 'oldFlask'));
 });

@@ -7,6 +7,7 @@ import { baseLadder, itemClassesOf } from './gear.mjs';
 // Item class as printed on an item -> where it is worn.
 const SLOT = {
   Helmets: 'helmet', 'Body Armours': 'body', Gloves: 'gloves', Boots: 'boots', Belts: 'belt', Amulets: 'amulet', Rings: 'ring',
+  'Life Flasks': 'lifeFlask', 'Mana Flasks': 'manaFlask',
   Quivers: 'offhand', Foci: 'offhand', 'Tower Shields': 'offhand', Targes: 'offhand', Bucklers: 'offhand', 'Crest Shields': 'offhand',
 };
 const WEAPONS = ['One Hand Swords', 'Two Hand Swords', 'One Hand Axes', 'Two Hand Axes', 'One Hand Maces', 'Two Hand Maces', 'Daggers', 'Claws', 'Spears', 'Flails',
@@ -23,7 +24,7 @@ const DATA_CLASS = {
 export const printedClass = (dataClass) => DATA_CLASS[dataClass] ?? dataClass;
 const dataClassOf = (printed) => Object.keys(DATA_CLASS).find((k) => DATA_CLASS[k] === printed) ?? null;
 
-export const SLOTS = ['weapon', 'offhand', 'helmet', 'body', 'gloves', 'boots', 'belt', 'amulet', 'ring1', 'ring2'];
+export const SLOTS = ['weapon', 'offhand', 'helmet', 'body', 'gloves', 'boots', 'belt', 'amulet', 'ring1', 'ring2', 'lifeFlask', 'manaFlask'];
 export const slotOf = (item) => SLOT[item?.cls] ?? null;
 export const isItemText = (text) => typeof text === 'string' && /^Item Class: \S/.test(text.trimStart()) && text.includes('--------');
 
@@ -202,14 +203,40 @@ export function compareItem(item, loadout, profile, level) {
   return { slot, verdict, pct, changes, worn, needsLevel };
 }
 
-// Rough resistance to have from gear by level; the cap is 75% and the campaign takes more away act by act.
-export const resistGoal = (level) => (level < 16 ? 0 : level < 33 ? 20 : level < 46 ? 35 : level < 60 ? 50 : 75);
+// The game takes elemental resistance away as areas get harder (area level -> penalty). Guides agree on the early
+// steps; the last two are from one source reading 1.0 game data.
+const PENALTY = [[65, 60], [60, 50], [54, 40], [45, 30], [33, 20], [16, 10]];
+export const resistPenalty = (level) => PENALTY.find(([from]) => level >= from)?.[1] ?? 0;
+/** At least this much, after the penalty: 30% through the campaign, the 75% cap for maps. */
+export const resistGoal = (level) => (level < 16 ? 0 : level < 62 ? 30 : 75);
+
+/** Resistances the character really has: gear, plus permanent campaign rewards, minus the penalty of its level. */
+export function resistNow(loadout, level, bonus = {}) {
+  const gear = sumRes(loadout);
+  const penalty = resistPenalty(level);
+  return Object.fromEntries(RES.map((r) => [r, Math.min(75, gear[r] + (bonus[r] ?? 0) - penalty)]));
+}
+
+/** "+10% to Cold Resistance" rewards already collected, per element. */
+export function rewardRes(character, campaign) {
+  const done = new Set(character?.doneRewards ?? []);
+  const bonus = { fire: 0, cold: 0, lightning: 0 };
+  for (const r of campaign.rewards) {
+    const m = r.kind === 'resist' && done.has(r.id) && /\+(\d+)% to (Fire|Cold|Lightning) Resistance/.exec(typeof r.reward === 'string' ? r.reward : r.reward?.en ?? '');
+    if (m) bonus[m[2].toLowerCase()] += Number(m[1]);
+  }
+  return bonus;
+}
+
+// Life flask bases by the level they need.
+export const FLASKS = [[1, 'Lesser'], [4, 'Medium'], [10, 'Greater'], [16, 'Grand'], [23, 'Giant'], [30, 'Colossal'], [40, 'Gargantuan'], [50, 'Transcendent'], [60, 'Ultimate']];
+export const flaskFor = (level) => { const i = FLASKS.findLastIndex(([from]) => level >= from); return { now: FLASKS[i], next: FLASKS[i + 1] ?? null, index: i }; };
 
 /**
  * What is wrong with what the character wears, worst first.
  * @returns {{key: string, weight: number, slot?: string, [k: string]: any}[]}
  */
-export function checkLoadout(loadout, { profile, level, build, data }) {
+export function checkLoadout(loadout, { profile, level, build, data, bonus = {} }) {
   const issues = [];
   const worn = SLOTS.filter((s) => loadout[s]);
   const missing = ['weapon', 'helmet', 'body', 'gloves', 'boots'].filter((s) => !loadout[s]);
@@ -230,14 +257,20 @@ export function checkLoadout(loadout, { profile, level, build, data }) {
     if (level >= 20 && weapon.quality === 0 && !weapon.corrupted) issues.push({ key: 'noQuality', weight: 1, slot: 'weapon' });
   }
   if (boots && boots.stats.move === 0 && level >= 10) issues.push({ key: 'slowBoots', weight: 2, slot: 'boots' });
-  const total = sumRes(loadout);
+  const total = resistNow(loadout, level, bonus);
   const goal = resistGoal(level);
   const low = RES.filter((r) => total[r] < goal).sort((a, b) => total[a] - total[b]);
-  if (low.length && missing.length <= 2) issues.push({ key: 'lowRes', weight: level >= 45 ? 3 : 2, low, total, goal });
+  if (low.length && missing.length <= 2) issues.push({ key: 'lowRes', weight: total[low[0]] < 0 || level >= 45 ? 3 : 2, low, total, goal, penalty: resistPenalty(level) });
+  const flask = loadout.lifeFlask;
+  if (flask) {
+    const have = FLASKS.findIndex(([, name]) => flask.name.includes(`${name} Life Flask`) || flask.base.includes(`${name} Life Flask`));
+    const best = flaskFor(level);
+    if (have >= 0 && have < best.index) issues.push({ key: 'oldFlask', weight: best.index - have >= 2 ? 3 : 2, slot: 'lifeFlask', have: FLASKS[have][1], better: best.now[1] });
+  }
   const empty = worn.filter((s) => loadout[s].sockets > loadout[s].runes);
   if (empty.length) issues.push({ key: 'emptySockets', weight: 2, slots: empty });
-  const noLife = level >= 20 ? ['helmet', 'body', 'gloves', 'boots', 'belt'].filter((s) => loadout[s] && loadout[s].stats.life === 0) : [];
-  if (noLife.length >= 2) issues.push({ key: 'noLife', weight: 1, slots: noLife });
+  const noLifeAt = level >= 20 ? ['helmet', 'body', 'gloves', 'boots', 'belt'].filter((s) => loadout[s] && loadout[s].stats.life === 0) : [];
+  if (noLifeAt.length >= 2) issues.push({ key: 'noLife', weight: 1, slots: noLifeAt });
   return issues.sort((a, b) => b.weight - a.weight);
 }
 
