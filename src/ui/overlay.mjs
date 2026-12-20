@@ -15,6 +15,9 @@ import { MiniMap, marksOf } from './map.mjs';
 import { GemIcon, NodeBadge } from './art.mjs';
 
 const api = window.api;
+// Below this the game shows through the text and nothing can be read mid-fight.
+const MIN_OPACITY = 0.9;
+const Section = ({ title, children }) => html`<section class="sec"><h2>${title}</h2>${children}</section>`;
 
 function Overlay() {
   const [raw, setRaw] = useState(null);
@@ -46,10 +49,11 @@ function Overlay() {
   const { art, world } = data;
   const live = state.overlayMouse;
   const frame = (body) => html`
-    <div class=${cx('panel', `at-${overlay.corner}`, live && 'is-live')}
-      style=${{ background: `rgba(12, 20, 23, ${overlay.opacity})`, transform: `scale(${overlay.scale})` }}>
-      ${body}
-      <p class="foot">${live ? t('Pelė įjungta. {0} – grįžti į žaidimą.', hotkeys.toggleMouse) : t('{0} – pelė. {1} – slėpti.', hotkeys.toggleMouse, hotkeys.toggleOverlay)}</p>
+    <div class=${cx('panel', `at-${overlay.corner}`, live && 'is-live')} style=${{ transform: `scale(${overlay.scale})` }}>
+      <div class="plate" style=${{ background: `rgba(11, 17, 19, ${Math.max(MIN_OPACITY, overlay.opacity)})` }}>
+        ${body}
+        <p class="foot">${live ? t('Pelė įjungta. {0} – grįžti į žaidimą.', hotkeys.toggleMouse) : t('{0} – pelė. {1} – slėpti.', hotkeys.toggleMouse, hotkeys.toggleOverlay)}</p>
+      </div>
     </div>
     ${live && html`<${HoverLayer} data=${data} level=${character?.level ?? 1} />`}`;
 
@@ -79,6 +83,7 @@ function Overlay() {
   const note = build.areaNotes?.[player.areaCode];
   // The way on the map belongs to the first thing that needs walking, whether or not it is the one shown large.
   const travel = [first, ...rest].find((m) => m?.type === 'travel');
+  const goal = travel?.way?.walk.at(-1) ?? travel?.way?.waypoint ?? null;
 
   return frame(html`
     ${state.item && html`<${Verdict} copied=${state.item} ctx=${{ loadout: sit.loadout, profile: sit.profile, level: character.level, bases: art.items }}
@@ -87,7 +92,7 @@ function Overlay() {
     ${state.scanning && !state.item && html`<div class="vd is-plain"><div class="vd-title">${t('Skaitau užsidėtus daiktus')}</div><div class="vd-note">${t('Ctrl+C ant kiekvieno užsidėto daikto.')}</div></div>`}
     ${main && html`
       <div class="main">
-        ${main.pic && html`<span class="main-pic" ...${hover(...main.tip)}>${main.pic(54)}</span>`}
+        ${main.pic && html`<span class="main-pic" ...${hover(...main.tip)}>${main.pic(60)}</span>`}
         <div>
           <h1>${main.title}</h1>
           <p class="why">${main.why}</p>
@@ -100,17 +105,22 @@ function Overlay() {
 
     ${(go.hint || note || boss) && html`<div class="tips">${boss && html`<p><b>${boss.name}.</b> ${boss.danger} ${boss.tip}</p>`}${go.hint && html`<p>${go.hint.text}</p>`}${note && html`<p>${note}</p>`}</div>`}
 
-    <${MiniMap} world=${world} here=${go.here} visited=${reached(world, character.visited)} marks=${marksOf(world, spots, placeOf, character.level)} way=${travel?.way ?? null} />
+    ${rest.length > 0 && html`<${Section} title=${t('Paskui')}><ol class="rest">${rest.slice(0, live ? 5 : 3).map((m, i) => { const d = describe(m, ctx); return html`
+      <li key=${i}><span>${d.title}</span>${live && d.done && html`<button class="btn" onClick=${d.onDone}>${d.done}</button>`}</li>`; })}</ol><//>`}
 
-    ${rest.length > 0 && html`<ul class="rest">${rest.slice(0, live ? 4 : 2).map((m, i) => { const d = describe(m, ctx); return html`
-      <li key=${i}><span>${d.title}</span>${live && d.done && html`<button class="btn" onClick=${d.onDone}>${d.done}</button>`}</li>`; })}</ul>`}
+    ${world.zones[go.here] && html`<${Section} title=${t('Kur esi')}>
+      <p class="where"><b>${world.zones[go.here].name}</b>${goal && goal !== go.here && html`<span class="to">${world.zones[goal]?.name}</span>`}</p>
+      <${MiniMap} world=${world} here=${go.here} visited=${reached(world, character.visited)} marks=${marksOf(world, spots, placeOf, character.level)} way=${travel?.way ?? null} width=${336} /><//>`}
 
-    <div class="strip">
-      ${point && first?.type !== 'passive' && html`<span class="next-pt" ...${hover('node', { node: point, state: 'next' })}><${NodeBadge} art=${art} node=${point} state="next" size=${34} /><span>${t('Kitam lygiui')}<b>${point.name}</b></span></span>`}
-      <span class="gems">${usable.map((s) => html`
+    ${point && first?.type !== 'passive' && html`<${Section} title=${t('Kitas pasyvų taškas')}>
+      <div class="next-pt" ...${hover('node', { node: point, state: 'next' })}><${NodeBadge} art=${art} node=${point} state="next" size=${40} />
+        <span><b>${point.name}</b>${point.stats?.[0] && html`<small>${point.stats[0]}</small>`}</span></div><//>`}
+
+    ${usable.length > 0 && html`<${Section} title=${t('Tavo skill\'ai dabar')}>
+      <div class="gems">${usable.map((s) => html`
         <button key=${s.gem} class=${cx(owned.has(gemKey(s.gem)) && 'is-have')} disabled=${!live} aria-pressed=${owned.has(gemKey(s.gem))} aria-label=${s.gem}
-          onClick=${() => api.patchCharacter(character.name, { gems: toggleGem(character, gemKey(s.gem)).gems })} ...${hover('gem', { name: s.gem })}><${GemIcon} art=${art} gem=${gemOf(s.gem)} name=${s.gem} size=${28} /></button>`)}</span>
-    </div>`);
+          onClick=${() => api.patchCharacter(character.name, { gems: toggleGem(character, gemKey(s.gem)).gems })} ...${hover('gem', { name: s.gem })}><${GemIcon} art=${art} gem=${gemOf(s.gem)} name=${s.gem} size=${36} /></button>`)}</div>
+      ${usable.some((s) => !owned.has(gemKey(s.gem))) && html`<p class="hint">${t('Auksinis rėmelis – jau turi. Be rėmelio – dar reikia įsidėti.')}</p>`}<//>`}`);
 }
 
 render(html`<${Overlay} />`, document.getElementById('root'));

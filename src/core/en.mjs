@@ -337,7 +337,6 @@ export const EN = {
   'Keisti veikėją': 'Change character',
   'Seka žaidimą': 'Following the game',
   'Žaidimo žurnalas nerastas': 'Game log not found',
-  'Kitam lygiui': 'For the next level',
   'Pagrindinis medis': 'Main tree',
   'Žiūri kitą build\'ą. {0} seka „{1}".': 'You are viewing another build. {0} follows "{1}".',
   'Grįžti prie savo': 'Back to mine',
@@ -528,5 +527,9 @@ export const EN = {
   'Kartu įdėta: {0}.': 'Socketed with it: {0}.',
   'Įkeltas iš kito šaltinio. Programa jo neperžiūrėjo ir žaidime neišbandė.': 'Imported from another source. This app has not reviewed it or tested it in game.',
   'build\'o autorius; įkelta iš jo failo': 'the author of the build; imported from their file',
+  'Kur esi': 'Where you are',
+  'Kitas pasyvų taškas': 'Next passive point',
+  'Tavo skill\'ai dabar': 'Your skills now',
+  'Auksinis rėmelis – jau turi. Be rėmelio – dar reikia įsidėti.': 'Gilt frame: you have it. No frame: still to equip.',
 };
 
