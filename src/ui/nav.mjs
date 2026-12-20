@@ -42,6 +42,7 @@ export function Nav({ data, state, character, ascId, page, setPage, marks }) {
             ${names.length > 1 && html`<select class="who-pick" value=${character.name} onChange=${(e) => api.activateCharacter(e.target.value)} aria-label=${t('Keisti veikėją')}>
               ${names.map((n) => html`<option value=${n}>${n} (${state.characters[n].cls}, ${state.characters[n].level})</option>`)}</select>`}
           </div>`}
+        ${state.update?.status === 'found' && html`<button class="btn upd" onClick=${() => setPage('settings')}>${t('Nauja versija {0}', state.update.version)}</button>`}
         <p class=${cx('sync', !state.logFound && 'is-bad')} title=${t('Lygį, zoną ir pasyvus programa skaito iš žaidimo žurnalo Client.txt. Tas pats rodoma ir overlay.')}>
           <i class="dot" />${state.logFound ? `${t('Seka žaidimą')}${syncedAt ? `, ${syncedAt}` : ''}` : t('Žaidimo žurnalas nerastas')}</p>
         <div class="side-row">

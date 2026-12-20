@@ -17,6 +17,8 @@ import { normaliseBuild, stageForLevel } from '../core/build.mjs';
 import { setLang, t } from '../core/i18n.mjs';
 import { findLogPath, readTailLines, tailFile } from './logtail.mjs';
 import { createStore } from './store.mjs';
+import { createUpdater } from './updater.mjs';
+import { spawn } from 'node:child_process';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const UI = join(ROOT, 'src', 'ui');
@@ -62,6 +64,7 @@ function snapshot() {
     overlay: s.overlay,
     lang: s.lang,
     itemCheck: s.itemCheck !== false,
+    autoUpdate: s.autoUpdate !== false,
     seenFullscreenHint: s.seenFullscreenHint,
     buildsDir: store.buildsDir,
   };
@@ -356,6 +359,7 @@ function registerIpc() {
     if (patch.overlay) allowed.overlay = patch.overlay;
     if ('seenFullscreenHint' in patch) allowed.seenFullscreenHint = Boolean(patch.seenFullscreenHint);
     if ('itemCheck' in patch) allowed.itemCheck = Boolean(patch.itemCheck);
+    if ('autoUpdate' in patch) allowed.autoUpdate = Boolean(patch.autoUpdate);
     if (patch.lang === 'lt' || patch.lang === 'en') { allowed.lang = patch.lang; setLang(patch.lang); }
     store.setSettings(allowed);
     if (patch.hotkeys) registerHotkeys();
@@ -393,6 +397,27 @@ function registerIpc() {
   handle('overlay:setMouse', (v) => setOverlayMouse(Boolean(v)));
   handle('clipboard:write', (text) => clipboard.writeText(String(text)));
   handle('clipboard:read', () => clipboard.readText());
+  handle('update:check', () => updater?.check());
+  handle('update:install', () => updater?.install());
+}
+
+let updater = null;
+
+/** Updates come from the GitHub repository named in package.json ("updates.repo"). The portable .exe only reports them. */
+function startUpdater() {
+  let pkg = {};
+  try { pkg = JSON.parse(readFileSync(join(ROOT, 'package.json'), 'utf8')); } catch { /* no source then */ }
+  updater = createUpdater({
+    repo: process.env.EXILEBOOK_UPDATE_REPO ?? pkg.updates?.repo ?? '',
+    current: app.getVersion(),
+    dir: join(app.getPath('temp'), 'exilebook-update'),
+    portable: Boolean(process.env.PORTABLE_EXECUTABLE_FILE) || !app.isPackaged,
+    onChange: (state) => { live.update = state; broadcast(); },
+    // The installer closes over the old files, then starts the new app itself.
+    run: (file) => { spawn(file, [], { detached: true, stdio: 'ignore' }).unref(); setTimeout(() => app.quit(), 400); },
+  });
+  live.update = updater.state;
+  if (store.getSettings().autoUpdate !== false && !process.env.EXILEBOOK_SHOT_DIR) setTimeout(() => updater.check(), 6000).unref?.();
 }
 
 /** Developer aid: EXILEBOOK_SHOT_DIR=folder saves a picture of both windows a moment after start. */
@@ -454,6 +479,7 @@ if (!app.requestSingleInstanceLock()) {
     registerIpc();
     registerHotkeys();
     watchClipboard();
+    startUpdater();
     createMainWindow();
     createOverlayWindow();
     if (process.env.EXILEBOOK_DEV) {

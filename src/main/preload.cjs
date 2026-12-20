@@ -30,6 +30,8 @@ contextBridge.exposeInMainWorld('api', {
   setOverlayMouse: call('overlay:setMouse'),
   copyText: call('clipboard:write'),
   readClipboard: call('clipboard:read'),
+  checkUpdate: call('update:check'),
+  installUpdate: call('update:install'),
   /** Subscribe to 'state' or 'builds'; returns an unsubscribe function. */
   on(channel, listener) {
     if (channel !== 'state' && channel !== 'builds') return () => {};

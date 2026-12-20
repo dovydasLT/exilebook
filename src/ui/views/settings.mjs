@@ -24,6 +24,22 @@ function AddCharacter({ classes }) {
     </form>`;
 }
 
+/** What the updater is doing, in words. */
+export function updateText(u) {
+  return ({
+    off: () => t('Atnaujinimų šaltinis dar nenustatytas, todėl programa pati atsinaujinti negali.'),
+    idle: () => t('Dar netikrinta.'),
+    checking: () => t('Tikrinu…'),
+    none: () => t('Turi naujausią versiją.'),
+    found: () => (u.canInstall ? t('Yra nauja versija {0}.', u.version)
+      : u.portable ? t('Yra nauja versija {0}. Nešiojama programa pati atsinaujinti negali – parsisiųsk naują failą.', u.version)
+      : t('Yra nauja versija {0}, bet jos failo negaliu patikrinti, todėl pats nediegsiu.', u.version)),
+    downloading: () => t('Siunčiu versiją {0}: {1}%', u.version, u.pct),
+    ready: () => t('Parsiųsta. Programa užsidarys ir įsidiegs nauja versija.'),
+    error: () => (u.error === 'checksum' ? t('Parsiųstas failas nesutampa su kontroline suma. Jo nepaleidau.') : t('Nepavyko pasiekti atnaujinimų. Patikrink internetą ir bandyk dar kartą.')),
+  })[u?.status ?? 'off']();
+}
+
 export function SettingsView({ state, data }) {
   const api = window.api;
   const [keys, setKeys] = useState(state.hotkeys);
@@ -43,6 +59,29 @@ export function SettingsView({ state, data }) {
               ${LANGS.map(([id, name]) => html`<option value=${id}>${name}</option>`)}
             </select>
           </div>
+        </section>
+
+        <section class="sec">
+          <h2>${t('Atnaujinimai')}</h2>
+          <div class="field">
+            <span>${t('Tavo versija')}</span>
+            <div>
+              <p><b class="num">${state.update?.current}</b></p>
+              <p class=${state.update?.status === 'error' ? 'way is-shut' : 'muted'} role="status" style=${{ maxWidth: '70ch', marginTop: '4px' }}>${updateText(state.update)}</p>
+              ${state.update?.status === 'downloading' && html`<progress max="100" value=${state.update.pct} style=${{ width: '260px', marginTop: '8px' }} />`}
+              <div class="row" style=${{ marginTop: '8px' }}>
+                ${state.update?.status === 'found' && state.update.canInstall && html`<button class="btn btn-main" onClick=${() => api.installUpdate()}>${t('Atnaujinti dabar')}</button>`}
+                ${state.update?.status === 'found' && !state.update.canInstall && state.update.page && html`<button class="btn btn-main" onClick=${() => api.openLink(state.update.page)}>${t('Atidaryti atsisiuntimo puslapį')}</button>`}
+                <button class="btn" disabled=${['off', 'checking', 'downloading', 'ready'].includes(state.update?.status ?? 'off')} onClick=${() => api.checkUpdate()}>${t('Tikrinti dabar')}</button>
+              </div>
+              ${state.update?.status === 'found' && state.update.notes && html`<p class="muted" style=${{ maxWidth: '70ch', marginTop: '10px', whiteSpace: 'pre-wrap' }}>${state.update.notes.slice(0, 320)}</p>`}
+            </div>
+          </div>
+          <div class="field">
+            <span>${t('Tikrinti paleidžiant')}</span>
+            <div class="row"><input type="checkbox" checked=${state.autoUpdate} onChange=${(e) => api.patchSettings({ autoUpdate: e.target.checked })} aria-label=${t('Tikrinti paleidžiant')} /></div>
+          </div>
+          <p class="muted" style=${{ maxWidth: '70ch' }}>${t('Programa pati nieko nediegia: ji tik praneša, o atnaujini tu, vienu mygtuku. Tavo build\'ai ir veikėjai lieka.')}</p>
         </section>
 
         <section class="sec">
