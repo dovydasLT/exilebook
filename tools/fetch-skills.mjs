@@ -71,6 +71,17 @@ export function skillInfo(ids, skills) {
   const spirit = main.per_level?.[levels]?.reservations?.spirit ?? st.reservations?.spirit;
   if (spirit) info.spirit = spirit;
 
+  if (main.is_support) {
+    const g = main.support_gem ?? {};
+    info.sup = { allow: g.allowed_types ?? [], deny: g.excluded_types ?? [], mods: supportMods(main.stat_sets?.[0]?.static?.stats) };
+  } else {
+    info.parts = parts.map((p) => p.active_skill?.types ?? []).filter((t) => t.length);
+    if (st.attack_speed_multiplier) info.speed = 100 + st.attack_speed_multiplier;
+    const text = JSON.stringify(parts.map((p) => p.stat_sets?.map((x) => x.static?.stat_text)));
+    info.ailments = [['Poison', /Poison/], ['Bleeding', /Bleeding/], ['Ignite', /Ignite/]].filter(([, re]) => re.test(text)).map(([n]) => n);
+    if (!info.ailments.length) delete info.ailments;
+  }
+
   info.sets = [];
   for (const part of parts) {
     for (const set of part.stat_sets ?? []) {
@@ -93,6 +104,43 @@ export function skillInfo(ids, skills) {
   return info;
 }
 
+// Damage numbers of supports, by the game's stat ids. `when` marks bonuses that need a condition in the fight.
+const MOD_RULES = [
+  [/damage_%_to_gain_as_\w+$|to_gain_as_\w+_with_attacks|%_damage_to_gain_as/, 'gain'],
+  [/(attack|cast|skill)_speed_\+%_final/, 'speed'],
+  [/poison_effect_\+%_final/, 'ailment', { only: 'Poison' }],
+  [/bleed(ing)?_effect_\+%_final/, 'ailment', { only: 'Bleeding' }],
+  [/ignite_effect_\+%_final/, 'ailment', { only: 'Ignite' }],
+  [/damaging_ailment_effect_\+%_final/, 'ailment'],
+  [/hit_damage_\+%_final/, 'hit'],
+  [/damage_over_time_\+%_final/, 'more', { need: ['DamageOverTime'] }],
+  [/maximum_physical_damage_\+%_final/, 'more', { need: ['Physical'], scale: 0.6 }],
+  [/spell_damage_\+%_final/, 'more', { need: ['Spell'] }],
+  [/area_damage_\+%_final/, 'more', { need: ['Area'] }],
+  [/projectile_damage_\+%_final/, 'more', { need: ['Projectile'] }],
+  [/(melee|physical)_damage_\+%_final/, 'more', { need: ['Melee'] }],
+  [/minion_damage_\+%_final/, 'more', { need: ['Minion'] }],
+  [/detonation_damage|trap_damage/, 'more', {}],
+  [/(^|_)damage_\+%_final/, 'more'],
+];
+const CONDITION = /_if_|_when|_while|_vs_|per_|from_distance|with_momentum|up_to|perfect_timing|enraged|consum|against|empowered|command/;
+const NOT_DAMAGE = /stun|armour_break|minion_damage_taken|stat_damage|offering|randomise_lower|_max$|_cap$|steel_infusion_elemental|reload|pin_damage|shade|mimic|non_spectral|weapon_set_one/;
+
+/** @returns {{kind: string, v: number, when?: true, need?: string[], only?: string}[]} */
+export function supportMods(stats) {
+  const out = [];
+  for (const { id, value, type } of stats ?? []) {
+    if (type === 'implicit' || !value || NOT_DAMAGE.test(id)) continue;
+    const rule = MOD_RULES.find(([re]) => re.test(id));
+    if (!rule) continue;
+    const { scale = 1, ...extra } = rule[2] ?? {};
+    const mod = { kind: rule[1], v: round(value * scale), ...extra };
+    if (CONDITION.test(id)) mod.when = true;
+    out.push(mod);
+  }
+  return out;
+}
+
 async function main() {
   const gems = JSON.parse(await readFile(new URL('data/gems.json', ROOT), 'utf8'));
   const [skills, skillGems, bases, mods] = [await getJson('skills'), await getJson('skill_gems'), await getJson('base_items'), await getJson('mods')];
@@ -104,6 +152,7 @@ async function main() {
   const out = {};
   for (const g of gems) {
     const info = skillInfo(byName.get(g.name)?.grants_skills ?? [], skills);
+    if (info?.sup && byName.get(g.name)?.is_lineage) info.sup.lineage = true;
     if (info) out[g.name] = info;
   }
   await writeFile(new URL('data/skills.json', ROOT), JSON.stringify(out));
