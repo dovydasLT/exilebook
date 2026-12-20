@@ -1,0 +1,1317 @@
+{
+  "id": "sorceress-spark-comet",
+  "name": "Ice Nova into Spark Comet – Stormweaver",
+  "class": "Sorceress",
+  "ascendancy": "Stormweaver",
+  "checkedOn": "2026-12-20",
+  "revision": 1,
+  "style": "clear",
+  "ratings": {
+    "boss": 4,
+    "clear": 5,
+    "safety": 4,
+    "ease": 3,
+    "budget": 2
+  },
+  "bossNote": {
+    "lt": "Bosui uždedi Elemental Weakness, Frost Bomb ir Firestorm, o Spark visą laiką kviečia Comet. animeprincess video sako, kad su pilna įranga bosai krenta nuo vieno smūgio, bet tai jos pačios teiginys: kovos laiko nepatikrinau.",
+    "en": "You put Elemental Weakness, Frost Bomb and Firestorm on the boss while Spark keeps calling Comets. In her video animeprincess says that with full gear bosses die in one hit, but that is her own claim: I could not check a fight time."
+  },
+  "summary": {
+    "lt": "Nuo Act 1 užšaldai būrį su Ice Nova ir susprogdini su Snap. Žemėlapiuose Spark užšaldo priešus dar už ekrano, o Comet ant jų krenta pati. Greičiausia Sorceress žemėlapiams, tik pilnai versijai reikia brangių daiktų.",
+    "en": "From Act 1 on you freeze a pack with Ice Nova and blow it up with Snap. In maps Spark freezes enemies before you see them and Comets fall on them by themselves. The fastest Sorceress for maps, but the full version needs expensive items."
+  },
+  "playstyle": [
+    {
+      "lt": "Kampanija: įbėk į būrį, Ice Nova, tada Snap į užšalusius. Snap palieka Cold Infusion, su ja kita Ice Nova daug didesnė.",
+      "en": "Campaign: run into the pack, Ice Nova, then Snap on the frozen ones. Snap leaves a Cold Infusion that makes the next Ice Nova much bigger."
+    },
+    {
+      "lt": "Kampanijos bosai: Frost Bomb ir Elemental Weakness, tada Frost Wall po bosu ir Snap, kai jis užšąla.",
+      "en": "Campaign bosses: Frost Bomb and Elemental Weakness, then Frost Wall under the boss and Snap once it freezes."
+    },
+    {
+      "lt": "Žemėlapiai: kaitaliok Orb of Storms ir Spark. Spark skrenda priekyje ir šaldo, Comet krenta pati.",
+      "en": "Maps: alternate Orb of Storms and Spark. Spark flies ahead and freezes, Comet falls on its own."
+    },
+    {
+      "lt": "Dideliems būriams trumpam padėk Mana Tempest: Spark šakojasi, bet mana greitai tirpsta.",
+      "en": "For big packs drop Mana Tempest for a moment: Spark splits, but your mana melts."
+    },
+    {
+      "lt": "Žemėlapių bosai, prieš pasirodant: Elemental Weakness ir Sigil of Power. Po to: Frost Bomb, Firestorm, Orb of Storms, Spark ir vėl Orb bei Spark.",
+      "en": "Map bosses, before they appear: Elemental Weakness and Sigil of Power. After that: Frost Bomb, Firestorm, Orb of Storms, Spark, then repeat Orb and Spark."
+    }
+  ],
+  "weakPoints": [
+    {
+      "lt": "Kampanijoje turi būti arti priešų. Pirma užšaldyk, tik tada stovėk vietoje.",
+      "en": "In the campaign you have to be close to enemies. Freeze first, stand still second."
+    },
+    {
+      "lt": "Du skirtingi build'ai: 65 lygyje keiti pagrindinius gem'us ir kelis pasyvus.",
+      "en": "Two builds in one: at level 65 you change your main gems and some passives."
+    },
+    {
+      "lt": "Cast on Elemental Ailment kainuoja 100 Spirit. Su Mana Remnants ir Atmospheric Mana reikia 160, tad be Spirit ant šarvų ir amuleto neišeis.",
+      "en": "Cast on Elemental Ailment costs 100 Spirit. With Mana Remnants and Atmospheric Mana you need 160, so you must have Spirit on body armour and amulet."
+    },
+    {
+      "lt": "Chaos Inoculation palieka 1 life. Imk ją tik su dideliu Energy Shield, todėl ji medyje paskutinė.",
+      "en": "Chaos Inoculation leaves you with 1 life. Take it only with a big Energy Shield, which is why it is last on the tree."
+    },
+    {
+      "lt": "Elemental Weakness ir Frost Bomb nebeveikia per aukšto lygio priešų. Jų lygį kelk kartu su savo.",
+      "en": "Elemental Weakness and Frost Bomb stop working on enemies of too high a level. Keep raising their gem level."
+    }
+  ],
+  "credits": [
+    {
+      "who": "animeprincess",
+      "what": {
+        "lt": "žemėlapių versija: gem'ai, medis, bosų rotacija, Atmospheric Mana",
+        "en": "the map version: gems, tree, boss rotation, Atmospheric Mana"
+      },
+      "url": "https://mobalytics.gg/poe-2/builds/spark-comet-stormweaver-endgame-guide"
+    },
+    {
+      "who": "animeprincess (YouTube)",
+      "what": {
+        "lt": "video ir teiginys apie bosus",
+        "en": "video and the claim about bosses"
+      },
+      "url": "https://www.youtube.com/watch?v=B3SowxFTZvo"
+    },
+    {
+      "who": "animeprincess (starter)",
+      "what": {
+        "lt": "perėjimas prie Spark po kampanijos",
+        "en": "the switch to Spark after the campaign"
+      },
+      "url": "https://mobalytics.gg/poe-2/builds/animeprincess-stormweaver-sorc-league-starter"
+    },
+    {
+      "who": "Mordarim",
+      "what": {
+        "lt": "kampanija su Ice Nova, Snap ir Frost Wall",
+        "en": "the campaign with Ice Nova, Snap and Frost Wall"
+      },
+      "url": "https://mobalytics.gg/poe-2/builds/mordarim-sorceress-ice-nova-snap"
+    }
+  ],
+  "sourceNote": {
+    "lt": "Kampanija – Mordarim, žemėlapiai – animeprincess; abu žaidžia Stormweaver, bet jų dalis sujungiau pats. Taškų kelią apskaičiavo programa, Weapon Set taškai sudėti į vieną eilę, tekstai parašyti iš naujo, žaidime build'as netikrintas.",
+    "en": "The campaign is from Mordarim, the maps from animeprincess. Both play Stormweaver, but I joined the two parts myself. This app computed the path, Weapon Set points are folded into one line, the texts were written from scratch, and the build has not been tested in game."
+  },
+  "ascendancySteps": [
+    {
+      "node": "Storm's Recollection",
+      "choice": "",
+      "when": {
+        "lt": "Trial of the Sekhemas, Act 2",
+        "en": "Trial of the Sekhemas, Act 2"
+      },
+      "why": {
+        "lt": "Remnants surenki iš toliau, o surinkti po 3 sekundžių atsiranda dar kartą.",
+        "en": "You collect Remnants from further away, and they reappear once, 3 seconds after you take them."
+      }
+    },
+    {
+      "node": "Refracted Infusion",
+      "choice": "",
+      "when": {
+        "lt": "Trial of Chaos, Act 3",
+        "en": "Trial of Chaos, Act 3"
+      },
+      "why": {
+        "lt": "Surinkęs vieną Infusion gauni ir kitą. Jų niekada netrūks.",
+        "en": "Every Infusion you collect brings another one. You never run out."
+      }
+    },
+    {
+      "node": "Strike Twice",
+      "choice": "",
+      "when": {
+        "lt": "Bandymas po kampanijos",
+        "en": "Trial after the campaign"
+      },
+      "why": {
+        "lt": "Priešas gali turėti du tavo Shock vienu metu.",
+        "en": "An enemy can carry two of your Shocks at once."
+      }
+    },
+    {
+      "node": "Shaper of Storms",
+      "choice": "",
+      "when": {
+        "lt": "Bandymas po kampanijos",
+        "en": "Trial after the campaign"
+      },
+      "why": {
+        "lt": "Shock uždeda bet kokia tavo žala, taip pat ir šaltis. Tai kviečia Comet.",
+        "en": "Any damage you deal can Shock, cold included. That is what calls your Comets."
+      }
+    }
+  ],
+  "attributeRule": {
+    "lt": "Attribute taškuose imk Intelligence. Dexterity ir Strength – tik po kelis taškus, kai support'as jų prašo.",
+    "en": "Take Intelligence on attribute points. Dexterity and Strength only a few points, when a support asks for them."
+  },
+  "rewardChoices": {
+    "a2-relic-altar": 0,
+    "a3-venom-draught": 2,
+    "a4-tribal-medicine": 0,
+    "a4-tawhoa": 1,
+    "a4-tasalio": 1,
+    "a4-ngamahu": 1,
+    "a4-goddess-of-justice": 1
+  },
+  "areaNotes": {
+    "G1_5": {
+      "lt": "The Rust King duoda Uncut Skill Gem – pjauk Snap.",
+      "en": "The Rust King drops an Uncut Skill Gem: cut Snap."
+    },
+    "G1_12": {
+      "lt": "The King in the Mists: +30 Spirit. Įsijunk Mana Remnants.",
+      "en": "The King in the Mists: +30 Spirit. Turn on Mana Remnants."
+    },
+    "G2_2": {
+      "lt": "Balbala čia duoda Barya – su ja Trial of the Sekhemas.",
+      "en": "Balbala gives you the Barya here, the key to the Trial of the Sekhemas."
+    },
+    "G2_13": {
+      "lt": "Pirmas ascendancy: Stormweaver → Storm's Recollection.",
+      "en": "First ascendancy: Stormweaver → Storm's Recollection."
+    },
+    "G3_5": {
+      "lt": "Xyclucian duoda Ultimatum – su juo Trial of Chaos.",
+      "en": "Xyclucian drops the Ultimatum for the Trial of Chaos."
+    },
+    "G3_7": {
+      "lt": "Ignagduk: +30 Spirit. Įsijunk Siphon Elements.",
+      "en": "Ignagduk: +30 Spirit. Turn on Siphon Elements."
+    },
+    "G3_10": {
+      "lt": "Antras ascendancy: Refracted Infusion.",
+      "en": "Second ascendancy: Refracted Infusion."
+    },
+    "G5_8_2": {
+      "lt": "The Blighted: +40 Spirit. Jų prireiks Cast on Elemental Ailment.",
+      "en": "The Blighted: +40 Spirit. You will need them for Cast on Elemental Ailment."
+    }
+  },
+  "stages": [
+    {
+      "fromLevel": 1,
+      "toLevel": 13,
+      "title": {
+        "lt": "Act 1: Ice Nova ir Snap",
+        "en": "Act 1: Ice Nova and Snap"
+      },
+      "skills": [
+        {
+          "gem": "Ice Nova",
+          "supports": [
+            "Ice Bite I",
+            "Magnified Area I"
+          ],
+          "note": {
+            "lt": "Pagrindinis. Užšaldo viską aplink.",
+            "en": "Your main skill. Freezes everything around you."
+          }
+        },
+        {
+          "gem": "Snap",
+          "supports": [
+            "Magnified Area I"
+          ],
+          "note": {
+            "lt": "Ant užšalusių: sprogimas persimeta kitiems.",
+            "en": "On frozen enemies: the blast jumps to the others."
+          },
+          "fromLevel": 6
+        },
+        {
+          "gem": "Frost Bomb",
+          "supports": [
+            "Spell Cascade"
+          ],
+          "note": {
+            "lt": "Bosams: mažina atsparumus ir duoda Cold Infusion.",
+            "en": "For bosses: lowers resistances and gives a Cold Infusion."
+          }
+        },
+        {
+          "gem": "Spark",
+          "supports": [
+            "Unleash"
+          ],
+          "note": {
+            "lt": "Iš tolo, kol pavojinga prieiti.",
+            "en": "From range while it is not safe to go close."
+          }
+        },
+        {
+          "gem": "Mana Remnants",
+          "supports": [],
+          "note": {
+            "lt": "Nuolatinis, 30 Spirit. Išsprendžia manos bėdas.",
+            "en": "Persistent, 30 Spirit. Solves your mana problems."
+          },
+          "fromLevel": 11
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Lazdelė ir focus",
+            "en": "Wand and focus"
+          },
+          "want": {
+            "lt": "+ Cold arba Spell lygiai, Spell Damage",
+            "en": "+ Cold or Spell levels, Spell Damage"
+          },
+          "note": "",
+          "item": "Wand,Focus"
+        },
+        {
+          "slot": {
+            "lt": "Batai",
+            "en": "Boots"
+          },
+          "want": {
+            "lt": "Movement Speed",
+            "en": "Movement Speed"
+          },
+          "note": "",
+          "item": "Boots:int"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai",
+            "en": "Body armour"
+          },
+          "want": {
+            "lt": "Life, Energy Shield, Cold Resistance",
+            "en": "Life, Energy Shield, Cold Resistance"
+          },
+          "note": "",
+          "item": "Body Armour:int"
+        }
+      ],
+      "notes": {
+        "lt": "Nuo 6 lygio turi visą ritmą: Ice Nova, Snap, ir toliau.",
+        "en": "From level 6 you have the whole rhythm: Ice Nova, Snap, move on."
+      }
+    },
+    {
+      "fromLevel": 14,
+      "toLevel": 30,
+      "title": {
+        "lt": "Act 2: prakeiksmai bosams",
+        "en": "Act 2: curses for bosses"
+      },
+      "skills": [
+        {
+          "gem": "Ice Nova",
+          "supports": [
+            "Ice Bite I",
+            "Freeze",
+            "Rapid Casting I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Snap",
+          "supports": [
+            "Magnified Area I",
+            "Rising Tempest",
+            "Efficiency I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Frost Bomb",
+          "supports": [
+            "Potent Exposure",
+            "Short Fuse I",
+            "Cooldown Recovery I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Orb of Storms",
+          "supports": [],
+          "note": {
+            "lt": "Duoda Lightning Infusion.",
+            "en": "Gives a Lightning Infusion."
+          }
+        },
+        {
+          "gem": "Elemental Weakness",
+          "supports": [
+            "Prolonged Duration I",
+            "Efficiency I"
+          ],
+          "note": {
+            "lt": "Bosams kartu su Frost Bomb.",
+            "en": "For bosses, together with Frost Bomb."
+          },
+          "fromLevel": 22
+        },
+        {
+          "gem": "Mana Remnants",
+          "supports": [
+            "Harmonic Remnants I"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Lazda",
+            "en": "Staff"
+          },
+          "want": {
+            "lt": "+ Cold Spell lygiai, extra Lightning Damage",
+            "en": "+ Cold Spell levels, extra Lightning Damage"
+          },
+          "note": {
+            "lt": "Papildomas žaibas uždeda Shock.",
+            "en": "The extra lightning applies Shock."
+          },
+          "item": "Staff"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas",
+            "en": "Amulet"
+          },
+          "want": {
+            "lt": "+ Spell Skill lygiai",
+            "en": "+ Spell Skill levels"
+          },
+          "note": "",
+          "item": "Amulet"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai, šalmas",
+            "en": "Body armour, helmet"
+          },
+          "want": {
+            "lt": "Energy Shield, life, Lightning Resistance",
+            "en": "Energy Shield, life, Lightning Resistance"
+          },
+          "note": "",
+          "item": "Body Armour:int,Helmet:int"
+        }
+      ],
+      "notes": {
+        "lt": "Trial of the Sekhemas: Storm's Recollection.",
+        "en": "Trial of the Sekhemas: Storm's Recollection."
+      }
+    },
+    {
+      "fromLevel": 31,
+      "toLevel": 45,
+      "title": {
+        "lt": "Act 3: Frost Wall bosams",
+        "en": "Act 3: Frost Wall for bosses"
+      },
+      "skills": [
+        {
+          "gem": "Ice Nova",
+          "supports": [
+            "Ice Bite I",
+            "Freeze",
+            "Rapid Casting I",
+            "Magnified Area II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Snap",
+          "supports": [
+            "Magnified Area I",
+            "Rising Tempest",
+            "Efficiency I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Frost Wall",
+          "supports": [
+            "Spell Cascade",
+            "Rising Tempest",
+            "Considered Casting"
+          ],
+          "note": {
+            "lt": "Po pačiu bosu, tada Snap: visi kristalai sprogsta kartu.",
+            "en": "Right under the boss, then Snap: all the crystals blow up together."
+          }
+        },
+        {
+          "gem": "Frost Bomb",
+          "supports": [
+            "Potent Exposure",
+            "Short Fuse I",
+            "Cooldown Recovery I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Elemental Weakness",
+          "supports": [
+            "Prolonged Duration I",
+            "Efficiency I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Orb of Storms",
+          "supports": [
+            "Overabundance I"
+          ],
+          "note": {
+            "lt": "Lightning Infusion sustiprina Frost Wall.",
+            "en": "A Lightning Infusion makes Frost Wall stronger."
+          }
+        },
+        {
+          "gem": "Mana Remnants",
+          "supports": [
+            "Harmonic Remnants II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Siphon Elements",
+          "supports": [],
+          "note": {
+            "lt": "Po antro +30 Spirit.",
+            "en": "After the second +30 Spirit."
+          },
+          "fromLevel": 40
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Lazda",
+            "en": "Staff"
+          },
+          "want": {
+            "lt": "+ Cold Spell lygiai, more Spell Damage",
+            "en": "+ Cold Spell levels, more Spell Damage"
+          },
+          "note": {
+            "lt": "Svarbiausias daiktas visoje kampanijoje.",
+            "en": "The most important item of the campaign."
+          },
+          "item": "Staff"
+        },
+        {
+          "slot": {
+            "lt": "Batai",
+            "en": "Boots"
+          },
+          "want": {
+            "lt": "20%+ Movement Speed",
+            "en": "20%+ Movement Speed"
+          },
+          "note": "",
+          "item": "Boots:int"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai",
+            "en": "Rings"
+          },
+          "want": {
+            "lt": "Atsparumai, mana",
+            "en": "Resistances, mana"
+          },
+          "note": "",
+          "item": "Ring"
+        }
+      ],
+      "notes": {
+        "lt": "Trial of Chaos: Refracted Infusion.",
+        "en": "Trial of Chaos: Refracted Infusion."
+      }
+    },
+    {
+      "fromLevel": 46,
+      "toLevel": 64,
+      "title": {
+        "lt": "Act 4–6: viskas sprogsta",
+        "en": "Act 4–6: everything explodes"
+      },
+      "skills": [
+        {
+          "gem": "Ice Nova",
+          "supports": [
+            "Ice Bite II",
+            "Freeze",
+            "Rapid Casting II",
+            "Magnified Area II"
+          ],
+          "note": {
+            "lt": "Dažnai užtenka vienos.",
+            "en": "Often one cast is enough."
+          }
+        },
+        {
+          "gem": "Snap",
+          "supports": [
+            "Magnified Area I",
+            "Rising Tempest",
+            "Efficiency I",
+            "Elemental Focus"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Frost Wall",
+          "supports": [
+            "Spell Cascade",
+            "Rising Tempest",
+            "Considered Casting",
+            "Cooldown Recovery II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Frost Bomb",
+          "supports": [
+            "Potent Exposure",
+            "Short Fuse I",
+            "Cooldown Recovery II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Elemental Weakness",
+          "supports": [
+            "Prolonged Duration II",
+            "Efficiency II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Orb of Storms",
+          "supports": [
+            "Compressed Duration II",
+            "Overabundance I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Mana Tempest",
+          "supports": [
+            "Arcane Surge",
+            "Efficiency II"
+          ],
+          "note": {
+            "lt": "Neprivalomas. Trumpam, prieš stiprų būrį.",
+            "en": "Optional. For a moment before a strong pack."
+          }
+        },
+        {
+          "gem": "Mana Remnants",
+          "supports": [
+            "Harmonic Remnants II",
+            "Abundant Remnants II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Siphon Elements",
+          "supports": [
+            "Harmonic Remnants II"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Lazda",
+            "en": "Staff"
+          },
+          "want": {
+            "lt": "+ Cold arba Spell lygiai, more Spell Damage, Cast Speed",
+            "en": "+ Cold or Spell levels, more Spell Damage, Cast Speed"
+          },
+          "note": "",
+          "item": "Staff"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai",
+            "en": "Body armour"
+          },
+          "want": {
+            "lt": "400+ Energy Shield, atsparumai",
+            "en": "400+ Energy Shield, resistances"
+          },
+          "note": {
+            "lt": "Toks užtenka iki pirmų žemėlapių.",
+            "en": "That is enough until the first maps."
+          },
+          "item": "Body Armour:int"
+        },
+        {
+          "slot": {
+            "lt": "Šalmas, pirštinės",
+            "en": "Helmet, gloves"
+          },
+          "want": {
+            "lt": "Energy Shield, atsparumai",
+            "en": "Energy Shield, resistances"
+          },
+          "note": "",
+          "item": "Helmet:int,Gloves:int"
+        }
+      ],
+      "notes": {
+        "lt": "Nusipirk Call of the Brotherhood iš anksto: su juo Spark tampa šaltu.",
+        "en": "Buy Call of the Brotherhood in advance: it turns Spark into a cold skill."
+      }
+    },
+    {
+      "fromLevel": 65,
+      "toLevel": 79,
+      "title": {
+        "lt": "Pirmi žemėlapiai: Spark",
+        "en": "First maps: Spark"
+      },
+      "skills": [
+        {
+          "gem": "Spark",
+          "supports": [
+            "Controlled Destruction",
+            "Considered Casting",
+            "Rapid Casting II",
+            "Freeze"
+          ],
+          "note": {
+            "lt": "Pagrindinis. Su Call of the Brotherhood šaldo iš toli.",
+            "en": "Your main skill. With Call of the Brotherhood it freezes from far away."
+          }
+        },
+        {
+          "gem": "Orb of Storms",
+          "supports": [
+            "Overabundance II",
+            "Unleash",
+            "Considered Casting",
+            "Arcane Surge"
+          ],
+          "note": {
+            "lt": "Prieš kiekvieną Spark seriją.",
+            "en": "Before every round of Spark."
+          }
+        },
+        {
+          "gem": "Firestorm",
+          "supports": [
+            "Rising Tempest",
+            "Controlled Destruction",
+            "Considered Casting",
+            "Deliberation"
+          ],
+          "note": {
+            "lt": "Bosams ir stipriems priešams.",
+            "en": "For bosses and tough enemies."
+          }
+        },
+        {
+          "gem": "Snap",
+          "supports": [
+            "Magnified Area I",
+            "Rising Tempest",
+            "Elemental Focus"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Frost Bomb",
+          "supports": [
+            "Potent Exposure",
+            "Rapid Casting II",
+            "Spell Cascade"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Elemental Weakness",
+          "supports": [
+            "Prolonged Duration II",
+            "Heightened Curse",
+            "Focused Curse"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Mana Tempest",
+          "supports": [
+            "Efficiency II",
+            "Mobility"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Mana Remnants",
+          "supports": [
+            "Harmonic Remnants II",
+            "Remnant Potency"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Siphon Elements",
+          "supports": [
+            "Harmonic Remnants II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Convalescence",
+          "supports": [
+            "Cooldown Recovery II",
+            "Prolonged Duration II"
+          ],
+          "note": {
+            "lt": "Pavojuje atstato Energy Shield.",
+            "en": "Restores Energy Shield in danger."
+          }
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Lazda",
+            "en": "Staff"
+          },
+          "want": {
+            "lt": "+ Spell lygiai, more Spell Damage, extra Fire Damage",
+            "en": "+ Spell levels, more Spell Damage, extra Fire Damage"
+          },
+          "note": {
+            "lt": "Ugnis uždega priešus, o tai vėliau kviečia Comet.",
+            "en": "The fire ignites enemies, which later calls your Comets."
+          },
+          "item": "Staff"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai",
+            "en": "Rings"
+          },
+          "want": {
+            "lt": "Call of the Brotherhood (32 lygis) ir vienas su atsparumais",
+            "en": "Call of the Brotherhood (level 32) and one with resistances"
+          },
+          "note": "",
+          "item": "Ring"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai",
+            "en": "Body armour"
+          },
+          "want": {
+            "lt": "Energy Shield, Spirit",
+            "en": "Energy Shield, Spirit"
+          },
+          "note": "",
+          "item": "Body Armour:int"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas",
+            "en": "Amulet"
+          },
+          "want": {
+            "lt": "+ Spell lygiai, Spirit, Cast Speed",
+            "en": "+ Spell levels, Spirit, Cast Speed"
+          },
+          "note": "",
+          "item": "Amulet"
+        }
+      ],
+      "notes": {
+        "lt": "Elemental Equilibrium medyje sukeičia Infusions: nuo Orb of Storms gauni Cold, nuo Frost Bomb – Fire. Imk jį tik perėjęs prie Spark.",
+        "en": "Elemental Equilibrium on the tree swaps your Infusions: Orb of Storms gives Cold, Frost Bomb gives Fire. Take it only after you switch to Spark."
+      }
+    },
+    {
+      "fromLevel": 80,
+      "toLevel": 100,
+      "title": {
+        "lt": "Comet lietus",
+        "en": "Comet rain"
+      },
+      "skills": [
+        {
+          "gem": "Spark",
+          "supports": [
+            "Shifting Rapid Casting",
+            "Controlled Destruction",
+            "Considered Casting",
+            "Vilenta's Propulsion",
+            "Ice Bite II"
+          ],
+          "note": {
+            "lt": "Ice Bite II keisk į Freeze, jei trūksta šaldymo.",
+            "en": "Swap Ice Bite II for Freeze if you need more freeze."
+          }
+        },
+        {
+          "gem": "Cast on Elemental Ailment",
+          "supports": [
+            "Elemental Focus",
+            "Spell Cascade",
+            "Uhtred's Augury"
+          ],
+          "note": {
+            "lt": "100 Spirit. Viduje pirma Snap, po jo Comet, būtent tokia tvarka.",
+            "en": "100 Spirit. Put Snap inside first and Comet after it, in exactly that order."
+          }
+        },
+        {
+          "gem": "Orb of Storms",
+          "supports": [
+            "Overabundance II",
+            "Unleash",
+            "Considered Casting",
+            "Arcane Surge",
+            "Innervate"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Firestorm",
+          "supports": [
+            "Shifting Rapid Casting",
+            "Rising Tempest",
+            "Controlled Destruction",
+            "Considered Casting",
+            "Fire Mastery"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Frost Bomb",
+          "supports": [
+            "Shifting Rapid Casting",
+            "Potent Exposure",
+            "Cooldown Recovery II",
+            "Abundant Remnants II"
+          ],
+          "note": {
+            "lt": "2 set'as.",
+            "en": "Weapon set 2."
+          }
+        },
+        {
+          "gem": "Elemental Weakness",
+          "supports": [
+            "Focused Curse",
+            "Heightened Curse",
+            "Cursed Ground",
+            "Efficiency II",
+            "Expanse"
+          ],
+          "note": {
+            "lt": "2 set'as.",
+            "en": "Weapon set 2."
+          }
+        },
+        {
+          "gem": "Sigil of Power",
+          "supports": [
+            "Prolonged Duration II",
+            "Magnified Area II"
+          ],
+          "note": {
+            "lt": "Duoda Chiming Staff antrame set'e.",
+            "en": "Granted by a Chiming Staff in set 2."
+          }
+        },
+        {
+          "gem": "Mana Tempest",
+          "supports": [
+            "Shifting Rapid Casting",
+            "Cooldown Recovery II",
+            "Efficiency II",
+            "Reprieve"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Mana Remnants",
+          "supports": [
+            "Harmonic Remnants II",
+            "Abundant Remnants II",
+            "Remnant Potency",
+            "Atmospheric Mana"
+          ],
+          "note": {
+            "lt": "Atmospheric Mana (+30 Spirit): neseniai nukritęs iki Low Mana, gali burti ir be manos.",
+            "en": "Atmospheric Mana (+30 Spirit): if you were on Low Mana a moment ago, you can keep casting with no mana."
+          }
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Lazda",
+            "en": "Staff"
+          },
+          "want": {
+            "lt": "+ Spell lygiai, more Spell Damage, extra Fire arba Cold",
+            "en": "+ Spell levels, more Spell Damage, extra Fire or Cold"
+          },
+          "note": "",
+          "item": "Staff"
+        },
+        {
+          "slot": {
+            "lt": "Lazda (2 set)",
+            "en": "Staff (set 2)"
+          },
+          "want": {
+            "lt": "Chiming Staff su Exposure Effect",
+            "en": "Chiming Staff with Exposure Effect"
+          },
+          "note": "",
+          "item": "Staff"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai, amuletas",
+            "en": "Body armour, amulet"
+          },
+          "want": {
+            "lt": "Kartu 60+ Spirit, Energy Shield",
+            "en": "60+ Spirit together, Energy Shield"
+          },
+          "note": {
+            "lt": "Tiek reikia virš kampanijos 100.",
+            "en": "That is what you need on top of the 100 from the campaign."
+          },
+          "item": "Body Armour:int,Amulet"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai",
+            "en": "Rings"
+          },
+          "want": {
+            "lt": "Call of the Brotherhood",
+            "en": "Call of the Brotherhood"
+          },
+          "note": "",
+          "item": "Ring"
+        },
+        {
+          "slot": {
+            "lt": "Mana flask",
+            "en": "Mana flask"
+          },
+          "want": {
+            "lt": "Instant Recovery",
+            "en": "Instant Recovery"
+          },
+          "note": {
+            "lt": "Atsarga, jei Mana Remnants nespėja.",
+            "en": "A backup when Mana Remnants cannot keep up."
+          }
+        }
+      ],
+      "notes": {
+        "lt": "Nedėk Elemental Focus į Spark: jis turi šaldyti, o Comet – tik daryti žalą. Cast on Elemental Ailment viduje esantys burtai patys sau energijos neduoda.",
+        "en": "Do not put Elemental Focus on Spark: Spark has to freeze, while Comet only has to deal damage. Spells inside Cast on Elemental Ailment give it no energy of their own."
+      }
+    }
+  ],
+  "gameVersion": "1.0.0",
+  "tested": false,
+  "passives": [
+    "4739",
+    "18845",
+    "55807",
+    "6686",
+    "51184",
+    "22314",
+    "22821",
+    "3823",
+    "47555",
+    "39886",
+    "56935",
+    "57710",
+    "53975",
+    "33254",
+    "55104",
+    "19125",
+    "8616",
+    "46819",
+    "14543",
+    "3025",
+    "36782",
+    "1151",
+    "4113",
+    "4627",
+    "5314",
+    "29009",
+    "59362",
+    "41669",
+    "44455",
+    "52799",
+    "47270",
+    "19955",
+    "49512",
+    "5936",
+    "22439",
+    "25101",
+    "52199",
+    "56409",
+    "43139",
+    "51194",
+    "18793",
+    "33639",
+    "24087",
+    "15885",
+    "11679",
+    "44372",
+    "25829",
+    "57791",
+    "52229",
+    "29502",
+    "36302",
+    "47307",
+    "2254",
+    "45885",
+    "54521",
+    "13537",
+    "49455",
+    "44299",
+    "14666",
+    "9642",
+    "39037",
+    "11672",
+    "48030",
+    "62436",
+    "3215",
+    "65393",
+    "2732",
+    "16790",
+    "41372",
+    "6715",
+    "116",
+    "62677",
+    "46554",
+    "10131",
+    "3251",
+    "48736",
+    "61403",
+    "14446",
+    "50121",
+    "22713",
+    "4959",
+    "19722",
+    "56649",
+    "41972",
+    "47177",
+    "8569",
+    "55507",
+    "38338",
+    "5257",
+    "16367",
+    "5703",
+    "47168",
+    "50104",
+    "46742",
+    "29148",
+    "34840",
+    "1433",
+    "43893",
+    "55101",
+    "58016",
+    "49537",
+    "5088",
+    "16596",
+    "38535",
+    "26739",
+    "7777",
+    "40783",
+    "24035",
+    "60741",
+    "33922",
+    "37876",
+    "25729",
+    "33093",
+    "56349"
+  ],
+  "ascendancyPassives": [
+    "12488",
+    "49189",
+    "44484",
+    "42522",
+    "49759",
+    "2857",
+    "7998",
+    "39640"
+  ],
+  "passiveMilestones": [
+    {
+      "points": 5,
+      "id": "51184",
+      "name": "Raw Power"
+    },
+    {
+      "points": 8,
+      "id": "3823",
+      "name": "Elemental Force"
+    },
+    {
+      "points": 16,
+      "id": "19125",
+      "name": "Potent Incantation"
+    },
+    {
+      "points": 24,
+      "id": "4627",
+      "name": "Climate Change"
+    },
+    {
+      "points": 31,
+      "id": "47270",
+      "name": "Inescapable Cold"
+    },
+    {
+      "points": 32,
+      "id": "19955",
+      "name": "Endless Blizzard"
+    },
+    {
+      "points": 37,
+      "id": "52199",
+      "name": "Overexposure"
+    },
+    {
+      "points": 39,
+      "id": "43139",
+      "name": "Stormbreaker"
+    },
+    {
+      "points": 43,
+      "id": "24087",
+      "name": "Everlasting Infusions"
+    },
+    {
+      "points": 49,
+      "id": "52229",
+      "name": "Secrets of the Orb"
+    },
+    {
+      "points": 51,
+      "id": "36302",
+      "name": "Practiced Signs"
+    },
+    {
+      "points": 53,
+      "id": "2254",
+      "name": "Pure Energy"
+    },
+    {
+      "points": 58,
+      "id": "44299",
+      "name": "Enhanced Barrier"
+    },
+    {
+      "points": 60,
+      "id": "9642",
+      "name": "Dampening Shield"
+    },
+    {
+      "points": 65,
+      "id": "3215",
+      "name": "Melding"
+    },
+    {
+      "points": 68,
+      "id": "16790",
+      "name": "Efficient Casting"
+    },
+    {
+      "points": 71,
+      "id": "116",
+      "name": "Insightfulness"
+    },
+    {
+      "points": 81,
+      "id": "4959",
+      "name": "Heavy Frost"
+    },
+    {
+      "points": 82,
+      "id": "19722",
+      "name": "Thin Ice"
+    },
+    {
+      "points": 84,
+      "id": "41972",
+      "name": "Glaciation"
+    },
+    {
+      "points": 89,
+      "id": "5257",
+      "name": "Echoing Frost"
+    },
+    {
+      "points": 91,
+      "id": "5703",
+      "name": "Echoing Thunder"
+    },
+    {
+      "points": 94,
+      "id": "46742",
+      "name": "Elemental Equilibrium"
+    },
+    {
+      "points": 100,
+      "id": "58016",
+      "name": "All Natural"
+    },
+    {
+      "points": 104,
+      "id": "38535",
+      "name": "Stormcharged"
+    },
+    {
+      "points": 106,
+      "id": "7777",
+      "name": "Breaking Point"
+    },
+    {
+      "points": 110,
+      "id": "33922",
+      "name": "Stripped Defences"
+    },
+    {
+      "points": 113,
+      "id": "33093",
+      "name": "Effervescent"
+    },
+    {
+      "points": 114,
+      "id": "56349",
+      "name": "Chaos Inoculation"
+    }
+  ]
+}

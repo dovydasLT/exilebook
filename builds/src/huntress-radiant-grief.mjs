@@ -21,7 +21,7 @@ export default {
   class: 'Huntress',
   ascendancy: 'Ritualist',
   checkedOn: '2026-12-20',
-  revision: 1,
+  revision: 2,
   style: 'boss',
   ratings: { boss: 5, clear: 5, safety: 4, ease: 4, budget: 3 },
   bossNote: T(
@@ -55,8 +55,8 @@ export default {
     { who: 'poecaddy', what: T('1.0.0c: Blazing Glare žala dabar auga su lygiu', '1.0.0c: Blazing Glare damage now grows with level'), url: 'https://poecaddy.com/patch-notes/1-0-0c' },
   ],
   sourceNote: T(
-    'Remiamasi KallTorak gidu. Skirtumai pagal žaidimo skaičius: Incinerate gauna Scouring Flame vietoj Fire Attunement, o medyje yra One With Flame, kad savi ignite tau nekenktų ir be brangaus jewel. Žaidime build\'as neišbandytas, Weapon Set taškai sudėti į vieną eilę.',
-    'Based on KallTorak\'s guide. Differences, by the game\'s numbers: Incinerate gets Scouring Flame instead of Fire Attunement, and the tree has One With Flame, so your own ignites do not hurt you even without an expensive jewel. The build has not been tested in game, and Weapon Set points are folded into one line.',
+    'Remiamasi KallTorak gidu. Skirtumas pagal žaidimo skaičius: medyje yra One With Flame, kad savi ignite tau nekenktų ir be brangaus jewel. Žaidime build\'as neišbandytas, Weapon Set taškai sudėti į vieną eilę.',
+    'Based on KallTorak\'s guide. One difference, by the game\'s numbers: the tree has One With Flame, so your own ignites do not hurt you even without an expensive jewel. The build has not been tested in game, and Weapon Set points are folded into one line.',
   ),
 
   targets: [
@@ -173,7 +173,7 @@ export default {
       fromLevel: 78, toLevel: 100, title: T('Žemėlapiai: vaikštantis gaisras', 'Maps: the walking fire'),
       skills: [
         S('Radiance', ['Scouring Flame', 'Swift Affliction II', 'Fire Mastery', 'Ignite III', 'Eternal Flame II'], T('KallTorak rinkinys. Scouring Flame pakeičia Searing Flame, nes nemažina smūgio, nuo kurio priklauso padegimas. Eternal Flame II reikia, nes Blackflame labai trumpina ignite.', 'KallTorak\'s set. Scouring Flame replaces Searing Flame because it does not lower the hit that decides whether enemies catch fire. You need Eternal Flame II because Blackflame shortens ignites a lot.')),
-        S('Incinerate', ['Searing Flame III', 'Ignite III', 'Burgeon II', 'Considered Casting', 'Scouring Flame'], T('Tik bosams. Scouring Flame duoda 50% stipresnį ignite – pagal skaičius daugiau nei Fire Attunement.', 'Only for bosses. Scouring Flame gives a 50% stronger ignite, by the numbers more than Fire Attunement.')),
+        S('Incinerate', ['Searing Flame III', 'Ignite III', 'Burgeon II', 'Considered Casting', 'Fire Attunement'], T('Tik bosams. Scouring Flame čia netinka: žaidimas neleidžia jo dėti kartu su Searing Flame.', 'Only for bosses. Scouring Flame cannot go here: the game does not allow it together with Searing Flame.')),
         S('Elemental Weakness', ['Heightened Curse', 'Magnified Area II'], T('Kuras Incinerate. Įdėk ir Unleash.', 'Fuel for Incinerate. Socket Unleash too.')),
         S('Blasphemy', ['Heightened Curse', 'Magnified Area II'], T('Viduje Despair, jam dar tinka Ritualistic Curse. 60 Spirit.', 'Despair goes inside, and Ritualistic Curse works on it too. 60 Spirit.')),
         S('Withering Presence', ['Prolonged Duration II'], ''),

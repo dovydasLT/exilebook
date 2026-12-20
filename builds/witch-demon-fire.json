@@ -1,0 +1,1356 @@
+{
+  "id": "witch-demon-fire",
+  "name": "Fire Demon Fireball – Infernalist",
+  "class": "Witch",
+  "ascendancy": "Infernalist",
+  "checkedOn": "2026-12-20",
+  "revision": 1,
+  "style": "boss",
+  "ratings": {
+    "boss": 5,
+    "clear": 5,
+    "safety": 3,
+    "ease": 2,
+    "budget": 3
+  },
+  "bossNote": {
+    "lt": "FunkehChicken įraše du žemėlapių bosai su 200% Delirium miršta maždaug per 4–5 sekundes, vienas iš jų – su pigesne įranga (laiką skaičiavau iš vaizdo). Bosus jis muša su Fireball, ne Flameblast. Pinnacle boso kovos su šia ugnies versija neradau, tad ten ji neįrodyta.",
+    "en": "In FunkehChicken's video two map bosses with 200% Delirium die in roughly 4–5 seconds each, one of them on his cheaper gear (I timed it from the footage). He uses Fireball on bosses, not Flameblast. I found no pinnacle boss fight with this fire version, so that part is unproven."
+  },
+  "summary": {
+    "lt": "Virsti demonu ir juo lieki: kuo ilgiau, tuo didesnė žala, be jokios ribos. Flameblast valo ekraną, Fireball naikina bosus. Tikroji jėga ateina po kampanijos, kai apsivelki Reverie.",
+    "en": "You turn into a demon and stay one: the longer it lasts, the more damage you deal, with no limit. Flameblast clears the screen, Fireball kills bosses. The real power comes after the campaign, once you wear Reverie."
+  },
+  "playstyle": [
+    {
+      "lt": "Kampanija: Contagion ir Essence Drain būriams, Orb of Storms, tada Ember Fusillade ir Living Bomb stipriems priešams.",
+      "en": "Campaign: Contagion and Essence Drain for packs, then Orb of Storms, Ember Fusillade and Living Bomb for tough enemies."
+    },
+    {
+      "lt": "Demon Form iki Reverie junk tik sunkioms kovoms. Formoje naudok tik spells: bet kas kitas tave išmeta iš jos.",
+      "en": "Before Reverie use Demon Form only for hard fights. Cast only spells in it: anything else throws you out."
+    },
+    {
+      "lt": "Žemėlapio pradžia: virsk demonu, mesk Living Bomb į būrį ir susprogdink, kad gautum pirmą Fire Infusion.",
+      "en": "Map start: turn into a demon, throw Living Bomb on a pack and blow it up to get your first Fire Infusion."
+    },
+    {
+      "lt": "Būriai: Flameblast, Fireball, Flameblast, Fireball. Fireball išleidžia Infusion, todėl gali gauti naują, o ji vėl įjungia Ashcaller bonusą.",
+      "en": "Packs: Flameblast, Fireball, Flameblast, Fireball. Fireball spends an Infusion so you can gain a new one, and that turns the Ashcaller bonus back on."
+    },
+    {
+      "lt": "Bosai: Frost Bomb, tada vien Fireball. Maną laikyk aukštai: nuo jos priklauso Pyromantic Pact žala.",
+      "en": "Bosses: Frost Bomb, then only Fireball. Keep your mana high, because Pyromantic Pact damage depends on it."
+    },
+    {
+      "lt": "Kai gyvybė ima kristi greičiau, nei atsistato, išeik iš Demon Form ir virsk iš naujo.",
+      "en": "When life drops faster than it recovers, leave Demon Form and transform again."
+    }
+  ],
+  "weakPoints": [
+    {
+      "lt": "Iki Reverie ir trečio ascendancy tai paprastas burtininkas. Pilnam perėjimui ruoškis apie 65 lygį.",
+      "en": "Until Reverie and the third ascendancy this is an ordinary caster. Plan the full switch for around level 65."
+    },
+    {
+      "lt": "Demonflame ėda gyvybę: 20 lygio gem'as ima 18,5 life per sekundę už kiekvieną. Be gero flask build'as tiesiog tave nužudo.",
+      "en": "Demonflame eats your life: a level 20 gem takes 18.5 life per second for each one. Without a good flask the build simply kills you."
+    },
+    {
+      "lt": "Komentaruose žmonės rašo, kad prie 110–180 Demonflame forma nutrūksta. Dažniausiai trūksta flask atstatymo.",
+      "en": "People in the comments say the form drops at 110–180 Demonflame. Usually their flask recovery is too low."
+    },
+    {
+      "lt": "Jei nesurenki Fire Infusion, Ashcaller bonusas dingsta ir žala krenta.",
+      "en": "If you stop collecting Fire Infusions, the Ashcaller bonus is gone and damage falls."
+    },
+    {
+      "lt": "Su Reverie negali gerti life flask rankomis.",
+      "en": "With Reverie you cannot drink a life flask by hand."
+    },
+    {
+      "lt": "Nerf rizika: Ignatius mini, kad ankstesniuose sezonuose GGG silpnino panašius build'us, o MaxDPS duomenimis, nuo 1.0.0c Pyromantic Pact nebekrenta ant Prospero's Coins. Pats ascendancy taškas nepakeistas.",
+      "en": "Nerf risk: Ignatius says GGG weakened similar builds in past seasons, and according to MaxDPS Pyromantic Pact no longer appears on Prospero's Coins since 1.0.0c. The ascendancy point itself was not changed."
+    }
+  ],
+  "credits": [
+    {
+      "who": "FunkehChicken",
+      "what": {
+        "lt": "ugnies versija: gem'ai, įranga, medis, rotacija",
+        "en": "the fire version: gems, gear, tree, rotation"
+      },
+      "url": "https://mobalytics.gg/poe-2/builds/demon-flameblast-fireball-uncapped-demon-form-infernalist"
+    },
+    {
+      "who": "FunkehChicken (YouTube)",
+      "what": {
+        "lt": "bosų įrašas ir paaiškinimas, kodėl jiems Fireball",
+        "en": "boss footage and why Fireball is the boss skill"
+      },
+      "url": "https://www.youtube.com/watch?v=G4tWKiJEJzI"
+    },
+    {
+      "who": "FunkehChicken (Plants)",
+      "what": {
+        "lt": "kaip ir kada pereiti prie Reverie",
+        "en": "how and when to switch to Reverie"
+      },
+      "url": "https://mobalytics.gg/poe-2/builds/funkeh-chicken-demon-form-infernalist"
+    },
+    {
+      "who": "DEADRABB1T",
+      "what": {
+        "lt": "kampanijos skill'ai su Demon Form",
+        "en": "campaign skills with Demon Form"
+      },
+      "url": "https://mobalytics.gg/poe-2/builds/edc-blackflame-infernalist-league-starter-to-endgame"
+    },
+    {
+      "who": "Ignatius",
+      "what": {
+        "lt": "įspėjimas dėl Pyromantic Pact",
+        "en": "the warning about Pyromantic Pact"
+      },
+      "url": "https://www.youtube.com/watch?v=5sg3xBanwjY"
+    },
+    {
+      "who": "PoE2DB",
+      "what": {
+        "lt": "unikalių daiktų lygiai ir skaičiai",
+        "en": "levels and numbers of the unique items"
+      },
+      "url": "https://poe2db.tw/us/Ashcaller"
+    },
+    {
+      "who": "MaxDPS",
+      "what": {
+        "lt": "1.0.0c neskelbti pakeitimai",
+        "en": "unlisted changes in 1.0.0c"
+      },
+      "url": "https://maxdps.com/poe2/patch-notes/unlisted"
+    }
+  ],
+  "sourceNote": {
+    "lt": "Žemėlapių dalis – FunkehChicken, kampanijos skill'ai – DEADRABB1T, tik be jo Blackflame Covenant, kad medžio nereikėtų perdaryti. Šito sujungimo niekas nebandė. Taškų kelią apskaičiavo programa, Weapon Set taškai sudėti į vieną eilę, tekstai parašyti iš naujo.",
+    "en": "The map part comes from FunkehChicken, the campaign skills from DEADRABB1T, but without his Blackflame Covenant so you do not have to rebuild the tree. Nobody has tested this mix. This app computed the path, Weapon Set points are folded into one line, and the texts were written from scratch."
+  },
+  "ascendancySteps": [
+    {
+      "node": "Demonic Possession",
+      "choice": "",
+      "when": {
+        "lt": "Trial of the Sekhemas, Act 2",
+        "en": "Trial of the Sekhemas, Act 2"
+      },
+      "why": {
+        "lt": "Duoda Demon Form: 3% daugiau spell žalos už kiekvieną Demonflame, kol kas iki 10.",
+        "en": "Grants Demon Form: 3% more spell damage per Demonflame, up to 10 for now."
+      }
+    },
+    {
+      "node": "Pyromantic Pact",
+      "choice": "",
+      "when": {
+        "lt": "Trial of Chaos, Act 3",
+        "en": "Trial of Chaos, Act 3"
+      },
+      "why": {
+        "lt": "Kuo daugiau manos turi, tuo daugiau Fire žalos prideda Fireball. Flameblast nestiprina, nes jis channelling.",
+        "en": "The more mana you have, the more fire damage Fireball gains. It does nothing for Flameblast, which is a channelling skill."
+      }
+    },
+    {
+      "node": "Mastered Darkness",
+      "choice": "",
+      "when": {
+        "lt": "Bandymas po kampanijos, kai jau turi Reverie",
+        "en": "Trial after the campaign, once you own Reverie"
+      },
+      "why": {
+        "lt": "Demonflame nebeturi ribos. Be Reverie šito taško neimk.",
+        "en": "Demonflame has no limit any more. Do not take this point without Reverie."
+      }
+    },
+    {
+      "node": "Altered Flesh",
+      "choice": "",
+      "when": {
+        "lt": "Bandymas po kampanijos",
+        "en": "Trial after the campaign"
+      },
+      "why": {
+        "lt": "Dalis fizinės, šalčio ir žaibo žalos tampa ugnimi, tad viena atsparumo rūšis saugo nuo visko po truputį.",
+        "en": "Part of the physical, cold and lightning damage you take becomes fire, so one resistance helps against all of them."
+      }
+    }
+  ],
+  "attributeRule": {
+    "lt": "Intelligence imk tiek, kiek prašo gem'ai ir lazdelė. Visa kita – Strength: jos reikia šarvams, be to, ji duoda life.",
+    "en": "Take as much Intelligence as your gems and wand ask for. Everything else goes into Strength: armour needs it and it gives life."
+  },
+  "rewardChoices": {
+    "a2-relic-altar": 0,
+    "a3-venom-draught": 2,
+    "a4-tribal-medicine": 1,
+    "a4-tawhoa": 1,
+    "a4-tasalio": 1,
+    "a4-ngamahu": 1,
+    "a4-goddess-of-justice": 0
+  },
+  "areaNotes": {
+    "G1_12": {
+      "lt": "The King in the Mists: +30 Spirit. Įsijunk Withering Presence.",
+      "en": "The King in the Mists: +30 Spirit. Turn on Withering Presence."
+    },
+    "G1_14": {
+      "lt": "14 lygis: pjauk Ember Fusillade ir Orb of Storms.",
+      "en": "Level 14: cut Ember Fusillade and Orb of Storms."
+    },
+    "G2_2": {
+      "lt": "Balbala čia duoda Barya – su ja Trial of the Sekhemas.",
+      "en": "Balbala gives you the Barya here, the key to the Trial of the Sekhemas."
+    },
+    "G2_13": {
+      "lt": "Pirmas ascendancy: Demonic Possession. Nuo čia turi Demon Form.",
+      "en": "First ascendancy: Demonic Possession. You have Demon Form from here on."
+    },
+    "G3_5": {
+      "lt": "Xyclucian duoda Ultimatum – su juo Trial of Chaos.",
+      "en": "Xyclucian drops the Ultimatum for the Trial of Chaos."
+    },
+    "G3_7": {
+      "lt": "Ignagduk: +30 Spirit. Įsijunk Siphon Elements.",
+      "en": "Ignagduk: +30 Spirit. Turn on Siphon Elements."
+    },
+    "G3_10": {
+      "lt": "Antras ascendancy: Pyromantic Pact.",
+      "en": "Second ascendancy: Pyromantic Pact."
+    },
+    "G5_8_2": {
+      "lt": "The Blighted: +40 Spirit. Siphon Elements keisk į Blasphemy su Enfeeble.",
+      "en": "The Blighted: +40 Spirit. Swap Siphon Elements for Blasphemy with Enfeeble."
+    },
+    "G6_6_2": {
+      "lt": "Prieš žemėlapius nusipirk Reverie: kuo mažesnis „less Life Flask Recovery\", tuo geriau.",
+      "en": "Buy Reverie before maps: the lower its \"less Life Flask Recovery\", the better."
+    }
+  },
+  "stages": [
+    {
+      "fromLevel": 1,
+      "toLevel": 13,
+      "title": {
+        "lt": "Act 1: Contagion ir pirmos bombos",
+        "en": "Act 1: Contagion and the first bombs"
+      },
+      "skills": [
+        {
+          "gem": "Contagion",
+          "supports": [
+            "Unleash",
+            "Magnified Area I"
+          ],
+          "note": {
+            "lt": "Mesk į silpną priešą: jam mirus liga pereina kitiems.",
+            "en": "Put it on a weak enemy: when that one dies, it spreads."
+          }
+        },
+        {
+          "gem": "Volcano",
+          "supports": [
+            "Burgeon I"
+          ],
+          "note": {
+            "lt": "Stipriems priešams. Reikia truputį Strength.",
+            "en": "For tough enemies. Needs a little Strength."
+          }
+        },
+        {
+          "gem": "Essence Drain",
+          "supports": [
+            "Swift Affliction I",
+            "Chain I"
+          ],
+          "note": {
+            "lt": "Po Contagion, į tą patį priešą.",
+            "en": "After Contagion, on the same enemy."
+          },
+          "fromLevel": 6
+        },
+        {
+          "gem": "Living Bomb",
+          "supports": [
+            "Concentrated Area"
+          ],
+          "note": {
+            "lt": "Sprogsta, kai priešas gauna pakankamai žalos.",
+            "en": "Explodes once the enemy takes enough damage."
+          },
+          "fromLevel": 6
+        },
+        {
+          "gem": "Withering Presence",
+          "supports": [
+            "Prolonged Duration I"
+          ],
+          "note": {
+            "lt": "Nuolatinis, 30 Spirit.",
+            "en": "Persistent, 30 Spirit."
+          },
+          "fromLevel": 11
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Lazdelė ir focus",
+            "en": "Wand and focus"
+          },
+          "want": {
+            "lt": "+ Level of all Spell Skills, more Spell Damage",
+            "en": "+ Level of all Spell Skills, more Spell Damage"
+          },
+          "note": {
+            "lt": "Ginklas svarbiausias. Parduotuves tikrink po kiekvieno lygio.",
+            "en": "The weapon matters most. Check vendors after every level."
+          },
+          "item": "Wand,Focus"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai, šalmas",
+            "en": "Body armour, helmet"
+          },
+          "want": {
+            "lt": "Life, armour",
+            "en": "Life, armour"
+          },
+          "note": "",
+          "item": "Body Armour:str,Helmet:str"
+        },
+        {
+          "slot": {
+            "lt": "Batai",
+            "en": "Boots"
+          },
+          "want": {
+            "lt": "Movement Speed",
+            "en": "Movement Speed"
+          },
+          "note": "",
+          "item": "Boots:str"
+        }
+      ],
+      "notes": {
+        "lt": "Prieš Act 1 galutinį bosą susirink Cold Resistance.",
+        "en": "Stack Cold Resistance before the last boss of Act 1."
+      }
+    },
+    {
+      "fromLevel": 14,
+      "toLevel": 30,
+      "title": {
+        "lt": "Act 2: ugnis ir Demon Form",
+        "en": "Act 2: fire and Demon Form"
+      },
+      "skills": [
+        {
+          "gem": "Ember Fusillade",
+          "supports": [
+            "Concentrated Area",
+            "Controlled Destruction"
+          ],
+          "note": {
+            "lt": "Sukrauk kelias žarijas prie Orb of Storms ir paleisk.",
+            "en": "Stack a few embers next to Orb of Storms, then release."
+          }
+        },
+        {
+          "gem": "Orb of Storms",
+          "supports": [
+            "Overabundance I"
+          ],
+          "note": {
+            "lt": "Pirmas. Duoda Lightning Infusion.",
+            "en": "Cast it first. Gives a Lightning Infusion."
+          }
+        },
+        {
+          "gem": "Living Bomb",
+          "supports": [
+            "Concentrated Area",
+            "Fire Attunement"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Contagion",
+          "supports": [
+            "Unleash",
+            "Magnified Area I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Essence Drain",
+          "supports": [
+            "Swift Affliction I",
+            "Chain I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Demon Form",
+          "supports": [],
+          "note": {
+            "lt": "Iš ascendancy. Junk bosams.",
+            "en": "From your ascendancy. Use it on bosses."
+          },
+          "fromLevel": 22
+        },
+        {
+          "gem": "Withering Presence",
+          "supports": [
+            "Prolonged Duration I"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Lazdelė ir focus",
+            "en": "Wand and focus"
+          },
+          "want": {
+            "lt": "+ Spell arba Fire Spell lygiai, Spell Damage",
+            "en": "+ Spell or Fire Spell levels, Spell Damage"
+          },
+          "note": "",
+          "item": "Wand,Focus"
+        },
+        {
+          "slot": {
+            "lt": "Pirštinės",
+            "en": "Gloves"
+          },
+          "want": {
+            "lt": "Candlemaker (12 lygis)",
+            "en": "Candlemaker (level 12)"
+          },
+          "note": {
+            "lt": "Dvigubina Flammability. Pigios ir tinka ilgam.",
+            "en": "Doubles Flammability. Cheap and useful for a long time."
+          },
+          "item": "Gloves"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai, žiedai",
+            "en": "Body armour, rings"
+          },
+          "want": {
+            "lt": "Life regeneration, atsparumai",
+            "en": "Life regeneration, resistances"
+          },
+          "note": {
+            "lt": "Regeneracija ilgiau palaiko Demon Form.",
+            "en": "Regeneration keeps Demon Form going longer."
+          },
+          "item": "Body Armour:str,Ring"
+        }
+      ],
+      "notes": {
+        "lt": "Trial of the Sekhemas: Infernalist → Demonic Possession.",
+        "en": "Trial of the Sekhemas: Infernalist → Demonic Possession."
+      }
+    },
+    {
+      "fromLevel": 31,
+      "toLevel": 51,
+      "title": {
+        "lt": "Act 3–4: Fireball su Pyromantic Pact",
+        "en": "Act 3–4: Fireball with Pyromantic Pact"
+      },
+      "skills": [
+        {
+          "gem": "Fireball",
+          "supports": [
+            "Considered Casting",
+            "Controlled Destruction",
+            "Zenith I"
+          ],
+          "note": {
+            "lt": "Pagrindinis, kai turi Pyromantic Pact. Maną laikyk virš 90%.",
+            "en": "Main skill once you have Pyromantic Pact. Keep mana above 90%."
+          }
+        },
+        {
+          "gem": "Ember Fusillade",
+          "supports": [
+            "Concentrated Area",
+            "Controlled Destruction",
+            "Rapid Casting I"
+          ],
+          "note": {
+            "lt": "Kol Fireball dar silpnas.",
+            "en": "While Fireball is still weak."
+          }
+        },
+        {
+          "gem": "Living Bomb",
+          "supports": [
+            "Concentrated Area",
+            "Fire Attunement"
+          ],
+          "note": {
+            "lt": "Duoda Fire Infusion, o ją Fireball paverčia ugnies žiedu.",
+            "en": "Gives a Fire Infusion, which Fireball turns into a ring of fire."
+          }
+        },
+        {
+          "gem": "Orb of Storms",
+          "supports": [
+            "Overabundance I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Frost Bomb",
+          "supports": [
+            "Potent Exposure"
+          ],
+          "note": {
+            "lt": "Bosams: mažina jų atsparumus.",
+            "en": "For bosses: lowers their resistances."
+          }
+        },
+        {
+          "gem": "Demon Form",
+          "supports": [],
+          "note": ""
+        },
+        {
+          "gem": "Pyromantic Pact",
+          "supports": [],
+          "note": {
+            "lt": "Iš ascendancy, Spirit nekainuoja.",
+            "en": "From your ascendancy, costs no Spirit."
+          },
+          "fromLevel": 38
+        },
+        {
+          "gem": "Mana Remnants",
+          "supports": [
+            "Harmonic Remnants I"
+          ],
+          "note": {
+            "lt": "Vietoj Withering Presence.",
+            "en": "Replaces Withering Presence."
+          }
+        },
+        {
+          "gem": "Siphon Elements",
+          "supports": [
+            "Harmonic Remnants I"
+          ],
+          "note": {
+            "lt": "Po antro +30 Spirit.",
+            "en": "After the second +30 Spirit."
+          },
+          "fromLevel": 40
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Lazdelė",
+            "en": "Wand"
+          },
+          "want": {
+            "lt": "Ashcaller (45 lygis)",
+            "en": "Ashcaller (level 45)"
+          },
+          "note": {
+            "lt": "Po kiekvienos Fire Infusion sustiprina 2–3 ugnies burtus. Ieškok tokios, kur 3.",
+            "en": "Boosts 2–3 fire spells after each Fire Infusion. Look for one with 3."
+          },
+          "item": "Wand"
+        },
+        {
+          "slot": {
+            "lt": "Focus",
+            "en": "Focus"
+          },
+          "want": {
+            "lt": "Spell lygiai, Spell Damage",
+            "en": "Spell levels, Spell Damage"
+          },
+          "note": "",
+          "item": "Focus"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai",
+            "en": "Rings"
+          },
+          "want": {
+            "lt": "Maksimali mana, atsparumai, Cast Speed",
+            "en": "Maximum mana, resistances, Cast Speed"
+          },
+          "note": "",
+          "item": "Ring"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai",
+            "en": "Body armour"
+          },
+          "want": {
+            "lt": "Life, life regeneration, atsparumai",
+            "en": "Life, life regeneration, resistances"
+          },
+          "note": "",
+          "item": "Body Armour:str"
+        }
+      ],
+      "notes": {
+        "lt": "Trial of Chaos: Pyromantic Pact. Jei ima trūkti manos, tašką gali susigrąžinti pas Hooded One.",
+        "en": "Trial of Chaos: Pyromantic Pact. If you run dry, the Hooded One can refund the point."
+      }
+    },
+    {
+      "fromLevel": 52,
+      "toLevel": 64,
+      "title": {
+        "lt": "Act 5–6: Flameblast ir ruošimasis",
+        "en": "Act 5–6: Flameblast and getting ready"
+      },
+      "skills": [
+        {
+          "gem": "Fireball",
+          "supports": [
+            "Considered Casting",
+            "Controlled Destruction",
+            "Zenith II"
+          ],
+          "note": {
+            "lt": "Bosams ir Infusion išleidimui.",
+            "en": "For bosses and for spending Infusions."
+          }
+        },
+        {
+          "gem": "Flameblast",
+          "supports": [
+            "Magnified Area II",
+            "Zenith II",
+            "Rapid Casting II"
+          ],
+          "note": {
+            "lt": "Būriams. Palaikyk kelias stadijas ir paleisk.",
+            "en": "For packs. Hold it for a few stages and let go."
+          }
+        },
+        {
+          "gem": "Living Bomb",
+          "supports": [
+            "Concentrated Area",
+            "Fire Attunement"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Frost Bomb",
+          "supports": [
+            "Potent Exposure",
+            "Cooldown Recovery II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Demon Form",
+          "supports": [],
+          "note": ""
+        },
+        {
+          "gem": "Pyromantic Pact",
+          "supports": [],
+          "note": ""
+        },
+        {
+          "gem": "Mana Remnants",
+          "supports": [
+            "Harmonic Remnants II",
+            "Abundant Remnants II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Blasphemy",
+          "supports": [
+            "Ritualistic Curse"
+          ],
+          "note": {
+            "lt": "Viduje – Enfeeble: priešai aplink tave silpniau muša.",
+            "en": "Put Enfeeble inside: enemies around you hit weaker."
+          },
+          "fromLevel": 58
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Lazdelė",
+            "en": "Wand"
+          },
+          "want": {
+            "lt": "Ashcaller",
+            "en": "Ashcaller"
+          },
+          "note": "",
+          "item": "Wand"
+        },
+        {
+          "slot": {
+            "lt": "Skeptras",
+            "en": "Sceptre"
+          },
+          "want": {
+            "lt": "Sacred Flame (55 lygis)",
+            "en": "Sacred Flame (level 55)"
+          },
+          "note": {
+            "lt": "Vietoj focus: Fire žala ir Spirit.",
+            "en": "Replaces the focus: fire damage and Spirit."
+          },
+          "item": "Sceptre"
+        },
+        {
+          "slot": {
+            "lt": "Diržas",
+            "en": "Belt"
+          },
+          "want": {
+            "lt": "Rawhide Belt su Flask Life Recovery rate",
+            "en": "Rawhide Belt with Flask Life Recovery rate"
+          },
+          "note": {
+            "lt": "Būtinas prieš Mastered Darkness.",
+            "en": "You need it before Mastered Darkness."
+          },
+          "item": "Belt"
+        },
+        {
+          "slot": {
+            "lt": "Šalmas, batai",
+            "en": "Helmet, boots"
+          },
+          "want": {
+            "lt": "Armour, atsparumai, Movement Speed",
+            "en": "Armour, resistances, Movement Speed"
+          },
+          "note": "",
+          "item": "Helmet:str,Boots:str"
+        }
+      ],
+      "notes": {
+        "lt": "Susirink prieš perėjimą: Reverie, Ultimate Life Flask su kuo didesniu Life Recovered, Rawhide Belt ir 50–75 tūkst. aukso.",
+        "en": "Collect before the switch: Reverie, an Ultimate Life Flask with high Life Recovered, a Rawhide Belt and 50–75k gold."
+      }
+    },
+    {
+      "fromLevel": 65,
+      "toLevel": 84,
+      "title": {
+        "lt": "Žemėlapiai: Reverie, jokios ribos",
+        "en": "Maps: Reverie, no more limit"
+      },
+      "skills": [
+        {
+          "gem": "Demon Form",
+          "supports": [
+            "Second Wind II"
+          ],
+          "note": {
+            "lt": "Dabar laikyk visą žemėlapį.",
+            "en": "Now you keep it up for the whole map."
+          }
+        },
+        {
+          "gem": "Fireball",
+          "supports": [
+            "Considered Casting",
+            "Controlled Destruction",
+            "Zenith II",
+            "Efficiency II"
+          ],
+          "note": {
+            "lt": "Efficiency II palik: daugiau likusios manos reiškia didesnę Pyromantic Pact žalą.",
+            "en": "Keep Efficiency II: more mana left means more Pyromantic Pact damage."
+          }
+        },
+        {
+          "gem": "Flameblast",
+          "supports": [
+            "Magnified Area II",
+            "Overchannel",
+            "Zenith II",
+            "Rapid Casting II"
+          ],
+          "note": {
+            "lt": "Overchannel bonusą gauna ir kitas Fireball.",
+            "en": "The next Fireball also gets the Overchannel bonus."
+          }
+        },
+        {
+          "gem": "Living Bomb",
+          "supports": [
+            "Spell Cascade",
+            "Efficiency II"
+          ],
+          "note": {
+            "lt": "Kartą žemėlapio pradžioje ir kai baigiasi Infusions.",
+            "en": "Once at the start of a map and whenever Infusions run out."
+          }
+        },
+        {
+          "gem": "Spirit of Ngamahu",
+          "supports": [
+            "Controlled Destruction",
+            "Concentrated Area"
+          ],
+          "note": {
+            "lt": "Duoda Ashcaller. Veikia pats.",
+            "en": "Granted by Ashcaller. Works on its own."
+          }
+        },
+        {
+          "gem": "Frost Bomb",
+          "supports": [
+            "Potent Exposure",
+            "Cooldown Recovery II",
+            "Magnified Area II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Pyromantic Pact",
+          "supports": [],
+          "note": ""
+        },
+        {
+          "gem": "Mana Remnants",
+          "supports": [
+            "Harmonic Remnants II",
+            "Abundant Remnants II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Blasphemy",
+          "supports": [
+            "Ritualistic Curse",
+            "Magnified Area II"
+          ],
+          "note": {
+            "lt": "Viduje – Enfeeble.",
+            "en": "Enfeeble goes inside."
+          }
+        },
+        {
+          "gem": "Rite of Restoration",
+          "supports": [
+            "Magnified Area II",
+            "Prolonged Duration II"
+          ],
+          "note": {
+            "lt": "Duoda Reverie. Padėk prieš bosą ir stovėk viduje.",
+            "en": "Granted by Reverie. Place it before a boss and stand in it."
+          }
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Lazdelė",
+            "en": "Wand"
+          },
+          "want": {
+            "lt": "Ashcaller: 3 burtai, kuo arčiau 25%",
+            "en": "Ashcaller: 3 spells, as close to 25% as you can"
+          },
+          "note": "",
+          "item": "Wand"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai",
+            "en": "Body armour"
+          },
+          "want": {
+            "lt": "Reverie (28 lygis), 60–65% less",
+            "en": "Reverie (level 28), 60–65% less"
+          },
+          "note": {
+            "lt": "Life flask veikia nuolat. Tai viso build'o variklis.",
+            "en": "Your life flask works all the time. This is the engine of the build."
+          },
+          "item": "Body Armour:str_int"
+        },
+        {
+          "slot": {
+            "lt": "Diržas ir flask",
+            "en": "Belt and flask"
+          },
+          "want": {
+            "lt": "Rawhide Belt su ~40% Flask Life Recovery rate; Ultimate Life Flask su 20% quality",
+            "en": "Rawhide Belt with ~40% Flask Life Recovery rate; Ultimate Life Flask with 20% quality"
+          },
+          "note": "",
+          "item": "Belt"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas",
+            "en": "Amulet"
+          },
+          "want": {
+            "lt": "35+ Spirit, mana, Cast Speed",
+            "en": "35+ Spirit, mana, Cast Speed"
+          },
+          "note": {
+            "lt": "Anoint: Spring Well. Dalis flask gydymo grįžta kaip mana.",
+            "en": "Anoint: Spring Well. Part of the flask healing comes back as mana."
+          },
+          "item": "Amulet"
+        },
+        {
+          "slot": {
+            "lt": "Skeptras, pirštinės",
+            "en": "Sceptre, gloves"
+          },
+          "want": {
+            "lt": "Sacred Flame, Candlemaker",
+            "en": "Sacred Flame, Candlemaker"
+          },
+          "note": "",
+          "item": "Sceptre,Gloves"
+        },
+        {
+          "slot": {
+            "lt": "Šalmas, batai",
+            "en": "Helmet, boots"
+          },
+          "want": {
+            "lt": "Daug armour, 75% atsparumai",
+            "en": "High armour, 75% resistances"
+          },
+          "note": "",
+          "item": "Helmet:str,Boots:str"
+        }
+      ],
+      "notes": {
+        "lt": "Pasitikrink prieš Mastered Darkness: 20 lygio Demon Form kas sekundę ima 18,5 life už Demonflame. 2000 life per sekundę iš flask išlaiko apie 108 Demonflame, o tai jau 324% daugiau spell žalos.",
+        "en": "Check before Mastered Darkness: a level 20 Demon Form takes 18.5 life per second per Demonflame. 2000 life per second from your flask holds about 108 of them, which is already 324% more spell damage."
+      }
+    },
+    {
+      "fromLevel": 85,
+      "toLevel": 100,
+      "title": {
+        "lt": "Vėlyvi žemėlapiai: bombos pačios",
+        "en": "Late maps: automatic bombs"
+      },
+      "skills": [
+        {
+          "gem": "Demon Form",
+          "supports": [
+            "Second Wind II"
+          ],
+          "note": {
+            "lt": "Autorius palaiko 150–200 Demonflame.",
+            "en": "The author keeps 150–200 Demonflame."
+          }
+        },
+        {
+          "gem": "Fireball",
+          "supports": [
+            "Considered Casting",
+            "Controlled Destruction",
+            "Zenith II",
+            "Efficiency II",
+            "Sione's Temper"
+          ],
+          "note": {
+            "lt": "Sione's Temper kartais paleidžia 8 papildomus ugnies kamuolius ratu.",
+            "en": "Sione's Temper sometimes adds 8 extra fireballs in a circle."
+          }
+        },
+        {
+          "gem": "Flameblast",
+          "supports": [
+            "Magnified Area II",
+            "Overchannel",
+            "Zenith II",
+            "Rapid Casting II",
+            "Burgeon II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Cast on Elemental Ailment",
+          "supports": [
+            "Spell Cascade",
+            "Efficiency II",
+            "Zenith II"
+          ],
+          "note": {
+            "lt": "Viduje – Living Bomb, support'ai veikia ją. 100 Spirit. Duoda Fire Infusions be papildomo mygtuko.",
+            "en": "Put Living Bomb inside; the supports act on it. 100 Spirit. Gives Fire Infusions without an extra button."
+          }
+        },
+        {
+          "gem": "Living Bomb",
+          "supports": [
+            "Spell Cascade",
+            "Efficiency II",
+            "Harmonic Remnants II",
+            "Abundant Remnants II"
+          ],
+          "note": {
+            "lt": "Rankomis – tik pradžiai.",
+            "en": "By hand only to get started."
+          }
+        },
+        {
+          "gem": "Spirit of Ngamahu",
+          "supports": [
+            "Controlled Destruction",
+            "Concentrated Area",
+            "Rapid Casting II",
+            "Zenith I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Frost Bomb",
+          "supports": [
+            "Potent Exposure",
+            "Cooldown Recovery II",
+            "Magnified Area II",
+            "Prolonged Duration II",
+            "Efficiency II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Pyromantic Pact",
+          "supports": [],
+          "note": ""
+        },
+        {
+          "gem": "Mana Remnants",
+          "supports": [
+            "Harmonic Remnants II",
+            "Abundant Remnants II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Blasphemy",
+          "supports": [
+            "Ritualistic Curse",
+            "Magnified Area II"
+          ],
+          "note": {
+            "lt": "Viduje – Enfeeble. 20% quality sumažina Spirit kainą.",
+            "en": "Enfeeble goes inside. 20% quality lowers the Spirit cost."
+          }
+        },
+        {
+          "gem": "Rite of Restoration",
+          "supports": [
+            "Magnified Area II",
+            "Prolonged Duration II",
+            "Rapid Casting I"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Lazdelė, skeptras",
+            "en": "Wand, sceptre"
+          },
+          "want": {
+            "lt": "Ashcaller ir Sacred Flame, geresni skaičiai",
+            "en": "Ashcaller and Sacred Flame with better rolls"
+          },
+          "note": "",
+          "item": "Wand,Sceptre"
+        },
+        {
+          "slot": {
+            "lt": "Šalmas",
+            "en": "Helmet"
+          },
+          "want": {
+            "lt": "1500+ armour",
+            "en": "1500+ armour"
+          },
+          "note": {
+            "lt": "Brangus vėlesnis patobulinimas: augment, kuris armour paverčia mana.",
+            "en": "A costly later upgrade: an augment that turns armour into mana."
+          },
+          "item": "Helmet:str"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai, amuletas",
+            "en": "Rings, amulet"
+          },
+          "want": {
+            "lt": "Mana, Cast Speed, Spirit, atsparumai",
+            "en": "Mana, Cast Speed, Spirit, resistances"
+          },
+          "note": {
+            "lt": "Mana didina Fireball žalą bosams.",
+            "en": "Mana raises Fireball damage on bosses."
+          },
+          "item": "Ring,Amulet"
+        },
+        {
+          "slot": {
+            "lt": "Jewel",
+            "en": "Jewels"
+          },
+          "want": {
+            "lt": "Damage taken from Mana before Life",
+            "en": "Damage taken from Mana before Life"
+          },
+          "note": ""
+        }
+      ],
+      "notes": {
+        "lt": "Spirit: Cast on Elemental Ailment 100, Blasphemy apie 60, Mana Remnants 30 – iš viso apie 190. Jei trūksta, pirma atsisakyk Blasphemy. Mano skaičiavimu, su šiais daiktais ir 6000 manos Fireball vienam priešui daro apie 1,2–1,8 karto daugiau žalos nei Flameblast, o su 12 000 – iki 3 kartų, nes Pyromantic Pact stiprina tik jį.",
+        "en": "Spirit: Cast on Elemental Ailment 100, Blasphemy about 60, Mana Remnants 30, so about 190 in total. If you are short, drop Blasphemy first. By my count, with these items and 6000 mana Fireball does about 1.2–1.8 times the damage of Flameblast to one target, and up to 3 times with 12,000, because only Fireball gets Pyromantic Pact."
+      }
+    }
+  ],
+  "gameVersion": "1.0.0",
+  "tested": false,
+  "passives": [
+    "4739",
+    "22419",
+    "18407",
+    "47555",
+    "39886",
+    "56935",
+    "57710",
+    "53975",
+    "33254",
+    "55104",
+    "19125",
+    "51184",
+    "29502",
+    "36302",
+    "34058",
+    "59376",
+    "46358",
+    "30979",
+    "44733",
+    "57373",
+    "38300",
+    "39716",
+    "54911",
+    "1433",
+    "34840",
+    "29148",
+    "6752",
+    "7378",
+    "65016",
+    "968",
+    "45899",
+    "21206",
+    "15782",
+    "46628",
+    "44872",
+    "11248",
+    "21568",
+    "30494",
+    "39710",
+    "51821",
+    "20115",
+    "49734",
+    "38707",
+    "24430",
+    "3601",
+    "47191",
+    "8554",
+    "63037",
+    "48530",
+    "39130",
+    "14294",
+    "47263",
+    "58295",
+    "14654",
+    "6222",
+    "65189",
+    "17260",
+    "9037",
+    "32353",
+    "22616",
+    "17468",
+    "53405",
+    "27373",
+    "16725",
+    "36629",
+    "51921",
+    "13241",
+    "48670",
+    "41646",
+    "7628",
+    "28370",
+    "11916",
+    "50609",
+    "11329",
+    "48035",
+    "15374",
+    "51299",
+    "7922",
+    "7183",
+    "48589",
+    "15617",
+    "35265",
+    "31903",
+    "37258",
+    "28304",
+    "21762",
+    "51561",
+    "62498",
+    "7716",
+    "11786",
+    "29447",
+    "18157",
+    "3446",
+    "27082",
+    "53719",
+    "59777",
+    "10362",
+    "10830",
+    "59589",
+    "6153",
+    "44952",
+    "54811",
+    "57703",
+    "16845",
+    "14540",
+    "1543",
+    "14096",
+    "44293"
+  ],
+  "ascendancyPassives": [
+    "64379",
+    "25239",
+    "24135",
+    "34419",
+    "63894",
+    "61267",
+    "7793",
+    "18348"
+  ],
+  "passiveMilestones": [
+    {
+      "points": 11,
+      "id": "19125",
+      "name": "Potent Incantation"
+    },
+    {
+      "points": 14,
+      "id": "36302",
+      "name": "Practiced Signs"
+    },
+    {
+      "points": 23,
+      "id": "54911",
+      "name": "Firestarter"
+    },
+    {
+      "points": 29,
+      "id": "65016",
+      "name": "Intense Flames"
+    },
+    {
+      "points": 32,
+      "id": "21206",
+      "name": "Explosive Impact"
+    },
+    {
+      "points": 47,
+      "id": "8554",
+      "name": "Burning Nature"
+    },
+    {
+      "points": 48,
+      "id": "63037",
+      "name": "Sigil of Fire"
+    },
+    {
+      "points": 51,
+      "id": "14294",
+      "name": "Sacrificial Blood"
+    },
+    {
+      "points": 57,
+      "id": "17260",
+      "name": "Piercing Claw"
+    },
+    {
+      "points": 59,
+      "id": "32353",
+      "name": "Swift Claw"
+    },
+    {
+      "points": 73,
+      "id": "50609",
+      "name": "Hard to Kill"
+    },
+    {
+      "points": 76,
+      "id": "15374",
+      "name": "Hale Heart"
+    },
+    {
+      "points": 81,
+      "id": "15617",
+      "name": "Heavy Drinker"
+    },
+    {
+      "points": 92,
+      "id": "18157",
+      "name": "Tempered Defences"
+    },
+    {
+      "points": 99,
+      "id": "59589",
+      "name": "Heavy Armour"
+    },
+    {
+      "points": 101,
+      "id": "44952",
+      "name": "Made to Last"
+    },
+    {
+      "points": 105,
+      "id": "14540",
+      "name": "Unwavering Stance"
+    },
+    {
+      "points": 108,
+      "id": "44293",
+      "name": "Hastening Barrier"
+    }
+  ]
+}

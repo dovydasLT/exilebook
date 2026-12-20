@@ -29,7 +29,19 @@ export function fits(skill, support) {
   });
 }
 
-export const family = (name) => name.replace(/ (I|II|III|IV|V)$/, '');
+/** The game allows one support of each family in a skill: tiers of one gem, but also e.g. Searing and Scouring Flame. */
+export const family = (name, support) => support?.sup?.family ?? name.replace(/ (I|II|III|IV|V)$/, '');
+
+/** Pairs in a list of supports that the game will not let sit together. */
+export function clashes(names, skills) {
+  const seen = new Map();
+  const out = [];
+  for (const n of names) {
+    const f = family(n, skills[n]);
+    if (seen.has(f)) out.push([seen.get(f), n]); else seen.set(f, n);
+  }
+  return out;
+}
 
 /**
  * Damage multiplier of a set of supports on one skill.
@@ -65,7 +77,7 @@ export function bestSupports(skill, skills, { count = 5, lineage = false, ...opt
   const pool = Object.entries(skills).filter(([, s]) => s.sup?.mods?.length && (lineage || !s.sup.lineage) && fits(skill, s));
   const value = (set) => comboMultiplier(skill, set.map(([, s]) => s), opts);
   let chosen = [];
-  const allowed = (entry, rest) => !rest.some(([n]) => family(n) === family(entry[0]));
+  const allowed = (entry, rest) => !rest.some(([n, s]) => family(n, s) === family(entry[0], entry[1]));
   while (chosen.length < count) {
     const next = pool.filter((e) => allowed(e, chosen)).map((e) => [value([...chosen, e]), e]).sort((a, b) => b[0] - a[0])[0];
     if (!next || next[0] <= value(chosen) * 1.0001) break;

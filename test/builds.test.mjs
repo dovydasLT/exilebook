@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
-import { fits } from '../src/core/combo.mjs';
+import { clashes, fits } from '../src/core/combo.mjs';
 import { localise } from '../src/core/i18n.mjs';
 import { validateBuild } from '../src/core/build.mjs';
 
@@ -16,6 +16,13 @@ test('every support can support the skill it is listed under', () => {
   const wrong = [];
   for (const b of builds) for (const st of b.stages) for (const k of st.skills) for (const s of k.supports) if (!fits(skills[k.gem], skills[s])) wrong.push(`${b.id}: ${k.gem} > ${s}`);
   assert.deepEqual([...new Set(wrong)], []);
+});
+
+test('no skill holds two supports of one family, which the game refuses', () => {
+  const skills = json('../data/skills.json');
+  const wrong = [];
+  for (const b of builds) for (const st of b.stages) for (const k of st.skills) for (const [x, y] of clashes(k.supports, skills)) wrong.push(`${b.id} ${st.fromLevel}: ${k.gem} > ${x} + ${y}`);
+  assert.deepEqual(wrong, []);
 });
 
 test('every build is fully bilingual and rated', () => {

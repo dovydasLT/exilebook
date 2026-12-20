@@ -4,7 +4,7 @@
   "class": "Huntress",
   "ascendancy": "Ritualist",
   "checkedOn": "2026-12-20",
-  "revision": 1,
+  "revision": 2,
   "style": "boss",
   "ratings": {
     "boss": 5,
@@ -112,8 +112,8 @@
     }
   ],
   "sourceNote": {
-    "lt": "Remiamasi KallTorak gidu. Skirtumai pagal žaidimo skaičius: Incinerate gauna Scouring Flame vietoj Fire Attunement, o medyje yra One With Flame, kad savi ignite tau nekenktų ir be brangaus jewel. Žaidime build'as neišbandytas, Weapon Set taškai sudėti į vieną eilę.",
-    "en": "Based on KallTorak's guide. Differences, by the game's numbers: Incinerate gets Scouring Flame instead of Fire Attunement, and the tree has One With Flame, so your own ignites do not hurt you even without an expensive jewel. The build has not been tested in game, and Weapon Set points are folded into one line."
+    "lt": "Remiamasi KallTorak gidu. Skirtumas pagal žaidimo skaičius: medyje yra One With Flame, kad savi ignite tau nekenktų ir be brangaus jewel. Žaidime build'as neišbandytas, Weapon Set taškai sudėti į vieną eilę.",
+    "en": "Based on KallTorak's guide. One difference, by the game's numbers: the tree has One With Flame, so your own ignites do not hurt you even without an expensive jewel. The build has not been tested in game, and Weapon Set points are folded into one line."
   },
   "ascendancySteps": [
     {
@@ -733,11 +733,11 @@
             "Ignite III",
             "Burgeon II",
             "Considered Casting",
-            "Scouring Flame"
+            "Fire Attunement"
           ],
           "note": {
-            "lt": "Tik bosams. Scouring Flame duoda 50% stipresnį ignite – pagal skaičius daugiau nei Fire Attunement.",
-            "en": "Only for bosses. Scouring Flame gives a 50% stronger ignite, by the numbers more than Fire Attunement."
+            "lt": "Tik bosams. Scouring Flame čia netinka: žaidimas neleidžia jo dėti kartu su Searing Flame.",
+            "en": "Only for bosses. Scouring Flame cannot go here: the game does not allow it together with Searing Flame."
           }
         },
         {

@@ -4,7 +4,7 @@ import { t } from '../../core/i18n.mjs';
 import { hover } from '../hover.mjs';
 import { html, useEffect, useMemo, useRef, useState } from '../lib.mjs';
 import { GemIcon } from '../art.mjs';
-import { comboMultiplier, fits } from '../../core/combo.mjs';
+import { clashes, comboMultiplier, fits } from '../../core/combo.mjs';
 
 const percent = (n) => `${n > 0 ? '+' : ''}${n}%`;
 function Gain({ value }) {
@@ -43,7 +43,7 @@ export function GemPicker({ gems, art, kind, title, skills = null, forSkill = nu
     const now = taken.map((n) => skills[n]).filter(Boolean);
     const worth = (conditional) => { const base = comboMultiplier(skill, now, { conditional }); return (s) => Math.round((comboMultiplier(skill, [...now, s], { conditional }) / base - 1) * 100); };
     const [sure, best] = [worth(false), worth(true)];
-    return new Map(gems.filter((g) => g.kind === 'support' && fits(skill, skills[g.name])).map((g) => [g.name, { sure: sure(skills[g.name]), best: best(skills[g.name]) }]));
+    return new Map(gems.filter((g) => g.kind === 'support' && fits(skill, skills[g.name]) && !clashes([...taken, g.name], skills).length).map((g) => [g.name, { sure: sure(skills[g.name]), best: best(skills[g.name]) }]));
   }, [gems, skills, forSkill, taken]);
 
   const found = useMemo(() => {

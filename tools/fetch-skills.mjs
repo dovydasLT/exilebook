@@ -166,6 +166,7 @@ async function main() {
   const out = {};
   for (const g of gems) {
     const info = skillInfo(byName.get(`${g.kind}|${g.name}`)?.grants_skills ?? [], skills);
+    if (info?.sup && g.family) info.sup.family = g.family;
     if (info?.sup && byName.get(`${g.kind}|${g.name}`)?.is_lineage) info.sup.lineage = true;
     if (info) out[g.name] = info;
   }

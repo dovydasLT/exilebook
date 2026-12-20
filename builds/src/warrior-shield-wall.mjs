@@ -20,7 +20,7 @@ export default {
   class: 'Warrior',
   ascendancy: 'Warbringer',
   checkedOn: '2026-12-20',
-  revision: 1,
+  revision: 2,
   style: 'clear',
   ratings: { boss: 3, clear: 4, safety: 4, ease: 3, budget: 5 },
   bossNote: T(
@@ -154,7 +154,7 @@ export default {
     {
       fromLevel: 66, toLevel: 100, title: T('Žemėlapiai', 'Maps'),
       skills: [
-        S('Shield Wall', ['Rapid Attacks II', 'Magnified Area II', 'Brutality II', 'Pure Brutality', 'Heavy Swing'], T('Su mažiau lizdų išmesk Heavy Swing. Pure Brutality čia nieko neatima, nes visa žala fizinė.', 'With fewer sockets drop Heavy Swing. Pure Brutality costs nothing here, because all the damage is physical.')),
+        S('Shield Wall', ['Rapid Attacks II', 'Magnified Area II', 'Brutality II', 'Heft', 'Heavy Swing'], T('Su mažiau lizdų pirma išmesk Heft. Pure Brutality kartu su Brutality II žaidimas neleidžia.', 'With fewer sockets drop Heft first. The game does not allow Pure Brutality together with Brutality II.')),
         S('Fortifying Cry', ['Raging Cry', 'Heavy Swing', 'Brutality II', 'Magnified Area II'], T('Pagrindinis sprogdiklis.', 'The main detonator.')),
         S('Infernal Cry', ['Raging Cry', 'Tireless', 'Cooldown Recovery II'], T('Kai baigiasi sustiprintos atakos.', 'When you run out of empowered attacks.')),
         S('Sunder', ['Prolonged Duration II', 'Rapid Attacks II', 'Rage III'], T('Vieną kartą bosui be armour.', 'Once on a boss without armour.')),

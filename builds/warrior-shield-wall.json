@@ -4,7 +4,7 @@
   "class": "Warrior",
   "ascendancy": "Warbringer",
   "checkedOn": "2026-12-20",
-  "revision": 1,
+  "revision": 2,
   "style": "clear",
   "ratings": {
     "boss": 3,
@@ -601,12 +601,12 @@
             "Rapid Attacks II",
             "Magnified Area II",
             "Brutality II",
-            "Pure Brutality",
+            "Heft",
             "Heavy Swing"
           ],
           "note": {
-            "lt": "Su mažiau lizdų išmesk Heavy Swing. Pure Brutality čia nieko neatima, nes visa žala fizinė.",
-            "en": "With fewer sockets drop Heavy Swing. Pure Brutality costs nothing here, because all the damage is physical."
+            "lt": "Su mažiau lizdų pirma išmesk Heft. Pure Brutality kartu su Brutality II žaidimas neleidžia.",
+            "en": "With fewer sockets drop Heft first. The game does not allow Pure Brutality together with Brutality II."
           }
         },
         {

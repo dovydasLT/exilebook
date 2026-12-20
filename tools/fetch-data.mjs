@@ -143,6 +143,7 @@ export function convertGems(gemsLua, descriptions) {
       spirit: Boolean(g.tags?.persistent),
       tags,
       weapon: g.weaponRequirements ?? null,
+      ...(support && g.gemFamily ? { family: g.gemFamily } : {}), // one support of each family per skill
       attr: [g.reqStr && 'str', g.reqDex && 'dex', g.reqInt && 'int'].filter(Boolean),
       tier,
       reqLevel: support ? null : TIER_LEVEL[tier] ?? null,

@@ -1,0 +1,1128 @@
+{
+  "id": "witch-essence-drain",
+  "name": "Essence Drain Contagion – Lich",
+  "class": "Witch",
+  "ascendancy": "Lich",
+  "checkedOn": "2026-12-20",
+  "revision": 1,
+  "style": "clear",
+  "ratings": {
+    "boss": 3,
+    "clear": 4,
+    "safety": 5,
+    "ease": 4,
+    "budget": 4
+  },
+  "bossNote": {
+    "lt": "Bosai miršta saugiai, bet ne per sekundes: Essence Drain ir Contagion uždeda Decay, o Soulrend arba Soul Extraction jį suvartoja ir smogia daug stipriau. Gido komentaruose žaidėjai rašo, kad T15 žemėlapiai su visais modifikatoriais praeinami. Tikslaus boso nužudymo laiko 1.0 versijoje neradau.",
+    "en": "Bosses die safely, not in seconds: Essence Drain and Contagion apply Decay, and Soulrend or Soul Extraction eat it to hit much harder. Players in the guide comments report clearing T15 maps with all modifiers. I found no exact boss kill time for 1.0."
+  },
+  "summary": {
+    "lt": "Užkreti vieną priešą, ir liga nusineša visą būrį. Du mygtukai būriams, didelis Energy Shield, kampanijoje jokių privalomų unikalių daiktų. Ramiausias Witch kelias nuo pirmo lygio iki T15.",
+    "en": "Infect one enemy and the disease takes the whole pack. Two buttons for packs, a big Energy Shield and no required uniques in the campaign. The calmest road for a Witch from level one to T15."
+  },
+  "playstyle": [
+    {
+      "lt": "Būriai: Contagion į silpną priešą, tada Essence Drain į tą patį. Eik toliau, kol jie krenta.",
+      "en": "Packs: Contagion on a weak enemy, then Essence Drain on the same one. Walk on while they fall."
+    },
+    {
+      "lt": "Tvarka svarbi: Essence Drain plinta tik kartu su Contagion.",
+      "en": "Order matters: Essence Drain only spreads together with Contagion."
+    },
+    {
+      "lt": "Bosai: Despair, Dark Effigy, Essence Drain, Contagion, tada Soulrend arba Soul Extraction.",
+      "en": "Bosses: Despair, Dark Effigy, Essence Drain, Contagion, then Soulrend or Soul Extraction."
+    },
+    {
+      "lt": "Soul Extraction laikyk trumpai: Decay ant boso baigiasi greitai. Atnaujink Essence Drain ir kartok.",
+      "en": "Channel Soul Extraction in short bursts: the Decay on the boss runs out fast. Refresh Essence Drain and repeat."
+    },
+    {
+      "lt": "Essence Drain ir Contagion ant boso turi veikti visą laiką, net kai bėgi nuo smūgių.",
+      "en": "Keep Essence Drain and Contagion on the boss at all times, even while you dodge."
+    }
+  ],
+  "weakPoints": [
+    {
+      "lt": "Mana dingsta greitai, o Soulless Form atima įprastą manos regeneraciją. Turėk gerą mana flask.",
+      "en": "Mana goes fast, and Soulless Form removes normal mana regeneration. Carry a good mana flask."
+    },
+    {
+      "lt": "Kol turi Energy Shield, Eternal Life laiko tavo gyvybę vietoje. Kai skydas baigiasi, miršti staiga.",
+      "en": "While you have Energy Shield, Eternal Life keeps your life in place. Once the shield is gone, you die suddenly."
+    },
+    {
+      "lt": "Neimk Eldritch Empowerment: DEADRABB1T rašo, kad jis sugedęs ir eikvoja Energy Shield nuo bet kokių skill'ų. 1.0.0c pataisų sąrašuose pataisymo neradau.",
+      "en": "Do not take Eldritch Empowerment: DEADRABB1T reports it is bugged and drains Energy Shield with random skills. I found no fix in the 1.0.0c notes."
+    },
+    {
+      "lt": "Bosams reikia penkių mygtukų.",
+      "en": "Bosses take five buttons."
+    },
+    {
+      "lt": "ARPG Meta žemėlapių tempą vadina tolygiu, ne sprogstamu. Jei nori greičio, rinkis Fire Demon.",
+      "en": "ARPG Meta calls the mapping speed steady rather than explosive. If you want speed, pick Fire Demon."
+    }
+  ],
+  "credits": [
+    {
+      "who": "DEADRABB1T",
+      "what": {
+        "lt": "visas build'as: gem'ai, medis, ascendancy, įranga pagal aktus",
+        "en": "the whole build: gems, tree, ascendancy, gear by act"
+      },
+      "url": "https://mobalytics.gg/poe-2/builds/chaos-dot-lich-starter-deadrabbit"
+    },
+    {
+      "who": "DEADRABB1T (YouTube)",
+      "what": {
+        "lt": "video gidas abiem Witch versijoms",
+        "en": "video guide for both Witch versions"
+      },
+      "url": "https://www.youtube.com/watch?v=XzJ48I2ZVy8"
+    },
+    {
+      "who": "PaintMasterPoE",
+      "what": {
+        "lt": "Crystalline Phylactery jewel pasirinkimas",
+        "en": "what jewel to put in Crystalline Phylactery"
+      },
+      "url": "https://mobalytics.gg/poe-2/builds/paintmaster-lich-comet-recoup"
+    },
+    {
+      "who": "GameBrief",
+      "what": {
+        "lt": "kas yra Decay",
+        "en": "what Decay is"
+      },
+      "url": "https://www.gamebrief.net/blog/path-of-exile-2-decay-mechanic-explained"
+    },
+    {
+      "who": "ARPG Meta",
+      "what": {
+        "lt": "vertinimas ir silpnos vietos",
+        "en": "rating and weak spots"
+      },
+      "url": "https://arpgmeta.com/poe-2-builds-tier-list"
+    }
+  ],
+  "sourceNote": {
+    "lt": "Skill'ai, medžio kryptis ir pirmi šeši ascendancy taškai – iš DEADRABB1T gido. Paskutinius du parinkau pats, nes Eldritch Empowerment dabar sugedęs. Taškų kelią apskaičiavo programa, Weapon Set taškai sudėti į vieną eilę, tekstai parašyti iš naujo, žaidime build'as netikrintas.",
+    "en": "Skills, tree direction and the first six ascendancy points come from DEADRABB1T's guide. I chose the last two myself, because Eldritch Empowerment is bugged right now. This app computed the path, Weapon Set points are folded into one line, the texts were written from scratch, and the build has not been tested in game."
+  },
+  "ascendancySteps": [
+    {
+      "node": "Soulless Form",
+      "choice": "",
+      "when": {
+        "lt": "Trial of the Sekhemas, Act 2",
+        "en": "Trial of the Sekhemas, Act 2"
+      },
+      "why": {
+        "lt": "Mana atsistato pagal tavo life, o dalis žalos apeina Energy Shield.",
+        "en": "Mana recovers based on your life, and part of the damage skips Energy Shield."
+      }
+    },
+    {
+      "node": "Eternal Life",
+      "choice": "",
+      "when": {
+        "lt": "Trial of Chaos, Act 3",
+        "en": "Trial of Chaos, Act 3"
+      },
+      "why": {
+        "lt": "Kol turi Energy Shield, gyvybė nesikeičia, tad skydą apeinanti žala tiesiog dingsta.",
+        "en": "While you have Energy Shield your life cannot change, so the damage that skips the shield is simply lost."
+      }
+    },
+    {
+      "node": "Rupture the Soul",
+      "choice": "",
+      "when": {
+        "lt": "Bandymas po kampanijos",
+        "en": "Trial after the campaign"
+      },
+      "why": {
+        "lt": "Trečdalis prakeiktų priešų mirdami sprogsta chaos žala.",
+        "en": "A third of the cursed enemies explode in chaos damage when they die."
+      }
+    },
+    {
+      "node": "Crystalline Phylactery",
+      "choice": "",
+      "when": {
+        "lt": "Bandymas po kampanijos",
+        "en": "Trial after the campaign"
+      },
+      "why": {
+        "lt": "Vienas paprastas jewel veikia dvigubai. Dėk Sapphire su Energy Shield ir Spell arba Chaos Damage.",
+        "en": "One ordinary jewel works at double strength. Use a Sapphire with Energy Shield and Spell or Chaos Damage."
+      }
+    }
+  ],
+  "attributeRule": {
+    "lt": "Attribute taškuose imk Intelligence. Act 1 vieną tašką skirk Strength, kad galėtum naudoti Volcano.",
+    "en": "Take Intelligence on attribute points. In Act 1 put one point into Strength so you can use Volcano."
+  },
+  "rewardChoices": {
+    "a2-relic-altar": 0,
+    "a3-venom-draught": 0,
+    "a4-tribal-medicine": 0,
+    "a4-tawhoa": 1,
+    "a4-tasalio": 1,
+    "a4-ngamahu": 1,
+    "a4-goddess-of-justice": 1
+  },
+  "areaNotes": {
+    "G1_5": {
+      "lt": "The Rust King duoda Uncut Skill Gem – pjauk Essence Drain.",
+      "en": "The Rust King drops an Uncut Skill Gem: cut Essence Drain."
+    },
+    "G1_12": {
+      "lt": "The King in the Mists: +30 Spirit. Įsijunk Withering Presence.",
+      "en": "The King in the Mists: +30 Spirit. Turn on Withering Presence."
+    },
+    "G1_14": {
+      "lt": "14 lygis: pjauk Bonestorm bosams.",
+      "en": "Level 14: cut Bonestorm for bosses."
+    },
+    "G2_2": {
+      "lt": "Balbala čia duoda Barya – su ja Trial of the Sekhemas.",
+      "en": "Balbala gives you the Barya here, the key to the Trial of the Sekhemas."
+    },
+    "G2_13": {
+      "lt": "Pirmas ascendancy: Lich → Soulless Form.",
+      "en": "First ascendancy: Lich → Soulless Form."
+    },
+    "G3_5": {
+      "lt": "Xyclucian duoda Ultimatum – su juo Trial of Chaos.",
+      "en": "Xyclucian drops the Ultimatum for the Trial of Chaos."
+    },
+    "G3_7": {
+      "lt": "Ignagduk: +30 Spirit. Withering Presence keisk į Blasphemy su Temporal Chains.",
+      "en": "Ignagduk: +30 Spirit. Swap Withering Presence for Blasphemy with Temporal Chains."
+    },
+    "G3_10": {
+      "lt": "Antras ascendancy: Eternal Life.",
+      "en": "Second ascendancy: Eternal Life."
+    },
+    "G5_8_2": {
+      "lt": "The Blighted: +40 Spirit. Vėl įsijunk Withering Presence šalia Blasphemy.",
+      "en": "The Blighted: +40 Spirit. Turn Withering Presence back on next to Blasphemy."
+    }
+  },
+  "stages": [
+    {
+      "fromLevel": 1,
+      "toLevel": 13,
+      "title": {
+        "lt": "Act 1: užkrėsk ir eik",
+        "en": "Act 1: infect and walk on"
+      },
+      "skills": [
+        {
+          "gem": "Contagion",
+          "supports": [
+            "Unleash",
+            "Magnified Area I"
+          ],
+          "note": {
+            "lt": "Visada pirmas, į silpniausią priešą.",
+            "en": "Always first, on the weakest enemy."
+          }
+        },
+        {
+          "gem": "Essence Drain",
+          "supports": [
+            "Swift Affliction I",
+            "Chain I"
+          ],
+          "note": {
+            "lt": "Iškart po Contagion, į tą patį priešą.",
+            "en": "Right after Contagion, on the same enemy."
+          },
+          "fromLevel": 6
+        },
+        {
+          "gem": "Volcano",
+          "supports": [
+            "Burgeon I"
+          ],
+          "note": {
+            "lt": "Bosams ir stipriems priešams.",
+            "en": "For bosses and tough enemies."
+          }
+        },
+        {
+          "gem": "Unearth",
+          "supports": [],
+          "note": {
+            "lt": "Iš lavonų pakelia kaulų padėjėjus, kurie atitraukia priešus.",
+            "en": "Raises bone helpers from corpses to distract enemies."
+          }
+        },
+        {
+          "gem": "Withering Presence",
+          "supports": [
+            "Prolonged Duration I"
+          ],
+          "note": {
+            "lt": "Nuolatinis, 30 Spirit.",
+            "en": "Persistent, 30 Spirit."
+          },
+          "fromLevel": 11
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Lazdelė ir focus",
+            "en": "Wand and focus"
+          },
+          "want": {
+            "lt": "+ Level of all Chaos arba Spell Skills",
+            "en": "+ Level of all Chaos or Spell Skills"
+          },
+          "note": {
+            "lt": "Tinka Withered Wand: jos Chaos Bolt uždeda bosams Withered.",
+            "en": "Withered Wand is a good pick: its Chaos Bolt applies Withered to bosses."
+          },
+          "item": "Wand,Focus"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai",
+            "en": "Body armour"
+          },
+          "want": {
+            "lt": "Life, Cold Resistance",
+            "en": "Life, Cold Resistance"
+          },
+          "note": "",
+          "item": "Body Armour:int"
+        },
+        {
+          "slot": {
+            "lt": "Batai",
+            "en": "Boots"
+          },
+          "want": {
+            "lt": "Movement Speed",
+            "en": "Movement Speed"
+          },
+          "note": "",
+          "item": "Boots:int"
+        }
+      ],
+      "notes": {
+        "lt": "Pirmus gem lygius skirk Essence Drain, tada Contagion.",
+        "en": "Give your first gem levels to Essence Drain, then Contagion."
+      }
+    },
+    {
+      "fromLevel": 14,
+      "toLevel": 30,
+      "title": {
+        "lt": "Act 2: Bonestorm bosams",
+        "en": "Act 2: Bonestorm for bosses"
+      },
+      "skills": [
+        {
+          "gem": "Essence Drain",
+          "supports": [
+            "Swift Affliction I",
+            "Chain II",
+            "Zenith I"
+          ],
+          "note": {
+            "lt": "Pagrindinis. Zenith veikia, kai mana virš 90%.",
+            "en": "Your main skill. Zenith works while mana is above 90%."
+          }
+        },
+        {
+          "gem": "Contagion",
+          "supports": [
+            "Unleash",
+            "Magnified Area I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Bonestorm",
+          "supports": [
+            "Zenith I",
+            "Burgeon I",
+            "Considered Casting"
+          ],
+          "note": {
+            "lt": "Bosams. Laikyk ilgiau, kad išlėktų daugiau kaulų.",
+            "en": "For bosses. Hold it longer to fire more bones."
+          }
+        },
+        {
+          "gem": "Unearth",
+          "supports": [],
+          "note": ""
+        },
+        {
+          "gem": "Withering Presence",
+          "supports": [
+            "Prolonged Duration I"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Lazdelė ir focus",
+            "en": "Wand and focus"
+          },
+          "want": {
+            "lt": "+ Chaos Spell lygiai, Spell Damage, Cast Speed",
+            "en": "+ Chaos Spell levels, Spell Damage, Cast Speed"
+          },
+          "note": "",
+          "item": "Wand,Focus"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai, šalmas",
+            "en": "Body armour, helmet"
+          },
+          "want": {
+            "lt": "Life, atsparumai, Energy Shield",
+            "en": "Life, resistances, Energy Shield"
+          },
+          "note": "",
+          "item": "Body Armour:int,Helmet:int"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas",
+            "en": "Amulet"
+          },
+          "want": {
+            "lt": "+ Spell Skill lygiai",
+            "en": "+ Spell Skill levels"
+          },
+          "note": "",
+          "item": "Amulet"
+        }
+      ],
+      "notes": {
+        "lt": "Trial of the Sekhemas: Soulless Form.",
+        "en": "Trial of the Sekhemas: Soulless Form."
+      }
+    },
+    {
+      "fromLevel": 31,
+      "toLevel": 40,
+      "title": {
+        "lt": "Act 3: Dark Effigy ir Despair",
+        "en": "Act 3: Dark Effigy and Despair"
+      },
+      "skills": [
+        {
+          "gem": "Essence Drain",
+          "supports": [
+            "Swift Affliction II",
+            "Chain II",
+            "Zenith II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Contagion",
+          "supports": [
+            "Unleash",
+            "Magnified Area II",
+            "Chaotic Freeze"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Dark Effigy",
+          "supports": [
+            "Overabundance I",
+            "Urgent Totems I",
+            "Controlled Destruction"
+          ],
+          "note": {
+            "lt": "Totemas šaudo į užkrėstus priešus, kol tu bėgi.",
+            "en": "A totem that shoots infected enemies while you run."
+          }
+        },
+        {
+          "gem": "Despair",
+          "supports": [
+            "Heightened Curse",
+            "Decaying Hex"
+          ],
+          "note": {
+            "lt": "Bosams: mažina Chaos Resistance ir prideda Decay.",
+            "en": "For bosses: lowers Chaos Resistance and adds Decay."
+          }
+        },
+        {
+          "gem": "Soulrend",
+          "supports": [
+            "Deliberation",
+            "Swift Affliction II",
+            "Acrimony"
+          ],
+          "note": {
+            "lt": "Duoda Rending Staff. Neturi jos – naudok Bonestorm.",
+            "en": "Granted by Rending Staff. Without one keep using Bonestorm."
+          },
+          "fromLevel": 33
+        },
+        {
+          "gem": "Bonestorm",
+          "supports": [
+            "Zenith II",
+            "Considered Casting",
+            "Burgeon I"
+          ],
+          "note": {
+            "lt": "Kol neturi Soulrend ar Soul Extraction.",
+            "en": "Until you have Soulrend or Soul Extraction."
+          }
+        },
+        {
+          "gem": "Withering Presence",
+          "supports": [
+            "Prolonged Duration I"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Lazda",
+            "en": "Staff"
+          },
+          "want": {
+            "lt": "Rending Staff (33 lygis), + Chaos Spell lygiai",
+            "en": "Rending Staff (level 33), + Chaos Spell levels"
+          },
+          "note": {
+            "lt": "Geriausias bosų ginklas šiam build'ui.",
+            "en": "The best boss weapon for this build."
+          },
+          "item": "Staff"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai, batai",
+            "en": "Body armour, boots"
+          },
+          "want": {
+            "lt": "Energy Shield, life, atsparumai",
+            "en": "Energy Shield, life, resistances"
+          },
+          "note": "",
+          "item": "Body Armour:int,Boots:int"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai",
+            "en": "Rings"
+          },
+          "want": {
+            "lt": "Chaos Damage, atsparumai, mana",
+            "en": "Chaos Damage, resistances, mana"
+          },
+          "note": "",
+          "item": "Ring"
+        }
+      ],
+      "notes": {
+        "lt": "Trial of Chaos: Eternal Life. Nuo čia svarbiausia gynyba – Energy Shield, ne life.",
+        "en": "Trial of Chaos: Eternal Life. From here on your main defence is Energy Shield, not life."
+      }
+    },
+    {
+      "fromLevel": 41,
+      "toLevel": 64,
+      "title": {
+        "lt": "Act 4–6: Decay rotacija",
+        "en": "Act 4–6: the Decay rotation"
+      },
+      "skills": [
+        {
+          "gem": "Essence Drain",
+          "supports": [
+            "Swift Affliction II",
+            "Chain II",
+            "Zenith II",
+            "Considered Casting"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Contagion",
+          "supports": [
+            "Unleash",
+            "Magnified Area II",
+            "Chaotic Freeze"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Soul Extraction",
+          "supports": [
+            "Swift Affliction II",
+            "Acrimony",
+            "Considered Casting",
+            "Burgeon II"
+          ],
+          "note": {
+            "lt": "Jei neturi Rending Staff. Užtenka vieno iš dviejų.",
+            "en": "If you have no Rending Staff. One of the two is enough."
+          }
+        },
+        {
+          "gem": "Soulrend",
+          "supports": [
+            "Deliberation",
+            "Swift Affliction II",
+            "Acrimony",
+            "Derange"
+          ],
+          "note": {
+            "lt": "Su Rending Staff. Patogiau, nes mėtai bėgdamas.",
+            "en": "With Rending Staff. Easier, because you cast it while moving."
+          }
+        },
+        {
+          "gem": "Dark Effigy",
+          "supports": [
+            "Overabundance I",
+            "Urgent Totems I",
+            "Controlled Destruction"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Despair",
+          "supports": [
+            "Heightened Curse",
+            "Decaying Hex"
+          ],
+          "note": {
+            "lt": "Priskirk 2 set'ui.",
+            "en": "Bind it to weapon set 2."
+          }
+        },
+        {
+          "gem": "Blasphemy",
+          "supports": [
+            "Ritualistic Curse",
+            "Magnified Area II"
+          ],
+          "note": {
+            "lt": "Viduje – Temporal Chains: lėtina visus aplink.",
+            "en": "Put Temporal Chains inside: slows everyone around you."
+          }
+        },
+        {
+          "gem": "Withering Presence",
+          "supports": [
+            "Prolonged Duration II"
+          ],
+          "note": {
+            "lt": "Grįžta po +40 Spirit Act 5.",
+            "en": "Comes back after the +40 Spirit in Act 5."
+          },
+          "fromLevel": 58
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Lazda",
+            "en": "Staff"
+          },
+          "want": {
+            "lt": "+ Chaos Spell lygiai, more Spell Damage",
+            "en": "+ Chaos Spell levels, more Spell Damage"
+          },
+          "note": "",
+          "item": "Staff"
+        },
+        {
+          "slot": {
+            "lt": "Šalmas",
+            "en": "Helmet"
+          },
+          "want": {
+            "lt": "Atziri's Disdain (40 lygis)",
+            "en": "Atziri's Disdain (level 40)"
+          },
+          "note": {
+            "lt": "Life virsta papildomu Energy Shield, o dalis žalos skydą apeina ir dėl Eternal Life dingsta.",
+            "en": "Life adds Energy Shield, and part of the damage skips the shield and is lost thanks to Eternal Life."
+          },
+          "item": "Helmet:int"
+        },
+        {
+          "slot": {
+            "lt": "Kiti šarvai",
+            "en": "Other armour"
+          },
+          "want": {
+            "lt": "Energy Shield, 20%+ atsparumo",
+            "en": "Energy Shield, 20%+ resistance"
+          },
+          "note": "",
+          "item": "Body Armour:int,Gloves:int,Boots:int"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas",
+            "en": "Amulet"
+          },
+          "want": {
+            "lt": "+ Chaos arba Spell lygiai",
+            "en": "+ Chaos or Spell levels"
+          },
+          "note": "",
+          "item": "Amulet"
+        }
+      ],
+      "notes": {
+        "lt": "Abiejuose weapon set'uose laikyk tą pačią lazdą. 2 set'o pasyvus skirk prakeiksmams: jie stiprina Despair.",
+        "en": "Keep the same staff in both weapon sets. Spend set 2 passives on curses: they make Despair stronger."
+      }
+    },
+    {
+      "fromLevel": 65,
+      "toLevel": 100,
+      "title": {
+        "lt": "Žemėlapiai: 75% atsparumai ir pirmyn",
+        "en": "Maps: 75% resistances and go"
+      },
+      "skills": [
+        {
+          "gem": "Essence Drain",
+          "supports": [
+            "Chain III",
+            "Swift Affliction II",
+            "Acrimony",
+            "Deliberation",
+            "Considered Casting"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Contagion",
+          "supports": [
+            "Unleash",
+            "Rapid Casting II",
+            "Efficiency II",
+            "Arcane Surge",
+            "Decay"
+          ],
+          "note": {
+            "lt": "Dar neturi Decay support'o? Dėk Magnified Area II.",
+            "en": "No Decay support yet? Use Magnified Area II."
+          }
+        },
+        {
+          "gem": "Soulrend",
+          "supports": [
+            "Swift Affliction II",
+            "Deliberation",
+            "Acrimony",
+            "Derange",
+            "Chaos Mastery"
+          ],
+          "note": {
+            "lt": "Arba Soul Extraction su tais pačiais support'ais.",
+            "en": "Or Soul Extraction with the same supports."
+          }
+        },
+        {
+          "gem": "Dark Effigy",
+          "supports": [
+            "Urgent Totems II",
+            "Overabundance II",
+            "Efficiency II",
+            "Withering Touch",
+            "Concentrated Area"
+          ],
+          "note": {
+            "lt": "Krauna Withered, nuo jo stiprėja visa žala per laiką.",
+            "en": "Stacks Withered, which raises all damage over time."
+          }
+        },
+        {
+          "gem": "Despair",
+          "supports": [
+            "Heightened Curse",
+            "Decaying Hex",
+            "Impending Doom",
+            "Efficiency II",
+            "Cursed Ground"
+          ],
+          "note": {
+            "lt": "2 set'as. Vėliau vietoj Cursed Ground – Doedre's Undoing.",
+            "en": "Weapon set 2. Later swap Cursed Ground for Doedre's Undoing."
+          }
+        },
+        {
+          "gem": "Blasphemy",
+          "supports": [
+            "Ritualistic Curse",
+            "Magnified Area II",
+            "Slow Potency"
+          ],
+          "note": {
+            "lt": "Viduje – Temporal Chains.",
+            "en": "Temporal Chains goes inside."
+          }
+        },
+        {
+          "gem": "Withering Presence",
+          "supports": [
+            "Prolonged Duration II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Convalescence",
+          "supports": [
+            "Cooldown Recovery II",
+            "Prolonged Duration II"
+          ],
+          "note": {
+            "lt": "Kai iš įrangos turi dar 20 Spirit. Pavojuje atstato Energy Shield.",
+            "en": "Once gear gives you 20 more Spirit. Restores Energy Shield in danger."
+          }
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Lazda",
+            "en": "Staff"
+          },
+          "want": {
+            "lt": "Rending Staff: Chaos lygiai, more Spell Damage, Cast Speed",
+            "en": "Rending Staff: Chaos levels, more Spell Damage, Cast Speed"
+          },
+          "note": {
+            "lt": "Didžiausias žalos šuolis.",
+            "en": "The biggest jump in damage."
+          },
+          "item": "Staff"
+        },
+        {
+          "slot": {
+            "lt": "Šalmas",
+            "en": "Helmet"
+          },
+          "want": {
+            "lt": "Atziri's Disdain",
+            "en": "Atziri's Disdain"
+          },
+          "note": "",
+          "item": "Helmet:int"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai, batai, pirštinės",
+            "en": "Body armour, boots, gloves"
+          },
+          "want": {
+            "lt": "Kuo daugiau Energy Shield, atsparumai",
+            "en": "As much Energy Shield as possible, resistances"
+          },
+          "note": "",
+          "item": "Body Armour:int,Boots:int,Gloves:int"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas",
+            "en": "Amulet"
+          },
+          "want": {
+            "lt": "+ Chaos Skill lygiai, Energy Shield, Spirit",
+            "en": "+ Chaos Skill levels, Energy Shield, Spirit"
+          },
+          "note": "",
+          "item": "Amulet"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai",
+            "en": "Rings"
+          },
+          "want": {
+            "lt": "Chaos Damage, Cast Speed, atsparumai",
+            "en": "Chaos Damage, Cast Speed, resistances"
+          },
+          "note": "",
+          "item": "Ring"
+        }
+      ],
+      "notes": {
+        "lt": "Gem'ų aprašymuose (20 lygis) Soulrend per sekundę suvartoja apie 1780 Decay, Soul Extraction – apie 2670, o Essence Drain su Contagion uždeda tik apie 275. Todėl pirma krauk, tada smok. DEADRABB1T turi ir brangią Low Life versiją; vienas komentatorius ją vertina bent 50 Divine, bet čia jos nereikia.",
+        "en": "By the gem texts (level 20) Soulrend eats about 1780 Decay per second and Soul Extraction about 2670, while Essence Drain with Contagion adds only about 275. So build it up first, then spend it. DEADRABB1T also has an expensive Low Life version; one commenter puts it at 50 Divines or more, but you do not need it here."
+      }
+    }
+  ],
+  "gameVersion": "1.0.0",
+  "tested": false,
+  "passives": [
+    "4739",
+    "18845",
+    "55807",
+    "6686",
+    "51184",
+    "22314",
+    "45522",
+    "64046",
+    "47555",
+    "39886",
+    "56935",
+    "57710",
+    "53975",
+    "33254",
+    "55104",
+    "19125",
+    "39037",
+    "11672",
+    "47177",
+    "39987",
+    "18913",
+    "12419",
+    "56063",
+    "8616",
+    "46819",
+    "14543",
+    "5314",
+    "29009",
+    "59362",
+    "62677",
+    "46554",
+    "42999",
+    "4925",
+    "19779",
+    "63891",
+    "63074",
+    "29502",
+    "36302",
+    "47307",
+    "2254",
+    "49512",
+    "15885",
+    "11679",
+    "7424",
+    "36994",
+    "27491",
+    "12367",
+    "36358",
+    "19112",
+    "3492",
+    "47759",
+    "45885",
+    "54521",
+    "13537",
+    "49455",
+    "44299",
+    "50816",
+    "37974",
+    "62230",
+    "10131",
+    "3251",
+    "48736",
+    "61403",
+    "14446",
+    "58022",
+    "5186",
+    "6800",
+    "32438",
+    "55149",
+    "26762",
+    "35380",
+    "44373",
+    "517",
+    "9642",
+    "48030",
+    "62436",
+    "3215",
+    "41372",
+    "6715",
+    "116",
+    "65393",
+    "2732",
+    "16790",
+    "39567",
+    "42064",
+    "56176",
+    "33104",
+    "14799",
+    "53756",
+    "21377",
+    "45922",
+    "2226",
+    "53697",
+    "3041",
+    "858",
+    "58387",
+    "52454",
+    "46604",
+    "2138",
+    "3025",
+    "38732",
+    "42290",
+    "52254",
+    "37991",
+    "40345",
+    "36639",
+    "32009",
+    "36814",
+    "16499",
+    "8569",
+    "8540",
+    "45230",
+    "28229",
+    "50485"
+  ],
+  "ascendancyPassives": [
+    "33141",
+    "33570",
+    "36696",
+    "28431",
+    "62797",
+    "23352",
+    "58751",
+    "17788"
+  ],
+  "passiveMilestones": [
+    {
+      "points": 8,
+      "id": "64046",
+      "name": "Entropy"
+    },
+    {
+      "points": 16,
+      "id": "19125",
+      "name": "Potent Incantation"
+    },
+    {
+      "points": 23,
+      "id": "56063",
+      "name": "Lingering Horror"
+    },
+    {
+      "points": 36,
+      "id": "63074",
+      "name": "Dark Entries"
+    },
+    {
+      "points": 38,
+      "id": "36302",
+      "name": "Practiced Signs"
+    },
+    {
+      "points": 40,
+      "id": "2254",
+      "name": "Pure Energy"
+    },
+    {
+      "points": 46,
+      "id": "27491",
+      "name": "Heavy Buffer"
+    },
+    {
+      "points": 50,
+      "id": "3492",
+      "name": "Void"
+    },
+    {
+      "points": 51,
+      "id": "47759",
+      "name": "Whispers of Doom"
+    },
+    {
+      "points": 56,
+      "id": "44299",
+      "name": "Enhanced Barrier"
+    },
+    {
+      "points": 59,
+      "id": "62230",
+      "name": "Patient Barrier"
+    },
+    {
+      "points": 69,
+      "id": "55149",
+      "name": "Pure Chaos"
+    },
+    {
+      "points": 72,
+      "id": "44373",
+      "name": "Wither Away"
+    },
+    {
+      "points": 74,
+      "id": "9642",
+      "name": "Dampening Shield"
+    },
+    {
+      "points": 77,
+      "id": "3215",
+      "name": "Melding"
+    },
+    {
+      "points": 80,
+      "id": "116",
+      "name": "Insightfulness"
+    },
+    {
+      "points": 83,
+      "id": "16790",
+      "name": "Efficient Casting"
+    },
+    {
+      "points": 84,
+      "id": "39567",
+      "name": "Ingenuity"
+    },
+    {
+      "points": 88,
+      "id": "14799",
+      "name": "Necrolyte"
+    },
+    {
+      "points": 92,
+      "id": "2226",
+      "name": "Apostle of Decay"
+    },
+    {
+      "points": 99,
+      "id": "2138",
+      "name": "Spiral into Insanity"
+    },
+    {
+      "points": 105,
+      "id": "40345",
+      "name": "Master of Hexes"
+    },
+    {
+      "points": 109,
+      "id": "16499",
+      "name": "Lingering Whispers"
+    },
+    {
+      "points": 114,
+      "id": "50485",
+      "name": "Zone of Control"
+    }
+  ]
+}

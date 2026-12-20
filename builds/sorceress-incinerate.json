@@ -1,0 +1,1424 @@
+{
+  "id": "sorceress-incinerate",
+  "name": "Incinerate Time Freeze – Chronomancer",
+  "class": "Sorceress",
+  "ascendancy": "Chronomancer",
+  "checkedOn": "2026-12-20",
+  "revision": 1,
+  "style": "boss",
+  "ratings": {
+    "boss": 5,
+    "clear": 3,
+    "safety": 4,
+    "ease": 2,
+    "budget": 3
+  },
+  "bossNote": {
+    "lt": "Sustabdai bosą su Time Freeze ir degini: Incinerate ugnis stiprėja, kol laikai mygtuką. Ignatius įraše Arbiter of Divinity su maždaug 2 Divine įranga krenta per kokias 10 sekundžių (laiką skaičiavau iš vaizdo, gali būti ne visa kova). Tą patį derinį Sekhemas bosams rodo ir GL1TCH3D.",
+    "en": "You stop the boss with Time Freeze and burn it: the Incinerate fire grows while you hold the button. In Ignatius's video Arbiter of Divinity falls in about 10 seconds on roughly 2 Divines of gear (I timed it from the footage, and it may not be the whole fight). GL1TCH3D shows the same combo for Sekhemas bosses."
+  },
+  "summary": {
+    "lt": "Bosų naikintoja, kuri sustabdo laiką. Kampaniją pereini su Ice Nova ir Snap, nuo 31 lygio bosus degini su Incinerate, o žemėlapiuose priešus nusineša degantis Tornado. Saugi, bet reikalauja išmokti rotaciją.",
+    "en": "A boss killer that stops time. You go through the campaign with Ice Nova and Snap, burn bosses with Incinerate from level 31, and in maps a burning Tornado carries enemies away. Safe, but you have to learn the rotation."
+  },
+  "playstyle": [
+    {
+      "lt": "Kampanija, būriai: Ice Nova užšaldo, Snap susprogdina ir palieka Cold Infusion kitai Ice Nova.",
+      "en": "Campaign, packs: Ice Nova freezes, Snap blows them up and leaves a Cold Infusion for the next Ice Nova."
+    },
+    {
+      "lt": "Incinerate naudoja kurą. Jis kaupiasi, kai leidi maną bet kokiems skill'ams: 20 lygio gem'ui pilnam bakui reikia apie 2500 manos.",
+      "en": "Incinerate runs on fuel. You gain it by spending mana on any skill: at gem level 20 a full tank takes about 2500 mana."
+    },
+    {
+      "lt": "Prieš bosą: pakartok Despair, kol kuras pilnas. Tada Sigil of Power ir dar kartą Despair.",
+      "en": "Before a boss: repeat Despair until the fuel is full. Then Sigil of Power and Despair once more."
+    },
+    {
+      "lt": "Bosas atsirado: Time Freeze, pilnas Incinerate iki kuro pabaigos, gale Frostflame Nova.",
+      "en": "The boss appears: Time Freeze, a full Incinerate until the fuel runs out, then Frostflame Nova."
+    },
+    {
+      "lt": "Frostflame Nova visada paskutinė: ji atnaujina degimą, bet kol jis baigsis, naujo uždegti negalėsi.",
+      "en": "Frostflame Nova always comes last: it renews the burn, but you cannot add a new one until it ends."
+    },
+    {
+      "lt": "Bosas dar gyvas: Time Snap atstato Time Freeze, ir viską kartoji.",
+      "en": "Boss still alive: Time Snap resets Time Freeze and you do it all again."
+    },
+    {
+      "lt": "Žemėlapiuose nuo 65 lygio: trumpai spustelk Incinerate, kad liktų degi žemė, ir paleisk per ją Tornado.",
+      "en": "In maps from level 65: tap Incinerate to leave burning ground, then send Tornado through it."
+    }
+  ],
+  "weakPoints": [
+    {
+      "lt": "Sudėtinga. Pats autorius rašo, kad nenorint gilintis build'as nepatiks, o komentaruose yra nusivylusių žaidėjų.",
+      "en": "Complicated. The author himself says you will not enjoy it without learning the details, and some players in the comments gave up on it."
+    },
+    {
+      "lt": "Iki Time Freeze (paskutinis ascendancy) boso sustabdyti negali. Iki tol jį užšaldyk su Ice Nova.",
+      "en": "Until Time Freeze (the last ascendancy) you cannot stop a boss. Freeze it with Ice Nova until then."
+    },
+    {
+      "lt": "Frostflame Nova ir Powered by Verisium brangsta: gruodžio 20 d. vienas žaidėjas rašė apie 3–5 Divine už kiekvieną.",
+      "en": "Frostflame Nova and Powered by Verisium keep getting more expensive: on December 20 one player wrote 3–5 Divines each."
+    },
+    {
+      "lt": "Time Freeze kaskart trumpėja perpus, jei tą patį bosą stabdai dažniau nei kas 30 sekundžių.",
+      "en": "Time Freeze lasts half as long each time you use it on the same boss within 30 seconds."
+    },
+    {
+      "lt": "Su Fireflower pats gauni Fire žalos uždegdamas priešus. Be recoup ir Sacrosanctum ji pavojinga.",
+      "en": "With Fireflower you take fire damage whenever you ignite enemies. Without recoup and Sacrosanctum it is dangerous."
+    },
+    {
+      "lt": "Būrius valo lėčiau už bosus. Greitas variantas, autoriaus skaičiavimu, kainuoja 100+ Divine.",
+      "en": "It clears packs slower than it kills bosses. The fast version costs 100+ Divines by the author's count."
+    }
+  ],
+  "credits": [
+    {
+      "who": "Ignatius",
+      "what": {
+        "lt": "visas build'as: etapai, gem'ai, medis, bosų rotacija",
+        "en": "the whole build: stages, gems, tree, boss rotation"
+      },
+      "url": "https://mobalytics.gg/poe-2/builds/incinerate-frostflame-nova-oil-grenade-chronomancer"
+    },
+    {
+      "who": "Ignatius (YouTube)",
+      "what": {
+        "lt": "Arbiter of Divinity su pigia įranga, mechanikų paaiškinimas",
+        "en": "Arbiter of Divinity on cheap gear, how the mechanics work"
+      },
+      "url": "https://www.youtube.com/watch?v=5sg3xBanwjY"
+    },
+    {
+      "who": "GL1TCH3D",
+      "what": {
+        "lt": "tas pats Time Freeze ir Incinerate derinys Sekhemas bosams",
+        "en": "the same Time Freeze and Incinerate combo for Sekhemas bosses"
+      },
+      "url": "https://mobalytics.gg/poe-2/profile/gl1tch3d/builds/1-0-sekh-carry-chrono-incinerate"
+    },
+    {
+      "who": "PoE2DB",
+      "what": {
+        "lt": "gem'ų kategorijos ir daiktų lygiai",
+        "en": "gem categories and item levels"
+      },
+      "url": "https://poe2db.tw/us/Scouring_Flame"
+    }
+  ],
+  "sourceNote": {
+    "lt": "Gem'ai, rotacija ir medžio kryptis – iš Ignatius gido. Ascendancy tvarką parinkau pagal tai, kas naudinga kampanijoje. Taškų kelią apskaičiavo programa, Weapon Set taškai sudėti į vieną eilę, tekstai parašyti iš naujo, žaidime build'as netikrintas.",
+    "en": "Gems, rotation and tree direction come from Ignatius's guide. I set the ascendancy order by what helps in the campaign. This app computed the path, Weapon Set points are folded into one line, the texts were written from scratch, and the build has not been tested in game."
+  },
+  "ascendancySteps": [
+    {
+      "node": "Quicksand Hourglass",
+      "choice": "",
+      "when": {
+        "lt": "Trial of the Sekhemas, Act 2",
+        "en": "Trial of the Sekhemas, Act 2"
+      },
+      "why": {
+        "lt": "Duoda Sands of Time: greitesni burtai ir didesnis jų plotas. Labai padeda Ice Nova.",
+        "en": "Grants Sands of Time: faster spells and a bigger area. A great help for Ice Nova."
+      }
+    },
+    {
+      "node": "Phased Form",
+      "choice": "",
+      "when": {
+        "lt": "Trial of Chaos, Act 3",
+        "en": "Trial of Chaos, Act 3"
+      },
+      "why": {
+        "lt": "30% mažiau gaunamos žalos. Ta dalis ateina po 4 sekundžių, tad spėji atsigauti.",
+        "en": "30% less damage taken. That part arrives 4 seconds later, which gives you time to recover."
+      }
+    },
+    {
+      "node": "Unbound Encore",
+      "choice": "",
+      "when": {
+        "lt": "Bandymas po kampanijos",
+        "en": "Trial after the campaign"
+      },
+      "why": {
+        "lt": "Duoda Time Snap: atstato kitų skill'ų cooldown. Be jo iki Time Freeze neprieisi.",
+        "en": "Grants Time Snap, which resets the cooldowns of your other skills. You need it to reach Time Freeze."
+      }
+    },
+    {
+      "node": "Ultimate Command",
+      "choice": "",
+      "when": {
+        "lt": "Bandymas po kampanijos",
+        "en": "Trial after the campaign"
+      },
+      "why": {
+        "lt": "Duoda Time Freeze: bosas sustoja, o tu ramiai degini. Nuo čia build'as pilnas.",
+        "en": "Grants Time Freeze: the boss stands still while you burn it. The build is complete from here."
+      }
+    }
+  ],
+  "attributeRule": {
+    "lt": "Attribute taškuose imk Intelligence. Strength – tik tiek, kiek prašo Searing Flame, o nuo 41 lygio dar truputį Tornado.",
+    "en": "Take Intelligence on attribute points. Strength only as much as Searing Flame asks for, and a bit more for Tornado at level 41."
+  },
+  "rewardChoices": {
+    "a2-relic-altar": 0,
+    "a3-venom-draught": 2,
+    "a4-tribal-medicine": 0,
+    "a4-tawhoa": 1,
+    "a4-tasalio": 1,
+    "a4-ngamahu": 1,
+    "a4-goddess-of-justice": 1
+  },
+  "areaNotes": {
+    "G1_5": {
+      "lt": "The Rust King duoda Uncut Skill Gem – pjauk Snap arba Essence Drain.",
+      "en": "The Rust King drops an Uncut Skill Gem: cut Snap or Essence Drain."
+    },
+    "G1_12": {
+      "lt": "The King in the Mists: +30 Spirit. Įsijunk Arctic Armour.",
+      "en": "The King in the Mists: +30 Spirit. Turn on Arctic Armour."
+    },
+    "G1_14": {
+      "lt": "14 lygis: Ember Fusillade ir Orb of Storms bosams.",
+      "en": "Level 14: Ember Fusillade and Orb of Storms for bosses."
+    },
+    "G2_2": {
+      "lt": "Balbala čia duoda Barya – su ja Trial of the Sekhemas.",
+      "en": "Balbala gives you the Barya here, the key to the Trial of the Sekhemas."
+    },
+    "G2_13": {
+      "lt": "Pirmas ascendancy: Chronomancer → Quicksand Hourglass.",
+      "en": "First ascendancy: Chronomancer → Quicksand Hourglass."
+    },
+    "G3_5": {
+      "lt": "Xyclucian duoda Ultimatum – su juo Trial of Chaos.",
+      "en": "Xyclucian drops the Ultimatum for the Trial of Chaos."
+    },
+    "G3_7": {
+      "lt": "Ignagduk: +30 Spirit. Įsijunk Siphon Elements.",
+      "en": "Ignagduk: +30 Spirit. Turn on Siphon Elements."
+    },
+    "G3_10": {
+      "lt": "Antras ascendancy: Phased Form.",
+      "en": "Second ascendancy: Phased Form."
+    },
+    "G5_8_2": {
+      "lt": "The Blighted: +40 Spirit. Pasiruošk vietą Blasphemy.",
+      "en": "The Blighted: +40 Spirit. That is your room for Blasphemy."
+    }
+  },
+  "stages": [
+    {
+      "fromLevel": 1,
+      "toLevel": 13,
+      "title": {
+        "lt": "Act 1: šaldyk ir sprogdink",
+        "en": "Act 1: freeze and blow up"
+      },
+      "skills": [
+        {
+          "gem": "Ice Nova",
+          "supports": [
+            "Magnified Area I",
+            "Ice Bite I"
+          ],
+          "note": {
+            "lt": "Pagrindinis būriams. Stovėk arti.",
+            "en": "Your main skill for packs. Stand close."
+          }
+        },
+        {
+          "gem": "Snap",
+          "supports": [
+            "Rapid Casting I",
+            "Unleash"
+          ],
+          "note": {
+            "lt": "Ant užšalusių. Palieka Cold Infusion.",
+            "en": "On frozen enemies. Leaves a Cold Infusion."
+          },
+          "fromLevel": 6
+        },
+        {
+          "gem": "Essence Drain",
+          "supports": [
+            "Swift Affliction I",
+            "Zenith I"
+          ],
+          "note": {
+            "lt": "Bosams: mesk ir bėgiok.",
+            "en": "For bosses: cast it and keep moving."
+          },
+          "fromLevel": 6
+        },
+        {
+          "gem": "Contagion",
+          "supports": [
+            "Unleash"
+          ],
+          "note": {
+            "lt": "Kol neturi Snap – būriams.",
+            "en": "For packs until you have Snap."
+          }
+        },
+        {
+          "gem": "Frost Bomb",
+          "supports": [
+            "Short Fuse I"
+          ],
+          "note": {
+            "lt": "Bosams: mažina atsparumus, duoda Cold Infusion.",
+            "en": "For bosses: lowers resistances and gives a Cold Infusion."
+          }
+        },
+        {
+          "gem": "Arctic Armour",
+          "supports": [],
+          "note": {
+            "lt": "Nuolatinis, 30 Spirit.",
+            "en": "Persistent, 30 Spirit."
+          },
+          "fromLevel": 11
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Lazdelė ir focus",
+            "en": "Wand and focus"
+          },
+          "want": {
+            "lt": "+ Spell Skill lygiai, Spell Damage",
+            "en": "+ Spell Skill levels, Spell Damage"
+          },
+          "note": {
+            "lt": "Tikrink parduotuves po kiekvieno lygio.",
+            "en": "Check vendors after every level."
+          },
+          "item": "Wand,Focus"
+        },
+        {
+          "slot": {
+            "lt": "Batai",
+            "en": "Boots"
+          },
+          "want": {
+            "lt": "Movement Speed",
+            "en": "Movement Speed"
+          },
+          "note": "",
+          "item": "Boots:int"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai",
+            "en": "Body armour"
+          },
+          "want": {
+            "lt": "Life, Cold Resistance",
+            "en": "Life, Cold Resistance"
+          },
+          "note": "",
+          "item": "Body Armour:int"
+        }
+      ],
+      "notes": {
+        "lt": "Snap support'ai pradžioje nesvarbūs, pirma dėk juos į Ice Nova.",
+        "en": "Supports on Snap do not matter early. Put them into Ice Nova first."
+      }
+    },
+    {
+      "fromLevel": 14,
+      "toLevel": 30,
+      "title": {
+        "lt": "Act 2: Ember Fusillade bosams",
+        "en": "Act 2: Ember Fusillade for bosses"
+      },
+      "skills": [
+        {
+          "gem": "Ice Nova",
+          "supports": [
+            "Magnified Area I",
+            "Ice Bite I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Snap",
+          "supports": [
+            "Rapid Casting I",
+            "Unleash"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Ember Fusillade",
+          "supports": [
+            "Concentrated Area",
+            "Rapid Casting I"
+          ],
+          "note": {
+            "lt": "Bosams: sukrauk 7 žarijas virš Orb of Storms ir paleisk.",
+            "en": "For bosses: stack 7 embers on top of Orb of Storms and release."
+          }
+        },
+        {
+          "gem": "Orb of Storms",
+          "supports": [
+            "Rapid Casting I"
+          ],
+          "note": {
+            "lt": "Padėk pirmą: duoda Lightning Infusion.",
+            "en": "Place it first: gives a Lightning Infusion."
+          }
+        },
+        {
+          "gem": "Essence Drain",
+          "supports": [
+            "Swift Affliction I",
+            "Zenith I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Frost Bomb",
+          "supports": [
+            "Short Fuse I",
+            "Potent Exposure"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Elemental Weakness",
+          "supports": [
+            "Magnified Area I",
+            "Prolonged Duration I"
+          ],
+          "note": {
+            "lt": "Bosams.",
+            "en": "For bosses."
+          },
+          "fromLevel": 22
+        },
+        {
+          "gem": "Arctic Armour",
+          "supports": [],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Lazdelė ir focus",
+            "en": "Wand and focus"
+          },
+          "want": {
+            "lt": "+ Spell lygiai, Spell Damage, Cast Speed",
+            "en": "+ Spell levels, Spell Damage, Cast Speed"
+          },
+          "note": "",
+          "item": "Wand,Focus"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai",
+            "en": "Rings"
+          },
+          "want": {
+            "lt": "Atsparumai, mana",
+            "en": "Resistances, mana"
+          },
+          "note": "",
+          "item": "Ring"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai, šalmas",
+            "en": "Body armour, helmet"
+          },
+          "want": {
+            "lt": "Life, Lightning Resistance",
+            "en": "Life, Lightning Resistance"
+          },
+          "note": {
+            "lt": "Žaibo atsparumas – prieš Jamanra.",
+            "en": "The lightning resistance is for Jamanra."
+          },
+          "item": "Body Armour:int,Helmet:int"
+        }
+      ],
+      "notes": {
+        "lt": "Pasistenk pasiekti 31 lygį prieš Jamanra: su Incinerate kova daug lengvesnė.",
+        "en": "Try to reach level 31 before Jamanra: the fight is much easier with Incinerate."
+      }
+    },
+    {
+      "fromLevel": 31,
+      "toLevel": 40,
+      "title": {
+        "lt": "Act 3: Incinerate įsijungia",
+        "en": "Act 3: Incinerate arrives"
+      },
+      "skills": [
+        {
+          "gem": "Incinerate",
+          "supports": [
+            "Burgeon I",
+            "Concentrated Area",
+            "Searing Flame II"
+          ],
+          "note": {
+            "lt": "Bosams. Kai bosas užšąla, laikyk iki kuro pabaigos.",
+            "en": "For bosses. Once the boss freezes, hold it until the fuel is gone."
+          }
+        },
+        {
+          "gem": "Ice Nova",
+          "supports": [
+            "Magnified Area I",
+            "Ice Bite I",
+            "Freeze"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Snap",
+          "supports": [
+            "Rapid Casting I",
+            "Unleash"
+          ],
+          "note": {
+            "lt": "Bosui nenaudok, kol degini: Snap suvartoja užšalimą.",
+            "en": "Do not use it on a boss while you burn it: Snap eats the freeze."
+          }
+        },
+        {
+          "gem": "Ember Fusillade",
+          "supports": [
+            "Concentrated Area",
+            "Rapid Casting I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Orb of Storms",
+          "supports": [
+            "Rapid Casting I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Frost Bomb",
+          "supports": [
+            "Short Fuse I",
+            "Potent Exposure"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Elemental Weakness",
+          "supports": [
+            "Magnified Area I",
+            "Prolonged Duration I"
+          ],
+          "note": {
+            "lt": "Prieš bosą kartok: mažina atsparumus ir pildo kurą.",
+            "en": "Repeat it before a boss: lowers resistances and fills your fuel."
+          }
+        },
+        {
+          "gem": "Arctic Armour",
+          "supports": [],
+          "note": ""
+        },
+        {
+          "gem": "Siphon Elements",
+          "supports": [],
+          "note": {
+            "lt": "Po antro +30 Spirit. Deginimas palieka Fire Infusions.",
+            "en": "After the second +30 Spirit. Burning enemies leave Fire Infusions."
+          },
+          "fromLevel": 40
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Lazda",
+            "en": "Staff"
+          },
+          "want": {
+            "lt": "+ Fire arba Spell lygiai, Spell Damage",
+            "en": "+ Fire or Spell levels, Spell Damage"
+          },
+          "note": {
+            "lt": "Incinerate lygis svarbiausias: kiekvienas prideda apie 15%.",
+            "en": "Incinerate levels matter most: each one adds about 15%."
+          },
+          "item": "Staff"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai",
+            "en": "Armour"
+          },
+          "want": {
+            "lt": "Life, atsparumai",
+            "en": "Life, resistances"
+          },
+          "note": "",
+          "item": "Body Armour:int,Helmet:int"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas",
+            "en": "Amulet"
+          },
+          "want": {
+            "lt": "+ Spell Skill lygiai",
+            "en": "+ Spell Skill levels"
+          },
+          "note": "",
+          "item": "Amulet"
+        }
+      ],
+      "notes": {
+        "lt": "Trial of Chaos: Phased Form.",
+        "en": "Trial of Chaos: Phased Form."
+      }
+    },
+    {
+      "fromLevel": 41,
+      "toLevel": 64,
+      "title": {
+        "lt": "Act 4–6: Tornado ir Frostflame Nova",
+        "en": "Act 4–6: Tornado and Frostflame Nova"
+      },
+      "skills": [
+        {
+          "gem": "Incinerate",
+          "supports": [
+            "Burgeon II",
+            "Concentrated Area",
+            "Searing Flame III"
+          ],
+          "note": {
+            "lt": "Bosams – pilnas laikymas. Būriams – tik spustelėk, kad užsidegtų žemė.",
+            "en": "On bosses hold it fully. For packs just tap it to set the ground on fire."
+          }
+        },
+        {
+          "gem": "Tornado",
+          "supports": [
+            "Magnified Area II",
+            "Acrimony"
+          ],
+          "note": {
+            "lt": "Žemo lygio: žalą pasiima iš degančios žemės. Nekelk jo lygio.",
+            "en": "Keep it at a low level: it takes its damage from the burning ground."
+          }
+        },
+        {
+          "gem": "Living Bomb",
+          "supports": [
+            "Rapid Casting I",
+            "Magnified Area I"
+          ],
+          "note": {
+            "lt": "Duoda Fire Infusion degančiai žemei.",
+            "en": "Gives the Fire Infusion you need for burning ground."
+          }
+        },
+        {
+          "gem": "Ice Nova",
+          "supports": [
+            "Magnified Area I",
+            "Ice Bite I",
+            "Freeze"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Snap",
+          "supports": [
+            "Rapid Casting I",
+            "Unleash"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Frostflame Nova",
+          "supports": [
+            "Magnified Area I",
+            "Efficiency I"
+          ],
+          "note": {
+            "lt": "Kai gausi. Užtenka pirmo lygio ir trupučio Runic Ward.",
+            "en": "Once you find it. Level one and a little Runic Ward are enough."
+          }
+        },
+        {
+          "gem": "Frost Bomb",
+          "supports": [
+            "Short Fuse I",
+            "Potent Exposure"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Elemental Weakness",
+          "supports": [
+            "Magnified Area I",
+            "Prolonged Duration I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Sigil of Power",
+          "supports": [
+            "Rapid Casting I",
+            "Prolonged Duration II"
+          ],
+          "note": {
+            "lt": "Duoda Chiming Staff. Stovėk viduje, kai degini.",
+            "en": "Granted by Chiming Staff. Stand in it while you burn."
+          }
+        },
+        {
+          "gem": "Siphon Elements",
+          "supports": [
+            "Harmonic Remnants II"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Lazda",
+            "en": "Staff"
+          },
+          "want": {
+            "lt": "Chiming Staff, + Fire arba Spell lygiai",
+            "en": "Chiming Staff, + Fire or Spell levels"
+          },
+          "note": "",
+          "item": "Staff"
+        },
+        {
+          "slot": {
+            "lt": "Batai arba pirštinės",
+            "en": "Boots or gloves"
+          },
+          "want": {
+            "lt": "Runeforged su Runic Ward",
+            "en": "Runeforged with Runic Ward"
+          },
+          "note": {
+            "lt": "Bent vienas toks daiktas – Frostflame Nova.",
+            "en": "At least one such item, for Frostflame Nova."
+          },
+          "item": "Boots,Gloves"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai",
+            "en": "Rings"
+          },
+          "want": {
+            "lt": "Atsparumai, mana, Cast Speed",
+            "en": "Resistances, mana, Cast Speed"
+          },
+          "note": "",
+          "item": "Ring"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai, šalmas",
+            "en": "Body armour, helmet"
+          },
+          "want": {
+            "lt": "Energy Shield, life, atsparumai",
+            "en": "Energy Shield, life, resistances"
+          },
+          "note": "",
+          "item": "Body Armour:int,Helmet:int"
+        }
+      ],
+      "notes": {
+        "lt": "Blackflame Covenant medyje imk tik apie 65 lygį, kai pereini prie kito etapo: jis ugnį paverčia chaos žala.",
+        "en": "Take Blackflame Covenant on the tree only around level 65, when you move to the next stage: it turns your fire into chaos damage."
+      }
+    },
+    {
+      "fromLevel": 65,
+      "toLevel": 79,
+      "title": {
+        "lt": "Pirmi žemėlapiai: chaos ugnis",
+        "en": "First maps: chaos fire"
+      },
+      "skills": [
+        {
+          "gem": "Incinerate",
+          "supports": [
+            "Scouring Flame",
+            "Considered Casting",
+            "Concentrated Area",
+            "Burgeon II"
+          ],
+          "note": {
+            "lt": "1 set. Neturi Runic Ward – vietoj Scouring Flame dėk Searing Flame III. Abu kartu netelpa, jų kategorija ta pati.",
+            "en": "Set 1. No Runic Ward? Use Searing Flame III instead of Scouring Flame. You cannot use both, they share a category."
+          }
+        },
+        {
+          "gem": "Tornado",
+          "supports": [
+            "Morgana's Tempest",
+            "Acrimony",
+            "Magnified Area II",
+            "Rapid Casting II"
+          ],
+          "note": {
+            "lt": "Su Morgana's Tempest jis skrenda pirmyn, o ne stovi vietoje.",
+            "en": "With Morgana's Tempest it flies forward instead of standing still."
+          }
+        },
+        {
+          "gem": "Powered by Verisium",
+          "supports": [
+            "Efficiency II",
+            "Rapid Casting II"
+          ],
+          "note": {
+            "lt": "Duoda Infusions žemėlapio pradžiai. Per brangu – naudok Living Bomb.",
+            "en": "Gives Infusions at the start of a map. Too expensive? Use Living Bomb."
+          }
+        },
+        {
+          "gem": "Despair",
+          "supports": [
+            "Magnified Area II",
+            "Heightened Curse",
+            "Prolonged Duration II"
+          ],
+          "note": {
+            "lt": "Pildo kurą ir mažina Chaos Resistance.",
+            "en": "Fills your fuel and lowers Chaos Resistance."
+          }
+        },
+        {
+          "gem": "Frostflame Nova",
+          "supports": [
+            "Rapid Casting I",
+            "Freeze"
+          ],
+          "note": {
+            "lt": "Pabaigai. Nekelk lygio.",
+            "en": "As the finisher. Do not level it."
+          }
+        },
+        {
+          "gem": "Sigil of Power",
+          "supports": [
+            "Magnified Area II",
+            "Prolonged Duration II",
+            "Efficiency I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Time Snap",
+          "supports": [
+            "Rapid Casting II",
+            "Cooldown Recovery II"
+          ],
+          "note": {
+            "lt": "Po trečio ascendancy.",
+            "en": "After the third ascendancy."
+          },
+          "fromLevel": 66
+        },
+        {
+          "gem": "Time Freeze",
+          "supports": [
+            "Prolonged Duration II",
+            "Magnified Area II",
+            "Second Wind I",
+            "Rapid Casting II"
+          ],
+          "note": {
+            "lt": "Po ketvirto ascendancy; 72 lygis – mano spėjimas.",
+            "en": "After the fourth ascendancy; level 72 is my estimate."
+          },
+          "fromLevel": 72
+        },
+        {
+          "gem": "Blasphemy",
+          "supports": [
+            "Slow Potency"
+          ],
+          "note": {
+            "lt": "Viduje – Temporal Chains: priešai aplink vos juda.",
+            "en": "Temporal Chains goes inside: enemies around you barely move."
+          }
+        },
+        {
+          "gem": "Withering Presence",
+          "supports": [
+            "Prolonged Duration I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Siphon Elements",
+          "supports": [
+            "Harmonic Remnants II",
+            "Abundant Remnants II"
+          ],
+          "note": {
+            "lt": "Kai iš įrangos turi dar 20 Spirit.",
+            "en": "Once gear gives you 20 more Spirit."
+          }
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Lazda (1 set)",
+            "en": "Staff (set 1)"
+          },
+          "want": {
+            "lt": "Chiming Staff: + lygiai, more Spell Damage",
+            "en": "Chiming Staff: + levels, more Spell Damage"
+          },
+          "note": {
+            "lt": "Tik Incinerate ir Sigil of Power.",
+            "en": "Only for Incinerate and Sigil of Power."
+          },
+          "item": "Staff"
+        },
+        {
+          "slot": {
+            "lt": "Lazdelė ir skydas (2 set)",
+            "en": "Wand and shield (set 2)"
+          },
+          "want": {
+            "lt": "Lazdelė su Cast Speed ir Arvil's Wheel",
+            "en": "A wand with Cast Speed and Arvil's Wheel"
+          },
+          "note": {
+            "lt": "Visiems kitiems skill'ams: ilgiau veikia Time Freeze ir Despair.",
+            "en": "For every other skill: Time Freeze and Despair last longer."
+          },
+          "item": "Wand,Targe"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas",
+            "en": "Amulet"
+          },
+          "want": {
+            "lt": "Fireflower (52 lygis), kuo daugiau + Fire lygių",
+            "en": "Fireflower (level 52) with as many + Fire levels as you can get"
+          },
+          "note": {
+            "lt": "Pigiausias būdas pakelti Incinerate.",
+            "en": "The cheapest way to raise Incinerate."
+          },
+          "item": "Amulet"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai",
+            "en": "Rings"
+          },
+          "want": {
+            "lt": "Blackflame (20 lygis) ir vienas su atsparumais",
+            "en": "Blackflame (level 20) and one with resistances"
+          },
+          "note": {
+            "lt": "Ieškok kuo mažesnio Ignite trukmės minuso.",
+            "en": "Look for the smallest penalty to Ignite duration."
+          },
+          "item": "Ring"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai",
+            "en": "Body armour"
+          },
+          "want": {
+            "lt": "Sacrosanctum (67 lygis)",
+            "en": "Sacrosanctum (level 67)"
+          },
+          "note": {
+            "lt": "Dalis gautos žalos grįžta kaip life ir Energy Shield.",
+            "en": "Part of the damage you take comes back as life and Energy Shield."
+          },
+          "item": "Body Armour:str_int"
+        }
+      ],
+      "notes": {
+        "lt": "65 lygyje išimk Ice Nova ir Snap: visa tavo ugnis dabar chaos, tad šaltis nebetinka. Visus skill'us, išskyrus Incinerate ir Sigil of Power, priskirk 2 set'ui.",
+        "en": "At level 65 take out Ice Nova and Snap: all your fire is chaos now, so cold no longer fits. Assign every skill except Incinerate and Sigil of Power to set 2."
+      }
+    },
+    {
+      "fromLevel": 80,
+      "toLevel": 100,
+      "title": {
+        "lt": "T15 ir pinnacle bosai",
+        "en": "T15 and pinnacle bosses"
+      },
+      "skills": [
+        {
+          "gem": "Incinerate",
+          "supports": [
+            "Scouring Flame",
+            "Considered Casting",
+            "Fire Mastery",
+            "Concentrated Area",
+            "Burgeon II"
+          ],
+          "note": {
+            "lt": "Kiekvienas papildomas lygis čia vertingesnis už beveik viską kitą.",
+            "en": "Every extra level here is worth more than almost anything else."
+          }
+        },
+        {
+          "gem": "Time Freeze",
+          "supports": [
+            "Prolonged Duration II",
+            "Magnified Area II",
+            "Second Wind I",
+            "Rapid Casting II"
+          ],
+          "note": {
+            "lt": "Iškart bosui atsiradus.",
+            "en": "As soon as the boss appears."
+          }
+        },
+        {
+          "gem": "Time Snap",
+          "supports": [
+            "Rapid Casting II",
+            "Cooldown Recovery II"
+          ],
+          "note": {
+            "lt": "Jei boso neužteko vieno kuro bako.",
+            "en": "If one tank of fuel was not enough."
+          }
+        },
+        {
+          "gem": "Frostflame Nova",
+          "supports": [
+            "Rapid Casting II",
+            "Freeze"
+          ],
+          "note": {
+            "lt": "Prieš pat baigiantis degimui.",
+            "en": "Right before the burn ends."
+          }
+        },
+        {
+          "gem": "Despair",
+          "supports": [
+            "Magnified Area II",
+            "Heightened Curse",
+            "Prolonged Duration II",
+            "Chaos Mastery"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Sigil of Power",
+          "supports": [
+            "Magnified Area II",
+            "Prolonged Duration II",
+            "Efficiency II"
+          ],
+          "note": {
+            "lt": "Pilna krauna 56% daugiau spell žalos.",
+            "en": "Fully stacked it gives 56% more spell damage."
+          }
+        },
+        {
+          "gem": "Tornado",
+          "supports": [
+            "Morgana's Tempest",
+            "Acrimony",
+            "Magnified Area II",
+            "Rapid Casting II",
+            "Swift Affliction II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Thunderstorm",
+          "supports": [
+            "Stormfire",
+            "Prolonged Duration II",
+            "Withering Touch"
+          ],
+          "note": {
+            "lt": "Krauna Withered ant boso.",
+            "en": "Stacks Withered on the boss."
+          }
+        },
+        {
+          "gem": "Powered by Verisium",
+          "supports": [
+            "Efficiency II",
+            "Rapid Casting II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Blasphemy",
+          "supports": [
+            "Slow Potency",
+            "Ritualistic Curse"
+          ],
+          "note": {
+            "lt": "Viduje – Temporal Chains. Heightened Curse čia dėk tik turėdamas daug Spirit: jis pabrangina Blasphemy.",
+            "en": "Temporal Chains goes inside. Add Heightened Curse only with plenty of Spirit: it makes Blasphemy cost more."
+          }
+        },
+        {
+          "gem": "Withering Presence",
+          "supports": [
+            "Prolonged Duration II",
+            "Chaos Mastery"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Siphon Elements",
+          "supports": [
+            "Abundant Remnants II",
+            "Harmonic Remnants II"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Lazda (1 set)",
+            "en": "Staff (set 1)"
+          },
+          "want": {
+            "lt": "Chiming Staff: + Fire ir Spell lygiai, more Spell Damage",
+            "en": "Chiming Staff: + Fire and Spell levels, more Spell Damage"
+          },
+          "note": "",
+          "item": "Staff"
+        },
+        {
+          "slot": {
+            "lt": "Lazdelė ir skydas (2 set)",
+            "en": "Wand and shield (set 2)"
+          },
+          "want": {
+            "lt": "Lazdelė su Cast Speed ir Arvil's Wheel",
+            "en": "A wand with Cast Speed and Arvil's Wheel"
+          },
+          "note": "",
+          "item": "Wand,Targe"
+        },
+        {
+          "slot": {
+            "lt": "Jewel",
+            "en": "Jewels"
+          },
+          "want": {
+            "lt": "Magnitude of Damaging Ailments, Ignite Magnitude",
+            "en": "Magnitude of Damaging Ailments, Ignite Magnitude"
+          },
+          "note": {
+            "lt": "Sapphire bazė tinka.",
+            "en": "A Sapphire base works."
+          }
+        },
+        {
+          "slot": {
+            "lt": "Diržas",
+            "en": "Belt"
+          },
+          "want": {
+            "lt": "Atsparumai, recoup",
+            "en": "Resistances, recoup"
+          },
+          "note": {
+            "lt": "Blood of the Warrior flask prideda dar recoup.",
+            "en": "The Blood of the Warrior flask adds more recoup."
+          },
+          "item": "Belt"
+        },
+        {
+          "slot": {
+            "lt": "Batai, pirštinės, šalmas",
+            "en": "Boots, gloves, helmet"
+          },
+          "want": {
+            "lt": "Energy Shield, 75% atsparumai",
+            "en": "Energy Shield, 75% resistances"
+          },
+          "note": "",
+          "item": "Boots:int,Gloves:int,Helmet:int"
+        }
+      ],
+      "notes": {
+        "lt": "Pilnas 5 sekundžių kuras – apie 66 vienas ant kito kraunami uždegimai. Searing Flame III suteikia 150% Ignite Magnitude, Scouring Flame – 50%, bet pirmasis atima 40% smūgio žalos. Jei tas minusas galioja ir degimui, jie lygūs, jei ne – Searing Flame III gerokai stipresnis. Patikrink skaičių žaidime.",
+        "en": "A full 5-second tank is about 66 ignites stacked on each other. Searing Flame III gives 150% Ignite Magnitude and Scouring Flame 50%, but the first one takes away 40% of hit damage. If that penalty also counts for the burn they are equal, if not Searing Flame III is much stronger. Compare the numbers in game."
+      }
+    }
+  ],
+  "gameVersion": "1.0.0",
+  "tested": false,
+  "passives": [
+    "4739",
+    "18845",
+    "55807",
+    "6686",
+    "51184",
+    "22314",
+    "22821",
+    "3823",
+    "47555",
+    "39886",
+    "56935",
+    "57710",
+    "53975",
+    "33254",
+    "55104",
+    "19125",
+    "8616",
+    "46819",
+    "14543",
+    "49512",
+    "5936",
+    "22439",
+    "25101",
+    "52199",
+    "56409",
+    "43139",
+    "51194",
+    "24060",
+    "3091",
+    "8782",
+    "34058",
+    "59376",
+    "46358",
+    "30979",
+    "44733",
+    "57373",
+    "38300",
+    "39716",
+    "31326",
+    "3025",
+    "38732",
+    "17107",
+    "11788",
+    "14355",
+    "8483",
+    "5314",
+    "29009",
+    "59362",
+    "45885",
+    "54521",
+    "13537",
+    "49455",
+    "44299",
+    "62677",
+    "46554",
+    "50816",
+    "37974",
+    "62230",
+    "23091",
+    "63021",
+    "46300",
+    "52774",
+    "5084",
+    "35324",
+    "47168",
+    "50104",
+    "44495",
+    "23382",
+    "59093",
+    "4140",
+    "33722",
+    "47931",
+    "53329",
+    "64724",
+    "11525",
+    "53030",
+    "15885",
+    "42680",
+    "12367",
+    "36358",
+    "19112",
+    "3492",
+    "47759",
+    "10131",
+    "3251",
+    "48736",
+    "61403",
+    "14446",
+    "58022",
+    "26762",
+    "35380",
+    "44373",
+    "5186",
+    "6800",
+    "32438",
+    "55149",
+    "42290",
+    "52254",
+    "37991",
+    "40345",
+    "36639",
+    "32009",
+    "36814",
+    "16499",
+    "50423",
+    "38856",
+    "49357",
+    "32194",
+    "28002",
+    "2653",
+    "19203",
+    "10260",
+    "33730",
+    "22141",
+    "51797",
+    "23939"
+  ],
+  "ascendancyPassives": [
+    "43128",
+    "10731",
+    "18678",
+    "28153",
+    "1579",
+    "3605",
+    "32856",
+    "58747"
+  ],
+  "passiveMilestones": [
+    {
+      "points": 5,
+      "id": "51184",
+      "name": "Raw Power"
+    },
+    {
+      "points": 8,
+      "id": "3823",
+      "name": "Elemental Force"
+    },
+    {
+      "points": 16,
+      "id": "19125",
+      "name": "Potent Incantation"
+    },
+    {
+      "points": 24,
+      "id": "52199",
+      "name": "Overexposure"
+    },
+    {
+      "points": 26,
+      "id": "43139",
+      "name": "Stormbreaker"
+    },
+    {
+      "points": 30,
+      "id": "8782",
+      "name": "Empowering Infusions"
+    },
+    {
+      "points": 39,
+      "id": "31326",
+      "name": "Slow Burn"
+    },
+    {
+      "points": 45,
+      "id": "8483",
+      "name": "Ruin"
+    },
+    {
+      "points": 53,
+      "id": "44299",
+      "name": "Enhanced Barrier"
+    },
+    {
+      "points": 58,
+      "id": "62230",
+      "name": "Patient Barrier"
+    },
+    {
+      "points": 64,
+      "id": "35324",
+      "name": "Burnout"
+    },
+    {
+      "points": 76,
+      "id": "53030",
+      "name": "Immolation"
+    },
+    {
+      "points": 78,
+      "id": "42680",
+      "name": "Blackflame Covenant"
+    },
+    {
+      "points": 82,
+      "id": "3492",
+      "name": "Void"
+    },
+    {
+      "points": 83,
+      "id": "47759",
+      "name": "Whispers of Doom"
+    },
+    {
+      "points": 92,
+      "id": "44373",
+      "name": "Wither Away"
+    },
+    {
+      "points": 96,
+      "id": "55149",
+      "name": "Pure Chaos"
+    },
+    {
+      "points": 100,
+      "id": "40345",
+      "name": "Master of Hexes"
+    },
+    {
+      "points": 104,
+      "id": "16499",
+      "name": "Lingering Whispers"
+    },
+    {
+      "points": 113,
+      "id": "33730",
+      "name": "Focused Channel"
+    },
+    {
+      "points": 116,
+      "id": "23939",
+      "name": "Glazed Flesh"
+    }
+  ]
+}
