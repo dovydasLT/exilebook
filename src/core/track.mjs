@@ -4,6 +4,8 @@
 
 import { noteVisit } from './progress.mjs';
 
+const KEPT_DEATHS = 40;
+
 export const freshCharacter = (cls, level, buildId = null) => ({
   cls, level, buildId, taken: [], questPoints: 0, doneRewards: [], lootDone: [], gems: [], ascDone: 0, visited: [],
 });
@@ -76,6 +78,15 @@ export function trackEvent(s, event, ctx) {
     return { ...next, guess: null }; // from here until the next login we know who it is
   }
 
+  if (event.type === 'death') {
+    // A death names the character, which also settles who is being played.
+    const next = s.characters[event.name] ? reassign(s, event.name, ctx) : s;
+    const c = next.characters[event.name];
+    if (!c) return s;
+    const deaths = [...(c.deaths ?? []), { at: event.time, zone: s.areaCode, level: c.level }].slice(-KEPT_DEATHS);
+    return { ...next, guess: null, characters: { ...next.characters, [event.name]: { ...c, deaths } } };
+  }
+
   if (event.type !== 'area' && event.type !== 'passive' && event.type !== 'points') return s;
   const areaCode = event.type === 'area' ? event.code : s.areaCode;
   const e = { ...event, areaCode };
@@ -96,6 +107,6 @@ export function mergeFromLog(saved, fresh) {
   const { passiveIndex, ...mine } = saved; // the old counter; the list of points replaces it
   return {
     ...fresh, ...mine, level: fresh.level, taken: fresh.taken, questPoints: fresh.questPoints,
-    ascDone: Math.max(saved.ascDone ?? 0, fresh.ascDone), doneRewards: union(saved.doneRewards, fresh.doneRewards), visited: union(saved.visited, fresh.visited),
+    ascDone: Math.max(saved.ascDone ?? 0, fresh.ascDone), doneRewards: union(saved.doneRewards, fresh.doneRewards), visited: union(saved.visited, fresh.visited), deaths: fresh.deaths ?? saved.deaths,
   };
 }

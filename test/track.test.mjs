@@ -89,3 +89,10 @@ test('stepping along the route never runs past either end', () => {
   assert.deepEqual(routeState(route, ['2']), { done: ['2'], next: ['1'] });
   assert.deepEqual(toggleTaken({ taken: ['1'] }, '1'), []);
 });
+
+test('a death is kept with its zone, and says who is being played', () => {
+  assert.deepEqual(parseLogLine('2026/12/19 23:21:47 3514921 3ef23181 [INFO Client 5772] : WarpSvc has been slain.'), { type: 'death', name: 'WarpSvc', time: '2026/12/19 23:21:47' });
+  const s = run([level('B', 3), level('A', 5), login, area('G1_11'), { type: 'death', name: 'B', time: '2026/12/19 23:21:47' }, take('sword1')]);
+  assert.deepEqual(s.characters.B.deaths, [{ at: '2026/12/19 23:21:47', zone: 'G1_11', level: 3 }]);
+  assert.deepEqual([s.who, s.characters.B.taken, s.characters.A.taken], ['B', ['1'], []]);
+});

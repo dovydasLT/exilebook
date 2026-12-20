@@ -10,11 +10,13 @@ export const DEFAULT_SETTINGS = {
     nextPassive: 'Alt+N',
     prevPassive: 'Alt+Shift+N',
     toggleMouse: 'Alt+M',
+    wearItem: 'Alt+E',
   },
   overlay: { visible: true, corner: 'top-left', scale: 1, opacity: 0.92 },
-  characters: {}, // name -> { cls, level, buildId, taken, questPoints, doneRewards, lootDone, gems, ascDone, visited }
+  characters: {}, // name -> { cls, level, buildId, taken, questPoints, doneRewards, lootDone, loadout, deaths, gems, ascDone, visited }
   activeCharacter: null,
   lang: 'lt',
+  itemCheck: true, // look at the clipboard for item text the game copied
   logAt: null, // time of the last log line already counted; null = read the whole log again
   logWho: null, // who that line belonged to
   seenFullscreenHint: false,

@@ -8,6 +8,10 @@ import { parseLogLine } from '../core/logparse.mjs';
 import { applyEvent, emptyPlayer, pickBuildId, replay, stepTaken } from '../core/player.mjs';
 import { freshCharacter, mergeFromLog, passiveKeys, reassign, startTracking, trackEvent } from '../core/track.mjs';
 import { fitToCharacter } from '../core/planner.mjs';
+import { isItemText, parseItem, wearItem } from '../core/items.mjs';
+import { makeFilter } from '../core/filter.mjs';
+import { localise } from '../core/i18n.mjs';
+import { normaliseBuild } from '../core/build.mjs';
 import { setLang, t } from '../core/i18n.mjs';
 import { findLogPath, readTailLines, tailFile } from './logtail.mjs';
 import { createStore } from './store.mjs';
@@ -40,6 +44,8 @@ const live = {
   overlayMouse: false,
   hotkeyErrors: [],
   syncedAt: null, // when the last line of the game log was read
+  item: null, // {text, at} – the item the player last copied in the game
+  scanning: false, // true while every copied item is saved as worn
 };
 
 function snapshot() {
@@ -52,6 +58,7 @@ function snapshot() {
     hotkeys: s.hotkeys,
     overlay: s.overlay,
     lang: s.lang,
+    itemCheck: s.itemCheck !== false,
     seenFullscreenHint: s.seenFullscreenHint,
     buildsDir: store.buildsDir,
   };
@@ -136,6 +143,7 @@ function registerHotkeys() {
     nextPassive: () => movePassive(1),
     prevPassive: () => movePassive(-1),
     toggleMouse: () => setOverlayMouse(!live.overlayMouse),
+    wearItem: () => wearCopied(),
   };
   for (const [name, run] of Object.entries(actions)) {
     const key = hotkeys[name];
@@ -153,6 +161,46 @@ function movePassive(delta) {
   const build = c && fitToCharacter(builds.find((b) => b.id === pickBuildId(c, builds)), c, data.tree);
   if (build) patchOne(s.activeCharacter, { taken: stepTaken(c, build.passives ?? [], delta) });
 }
+
+const ITEM_SHOWN_MS = 25_000;
+let lastClip = '';
+let itemTimer = null;
+
+/** The game puts an item's text on the clipboard when the player presses Ctrl+C over it. Nothing else is looked at. */
+function onCopied(text) {
+  const s = store.getSettings();
+  const name = s.activeCharacter;
+  if (!parseItem(text)) return;
+  live.item = { text, at: Date.now() };
+  if (live.scanning && s.characters[name]) patchOne(name, { loadout: wearItem(s.characters[name].loadout, parseItem(text)) });
+  clearTimeout(itemTimer);
+  itemTimer = setTimeout(() => { live.item = null; broadcast(); }, ITEM_SHOWN_MS);
+  broadcast();
+}
+
+function watchClipboard() {
+  lastClip = clipboard.readText();
+  setInterval(() => {
+    if (store.getSettings().itemCheck === false) return;
+    const text = clipboard.readText();
+    if (text === lastClip) return;
+    lastClip = text;
+    if (isItemText(text)) onCopied(text);
+  }, 350).unref?.();
+}
+
+/** "I put this on": the item copied last becomes the worn one in its slot. */
+function wearCopied(slot = null) {
+  const s = store.getSettings();
+  const c = s.characters[s.activeCharacter];
+  const item = live.item && parseItem(live.item.text);
+  if (!c || !item) return;
+  patchOne(s.activeCharacter, { loadout: wearItem(c.loadout, item, slot) });
+  live.item = { ...live.item, worn: true };
+  broadcast();
+}
+
+function filterFolder() { return join(app.getPath('documents'), 'My Games', 'Path of Exile 2'); }
 
 function setOverlayVisible(visible) {
   live.overlayVisible = visible;
@@ -234,6 +282,7 @@ function registerIpc() {
     if (typeof patch.buildId === 'string' || patch.buildId === null) clean.buildId = patch.buildId;
     if (Array.isArray(patch.taken)) clean.taken = [...new Set(patch.taken.map(String))].filter((id) => data.tree.nodes[id]);
     if (Number.isInteger(patch.level)) clean.level = Math.min(100, Math.max(1, patch.level));
+    if (patch.loadout && typeof patch.loadout === 'object') clean.loadout = Object.fromEntries(Object.entries(patch.loadout).filter(([, v]) => isItemText(v)).slice(0, 12));
     if (Array.isArray(patch.lootDone)) clean.lootDone = [...new Set(patch.lootDone.map(String))];
     if (Array.isArray(patch.doneRewards)) clean.doneRewards = patch.doneRewards.map(String);
     if (Array.isArray(patch.gems)) clean.gems = [...new Set(patch.gems.map(String))].slice(0, 400);
@@ -251,6 +300,7 @@ function registerIpc() {
     if (patch.hotkeys) allowed.hotkeys = patch.hotkeys;
     if (patch.overlay) allowed.overlay = patch.overlay;
     if ('seenFullscreenHint' in patch) allowed.seenFullscreenHint = Boolean(patch.seenFullscreenHint);
+    if ('itemCheck' in patch) allowed.itemCheck = Boolean(patch.itemCheck);
     if (patch.lang === 'lt' || patch.lang === 'en') { allowed.lang = patch.lang; setLang(patch.lang); }
     store.setSettings(allowed);
     if (patch.hotkeys) registerHotkeys();
@@ -267,6 +317,20 @@ function registerIpc() {
     broadcast();
   });
   handle('log:auto', () => { store.setSettings({ logPath: null }); startLog(); broadcast(); });
+  handle('item:check', (text) => { if (isItemText(String(text))) onCopied(String(text)); });
+  handle('item:wear', (slot) => wearCopied(typeof slot === 'string' ? slot : null));
+  handle('item:dismiss', () => { live.item = null; broadcast(); });
+  handle('item:scan', (on) => { live.scanning = Boolean(on); broadcast(); });
+  handle('filter:write', (buildId) => {
+    const found = store.listBuilds().builds.find((b) => b.id === buildId);
+    if (!found) return { ok: false };
+    const build = normaliseBuild(localise(found, 'en'));
+    const folder = filterFolder();
+    if (!existsSync(folder)) return { ok: false, folder };
+    const file = join(folder, 'Exilebook.filter');
+    writeFileSync(file, makeFilter({ build, art: data.art, date: new Date().toISOString().slice(0, 10) }));
+    return { ok: true, file };
+  });
   handle('link:open', (url) => { if (/^https:\/\//.test(String(url))) shell.openExternal(String(url)); });
   handle('overlay:setVisible', (v) => setOverlayVisible(Boolean(v)));
   handle('overlay:setMouse', (v) => setOverlayMouse(Boolean(v)));
@@ -324,6 +388,7 @@ if (!app.requestSingleInstanceLock()) {
       skills: readData('skills', {}),
       world: readData('world', { zones: {}, alias: {} }),
       loot: readData('loot', { loot: [], hints: {}, advice: [] }),
+      bosses: readData('bosses', []),
     };
     logContext = { keys: passiveKeys(data.tree), tree: data.tree, areas: data.areas, campaign: data.campaign };
     setLang(store.getSettings().lang);
@@ -331,6 +396,7 @@ if (!app.requestSingleInstanceLock()) {
     startLog();
     registerIpc();
     registerHotkeys();
+    watchClipboard();
     createMainWindow();
     createOverlayWindow();
     if (process.env.EXILEBOOK_DEV) {

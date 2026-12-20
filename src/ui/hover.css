@@ -20,3 +20,15 @@
 .hc-item { display: flex; gap: 16px; align-items: flex-start; }
 .hc-item > div { flex: 1; min-width: 0; }
 .hc-item .hc-fact { grid-template-columns: 96px minmax(0, 1fr); }
+
+/* ── gear: verdict on a copied item (both windows), loadout page ── */
+.vd { padding: 12px 14px; border-radius: 12px; background: #1a282d; margin-bottom: 12px; border-left: 4px solid #62777a; }
+.vd.is-good { border-left-color: var(--verd); } .vd.is-bad { border-left-color: var(--rust); }
+.vd-name { font-size: 12.5px; color: #93a5a7; }
+.vd-title { font: 600 22px/1.15 var(--display); display: flex; align-items: baseline; gap: 10px; }
+.vd.is-good .vd-title { color: var(--verd); } .vd.is-bad .vd-title { color: var(--rust); }
+.vd-title span { font: 600 15px/1 var(--body); }
+.vd-changes { display: flex; flex-wrap: wrap; gap: 3px 12px; margin-top: 5px; font-size: 13px; }
+.vd-changes .up { color: var(--verd); } .vd-changes .down { color: var(--rust); }
+.vd-note { margin-top: 4px; font-size: 12.5px; color: #93a5a7; }
+.vd-acts { display: flex; align-items: center; gap: 8px; margin-top: 8px; font-size: 12.5px; color: #93a5a7; }

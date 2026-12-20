@@ -462,3 +462,19 @@ input[type="checkbox"]:disabled { opacity: 0.4; cursor: default; }
   .scene h1 { font-size: 42px; } .now-cols { gap: 36px; }
   .lib-row { grid-template-columns: minmax(0, 1fr) 178px; } .lib-gems { display: none; }
 }
+
+/* ── my gear ────────────────────────────────────────── */
+.scan { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 16px 20px; border-radius: var(--r-l); background: var(--slab); margin-bottom: 20px; }
+.scan b { font: 600 20px/1.2 var(--display); display: block; } .scan p { color: var(--ash); max-width: 70ch; }
+.scan.is-on { background: var(--verd-deep); } .scan.is-on p { color: #b5e6da; }
+.main-scroll > .vd { max-width: 620px; margin-bottom: 24px; }
+.gear-cols { align-items: start; }
+.res { display: grid; grid-template-columns: 90px minmax(0, 1fr) 48px; gap: 12px; align-items: center; padding: 5px 0; max-width: 460px; } .res b { text-align: right; }
+.slot { display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; gap: 14px; padding: 11px 0; align-items: start; }
+.slot + .slot { border-top: 1px solid var(--hair-soft); }
+.slot-name { color: var(--ash); font-size: 12.5px; }
+.slot-item { font: 600 18px/1.25 var(--display); } .slot-item small { font: 400 13px/1 var(--body); color: var(--ash); margin-left: 8px; } .slot-item.is-none { color: var(--dim); font-weight: 400; }
+.slot-nums { font-size: 13.5px; color: #c3cfcf; }
+.slot-want { font-size: 13px; color: var(--ash); margin-top: 3px; max-width: 60ch; }
+.scene-list { margin-top: 10px; max-width: 62ch; } .scene-list li { position: relative; padding: 3px 0 3px 18px; color: #d7dedd; }
+.scene-list li::before { content: ""; position: absolute; left: 0; top: 12px; width: 7px; height: 7px; border-radius: 50%; background: var(--gilt); }

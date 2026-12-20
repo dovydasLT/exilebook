@@ -81,7 +81,10 @@ async function main() {
     all.advice.push(...part.advice);
   }
   await writeFile(new URL('data/loot.json', ROOT), JSON.stringify(all));
-  console.log(`paruošta: ${Object.keys(world.zones).length} zonų žemėlapyje, ${all.loot.length} loot'o vietų, ${Object.keys(all.hints).length} orientyrų, ${all.advice.length} patarimų`);
+  const bossFile = new URL('bosses.mjs', dir);
+  const bosses = existsSync(bossFile) ? (await import(bossFile)).bosses : [];
+  await writeFile(new URL('data/bosses.json', ROOT), JSON.stringify(bosses));
+  console.log(`paruošta: ${Object.keys(world.zones).length} zonų žemėlapyje, ${all.loot.length} loot'o vietų, ${Object.keys(all.hints).length} orientyrų, ${all.advice.length} patarimų, ${bosses.length} bosų`);
 }
 
 if (process.argv[1] && import.meta.url.endsWith(process.argv[1].replace(/\\/g, '/').split('/').pop())) await main();

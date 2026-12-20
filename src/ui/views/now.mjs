@@ -3,7 +3,9 @@
 import { html, cx } from '../lib.mjs';
 import { t } from '../../core/i18n.mjs';
 import { hover } from '../hover.mjs';
-import { aheadFor, forgottenFor, movesFor } from '../../core/focus.mjs';
+import { aheadFor, forgottenFor, movesFor, struggleFor } from '../../core/focus.mjs';
+import { checkLoadout, profileFor, readLoadout } from '../../core/items.mjs';
+import { issueText } from '../verdict.mjs';
 import { placeOf, whereToGo } from '../../core/atlas.mjs';
 import { progressFor, toggleGem } from '../../core/progress.mjs';
 import { itemClassesOf, baseLadder } from '../../core/gear.mjs';
@@ -27,9 +29,37 @@ export function weaponNow(stage, level, art) {
 const ascIdOf = (data, build) => data.tree.classes.find((c) => c.name === build.class)?.ascendancies.find((a) => a.name === build.ascendancy)?.id ?? null;
 const ascNode = (data, build, name) => { const id = ascIdOf(data, build); return Object.values(data.tree.nodes).find((n) => n.asc === id && n.name.trim() === String(name).trim()) ?? { kind: 'notable', asc: id, name, stats: [] }; };
 
+/** Everything the app knows about the character right now, and the moves that follow from it. */
+export function situation({ data, build, character, areaCode }) {
+  const progress = progressFor(build, character, data, areaCode);
+  const go = whereToGo(data, character, areaCode);
+  const weapon = weaponNow(progress.stage, character.level, data.art);
+  const profile = profileFor(build, character.level, data);
+  const loadout = readLoadout(character.loadout, data.art.items);
+  const gear = checkLoadout(loadout, { profile, level: character.level, build, data });
+  const struggle = struggleFor({ character, areaCode, areas: data.areas });
+  const bosses = (data.bosses ?? []).filter((b) => b.zone === areaCode || (go.here && placeOf(data.world, b.zone) === go.here));
+  const moves = movesFor({ progress, go, character, gear, struggle });
+  return { progress, go, weapon, profile, loadout, gear, struggle, bosses, moves };
+}
+
 /** A move in words: what to do, why now, and how to say it is done. Used large here and small in the overlay. */
-export function describe(move, { data, build, character }) {
+export function describe(move, { data, build, character, sit = null }) {
   const patch = (fields) => window.api.patchCharacter(character.name, fields);
+  if (move.type === 'struggle') {
+    const list = [];
+    for (const b of sit?.bosses ?? []) list.push(`${b.name}: ${b.danger} ${b.tip}`);
+    if (move.under > 0) list.push(t('Zona {0} lygio, o tu {1}. Pakelk bent {2} lygį ankstesnėje zonoje.', move.zoneLevel, character.level, move.zoneLevel - 1));
+    if (sit?.progress.passives.free > 0) list.push(t('Turi nepaimtų pasyvų taškų: {0}. Paimk juos.', sit.progress.passives.free));
+    for (const issue of (sit?.gear ?? []).filter((i) => i.weight >= 2).slice(0, 2)) list.push(issueText(issue).join('. '));
+    if (!sit?.gear.some((i) => i.key === 'lowRes') && sit?.bosses[0]?.resist) list.push(t('Šitas bosas muša {0} žala – užsidėk daiktą ar charm\'ą su tuo atsparumu.', sit.bosses[0].resist));
+    list.push(t('Mieste papildyk flask\'us ir patikrink, ar jie nepaseno.'));
+    return { title: move.deaths >= 2 ? t('Čia jau mirei {0} kartus', move.deaths) : t('Ši zona tau per sunki'), why: t('Sustok ir pasitvarkyk prieš kitą bandymą'), list, page: 'gear', pageText: t('Mano daiktai') };
+  }
+  if (move.type === 'gear') {
+    const [title, why] = issueText(move.issue);
+    return { title, why, page: 'gear', pageText: t('Mano daiktai') };
+  }
   if (move.type === 'passive') {
     return { title: t('Paimk {0}', move.node.name), why: move.free > 1 ? t('Turi laisvų pasyvų taškų: {0}', move.free) : t('Turi laisvą pasyvų tašką'), how: move.node.stats.join(', '), page: 'tree', pageText: t('Rodyti medyje'), auto: t('Pasižymės pats, kai paimsi žaidime.'),
       pic: (size) => html`<${NodeBadge} art=${data.art} node=${move.node} state="next" size=${size} />`, tip: ['node', { node: move.node, state: 'next' }] };
@@ -67,11 +97,10 @@ function Stop({ stop, data }) {
 
 export function NowView({ data, build, character, areaCode, zoneName, go: openPage }) {
   const { art } = data;
-  const progress = progressFor(build, character, data, areaCode);
-  const go = whereToGo(data, character, areaCode);
-  const weapon = weaponNow(progress.stage, character.level, art);
-  const ctx = { data, build, character };
-  const [first, ...rest] = movesFor({ progress, go, character });
+  const sit = situation({ data, build, character, areaCode });
+  const { progress, go, weapon } = sit;
+  const ctx = { data, build, character, sit };
+  const [first, ...rest] = sit.moves;
   const main = first ? describe(first, ctx) : null;
   const ahead = aheadFor({ build, character, progress, weapon, data });
   const lost = forgottenFor({ progress, go });
@@ -90,6 +119,7 @@ export function NowView({ data, build, character, areaCode, zoneName, go: openPa
               <p class="scene-why">${main.why}</p>
               ${main.way && html`<p class="scene-way">${main.way}</p>`}
               ${main.how && html`<p class="scene-how">${main.how}</p>`}
+              ${main.list && html`<ul class="scene-list">${main.list.map((l) => html`<li>${l}</li>`)}</ul>`}
               ${go.hint && first.type === 'here' && html`<p class="scene-how">${go.hint.text}</p>`}
               <div class="scene-acts">
                 ${main.done && html`<button class="btn btn-main" onClick=${main.onDone}>${main.done}</button>`}
@@ -129,6 +159,8 @@ export function NowView({ data, build, character, areaCode, zoneName, go: openPa
             ${lost.rewards.length > 0 && html`<li class="is-lost"><b>${t('Palikai nuolatinių atlygių: {0}', lost.rewards.length)}</b>
               ${lost.rewards.slice(0, 3).map((r) => `${r.reward.replace(/:$/, '')} (${r.area})`).join(', ')}. <button class="link" onClick=${() => openPage('campaign')}>${t('Visas sąrašas')}</button></li>`}
             ${lost.extraPoints > 0 && html`<li class="is-lost"><b>${t('Taškai ne pagal build\'ą: {0}', lost.extraPoints)}</b> ${t('Grąžinti gali pas The Hooded One mieste už auksą.')} <button class="link" onClick=${() => openPage('tree')}>${t('Kurie?')}</button></li>`}
+            ${sit.gear.some((i) => i.key === 'empty') && html`<li><b>${t('Parodyk programai savo daiktus')}</b> ${t('Tada ji pasakys, ką keisti ir ar rastas daiktas geresnis.')} <button class="link" onClick=${() => openPage('gear')}>${t('Kaip?')}</button></li>`}
+            ${sit.bosses.slice(0, 1).map((b) => html`<li key="boss"><b>${t('Šios zonos bosas: {0}', b.name)}</b> ${b.danger} ${b.tip}</li>`)}
             ${weapon && html`<li ...${hover('item', { item: weapon.now, cls: weapon.cls, next: weapon.next })}><b>${t('Ginklas: {0}', weapon.now.name)}</b> ${t('Tai geriausia bazė tavo lygiui. Senesnė reiškia mažiau žalos.')}</li>`}
             ${missingGems > 0 && html`<li><b>${t('Nepažymėtų gem\'ų: {0}', missingGems)}</b> ${t('Pažymėk, kuriuos turi, ir čia liks tik trūkstami.')} <button class="link" onClick=${() => openPage('skills')}>${t('Pažymėti')}</button></li>`}
             ${build.weakPoints.slice(0, 1).map((w) => html`<li key="weak"><b>${t('Silpna build\'o vieta')}</b> ${w}</li>`)}

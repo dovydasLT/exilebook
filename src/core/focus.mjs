@@ -11,10 +11,13 @@ export const TRIAL_LEVELS = [22, 38, 65, 78];
  * @param {any} p.progress  from progressFor (with a build)
  * @param {any} p.go        from whereToGo
  * @param {any} p.character
- * @returns {{type: 'passive'|'here'|'gem'|'trial'|'travel', [k: string]: any}[]}
+ * @returns {{type: 'struggle'|'gear'|'passive'|'here'|'gem'|'trial'|'travel', [k: string]: any}[]}
  */
-export function movesFor({ progress, go, character }) {
+export function movesFor({ progress, go, character, gear = [], struggle = null }) {
   const moves = [];
+  if (struggle) moves.push({ type: 'struggle', ...struggle });
+  // Gear that costs a lot (a weak weapon, the wrong one) is worth more than any single passive point.
+  for (const issue of gear.filter((i) => i.weight >= 3 && i.key !== 'empty')) moves.push({ type: 'gear', issue });
   const { passives, gems, ascendancy } = progress;
   // A point in the pocket is power for free, and takes two seconds.
   if (passives.free > 0 && passives.next[0]) moves.push({ type: 'passive', node: passives.next[0], free: passives.free });
@@ -25,6 +28,7 @@ export function movesFor({ progress, go, character }) {
   for (const item of gems.items.filter((g) => !g.support && g.isNew && g.usable && !g.have)) moves.push({ type: 'gem', item });
   const due = TRIAL_LEVELS.filter((l) => character.level >= l).length;
   if (ascendancy.total && ascendancy.done < Math.min(due, ascendancy.total)) moves.push({ type: 'trial', index: ascendancy.done, step: ascendancy.steps[ascendancy.done] });
+  for (const issue of gear.filter((i) => i.weight === 2)) moves.push({ type: 'gear', issue });
   if (go.target) moves.push({ type: 'travel', ...go.target });
   // Vendors and farm spots never run out, so they must not block the top of the list.
   for (const spot of here.filter((s) => !now.includes(s))) moves.push({ type: 'here', spot });
@@ -67,4 +71,20 @@ export function forgottenFor({ progress, go }) {
     nearest: left[0] ?? null,
     extraPoints: progress.passives.extra.length,
   };
+}
+
+const RECENT_MINUTES = 45;
+/** "2026/12/19 23:21:47" as the log writes it, in local time. */
+export const logTime = (stamp) => { const m = /^(\d+)\/(\d+)\/(\d+) (\d+):(\d+):(\d+)$/.exec(stamp ?? ''); return m ? new Date(+m[1], m[2] - 1, +m[3], +m[4], +m[5], +m[6]).getTime() : 0; };
+
+/**
+ * Is the game being hard right now? Dying again and again in one zone, or standing in a zone above your level.
+ * @returns {null | {deaths: number, under: number, zoneLevel: number|null}}
+ */
+export function struggleFor({ character, areaCode, areas, now = Date.now() }) {
+  const zone = areas[areaCode];
+  const campaign = /^G\d+_/.test(areaCode ?? '') && !/town/.test(areaCode);
+  const deaths = (character.deaths ?? []).filter((d) => d.zone === areaCode && now - logTime(d.at) < RECENT_MINUTES * 60_000).length;
+  const under = campaign && zone ? zone.level - character.level : 0;
+  return deaths >= 2 || under >= 2 ? { deaths, under: Math.max(0, under), zoneLevel: zone?.level ?? null } : null;
 }

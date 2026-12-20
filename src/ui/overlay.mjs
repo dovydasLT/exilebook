@@ -3,13 +3,13 @@
 
 import { html, render, useEffect, useMemo, useState, cx } from './lib.mjs';
 import { localise, setLang, t } from '../core/i18n.mjs';
-import { placeOf, reached, spotsOf, whereToGo } from '../core/atlas.mjs';
+import { placeOf, reached, spotsOf } from '../core/atlas.mjs';
 import { normaliseBuild } from '../core/build.mjs';
-import { movesFor } from '../core/focus.mjs';
 import { fitToCharacter } from '../core/planner.mjs';
 import { pickBuildId } from '../core/player.mjs';
-import { gemKey, progressFor, toggleGem } from '../core/progress.mjs';
-import { describe } from './views/now.mjs';
+import { gemKey, toggleGem } from '../core/progress.mjs';
+import { describe, situation } from './views/now.mjs';
+import { Verdict } from './verdict.mjs';
 import { hover, HoverLayer } from './hover.mjs';
 import { MiniMap, marksOf } from './map.mjs';
 import { GemIcon, NodeBadge } from './art.mjs';
@@ -32,7 +32,7 @@ function Overlay() {
 
   const lang = state?.lang;
   setLang(lang);
-  const data = useMemo(() => raw && { ...raw, campaign: localise(raw.campaign, lang), loot: localise(raw.loot, lang) }, [raw, lang]);
+  const data = useMemo(() => raw && { ...raw, campaign: localise(raw.campaign, lang), loot: localise(raw.loot, lang), bosses: localise(raw.bosses, lang) }, [raw, lang]);
   const builds = useMemo(() => rawBuilds.map((b) => normaliseBuild(localise(b, lang))), [rawBuilds, lang]);
 
   const character = state?.activeCharacter ? { name: state.activeCharacter, ...state.characters[state.activeCharacter] } : null;
@@ -63,11 +63,12 @@ function Overlay() {
     return frame(html`<h1>${t('{0} build\'o nėra', character.cls)}</h1><p class="sub">${t('Sukurk jį Exilebook lange – overlay kitų klasių build\'ų nerodo.')}</p>`);
   }
 
-  const progress = progressFor(build, character, data, player.areaCode);
-  const go = whereToGo(data, character, player.areaCode);
+  const sit = situation({ data, build, character, areaCode: player.areaCode });
+  const { progress, go } = sit;
   const spots = spotsOf(data, character);
-  const ctx = { data, build, character };
-  const [first, ...rest] = movesFor({ progress, go, character });
+  const ctx = { data, build, character, sit };
+  const [first, ...rest] = sit.moves;
+  const boss = first?.type === 'struggle' ? null : sit.bosses[0];
   const main = first ? describe(first, ctx) : null;
   const point = progress.passives.next[0];
   const { stage } = progress;
@@ -80,6 +81,9 @@ function Overlay() {
   const travel = [first, ...rest].find((m) => m?.type === 'travel');
 
   return frame(html`
+    ${state.item && html`<${Verdict} copied=${state.item} ctx=${{ loadout: sit.loadout, profile: sit.profile, level: character.level, bases: art.items }}
+      wearKey=${hotkeys.wearItem} onWear=${live ? (slot) => api.wearItem(slot) : null} />`}
+    ${state.scanning && !state.item && html`<div class="vd is-plain"><div class="vd-title">${t('Skaitau užsidėtus daiktus')}</div><div class="vd-note">${t('Ctrl+C ant kiekvieno užsidėto daikto.')}</div></div>`}
     ${main && html`
       <div class="main">
         ${main.pic && html`<span class="main-pic" ...${hover(...main.tip)}>${main.pic(54)}</span>`}
@@ -88,11 +92,12 @@ function Overlay() {
           <p class="why">${main.why}</p>
           ${main.way && html`<p class="way">${main.way}</p>`}
           ${main.how && html`<p class="how">${main.how}</p>`}
+          ${main.list && html`<ul class="list">${main.list.slice(0, 4).map((l) => html`<li>${l}</li>`)}</ul>`}
         </div>
       </div>
       ${live && main.done && html`<p class="acts"><button class="btn" onClick=${main.onDone}>${main.done}</button></p>`}`}
 
-    ${(go.hint || note) && html`<div class="tips">${go.hint && html`<p>${go.hint.text}</p>`}${note && html`<p>${note}</p>`}</div>`}
+    ${(go.hint || note || boss) && html`<div class="tips">${boss && html`<p><b>${boss.name}.</b> ${boss.danger} ${boss.tip}</p>`}${go.hint && html`<p>${go.hint.text}</p>`}${note && html`<p>${note}</p>`}</div>`}
 
     <${MiniMap} world=${world} here=${go.here} visited=${reached(world, character.visited)} marks=${marksOf(world, spots, placeOf, character.level)} way=${travel?.way ?? null} />
 

@@ -13,13 +13,14 @@ const ICONS = {
   tree: 'M10 17v-6M10 11 5 7.2M10 11l5-3.8M5 7.2a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM15 7.2a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM10 13a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z',
   skills: 'M16.5 3.5 8 12M16.5 3.5h-3.2L6.4 10.4M16.5 3.5v3.2L9.6 13.6M4.6 9.8l5.6 5.6M6.4 13.6 3.5 16.5',
   campaign: 'M5 17.5V3M5 3.5h9.5l-2.2 3.2 2.2 3.3H5',
+  gear: 'M10 2.8 16 5v4.6c0 3.6-2.4 6.2-6 7.6-3.6-1.4-6-4-6-7.6V5ZM10 6.5v7M7.2 9.6h5.6',
   library: 'M4 4.2c2.2-1 4.2-.8 6 .6 1.8-1.4 3.8-1.6 6-.6v11.3c-2.2-1-4.2-.8-6 .6-1.8-1.4-3.8-1.6-6-.6ZM10 4.8v11.3',
   settings: 'M3 6h8M15 6h2M3 14h2M9 14h8M13 8a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM7 16a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z',
 };
 const Icon = ({ name }) => html`<svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d=${ICONS[name]} /></svg>`;
 
 export function Nav({ data, state, character, ascId, page, setPage, marks }) {
-  const places = [['now', t('Dabar')], ['atlas', t('Žemėlapis')], ['tree', t('Pasyvų medis')], ['skills', t('Skill\'ai ir daiktai')], ['campaign', t('Kampanija')], ['library', t('Build\'ai')]];
+  const places = [['now', t('Dabar')], ['atlas', t('Žemėlapis')], ['tree', t('Pasyvų medis')], ['skills', t('Skill\'ai ir daiktai')], ['gear', t('Mano daiktai')], ['campaign', t('Kampanija')], ['library', t('Build\'ai')]];
   const names = Object.keys(state.characters);
   const syncedAt = state.syncedAt ? new Date(state.syncedAt).toLocaleTimeString(getLang() === 'en' ? 'en-GB' : 'lt-LT', { hour: '2-digit', minute: '2-digit' }) : null;
   const on = page === 'overview' ? 'library' : page;
@@ -30,7 +31,7 @@ export function Nav({ data, state, character, ascId, page, setPage, marks }) {
         ${places.map(([id, label]) => html`
           <button key=${id} class=${cx('place', on === id && 'is-on')} aria-current=${on === id ? 'page' : null} onClick=${() => setPage(id)}>
             <${Icon} name=${id} /><span>${label}</span>
-            ${marks[id] > 0 && html`<span class=${cx('place-mark', id === 'campaign' && 'is-lost')} title=${id === 'campaign' ? t('Palikti atlygiai') : t('Laisvi taškai')}>${marks[id]}</span>`}
+            ${marks[id] > 0 && html`<span class=${cx('place-mark', id === 'campaign' && 'is-lost')} title=${id === 'campaign' ? t('Palikti atlygiai') : id === 'gear' ? t('Nukopijuotas daiktas') : t('Laisvi taškai')}>${marks[id]}</span>`}
           </button>`)}
       </nav>
       <div class="side-foot">

@@ -9,7 +9,8 @@ import { fitToCharacter } from '../core/planner.mjs';
 import { pickBuildId } from '../core/player.mjs';
 import { encodeBuild, decodeBuild } from '../core/share.mjs';
 import { BuildPage } from './views/build.mjs';
-import { NowView } from './views/now.mjs';
+import { NowView, situation } from './views/now.mjs';
+import { GearView } from './views/gear.mjs';
 import { LibraryView } from './views/library.mjs';
 import { Nav } from './nav.mjs';
 import { progressFor } from '../core/progress.mjs';
@@ -45,7 +46,7 @@ function App() {
 
   setLang(state?.lang);
   const lang = state?.lang;
-  const data = useMemo(() => raw && { ...raw, campaign: localise(raw.campaign, lang), loot: localise(raw.loot, lang) }, [raw, lang]);
+  const data = useMemo(() => raw && { ...raw, campaign: localise(raw.campaign, lang), loot: localise(raw.loot, lang), bosses: localise(raw.bosses, lang) }, [raw, lang]);
   useEffect(() => { document.documentElement.lang = lang ?? 'lt'; }, [lang]);
   const builds = useMemo(() => lib.builds.map((b) => normalise(localise(b, lang))), [lib, lang]);
   const problemsOf = useMemo(() => {
@@ -111,7 +112,7 @@ function App() {
   const followed = character ? fitToCharacter(builds.find((b) => b.id === characterBuildId), character, data.tree) ?? null : null;
   const ascOf = (b) => data.tree.classes.find((c) => c.name === b?.class)?.ascendancies.find((x) => x.name === b.ascendancy)?.id ?? null;
   const progress = followed ? progressFor(followed, character, data, state.player.areaCode) : null;
-  const marks = { tree: Math.max(0, progress?.passives.free ?? 0), campaign: progress?.rewards.missed.length ?? 0 };
+  const marks = { tree: Math.max(0, progress?.passives.free ?? 0), campaign: progress?.rewards.missed.length ?? 0, gear: state.item ? 1 : 0 };
   const zone = state.player.areaName ?? data.areas[state.player.areaCode]?.name ?? null;
   // Leaving the builds for your own pages goes back to the build your character follows.
   const go = (id) => {
@@ -136,6 +137,9 @@ function App() {
           : html`<div class="blank"><h1>${character ? t('Pasirink build\'ą') : t('Laukiu veikėjo')}</h1>
               <p class="muted">${character ? t('{0} build\'o dar neseka. Išsirink jį, ir čia atsiras, ką daryti.', character.name) : t('Veikėjo dar nematau. Įeik į žaidimą ir pakelk lygį arba pridėk veikėją nustatymuose.')}</p>
               <p style=${{ marginTop: '16px' }}><button class="btn btn-main" onClick=${() => go(character ? 'library' : 'settings')}>${character ? t('Rinktis build\'ą') : t('Atidaryti nustatymus')}</button></p></div>`)}
+        ${page === 'gear' && (followed
+          ? html`<${GearView} data=${data} build=${followed} character=${character} state=${state} sit=${situation({ data, build: followed, character, areaCode: state.player.areaCode })} />`
+          : html`<div class="blank"><h1>${t('Pasirink build\'ą')}</h1><p style=${{ marginTop: '16px' }}><button class="btn btn-main" onClick=${() => go('library')}>${t('Rinktis build\'ą')}</button></p></div>`)}
         ${page === 'atlas' && html`<${AtlasView} data=${data} character=${character} areaCode=${state.player.areaCode} />`}
         ${page === 'library' && html`<${LibraryView} data=${data} builds=${builds} errors=${lib.errors} problemsOf=${problemsOf} character=${character} followedId=${characterBuildId}
           onOpen=${(id) => { setSelected(id); setPage('overview'); }} onFollow=${follow} onNew=${(cls) => startDraft(newBuild(cls))} onImport=${importCode} />`}

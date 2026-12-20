@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { aheadFor, forgottenFor, movesFor } from '../src/core/focus.mjs';
+import { aheadFor, forgottenFor, movesFor, struggleFor } from '../src/core/focus.mjs';
 
 const node = (id, kind = 'small') => ({ id, name: id, kind, stats: [], out: [] });
 const data = {
@@ -55,4 +55,17 @@ test('forgotten: rewards left behind with the nearest one, and points outside th
   p.rewards.missed = ['r1', 'r2'];
   const f = forgottenFor({ progress: p, go: go({ target: { spot: spot('loot') }, more: [{ spot: spot('r1', { reward: {} }) }] }) });
   assert.deepEqual([f.rewards.length, f.nearest.spot.id, f.extraPoints], [2, 'r1', 2]);
+});
+
+test('dying twice in a zone, or a zone two levels above you, is called out before anything else', () => {
+  const areas = { G2_2: { level: 19 }, G2_town: { level: 32 } };
+  const at = '2026/12/19 23:21:47';
+  const now = new Date(2026, 11, 19, 23, 40).getTime();
+  const twice = { level: 19, deaths: [{ at, zone: 'G2_2' }, { at, zone: 'G2_2' }, { at, zone: 'G1_1' }] };
+  assert.deepEqual(struggleFor({ character: twice, areaCode: 'G2_2', areas, now }), { deaths: 2, under: 0, zoneLevel: 19 });
+  assert.equal(struggleFor({ character: twice, areaCode: 'G2_2', areas, now: now + 3 * 3600_000 }), null, 'old deaths are forgotten');
+  assert.deepEqual(struggleFor({ character: { level: 16 }, areaCode: 'G2_2', areas, now }), { deaths: 0, under: 3, zoneLevel: 19 });
+  assert.equal(struggleFor({ character: { level: 16 }, areaCode: 'G2_town', areas, now }), null, 'a town is never too hard');
+  const moves = movesFor({ progress: progress({ passives: { free: 1 } }), go: go(), character: { level: 19 }, struggle: { deaths: 2 }, gear: [{ key: 'weakWeapon', weight: 3 }, { key: 'slowBoots', weight: 2 }, { key: 'noLife', weight: 1 }] });
+  assert.deepEqual(moves.map((m) => m.type + (m.issue ? ':' + m.issue.key : '')), ['struggle', 'gear:weakWeapon', 'passive', 'gear:slowBoots']);
 });

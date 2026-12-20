@@ -1,0 +1,255 @@
+// Items as the game itself describes them: the text it puts on the clipboard when the player presses Ctrl+C
+// (or Ctrl+Alt+C) over an item. Parsing that text is the only way this app ever sees gear.
+
+import { stageForLevel } from './build.mjs';
+import { baseLadder, itemClassesOf } from './gear.mjs';
+
+// Item class as printed on an item -> where it is worn.
+const SLOT = {
+  Helmets: 'helmet', 'Body Armours': 'body', Gloves: 'gloves', Boots: 'boots', Belts: 'belt', Amulets: 'amulet', Rings: 'ring',
+  Quivers: 'offhand', Foci: 'offhand', 'Tower Shields': 'offhand', Targes: 'offhand', Bucklers: 'offhand', 'Crest Shields': 'offhand',
+};
+const WEAPONS = ['One Hand Swords', 'Two Hand Swords', 'One Hand Axes', 'Two Hand Axes', 'One Hand Maces', 'Two Hand Maces', 'Daggers', 'Claws', 'Spears', 'Flails',
+  'Quarterstaves', 'Bows', 'Crossbows', 'Wands', 'Staves', 'Sceptres', 'Talismans', 'Traps'];
+for (const w of WEAPONS) SLOT[w] = 'weapon';
+
+// The same classes as our data files name them.
+const DATA_CLASS = {
+  'One Hand Sword': 'One Hand Swords', 'Two Hand Sword': 'Two Hand Swords', 'One Hand Axe': 'One Hand Axes', 'Two Hand Axe': 'Two Hand Axes', 'One Hand Mace': 'One Hand Maces',
+  'Two Hand Mace': 'Two Hand Maces', Dagger: 'Daggers', Claw: 'Claws', Spear: 'Spears', Flail: 'Flails', Warstaff: 'Quarterstaves', Bow: 'Bows', Crossbow: 'Crossbows', Wand: 'Wands',
+  Staff: 'Staves', Sceptre: 'Sceptres', Talisman: 'Talismans', TrapTool: 'Traps', 'Body Armour': 'Body Armours', Helmet: 'Helmets', Gloves: 'Gloves', Boots: 'Boots', Buckler: 'Bucklers',
+  Targe: 'Targes', CrestShield: 'Crest Shields', TowerShield: 'Tower Shields', Focus: 'Foci', Quiver: 'Quivers', Ring: 'Rings', Amulet: 'Amulets', Belt: 'Belts',
+};
+export const printedClass = (dataClass) => DATA_CLASS[dataClass] ?? dataClass;
+const dataClassOf = (printed) => Object.keys(DATA_CLASS).find((k) => DATA_CLASS[k] === printed) ?? null;
+
+export const SLOTS = ['weapon', 'offhand', 'helmet', 'body', 'gloves', 'boots', 'belt', 'amulet', 'ring1', 'ring2'];
+export const slotOf = (item) => SLOT[item?.cls] ?? null;
+export const isItemText = (text) => typeof text === 'string' && /^Item Class: \S/.test(text.trimStart()) && text.includes('--------');
+
+const num = (s) => Number(s);
+const avg = ([a, b]) => (a + b) / 2;
+
+// What a line of text adds to an item's numbers: [pattern, (stats, ...captures) => void]
+const MODS = [
+  [/^\+(\d+) to maximum Life$/, (s, n) => { s.life += num(n); }],
+  [/^\+(\d+) to maximum Mana$/, (s, n) => { s.mana += num(n); }],
+  [/^\+(\d+)% to (Fire|Cold|Lightning|Chaos) Resistance$/, (s, n, kind) => { s[kind.toLowerCase()] += num(n); }],
+  [/^\+(\d+)% to all Elemental Resistances$/, (s, n) => { s.fire += num(n); s.cold += num(n); s.lightning += num(n); }],
+  [/^(\d+)% increased Movement Speed$/, (s, n) => { s.move += num(n); }],
+  [/^\+(\d+) to (Strength|Dexterity|Intelligence)$/, (s, n, a) => { s[a.slice(0, 3).toLowerCase()] += num(n); }],
+  [/^\+(\d+) to all Attributes$/, (s, n) => { s.str += num(n); s.dex += num(n); s.int += num(n); }],
+  [/^\+(\d+) to Spirit$/, (s, n) => { s.spirit += num(n); }],
+  [/^\+(\d+) to Level of all (\w+) Skills$/, (s, n, kind) => { s.levels[kind] = (s.levels[kind] ?? 0) + num(n); }],
+  [/^(\d+)% increased Spell Damage$/, (s, n) => { s.spellPct += num(n); }],
+  [/^(\d+)% increased (?:Fire|Cold|Lightning|Chaos|Elemental) Damage$/, (s, n) => { s.spellPct += num(n) * 0.7; }],
+  [/^Gain (\d+)% of Damage as Extra \w+ Damage$/, (s, n) => { s.extra += num(n); }],
+  [/^(\d+)% increased Cast Speed$/, (s, n) => { s.cast += num(n); }],
+  [/^(\d+)% increased Attack Speed$/, (s, n) => { s.attackSpeed += num(n); }],
+  [/^Minions deal (\d+)% increased Damage$/, (s, n) => { s.minionPct += num(n); }],
+  [/^(\d+)% increased Rarity of Items found$/, (s, n) => { s.rarity += num(n); }],
+];
+const emptyStats = () => ({ life: 0, mana: 0, fire: 0, cold: 0, lightning: 0, chaos: 0, move: 0, str: 0, dex: 0, int: 0, spirit: 0, levels: {}, spellPct: 0, extra: 0, cast: 0, attackSpeed: 0, minionPct: 0, rarity: 0 });
+
+/**
+ * @param {string} text  what the game copied
+ * @param {Record<string, {name: string, level: number}[]>} [bases]  data.art.items, to tell the base apart from a magic item's name
+ * @returns {null | {cls: string, rarity: string, name: string, base: string, baseLevel: number|null, ilvl: number|null, quality: number, sockets: number, runes: number,
+ *   req: {level: number, str: number, dex: number, int: number}, phys: number[]|null, ele: number[][], aps: number|null, crit: number|null,
+ *   armour: number, evasion: number, es: number, mods: string[], stats: ReturnType<typeof emptyStats>, unidentified: boolean, corrupted: boolean, text: string}}
+ */
+export function parseItem(text, bases = null) {
+  if (!isItemText(text)) return null;
+  const lines = text.replace(/\r/g, '').trim().split('\n').map((l) => l.trim());
+  const cut = lines.indexOf('--------');
+  const head = lines.slice(0, cut);
+  const cls = head[0].slice('Item Class: '.length);
+  const rarity = (head.find((l) => l.startsWith('Rarity: ')) ?? 'Rarity: Normal').slice(8);
+  const names = head.filter((l) => !/^(Item Class|Rarity): /.test(l));
+  const item = {
+    cls, rarity, name: names[0] ?? '', base: names.at(-1) ?? '', baseLevel: null, ilvl: null, quality: 0, sockets: 0, runes: 0,
+    req: { level: 0, str: 0, dex: 0, int: 0 }, phys: null, ele: [], aps: null, crit: null, armour: 0, evasion: 0, es: 0,
+    mods: [], stats: emptyStats(), unidentified: false, corrupted: false, text: text.trim(),
+  };
+  const known = bases?.[dataClassOf(cls)] ?? [];
+  // "Crackling Temple Maul of the Brute": the base is the longest known name inside it.
+  const base = known.filter((b) => item.base.includes(b.name)).sort((a, b) => b.name.length - a.name.length)[0];
+  if (base) { item.base = base.name; item.baseLevel = base.level; }
+
+  for (const raw of lines.slice(cut)) {
+    if (!raw || raw === '--------' || raw.startsWith('{') || raw.startsWith('Note:')) continue;
+    let m;
+    if ((m = /^Quality: \+(\d+)%/.exec(raw))) item.quality = num(m[1]);
+    else if ((m = /^Physical Damage: (\d+)-(\d+)/.exec(raw))) item.phys = [num(m[1]), num(m[2])];
+    else if (/^(Elemental|Fire|Cold|Lightning|Chaos) Damage: /.test(raw)) item.ele.push(...[...raw.matchAll(/(\d+)-(\d+)/g)].map((x) => [num(x[1]), num(x[2])]));
+    else if ((m = /^Critical Hit Chance: ([\d.]+)%/.exec(raw))) item.crit = num(m[1]);
+    else if ((m = /^Attacks per Second: ([\d.]+)/.exec(raw))) item.aps = num(m[1]);
+    else if ((m = /^Armour: (\d+)/.exec(raw))) item.armour = num(m[1]);
+    else if ((m = /^Evasion Rating: (\d+)/.exec(raw))) item.evasion = num(m[1]);
+    else if ((m = /^Energy Shield: (\d+)/.exec(raw))) item.es = num(m[1]);
+    else if ((m = /^Item Level: (\d+)/.exec(raw))) item.ilvl = num(m[1]);
+    else if ((m = /^Sockets: (.+)/.exec(raw))) item.sockets = (m[1].match(/S/g) ?? []).length;
+    else if (raw === 'Unidentified') item.unidentified = true;
+    else if (raw === 'Corrupted') item.corrupted = true;
+    else if (/^(Requires|Requirements):?/.test(raw) || /^(Level|Str|Dex|Int): \d+/.test(raw)) {
+      const clean = raw.replace(/\((unmet|augmented)\)/g, '');
+      if ((m = /Level:? (\d+)/.exec(clean))) item.req.level = num(m[1]);
+      for (const [key, re] of [['str', /(\d+)\s+Str|Str: (\d+)/], ['dex', /(\d+)\s+Dex|Dex: (\d+)/], ['int', /(\d+)\s+Int|Int: (\d+)/]]) {
+        if ((m = re.exec(clean))) item.req[key] = num(m[1] ?? m[2]);
+      }
+    } else if (/^[A-Z][A-Za-z ]+: /.test(raw) && !/^Adds /.test(raw)) {
+      // another property line (Block chance, Reload Time, Grants Skill…): not something we weigh
+    } else {
+      // Ctrl+Alt+C adds the roll range after each number: "+8(5-8) to Strength"
+      const line = raw.replace(/(-?\d+(?:\.\d+)?)\(-?[\d.]+--?[\d.]+\)/g, '$1').replace(/ \((rune|implicit|enchant|desecrated|fractured|crafted)\)$/, (tag, kind) => { if (kind === 'rune') item.runes += 1; return ''; });
+      item.mods.push(line);
+      for (const [re, add] of MODS) { const hit = re.exec(line); if (hit) { add(item.stats, ...hit.slice(1)); break; } }
+    }
+  }
+  return item;
+}
+
+export const physDps = (item) => (item?.phys && item.aps ? avg(item.phys) * item.aps : 0);
+export const eleDps = (item) => (item?.aps ? item.ele.reduce((n, r) => n + avg(r), 0) * item.aps : 0);
+
+/**
+ * What this build needs from gear at this level.
+ * @returns {{kind: 'attack'|'spell'|'minion', physOnly: boolean, weapons: string[], defence: string|null, skillKind: string}}
+ */
+export function profileFor(build, level, data) {
+  const stage = stageForLevel(build, level);
+  const main = stage?.skills[0];
+  const types = new Set([...(data.skills?.[main?.gem]?.parts ?? []).flat(), ...(data.skills?.[main?.gem]?.minion ?? [])]);
+  const kind = types.has('CreatesMinion') ? 'minion' : types.has('Attack') ? 'attack' : types.has('Spell') ? 'spell' : 'attack';
+  const rows = (stage?.gear ?? []).flatMap((row) => itemClassesOf(row));
+  const weapons = [...new Set(rows.map((r) => printedClass(r.cls)).filter((c) => SLOT[c] === 'weapon'))];
+  const defence = rows.find((r) => r.attr)?.attr ?? null;
+  const skillKind = kind === 'minion' ? 'Minion' : kind === 'spell' ? 'Spell' : types.has('Projectile') && !types.has('Melee') ? 'Projectile' : 'Melee';
+  return { kind, physOnly: (main?.supports ?? []).some((s) => /Brutality/.test(s)), weapons, defence, skillKind };
+}
+
+const RES = ['fire', 'cold', 'lightning'];
+const levelsFor = (item, profile) => (item.stats.levels[profile.skillKind] ?? 0) + (profile.kind === 'attack' ? item.stats.levels.Attack ?? 0 : 0);
+
+/**
+ * One number for "how good is this for the build". Only for comparing two items of the same slot.
+ * @param {any} item
+ * @param {ReturnType<typeof profileFor>} profile
+ * @param {{fire: number, cold: number, lightning: number}} [resFromRest]  resistances from every other slot; decides how much more is worth
+ */
+export function scoreItem(item, profile, resFromRest = null) {
+  if (slotOf(item) === 'weapon') {
+    const levels = levelsFor(item, profile);
+    if (profile.kind === 'attack') return (physDps(item) + eleDps(item) * (profile.physOnly ? 0.15 : 0.8)) * (1 + 0.07 * levels) + item.stats.life * 0.1;
+    if (profile.kind === 'minion') return 20 + levels * 18 + item.stats.minionPct * 0.6 + item.stats.spirit * 0.5;
+    return 20 + levels * 14 + item.stats.spellPct + item.stats.extra * 1.2 + item.stats.cast * 1.5 + item.stats.mana * 0.1;
+  }
+  const s = item.stats;
+  const defence = { str: item.armour, dex: item.evasion, int: item.es * 3 }[profile.defence?.split('_')[0]] ?? item.armour + item.evasion + item.es * 3;
+  let score = s.life + s.mana * 0.2 + s.move * 6 + s.spirit * 1.5 + (s.str + s.dex + s.int) * 0.3 + levelsFor(item, profile) * 45 + defence * 0.05 + s.chaos * 0.6 + s.rarity * 0.3
+    + s.attackSpeed * (profile.kind === 'attack' ? 2 : 0) + s.cast * (profile.kind === 'spell' ? 2 : 0);
+  // A resistance is worth a lot until it reaches the cap, and almost nothing after.
+  for (const r of RES) {
+    const have = resFromRest ? resFromRest[r] : 0;
+    const useful = Math.max(0, Math.min(s[r], 75 - have));
+    score += useful * 1.4 + (s[r] - useful) * 0.15;
+  }
+  return score;
+}
+
+/** The loadout as parsed items: { weapon: item, ring1: item, … } from the texts saved for a character. */
+export const readLoadout = (saved, bases) => Object.fromEntries(Object.entries(saved ?? {}).map(([slot, text]) => [slot, parseItem(text, bases)]).filter(([, item]) => item));
+
+const sumRes = (loadout, except = null) => {
+  const total = { fire: 0, cold: 0, lightning: 0, chaos: 0, life: 0 };
+  for (const [slot, item] of Object.entries(loadout)) if (slot !== except) for (const k of Object.keys(total)) total[k] += item.stats[k];
+  return total;
+};
+export const totalsOf = (loadout) => sumRes(loadout);
+
+/** Which saved slot a copied item competes with: for rings, the weaker of the two worn. */
+export function rivalSlot(item, loadout, profile) {
+  const slot = slotOf(item);
+  if (slot !== 'ring') return slot;
+  if (!loadout.ring1) return 'ring1';
+  if (!loadout.ring2) return 'ring2';
+  return scoreItem(loadout.ring1, profile, sumRes(loadout, 'ring1')) <= scoreItem(loadout.ring2, profile, sumRes(loadout, 'ring2')) ? 'ring1' : 'ring2';
+}
+
+/**
+ * Is the copied item better than what is worn?
+ * @returns {{slot: string|null, verdict: 'better'|'worse'|'same'|'first'|'wrong'|'later'|'unknown', pct: number, changes: {key: string, from?: number, to?: number, diff?: number}[], worn: any|null, needsLevel?: number, wants?: string[]}}
+ */
+export function compareItem(item, loadout, profile, level) {
+  const slot = item && slotOf(item) ? rivalSlot(item, loadout, profile) : null;
+  const none = { slot, pct: 0, changes: [], worn: null };
+  if (!slot) return { ...none, verdict: 'unknown' };
+  if (item.unidentified) return { ...none, verdict: 'unknown', unidentified: true };
+  if (slot === 'weapon' && profile.weapons.length && !profile.weapons.includes(item.cls)) return { ...none, verdict: 'wrong', wants: profile.weapons };
+  const worn = loadout[slot] ?? null;
+  const rest = sumRes(loadout, slot);
+  const changes = [];
+  const change = (key, from, to, min = 1) => { if (Math.abs(to - from) >= min) changes.push({ key, from: Math.round(from), to: Math.round(to), diff: Math.round(to - from) }); };
+  const old = worn ?? { stats: emptyStats(), phys: null, ele: [], aps: null, sockets: 0, armour: 0, evasion: 0, es: 0 };
+  if (slot === 'weapon') { change('pdps', physDps(old), physDps(item)); change('edps', eleDps(old), eleDps(item)); }
+  for (const key of ['life', 'fire', 'cold', 'lightning', 'chaos', 'move', 'spirit']) change(key, old.stats[key], item.stats[key]);
+  change('sockets', old.sockets, item.sockets);
+  const needsLevel = item.req.level > level ? item.req.level : undefined;
+  if (!worn) return { slot, verdict: needsLevel ? 'later' : 'first', pct: 0, changes, worn, needsLevel };
+  const [mine, theirs] = [scoreItem(worn, profile, rest), scoreItem(item, profile, rest)];
+  const pct = Math.round(((theirs - mine) / Math.max(mine, 1)) * 100);
+  const verdict = pct >= 8 ? (needsLevel ? 'later' : 'better') : pct <= -5 ? 'worse' : 'same';
+  return { slot, verdict, pct, changes, worn, needsLevel };
+}
+
+// Rough resistance to have from gear by level; the cap is 75% and the campaign takes more away act by act.
+export const resistGoal = (level) => (level < 16 ? 0 : level < 33 ? 20 : level < 46 ? 35 : level < 60 ? 50 : 75);
+
+/**
+ * What is wrong with what the character wears, worst first.
+ * @returns {{key: string, weight: number, slot?: string, [k: string]: any}[]}
+ */
+export function checkLoadout(loadout, { profile, level, build, data }) {
+  const issues = [];
+  const worn = SLOTS.filter((s) => loadout[s]);
+  const missing = ['weapon', 'helmet', 'body', 'gloves', 'boots'].filter((s) => !loadout[s]);
+  if (!worn.length) return [{ key: 'empty', weight: 3 }];
+  if (missing.length) issues.push({ key: 'unscanned', weight: 1, slots: missing });
+  const { weapon, boots } = loadout;
+  if (weapon && profile.kind === 'attack') {
+    const cls = dataClassOf(weapon.cls);
+    const stage = stageForLevel(build, level);
+    const row = (stage?.gear ?? []).flatMap((r) => itemClassesOf(r)).find((r) => r.cls === cls);
+    const ladder = baseLadder(data.art?.items?.[cls] ?? [], level, row?.attr ?? null);
+    if (profile.weapons.length && !profile.weapons.includes(weapon.cls)) issues.push({ key: 'wrongWeapon', weight: 3, slot: 'weapon', have: weapon.cls, wants: profile.weapons });
+    else if (ladder.now) {
+      const white = ((ladder.now.dmg[0] + ladder.now.dmg[1]) / 2) * ladder.now.aps;
+      if (physDps(weapon) + eleDps(weapon) * 0.8 < white * 1.15) issues.push({ key: 'weakWeapon', weight: 3, slot: 'weapon', dps: Math.round(physDps(weapon)), white: Math.round(white), base: ladder.now.name });
+      else if (weapon.baseLevel !== null && weapon.baseLevel < ladder.now.level) issues.push({ key: 'oldBase', weight: 2, slot: 'weapon', have: weapon.base, better: ladder.now.name, level: ladder.now.level });
+    }
+    if (level >= 20 && weapon.quality === 0 && !weapon.corrupted) issues.push({ key: 'noQuality', weight: 1, slot: 'weapon' });
+  }
+  if (boots && boots.stats.move === 0 && level >= 10) issues.push({ key: 'slowBoots', weight: 2, slot: 'boots' });
+  const total = sumRes(loadout);
+  const goal = resistGoal(level);
+  const low = RES.filter((r) => total[r] < goal).sort((a, b) => total[a] - total[b]);
+  if (low.length && missing.length <= 2) issues.push({ key: 'lowRes', weight: level >= 45 ? 3 : 2, low, total, goal });
+  const empty = worn.filter((s) => loadout[s].sockets > loadout[s].runes);
+  if (empty.length) issues.push({ key: 'emptySockets', weight: 2, slots: empty });
+  const noLife = level >= 20 ? ['helmet', 'body', 'gloves', 'boots', 'belt'].filter((s) => loadout[s] && loadout[s].stats.life === 0) : [];
+  if (noLife.length >= 2) issues.push({ key: 'noLife', weight: 1, slots: noLife });
+  return issues.sort((a, b) => b.weight - a.weight);
+}
+
+/** Save a copied item as worn. Rings fill the empty finger first, then replace the given one. */
+export function wearItem(saved, item, slot = null) {
+  const kind = slotOf(item);
+  if (!kind) return saved ?? {};
+  const next = { ...(saved ?? {}) };
+  if (kind !== 'ring') { next[kind] = item.text; return next; }
+  if (next.ring1 === item.text || next.ring2 === item.text) return next;
+  const target = slot ?? (!next.ring1 ? 'ring1' : !next.ring2 ? 'ring2' : 'ring1');
+  if (!slot && next.ring1 && next.ring2) next.ring2 = next.ring1; // third ring scanned: the oldest one goes
+  next[target] = item.text;
+  return next;
+}

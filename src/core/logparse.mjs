@@ -8,6 +8,7 @@ const AREA = /^Generating level (\d+) area "([^"]+)" with seed \d+$/;
 const PASSIVE = /^Successfully (un)?allocated passive skill id: (\S+), name: /;
 const POINTS = /^: You have received (\d+) Passive Skill Points?\.$/;
 const LOGIN = /^Async connecting to \S+\.login\./;
+const DEATH = /^: (.+?) has been slain\.$/;
 const SCENE = /^\[SCENE\] Set Source \[(.+)\]$/;
 
 /**
@@ -18,7 +19,8 @@ const SCENE = /^\[SCENE\] Set Source \[(.+)\]$/;
  *   | {type:'scene', name:string, time:string}
  *   | {type:'passive', key:string, taken:boolean, time:string}  a point taken or refunded on the tree
  *   | {type:'points', points:number, time:string}               passive points from a quest
- *   | {type:'login', time:string}}                               another character may be played from here on
+ *   | {type:'login', time:string}
+ *   | {type:'death', name:string, time:string}}                               another character may be played from here on
  */
 export function parseLogLine(line) {
   if (typeof line !== 'string') return null;
@@ -40,6 +42,9 @@ export function parseLogLine(line) {
   if (m) return { type: 'points', points: Number(m[1]), time };
 
   if (LOGIN.test(body)) return { type: 'login', time };
+
+  m = DEATH.exec(body);
+  if (m) return { type: 'death', name: m[1], time };
 
   m = SCENE.exec(body);
   if (m && !/^\(.*\)$/.test(m[1])) return { type: 'scene', name: m[1], time };

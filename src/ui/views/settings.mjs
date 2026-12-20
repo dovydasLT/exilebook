@@ -8,6 +8,7 @@ const KEYS = () => [
   ['nextPassive', t('Kitas pasyvų taškas (paėmiau)')],
   ['prevPassive', t('Ankstesnis pasyvų taškas')],
   ['toggleMouse', t('Leisti spaudyti overlay pele')],
+  ['wearItem', t('Užsidėjau nukopijuotą daiktą')],
 ];
 const CORNERS = () => [['top-right', t('Viršuje dešinėje')], ['top-left', t('Viršuje kairėje')], ['bottom-right', t('Apačioje dešinėje')], ['bottom-left', t('Apačioje kairėje')]];
 
@@ -63,6 +64,15 @@ export function SettingsView({ state, data }) {
           <h2>${t('Veikėjai')}</h2>
           <p class="muted" style=${{ maxWidth: '70ch', marginBottom: '8px' }}>${t('Veikėjai atsiranda patys, kai žaidime pakelia lygį. Pridėk ranka tik jei žurnalo nėra.')}</p>
           <${AddCharacter} classes=${data.tree.classes.map((c) => c.name)} />
+        </section>
+
+        <section class="sec">
+          <h2>${t('Daiktų tikrinimas')}</h2>
+          <div class="field">
+            <span>${t('Tikrinti nukopijuotus daiktus')}</span>
+            <div class="row"><input type="checkbox" checked=${state.itemCheck} onChange=${(e) => window.api.patchSettings({ itemCheck: e.target.checked })} aria-label=${t('Tikrinti nukopijuotus daiktus')} /></div>
+          </div>
+          <p class="muted" style=${{ maxWidth: '70ch' }}>${t('Kai žaidime paspaudi Ctrl+C ant daikto, žaidimas įdeda jo aprašymą į iškarpinę. Programa perskaito tik tokį tekstą; visa kita, ką kopijuoji, ji praleidžia.')}</p>
         </section>
 
         <section class="sec">
