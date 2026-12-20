@@ -18,7 +18,7 @@ export default {
   class: 'Shadow',
   ascendancy: 'Assassin',
   checkedOn: '2026-12-20',
-  revision: 1,
+  revision: 2,
   style: 'boss',
   ratings: { boss: 5, clear: 3, safety: 3, ease: 4, budget: 5 },
   bossNote: T(
@@ -39,6 +39,7 @@ export default {
     T('Niekada nepradėk nuo Viper\'s Bite: jis tik paverčia jau suleistus nuodus.', 'Never open with Viper\'s Bite: it only converts poison that is already there.'),
   ],
   weakPoints: [
+    T('Viper\'s Bite per Eclipse gauna nuodus ir iš kiekvieno Shade smūgio. KingPinUwU spėja, kad GGG to neplanavo, todėl gali pataisyti; build\'as veikia ir be to.', 'During Eclipse, Viper\'s Bite also collects poison from every Shade\'s hit. KingPinUwU suspects GGG did not plan this, so it may be changed; the build works without it.'),
     T('Nuodams reikia laiko. Priešas dar gali smogti, kol miršta, todėl nestovėk vietoje.', 'Poison needs time. An enemy can still hit you while it dies, so keep moving.'),
     T('Trapus pirmuose žemėlapiuose, kol neturi geros Evasion ir Energy Shield.', 'Fragile in the first maps, until your Evasion and Energy Shield are good.'),
     T('Būrius valo vidutiniškai: po 1.0 Herald of Plague plinta silpniau. GGG žada tai pagerinti, bet dar neįdiegė.', 'Average clear: since 1.0 Herald of Plague spreads less. GGG has promised to improve it, but the change is not live yet.'),

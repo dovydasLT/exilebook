@@ -28,7 +28,7 @@ async function get(url, cacheName) {
 
 /** "[Key|Shown]" -> "Shown", "[Word]" -> "Word". */
 export function cleanText(s) {
-  return String(s).replace(/\[([^\]|]*)\|([^\]]*)\]/g, '$2').replace(/\[([^\]]*)\]/g, '$1').replace(/[\[\]|]/g, '');
+  return String(s).replace(/<\w+>\{([^}]*)\}/g, '$1').replace(/\[([^\]|]*)\|([^\]]*)\]/g, '$2').replace(/\[([^\]]*)\]/g, '$1').replace(/[\[\]|]/g, '');
 }
 
 function nodeKind(n) {

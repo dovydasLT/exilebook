@@ -1,0 +1,1138 @@
+{
+  "id": "shadow-impale-burst",
+  "name": {
+    "lt": "Whirling Blades + Viper Strike vienas smūgis – Infiltrator",
+    "en": "Whirling Blades + Viper Strike One-Shot – Infiltrator"
+  },
+  "class": "Shadow",
+  "ascendancy": "Infiltrator",
+  "checkedOn": "2026-12-20",
+  "revision": 1,
+  "style": "boss",
+  "ratings": {
+    "boss": 5,
+    "clear": 3,
+    "safety": 3,
+    "ease": 2,
+    "budget": 4
+  },
+  "bossNote": {
+    "lt": "Whirling Blades prismaigsto bosą Impale'ais, o Viper Strike juos ištraukia vienu nuodų smūgiu. Screamheart rodo taip vienu kirčiu krentančius T15 žemėlapių bosus ir rašo, kad tas pats veikia T16, o vienas žaidėjas jo gido komentaruose rašo vienu smūgiu nužudęs Arbiter. Antras kelias – Viper's Bite su Eclipse: KingPinUwU sako vienu pliūpsniu nužudęs Arbiter of Ash: vienas – net su paprastu durklu, o su savo įprastu – ir šešių žaidėjų grupėje. Skaičiai – pačių autorių, nepriklausomai nepatikrinti.",
+    "en": "Whirling Blades fills the boss with Impales and Viper Strike rips them out in one poison hit. Screamheart shows T15 map bosses dying to a single blow this way and writes that it works in T16 too, and a player in the comments of his guide writes that he one-shot the Arbiter. The second way is Viper's Bite under Eclipse: KingPinUwU says he killed Arbiter of Ash in one burst: solo even with a plain dagger, and with his usual one in a six-player party too. The numbers are the authors' own, not independently checked."
+  },
+  "summary": {
+    "lt": "Durklai, jokių spąstų. Būriams suki Whirling Blades, bosui pirma sukrauni Impale'us, atšoki su Shroud ir grįžti su Viper Strike. Iki T15 užtenka daiktų be unikalų, bet reikia išmokti ritmą.",
+    "en": "Daggers, no traps. You spin Whirling Blades through packs; on a boss you stack Impales first, dash away with Shroud and come back with Viper Strike. No unique items needed up to T15, but you have to learn the rhythm."
+  },
+  "playstyle": [
+    {
+      "lt": "Iki 22 lygio: iš Stealth mesk Ethereal Knives, tada šok su Viper Strike.",
+      "en": "Before level 22: throw Ethereal Knives from Stealth, then jump in with Viper Strike."
+    },
+    {
+      "lt": "Būriai nuo 22 lygio: Shroud → Whirling Blades. Jei kas nors mirė, Shroud vėl paruoštas – kartok.",
+      "en": "Packs from level 22: Shroud → Whirling Blades. If something died, Shroud is ready again, so repeat."
+    },
+    {
+      "lt": "Niekas nemirė? Nuo 41 lygio apie 4 sekundes palaikyk Blade Vortex: jis surenka Impale'us ir apsuka tave ašmenimis. Iki tol pribaik su Viper Strike.",
+      "en": "Nothing died? From level 41 hold Blade Vortex for about 4 seconds: it collects the Impales and puts blades in orbit around you. Before that, finish with Viper Strike."
+    },
+    {
+      "lt": "Bosai: išeik iš Stealth ir mesk Whirling Blades, kol Impale'ų daugiau nebetelpa. Tada Shroud šalin ir iškart Viper Strike atgal.",
+      "en": "Bosses: leave Stealth and throw Whirling Blades until no more Impales fit. Then Shroud away and come straight back with Viper Strike."
+    },
+    {
+      "lt": "Nuo 52 lygio prieš paskutinį smūgį įsijunk Eclipse. Jis trumpas, todėl spausk tik kai Impale'ai jau sukrauti.",
+      "en": "From level 52 cast Eclipse right before the final hit. It is short, so press it only once the Impales are in."
+    },
+    {
+      "lt": "Pinnacle bosams (neprivaloma): prisikviesk Shades, Eclipse, vienas Viper Strike, tada spausk tik Viper's Bite.",
+      "en": "For pinnacle bosses (optional): gather Shades, cast Eclipse, one Viper Strike, then press only Viper's Bite."
+    }
+  ],
+  "weakPoints": [
+    {
+      "lt": "Be Impale'ų Viper Strike nieko ypatingo nedaro. Pirma krauk, tik tada trauk.",
+      "en": "Without Impales Viper Strike is nothing special. Stack first, then rip."
+    },
+    {
+      "lt": "Paprasti priešai – silpnesnė vieta: vienas žaidėjas rašo, kad su 79 lygio personažu bosai krito, o baltų priešų virš T6 nebeužmušdavo. Jei taip nutiko, keisk durklus.",
+      "en": "Ordinary monsters are the weaker side: one player writes that at level 79 bosses died, but white monsters above T6 did not. If that happens, replace the daggers."
+    },
+    {
+      "lt": "Mana baigiasi greitai. Shroud laikyk 1 lygio, imk Mental Toughness, o ant žiedo ar pirštinių ieškok mana leech.",
+      "en": "Mana runs out fast. Keep Shroud at level 1, take Mental Toughness and look for mana leech on a ring or gloves."
+    },
+    {
+      "lt": "Nuodus stiprina tik fizinė ir chaos žala. Ugnis, šaltis ir žaibas ant durklų čia beveik nieko neduoda.",
+      "en": "Only physical and chaos damage make the poison stronger. Fire, cold and lightning on daggers do next to nothing here."
+    },
+    {
+      "lt": "Shroud pats ištraukia Impale'ą. Support'as Impale ant Shroud tą sutvarko.",
+      "en": "Shroud itself can pull out an Impale. The Impale support on Shroud fixes that."
+    },
+    {
+      "lt": "Jei žaidimas lūžta naudojant Blade Vortex, nusiimk kosmetiką – taip pataria Screamheart.",
+      "en": "If the game crashes when you use Blade Vortex, take off your cosmetics. That is Screamheart's advice."
+    },
+    {
+      "lt": "Viper's Bite su Eclipse trunka apie 5 sekundes pasiruošti. KingPinUwU pats sako, kad tai nepatogu, ir mano, jog GGG šito skill'o taip naudoti neplanavo. Gali pasikeisti.",
+      "en": "Viper's Bite with Eclipse takes about 5 seconds to set up. KingPinUwU himself calls it clunky and thinks GGG did not plan for the skill to be used like this. It may change."
+    },
+    {
+      "lt": "GGG paskelbė, kad keis Blade Vortex ir kitus Shadow skill'us. 1.0.0c to dar nėra.",
+      "en": "GGG announced changes to Blade Vortex and other Shadow skills. They are not in 1.0.0c yet."
+    }
+  ],
+  "credits": [
+    {
+      "who": "Screamheart",
+      "what": {
+        "lt": "build'o idėja, etapai, support'ai, ascendancy ir rotacija",
+        "en": "the build idea, stages, supports, ascendancy and rotation"
+      },
+      "url": "https://mobalytics.gg/poe-2/builds/screamhearts-shadow-daggers-build-guide"
+    },
+    {
+      "who": "Screamheart",
+      "what": {
+        "lt": "T15 bosų įrašas, Impale'ų ir manos paaiškinimas",
+        "en": "T15 boss footage, Impales and mana explained"
+      },
+      "url": "https://www.youtube.com/watch?v=RZ63Htg5UqY"
+    },
+    {
+      "who": "KingPinUwU",
+      "what": {
+        "lt": "Viper's Bite su Eclipse prieš Arbiter of Ash",
+        "en": "Viper's Bite with Eclipse against Arbiter of Ash"
+      },
+      "url": "https://www.youtube.com/watch?v=0FSJSzHJlJ0"
+    },
+    {
+      "who": "Kami Labs",
+      "what": {
+        "lt": "Screamheart etapų santrauka, durklų gamyba be prekybos",
+        "en": "summary of Screamheart's stages, crafting daggers without trading"
+      },
+      "url": "https://kami-labs.fr/en/path-of-exile-2/builds-path-of-exile-2/build-ombre-whirling-vortex-infiltrator-saison-1-0/"
+    },
+    {
+      "who": "Kami Labs",
+      "what": {
+        "lt": "pataisų sąrašas ir dar neįdiegti Shadow pakeitimai",
+        "en": "list of hotfixes and the Shadow changes still to come"
+      },
+      "url": "https://kami-labs.fr/en/path-of-exile-2/builds-de-poe2-correctifs-de-la-semaine/"
+    }
+  ],
+  "sourceNote": {
+    "lt": "Skill'ai, ascendancy ir rotacija – iš Screamheart. Viper's Bite užbaigimas – iš KingPinUwU; abiejų dalių viename personaže niekas neparodė. Medžio kelią parinkau ir apskaičiavau pats pagal jų aprašymus, Weapon Set taškai sudėti į vieną eilę. Viper Strike vietoj Magnified Area II turi Brutality II: plotas bosui nereikalingas, o pagal žaidimo skaičius nuodai stiprėja apie 30%. Žaidime netikrinta.",
+    "en": "Skills, ascendancy and rotation come from Screamheart. The Viper's Bite finish comes from KingPinUwU; nobody has shown both parts on one character. I chose and computed the tree from their descriptions, with Weapon Set points folded into one line. Viper Strike has Brutality II instead of Magnified Area II: area does nothing on a boss, and by the game's numbers the poison gets about 30% stronger. Not tested in game."
+  },
+  "ascendancySteps": [
+    {
+      "node": "Target: Maligaro's Workshop",
+      "choice": "",
+      "when": {
+        "lt": "Trial of the Sekhemas, Act 2",
+        "en": "Trial of the Sekhemas, Act 2"
+      },
+      "why": {
+        "lt": "Tavo Impale'ai tampa Spectral, o pakeliui dar 15% stipresni. Blade Vortex ašmenys iš jų gauna chaos žalos.",
+        "en": "Your Impales become Spectral, and 15% stronger on the way. Blade Vortex blades gain chaos damage from them."
+      }
+    },
+    {
+      "node": "The Grand Heist",
+      "choice": "Maligaro's Perfection",
+      "when": {
+        "lt": "Trial of Chaos, Act 3",
+        "en": "Trial of Chaos, Act 3"
+      },
+      "why": {
+        "lt": "Kiekvienas pataikymas ištraukia vienu Impale daugiau. Tai vieno smūgio pagrindas.",
+        "en": "Every hit rips out one more Impale. This is what makes the one-shot work."
+      }
+    },
+    {
+      "node": "Target: Cadigan's Forge",
+      "choice": "Remnants of Kalguur",
+      "when": {
+        "lt": "Bandymas po kampanijos",
+        "en": "Trial after the campaign"
+      },
+      "why": {
+        "lt": "Runic Ward – papildoma gyvybių juosta. Remnants of Kalguur ją pildo ir nerezervuoja Spirit.",
+        "en": "Runic Ward is an extra life bar. Remnants of Kalguur refills it and reserves no Spirit."
+      }
+    },
+    {
+      "node": "Stolen Sight",
+      "choice": "",
+      "when": {
+        "lt": "Bandymas po kampanijos",
+        "en": "Trial after the campaign"
+      },
+      "why": {
+        "lt": "Shroud apakina priešus, o apakinti retai pataiko kritiškai.",
+        "en": "Shroud blinds enemies, and blinded enemies rarely land critical hits."
+      }
+    }
+  ],
+  "attributeRule": {
+    "lt": "Attribute taškuose imk Dexterity, Intelligence – tik tiek, kiek prašo durklai ar gem'ai. Strength reikia keliems support'ams (Brutality).",
+    "en": "Take Dexterity on attribute points, Intelligence only as much as daggers or gems ask for. A few supports (Brutality) need Strength."
+  },
+  "rewardChoices": {
+    "a2-relic-altar": 0,
+    "a3-venom-draught": 2,
+    "a4-tribal-medicine": 0,
+    "a4-tawhoa": 1,
+    "a4-tasalio": 1,
+    "a4-ngamahu": 1,
+    "a4-goddess-of-justice": 0
+  },
+  "areaNotes": {
+    "G1_12": {
+      "lt": "The King in the Mists: +30 Spirit. Iškart įsijunk Jagged Edge.",
+      "en": "The King in the Mists: +30 Spirit. Turn on Jagged Edge right away."
+    },
+    "G2_2": {
+      "lt": "Balbala čia duoda Barya – su ja Trial of the Sekhemas. Rinkis Infiltrator.",
+      "en": "Balbala gives you the Barya here for the Trial of the Sekhemas. Choose Infiltrator."
+    },
+    "G2_13": {
+      "lt": "Pirmas ascendancy: Impale Effect → Target: Maligaro's Workshop.",
+      "en": "First ascendancy: Impale Effect → Target: Maligaro's Workshop."
+    },
+    "G3_5": {
+      "lt": "Xyclucian duoda Ultimatum – su juo Trial of Chaos.",
+      "en": "Xyclucian drops the Ultimatum for the Trial of Chaos."
+    },
+    "G3_7": {
+      "lt": "Ignagduk: +30 Spirit. Po to įsijunk Herald of Blood.",
+      "en": "Ignagduk: +30 Spirit. Turn on Herald of Blood after it."
+    },
+    "G3_10": {
+      "lt": "Antras ascendancy: The Grand Heist, pasirink Maligaro's Perfection.",
+      "en": "Second ascendancy: The Grand Heist, choose Maligaro's Perfection."
+    },
+    "G5_8_2": {
+      "lt": "The Blighted: +40 Spirit. Dabar telpa Grim Bargain (60) ir Herald of Blood (30) – Jagged Edge išimk.",
+      "en": "The Blighted: +40 Spirit. Grim Bargain (60) and Herald of Blood (30) now fit, so take out Jagged Edge."
+    }
+  },
+  "stages": [
+    {
+      "fromLevel": 1,
+      "toLevel": 21,
+      "title": {
+        "lt": "Act 1–2: Ethereal Knives ir Viper Strike",
+        "en": "Act 1–2: Ethereal Knives and Viper Strike"
+      },
+      "skills": [
+        {
+          "gem": "Viper Strike",
+          "supports": [
+            "Magnified Area I",
+            "Brutality I"
+          ],
+          "note": {
+            "lt": "Pagrindinis smūgis. Iš Stealth pats prišoka prie priešo.",
+            "en": "Your main hit. From Stealth it jumps to the enemy by itself."
+          }
+        },
+        {
+          "gem": "Ethereal Knives",
+          "supports": [
+            "Brutality I",
+            "Retreat I"
+          ],
+          "note": {
+            "lt": "Mesk iš Stealth: sukrauna Impale'us ir tavęs neišduoda.",
+            "en": "Throw from Stealth: it stacks Impales without giving you away."
+          }
+        },
+        {
+          "gem": "Dagger Stab",
+          "supports": [
+            "Concentrated Area",
+            "Brutality I"
+          ],
+          "note": {
+            "lt": "Pavieniams priešams. Manos nekainuoja.",
+            "en": "For single enemies. Costs no mana."
+          }
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Conceal",
+            "Second Wind I"
+          ],
+          "note": {
+            "lt": "Judėjimas ir Stealth. Laikyk 1 lygio, kad nekainuotų daug manos.",
+            "en": "Movement and Stealth. Keep it at level 1 so it stays cheap on mana."
+          }
+        },
+        {
+          "gem": "Contagion",
+          "supports": [
+            "Magnified Area I"
+          ],
+          "note": {
+            "lt": "Užmesk ant priešo, kurį tuoj užmuši: žala persimeta į visą būrį.",
+            "en": "Cast it on an enemy you are about to kill: the damage spreads to the whole pack."
+          }
+        },
+        {
+          "gem": "Jagged Edge",
+          "supports": [
+            "Prolonged Duration I"
+          ],
+          "note": {
+            "lt": "Nuolatinis, 30 Spirit iš Freythorn.",
+            "en": "Persistent, uses the 30 Spirit from Freythorn."
+          },
+          "fromLevel": 11
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Durklai",
+            "en": "Daggers"
+          },
+          "want": {
+            "lt": "Du durklai su kuo didesne fizine žala",
+            "en": "Two daggers with as much physical damage as you can find"
+          },
+          "note": {
+            "lt": "Tuos pačius du priskirk abiem weapon set'ams.",
+            "en": "Put the same two in both weapon sets."
+          },
+          "item": "Dagger"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai, pirštinės",
+            "en": "Rings, gloves"
+          },
+          "want": {
+            "lt": "Pridėtinė fizinė žala atakoms",
+            "en": "Added physical damage to attacks"
+          },
+          "note": "",
+          "item": "Ring,Gloves:dex"
+        },
+        {
+          "slot": {
+            "lt": "Batai",
+            "en": "Boots"
+          },
+          "want": {
+            "lt": "Movement Speed",
+            "en": "Movement Speed"
+          },
+          "note": "",
+          "item": "Boots:dex"
+        }
+      ],
+      "notes": {
+        "lt": "Pasitaupyk Uncut Skill Gem 22 lygiui – tada pjausi Whirling Blades.",
+        "en": "Save an Uncut Skill Gem for level 22, when you cut Whirling Blades."
+      }
+    },
+    {
+      "fromLevel": 22,
+      "toLevel": 32,
+      "title": {
+        "lt": "Act 2–3: atsiranda Whirling Blades",
+        "en": "Act 2–3: Whirling Blades arrives"
+      },
+      "skills": [
+        {
+          "gem": "Whirling Blades",
+          "supports": [
+            "Ricochet I",
+            "Fork",
+            "Brutality I"
+          ],
+          "note": {
+            "lt": "1 set. Iš Stealth išmeta daugiau peilių. Kiekvienas peilis palieka Impale.",
+            "en": "Set 1. Throws more knives from Stealth. Every knife leaves an Impale."
+          }
+        },
+        {
+          "gem": "Viper Strike",
+          "supports": [
+            "Deadly Poison I",
+            "Escalating Poison",
+            "Excision"
+          ],
+          "note": {
+            "lt": "2 set. Excision ištraukia vienu Impale daugiau.",
+            "en": "Set 2. Excision rips out one more Impale."
+          }
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Conceal",
+            "Second Wind I",
+            "Beguiling Shades"
+          ],
+          "note": {
+            "lt": "Po kiekvieno nužudymo vėl paruoštas.",
+            "en": "Ready again after every kill."
+          }
+        },
+        {
+          "gem": "Dagger Stab",
+          "supports": [
+            "Concentrated Area",
+            "Brutality II",
+            "Rage I"
+          ],
+          "note": {
+            "lt": "Kai trūksta manos.",
+            "en": "For when you run out of mana."
+          }
+        },
+        {
+          "gem": "Jagged Edge",
+          "supports": [
+            "Prolonged Duration I"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Durklai",
+            "en": "Daggers"
+          },
+          "want": {
+            "lt": "20–27 lygio bazės su fizine žala",
+            "en": "Level 20–27 bases with physical damage"
+          },
+          "note": {
+            "lt": "Ieškok „+ Level of all Melee Skills\" arba „Projectile Skills\".",
+            "en": "Look for \"+ Level of all Melee Skills\" or \"Projectile Skills\"."
+          },
+          "item": "Dagger"
+        },
+        {
+          "slot": {
+            "lt": "Batai",
+            "en": "Boots"
+          },
+          "want": {
+            "lt": "15%+ Movement Speed",
+            "en": "15%+ Movement Speed"
+          },
+          "note": "",
+          "item": "Boots:dex"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai, šalmas",
+            "en": "Body armour, helmet"
+          },
+          "want": {
+            "lt": "Life ir atsparumai",
+            "en": "Life and resistances"
+          },
+          "note": "",
+          "item": "Body Armour:dex,Helmet:dex"
+        }
+      ],
+      "notes": {
+        "lt": "Skill'ų lange priskirk Whirling Blades 1 set'ui, o Viper Strike – 2. Weapon Set taškus dalink taip pat: 1 set – Impale, 2 set – nuodai.",
+        "en": "In the skill window assign Whirling Blades to set 1 and Viper Strike to set 2. Split Weapon Set points the same way: set 1 for Impale, set 2 for poison."
+      }
+    },
+    {
+      "fromLevel": 33,
+      "toLevel": 40,
+      "title": {
+        "lt": "Act 3–4: Obsidian Dagger ir Herald of Blood",
+        "en": "Act 3–4: Obsidian Dagger and Herald of Blood"
+      },
+      "skills": [
+        {
+          "gem": "Whirling Blades",
+          "supports": [
+            "Ricochet I",
+            "Fork",
+            "Brutality II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Viper Strike",
+          "supports": [
+            "Deadly Poison I",
+            "Escalating Poison",
+            "Excision"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Conceal",
+            "Second Wind I",
+            "Beguiling Shades"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Herald of Blood",
+          "supports": [
+            "Magnified Area II",
+            "Stun II",
+            "Culling Strike II"
+          ],
+          "note": {
+            "lt": "Po +30 Spirit iš The Azak Bog. Kraujuojantys priešai sprogsta ir kliudo kitus.",
+            "en": "After the +30 Spirit from The Azak Bog. Bleeding enemies explode and hit the others."
+          },
+          "fromLevel": 36
+        },
+        {
+          "gem": "Jagged Edge",
+          "supports": [
+            "Prolonged Duration I"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Durklai",
+            "en": "Daggers"
+          },
+          "want": {
+            "lt": "Obsidian Dagger (33 lygis), didelė fizinė žala",
+            "en": "Obsidian Dagger (level 33), high physical damage"
+          },
+          "note": {
+            "lt": "Iš Stealth jis uždeda Bleeding – nuo jo veikia Herald of Blood.",
+            "en": "From Stealth it applies Bleeding, which is what Herald of Blood needs."
+          },
+          "item": "Dagger"
+        },
+        {
+          "slot": {
+            "lt": "Pirštinės",
+            "en": "Gloves"
+          },
+          "want": {
+            "lt": "Fizinė žala, Melee arba Projectile Skills lygiai",
+            "en": "Physical damage, Melee or Projectile Skill levels"
+          },
+          "note": "",
+          "item": "Gloves:dex"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai",
+            "en": "Rings"
+          },
+          "want": {
+            "lt": "Fizinė žala ir atsparumai",
+            "en": "Physical damage and resistances"
+          },
+          "note": "",
+          "item": "Ring"
+        }
+      ],
+      "notes": {
+        "lt": "Trial of Chaos: The Grand Heist → Maligaro's Perfection. Nuo čia bosai pradeda kristi staiga.",
+        "en": "Trial of Chaos: The Grand Heist → Maligaro's Perfection. From here bosses start dying suddenly."
+      }
+    },
+    {
+      "fromLevel": 41,
+      "toLevel": 64,
+      "title": {
+        "lt": "Act 4–6: Blade Vortex ir Eclipse",
+        "en": "Act 4–6: Blade Vortex and Eclipse"
+      },
+      "skills": [
+        {
+          "gem": "Whirling Blades",
+          "supports": [
+            "Ricochet II",
+            "Fork",
+            "Brutality II",
+            "Inner Rage"
+          ],
+          "note": {
+            "lt": "Vienam bosui Ricochet ir Fork nieko neduoda. Jei bosas laikosi, laikinai įdėk Heft.",
+            "en": "Ricochet and Fork do nothing on a lone boss. If a boss holds out, swap one for Heft for a while."
+          }
+        },
+        {
+          "gem": "Viper Strike",
+          "supports": [
+            "Deadly Poison II",
+            "Escalating Poison",
+            "Excision",
+            "Swift Affliction II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Blade Vortex",
+          "supports": [
+            "Brutality II",
+            "Burgeon I",
+            "Durability II",
+            "Heft"
+          ],
+          "note": {
+            "lt": "Laikyk po Whirling Blades: surenka Impale'us iš didelio ploto.",
+            "en": "Hold it after Whirling Blades: collects Impales from a large area."
+          }
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Conceal",
+            "Second Wind III",
+            "Beguiling Shades",
+            "Cooldown Recovery II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Herald of Blood",
+          "supports": [
+            "Magnified Area II",
+            "Stun II",
+            "Culling Strike II",
+            "Physical Mastery"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Eclipse",
+          "supports": [
+            "Glorious Carnage"
+          ],
+          "note": {
+            "lt": "Trumpam kiekviena ataka skaitosi kaip iš Stealth. Spausk prieš patį smūgį.",
+            "en": "For a short while every attack counts as coming from Stealth. Press it right before the hit."
+          },
+          "fromLevel": 52
+        },
+        {
+          "gem": "Grim Bargain",
+          "supports": [
+            "Clarity I"
+          ],
+          "note": {
+            "lt": "60 Spirit, po +40 Spirit Act 5. Darkness tampa stipresnė.",
+            "en": "60 Spirit, after the +40 Spirit in Act 5. Makes your Darkness stronger."
+          },
+          "fromLevel": 58
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Durklai",
+            "en": "Daggers"
+          },
+          "want": {
+            "lt": "45 lygio Mail Breaker, 61 lygio Cinquedea, fizinė žala",
+            "en": "Level 45 Mail Breaker, level 61 Cinquedea, physical damage"
+          },
+          "note": {
+            "lt": "Screamheart be prekybos: Greater Essence of Abrasion ant durklo, 20% kokybė, fizinės žalos runa.",
+            "en": "Screamheart's way without trading: Greater Essence of Abrasion on a dagger, 20% quality, a physical damage rune."
+          },
+          "item": "Dagger"
+        },
+        {
+          "slot": {
+            "lt": "Žiedas arba pirštinės",
+            "en": "Ring or gloves"
+          },
+          "want": {
+            "lt": "„Leech Physical Attack Damage as Mana\"",
+            "en": "\"Leech Physical Attack Damage as Mana\""
+          },
+          "note": "",
+          "item": "Ring,Gloves:dex_int"
+        },
+        {
+          "slot": {
+            "lt": "Šalmas, šarvai",
+            "en": "Helmet, body armour"
+          },
+          "want": {
+            "lt": "Evasion/Energy Shield ir life",
+            "en": "Evasion/Energy Shield and life"
+          },
+          "note": "",
+          "item": "Helmet:dex_int,Body Armour:dex_int"
+        }
+      ],
+      "notes": {
+        "lt": "Durklai svarbiau už viską: jei smūgis būrio nebekliudo rimtai, pirma keisk juos.",
+        "en": "Daggers matter more than anything: when packs stop dying, replace them first."
+      }
+    },
+    {
+      "fromLevel": 65,
+      "toLevel": 100,
+      "title": {
+        "lt": "Žemėlapiai: vienas smūgis bosui",
+        "en": "Maps: one hit per boss"
+      },
+      "skills": [
+        {
+          "gem": "Whirling Blades",
+          "supports": [
+            "Ricochet II",
+            "Fork",
+            "Brutality II",
+            "Retreat III",
+            "Heft"
+          ],
+          "note": {
+            "lt": "Screamheart vietoj Heft kartais deda Rapid Attacks II: greičiau, bet silpnesni Impale'ai.",
+            "en": "Screamheart sometimes uses Rapid Attacks II instead of Heft: faster, but weaker Impales."
+          }
+        },
+        {
+          "gem": "Viper Strike",
+          "supports": [
+            "Deadly Poison II",
+            "Excision",
+            "Escalating Poison",
+            "Swift Affliction II",
+            "Brutality II"
+          ],
+          "note": {
+            "lt": "2 set. Jei labiau rūpi būriai, vietoj Brutality II dėk Magnified Area II.",
+            "en": "Set 2. If you care more about packs, use Magnified Area II instead of Brutality II."
+          }
+        },
+        {
+          "gem": "Blade Vortex",
+          "supports": [
+            "Excision",
+            "Deadly Poison II",
+            "Hit and Run",
+            "Durability II",
+            "Chaos Attunement"
+          ],
+          "note": {
+            "lt": "Dabar jis pats nuodija.",
+            "en": "Now it poisons on its own."
+          }
+        },
+        {
+          "gem": "Shroud",
+          "supports": [
+            "Conceal",
+            "Second Wind III",
+            "Beguiling Shades",
+            "Cooldown Recovery II",
+            "Impale"
+          ],
+          "note": {
+            "lt": "Impale čia tam, kad Shroud neištrauktų sukrautų Impale'ų.",
+            "en": "Impale is here so that Shroud does not pull out the Impales you stacked."
+          }
+        },
+        {
+          "gem": "Eclipse",
+          "supports": [
+            "Glorious Carnage",
+            "Reprieve"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Viper's Bite",
+          "supports": [
+            "Brutality II",
+            "Deadly Poison II",
+            "Swift Affliction II",
+            "Culmination II",
+            "Close Combat II"
+          ],
+          "note": {
+            "lt": "Neprivalomas, pinnacle bosams. Tik su Eclipse ir keliais Shades, po vieno Viper Strike.",
+            "en": "Optional, for pinnacle bosses. Only under Eclipse with several Shades, after one Viper Strike."
+          }
+        },
+        {
+          "gem": "Herald of Blood",
+          "supports": [
+            "Magnified Area II",
+            "Stun II",
+            "Culling Strike II",
+            "Physical Mastery",
+            "Maim"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Grim Bargain",
+          "supports": [
+            "Clarity I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Remnants of Kalguur",
+          "supports": [
+            "Remnant Resonance",
+            "Clarity II",
+            "Vitality II",
+            "Abundant Remnants II"
+          ],
+          "note": {
+            "lt": "Iš ascendancy, po trečio bandymo.",
+            "en": "From the ascendancy, after the third trial."
+          },
+          "fromLevel": 66
+        },
+        {
+          "gem": "Ghost Dance",
+          "supports": [
+            "Cooldown Recovery II"
+          ],
+          "note": {
+            "lt": "Tik jei užtenka Spirit: kampanija duoda 100, trūkstamą dalį turi duoti daiktai.",
+            "en": "Only if you have the Spirit: the campaign gives 100, the rest has to come from gear."
+          },
+          "fromLevel": 75
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Durklai",
+            "en": "Daggers"
+          },
+          "want": {
+            "lt": "Midnight Dirk (74) ir Ornate Knife (77), fizinė žala",
+            "en": "Midnight Dirk (74) and Ornate Knife (77), physical damage"
+          },
+          "note": {
+            "lt": "Iki jų tinka Cinquedea: ji ištraukia vienu Impale daugiau.",
+            "en": "Until then Cinquedea works well: it extracts one more Impale."
+          },
+          "item": "Dagger"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas",
+            "en": "Amulet"
+          },
+          "want": {
+            "lt": "Melee arba Projectile Skills lygiai, life",
+            "en": "Melee or Projectile Skill levels, life"
+          },
+          "note": "",
+          "item": "Amulet"
+        },
+        {
+          "slot": {
+            "lt": "Žiedai",
+            "en": "Rings"
+          },
+          "want": {
+            "lt": "Fizinė žala, mana leech, atsparumai",
+            "en": "Physical damage, mana leech, resistances"
+          },
+          "note": "",
+          "item": "Ring"
+        },
+        {
+          "slot": {
+            "lt": "Šalmas",
+            "en": "Helmet"
+          },
+          "want": {
+            "lt": "Life ir Energy Shield, vėliau Blood Price",
+            "en": "Life and Energy Shield, later Blood Price"
+          },
+          "note": {
+            "lt": "Blood Price išsprendžia maną: skill'ai kainuoja life.",
+            "en": "Blood Price solves mana: skills cost life instead."
+          },
+          "item": "Helmet:dex_int"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai, batai",
+            "en": "Body armour, boots"
+          },
+          "want": {
+            "lt": "Evasion/Energy Shield, life, Movement Speed",
+            "en": "Evasion/Energy Shield, life, Movement Speed"
+          },
+          "note": "",
+          "item": "Body Armour:dex_int,Boots:dex_int"
+        }
+      ],
+      "notes": {
+        "lt": "75% atsparumai prieš pirmą žemėlapį. Jei bosas po smūgio dar gyvas, nebėk: kaitaliok Whirling Blades ir Viper Strike.",
+        "en": "75% resistances before your first map. If the boss survives the hit, do not run: alternate Whirling Blades and Viper Strike."
+      }
+    }
+  ],
+  "gameVersion": "1.0.0",
+  "tested": false,
+  "passives": [
+    "10364",
+    "42857",
+    "7576",
+    "33866",
+    "49220",
+    "36778",
+    "36479",
+    "12925",
+    "61196",
+    "56045",
+    "24647",
+    "30634",
+    "63064",
+    "43691",
+    "31288",
+    "12398",
+    "63365",
+    "38676",
+    "27910",
+    "53938",
+    "36931",
+    "21746",
+    "32701",
+    "26598",
+    "14658",
+    "22517",
+    "32896",
+    "42959",
+    "29517",
+    "65009",
+    "35644",
+    "33815",
+    "4083",
+    "43677",
+    "12253",
+    "41017",
+    "45012",
+    "8246",
+    "37742",
+    "21336",
+    "62984",
+    "11604",
+    "17088",
+    "16387",
+    "51741",
+    "5655",
+    "12237",
+    "64667",
+    "44360",
+    "41601",
+    "55982",
+    "42750",
+    "37691",
+    "56453",
+    "52053",
+    "24120",
+    "57821",
+    "26034",
+    "42805",
+    "56838",
+    "34324",
+    "31765",
+    "59538",
+    "47976",
+    "32443",
+    "16109",
+    "50359",
+    "18286",
+    "31755",
+    "17246",
+    "58389",
+    "36352",
+    "18357",
+    "722",
+    "3419",
+    "20429",
+    "28797",
+    "632",
+    "56366",
+    "29408",
+    "31888",
+    "34300",
+    "16705",
+    "34621",
+    "535",
+    "20677",
+    "4346",
+    "4519",
+    "13724",
+    "24958",
+    "41877",
+    "33463",
+    "45304",
+    "6078",
+    "61119",
+    "63431",
+    "11871",
+    "53471",
+    "11836",
+    "32721",
+    "17367",
+    "12761",
+    "12249",
+    "19156",
+    "58593",
+    "18314",
+    "60239",
+    "49356",
+    "62624",
+    "3630",
+    "13457"
+  ],
+  "ascendancyPassives": [
+    "4991",
+    "29322",
+    "37563",
+    "42151",
+    "49902",
+    "15622",
+    "1894",
+    "27091"
+  ],
+  "passiveMilestones": [
+    {
+      "points": 7,
+      "id": "36479",
+      "name": "Weak Points"
+    },
+    {
+      "points": 13,
+      "id": "63064",
+      "name": "From the Shadows"
+    },
+    {
+      "points": 17,
+      "id": "63365",
+      "name": "Lasting Anguish"
+    },
+    {
+      "points": 21,
+      "id": "36931",
+      "name": "Concussive Attack"
+    },
+    {
+      "points": 28,
+      "id": "42959",
+      "name": "Low Tolerance"
+    },
+    {
+      "points": 34,
+      "id": "43677",
+      "name": "Crippling Toxins"
+    },
+    {
+      "points": 39,
+      "id": "37742",
+      "name": "Shuriken"
+    },
+    {
+      "points": 41,
+      "id": "62984",
+      "name": "Mindful Awareness"
+    },
+    {
+      "points": 50,
+      "id": "41601",
+      "name": "Festering Wounds"
+    },
+    {
+      "points": 51,
+      "id": "55982",
+      "name": "Necrosectomy"
+    },
+    {
+      "points": 54,
+      "id": "56453",
+      "name": "Killer Instinct"
+    },
+    {
+      "points": 56,
+      "id": "24120",
+      "name": "Mental Toughness"
+    },
+    {
+      "points": 61,
+      "id": "34324",
+      "name": "Spectral Ward"
+    },
+    {
+      "points": 69,
+      "id": "31755",
+      "name": "Vivisection"
+    },
+    {
+      "points": 73,
+      "id": "18357",
+      "name": "Torturer's Thrill"
+    },
+    {
+      "points": 79,
+      "id": "56366",
+      "name": "Perandus Heirloom"
+    },
+    {
+      "points": 82,
+      "id": "34300",
+      "name": "Conservative Casting"
+    },
+    {
+      "points": 89,
+      "id": "13724",
+      "name": "Silent Steps"
+    },
+    {
+      "points": 96,
+      "id": "63431",
+      "name": "Leeching Toxins"
+    },
+    {
+      "points": 100,
+      "id": "32721",
+      "name": "Distracted Target"
+    },
+    {
+      "points": 104,
+      "id": "19156",
+      "name": "Immaterial"
+    },
+    {
+      "points": 108,
+      "id": "49356",
+      "name": "First Principle of the Hollow"
+    },
+    {
+      "points": 111,
+      "id": "13457",
+      "name": "Shadow Dancing"
+    }
+  ]
+}

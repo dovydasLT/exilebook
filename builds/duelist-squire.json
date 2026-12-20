@@ -1,0 +1,1175 @@
+{
+  "id": "duelist-squire",
+  "name": {
+    "lt": "Squire daro viską – Knight",
+    "en": "Squire Does Everything – Knight"
+  },
+  "class": "Duelist",
+  "ascendancy": "Knight",
+  "checkedOn": "2026-12-20",
+  "revision": 1,
+  "style": "safe",
+  "ratings": {
+    "boss": 4,
+    "clear": 4,
+    "safety": 4,
+    "ease": 5,
+    "budget": 3
+  },
+  "bossNote": {
+    "lt": "Bosą muša Squire, o tu bėgioji ratu. Jorgen su savo Squire Knight (kita versija, su kūju) nurodo įveikęs visus Arbiter, Ruetoo sako, kad šita versija traukia visą endgame, net 200% Delirium. Dviejų Greentusk Engage, pasak Ruetoo, pakelia Squire žalą bosui dar 105%. Tikslaus nužudymo laiko neradau, o vieno smūgio čia nebus.",
+    "en": "The Squire hits the boss while you run in circles. Jorgen reports beating every Arbiter with his Squire Knight (a different version, with a mace), and Ruetoo says this version handles all endgame, even 200% Delirium. According to Ruetoo, Engage with two Greentusk adds another 105% to the Squire's damage on a boss. I found no exact kill time, and this is not a one-shot build."
+  },
+  "summary": {
+    "lt": "Tingiausias Duelist'o build'as: nuo 56 lygio už tave kovoja Squire, o tu vaikštai ir laikai jį stiprų. Visa tavo Strength pereina jam. Iki tol žaidi paprastai – Charged Slash, vėliau Eviscerate.",
+    "en": "The laziest Duelist build: from level 56 the Squire fights for you while you walk around and keep him strong. All your Strength passes to him. Until then you play normally, with Charged Slash and later Eviscerate."
+  },
+  "playstyle": [
+    {
+      "lt": "Iki 41 lygio: palaikyk Bloodied Blade, kol kardas pakeltas, tada Charged Slash. Bosams pirma Engage.",
+      "en": "Before level 41: hold Bloodied Blade until the sword is readied, then Charged Slash. On bosses open with Engage."
+    },
+    {
+      "lt": "41–55 lygis: Engage su dviem Greentusk → Eviscerate. Squire jau padeda, bet pagrindinė žala dar tavo.",
+      "en": "Level 41–55: Engage with two Greentusk → Eviscerate. The Squire helps, but most damage is still yours."
+    },
+    {
+      "lt": "Nuo 56 lygio, būriai: užmesk Holyflame Link ant Squire ir tiesiog bėk. Jis puola pats.",
+      "en": "From level 56, packs: cast Holyflame Link on the Squire and just run. He attacks on his own."
+    },
+    {
+      "lt": "Bosai: Freezing Mark, tada Engage su Greentusk, tada vėl Freezing Mark – taip grįžti į savo įprastą weapon set'ą.",
+      "en": "Bosses: Freezing Mark, then Engage with Greentusk, then Freezing Mark again, which puts you back in your normal weapon set."
+    },
+    {
+      "lt": "Banner statyk, kai pilna Glory. Stovėk taip, kad Squire būtų jo plote.",
+      "en": "Place your banner when Glory is full. Stand so that the Squire is inside its area."
+    }
+  ],
+  "weakPoints": [
+    {
+      "lt": "Iki 56 lygio tai dar ne tas build'as. Iki tol svarbus tavo paties kardas.",
+      "en": "Before level 56 this is not the real build yet. Until then your own sword matters."
+    },
+    {
+      "lt": "Reikia unikalų: Irongrasp ir Crown of Eyes (abu 45 lygis) Squire'ui, The Hallowed Monarch (54) tau. Be jų Squire silpnas. Kainų nepatikrinau.",
+      "en": "It needs uniques: Irongrasp and Crown of Eyes (both level 45) for the Squire, The Hallowed Monarch (54) for you. Without them the Squire is weak. I did not verify prices."
+    },
+    {
+      "lt": "Squire kartais žioplas: nubėgsi per toli – liks už nugaros. Prieš bosą palauk jo.",
+      "en": "The Squire can be dopey: run too far ahead and he stays behind. Wait for him before a boss."
+    },
+    {
+      "lt": "Spirit greitai baigiasi. Enduring Legacy rezervuoja po 60 už kiekvieną banner, todėl pradėk nuo vieno.",
+      "en": "Spirit runs out quickly. Enduring Legacy reserves 60 for each banner, so start with one."
+    },
+    {
+      "lt": "Jei viską nužudo Squire, Glory auga lėtai. Lead the Crusade (trečias ascendancy) tai išsprendžia.",
+      "en": "When the Squire gets all the kills, Glory builds slowly. Lead the Crusade (third ascendancy) solves that."
+    },
+    {
+      "lt": "Ruetoo ir Jorgen deda skirtingus skill'us, o žaidėjas Ruetoo komentaruose rašo, kad jam žaidimas su šiuo build'u lūžta.",
+      "en": "Ruetoo and Jorgen use different skills, and one player in Ruetoo's comments writes that his game crashes with this build."
+    },
+    {
+      "lt": "Ruetoo pats spėja, kad kitoje lygoje build'o tokio nebebus, nes jis per stiprus.",
+      "en": "Ruetoo himself expects the build to be gone next league because it is too strong."
+    }
+  ],
+  "credits": [
+    {
+      "who": "Ruetoo",
+      "what": {
+        "lt": "build'o idėja: Whirling Assault Squire, gem'ai, daiktai, lygių ribos",
+        "en": "the build idea: Whirling Assault Squire, gems, gear, level breakpoints"
+      },
+      "url": "https://mobalytics.gg/poe-2/profile/ruetoo/builds/1-0-squirechair-autobomber"
+    },
+    {
+      "who": "Jorgen",
+      "what": {
+        "lt": "Strength per Sturdy Ally, banner'ių ascendancy, įveikti Arbiter",
+        "en": "Strength through Sturdy Ally, banner ascendancy, Arbiter kills"
+      },
+      "url": "https://mobalytics.gg/poe-2/builds/strength-stacking-squire-knight"
+    },
+    {
+      "who": "Jorgen",
+      "what": {
+        "lt": "žemėlapių ir pinnacle bosų įrašas",
+        "en": "footage of maps and pinnacle bosses"
+      },
+      "url": "https://www.youtube.com/watch?v=qKyh2W4DeB0"
+    },
+    {
+      "who": "games.gg",
+      "what": {
+        "lt": "Squire taisyklės: kokius ginklus ir skill'us jis gali naudoti",
+        "en": "Squire rules: which weapons and skills he can use"
+      },
+      "url": "https://games.gg/path-of-exile-2/guides/path-of-exile-2-squire-build/"
+    }
+  ],
+  "sourceNote": {
+    "lt": "Pagrindas – Ruetoo build'as, ascendancy kelias artimesnis Jorgen. Medį parinkau pats: jo medžio puslapis nerodo tekstu, todėl kelias gali skirtis. Boneshatter Squire'ui kampanijoje – mano pasirinkimas. Ruetoo Squire'ui deda Ancestral Call II, bet gem'o tekstas sako, kad minion'ų skill'ams jis netinka, todėl čia Elemental Armament II. Weapon Set taškai sudėti į vieną eilę. Žaidime netikrinta.",
+    "en": "The base is Ruetoo's build, the ascendancy path is closer to Jorgen's. I chose the tree myself: his page does not show it as text, so the path may differ. Boneshatter for the Squire during the campaign is my pick. Ruetoo gives the Squire Ancestral Call II, but the gem text says it does not support minion skills, so this uses Elemental Armament II. Weapon Set points are folded into one line. Not tested in game."
+  },
+  "ascendancySteps": [
+    {
+      "node": "Esteemed Mentor",
+      "choice": "",
+      "when": {
+        "lt": "Trial of the Sekhemas, Act 2",
+        "en": "Trial of the Sekhemas, Act 2"
+      },
+      "why": {
+        "lt": "Duoda Summon Squire. Be šito build'o nėra.",
+        "en": "Grants Summon Squire. There is no build without it."
+      }
+    },
+    {
+      "node": "Bannerlord",
+      "choice": {
+        "lt": "Karui Standard",
+        "en": "Karui Standard"
+      },
+      "when": {
+        "lt": "Trial of Chaos, Act 3",
+        "en": "Trial of Chaos, Act 3"
+      },
+      "why": {
+        "lt": "Pastatytas banner'is dar ir stiprina sąjungininkus, tarp jų ir Squire. Taip rinkosi Jorgen.",
+        "en": "A placed banner also buffs allies, the Squire included. This is Jorgen's pick."
+      }
+    },
+    {
+      "node": "Lead the Crusade",
+      "choice": "",
+      "when": {
+        "lt": "Bandymas po kampanijos",
+        "en": "A trial after the campaign"
+      },
+      "why": {
+        "lt": "Glory auga pati, todėl banner'ius statai net tada, kai viską nužudo Squire.",
+        "en": "Glory builds on its own, so you can place banners even when the Squire gets all the kills."
+      }
+    },
+    {
+      "node": "Righteous Bastion",
+      "choice": "",
+      "when": {
+        "lt": "Bandymas po kampanijos",
+        "en": "A trial after the campaign"
+      },
+      "why": {
+        "lt": "Su skydu: užblokuota žala virsta Guard. Tau belieka išgyventi.",
+        "en": "With a shield: blocked damage turns into Guard. Staying alive is your only job."
+      }
+    }
+  ],
+  "attributeRule": {
+    "lt": "Attribute taškuose visada imk Strength: kiekvienas taškas stiprina ir Squire. Dexterity ir Intelligence – tik tiek, kiek prašo gem'ai ar daiktai.",
+    "en": "Always take Strength on attribute points: every point also makes the Squire stronger. Dexterity and Intelligence only as much as gems or items ask for."
+  },
+  "rewardChoices": {
+    "a2-relic-altar": 0,
+    "a3-venom-draught": 0,
+    "a4-tribal-medicine": 1,
+    "a4-tawhoa": 1,
+    "a4-tasalio": 1,
+    "a4-ngamahu": 0,
+    "a4-goddess-of-justice": 0
+  },
+  "areaNotes": {
+    "G1_12": {
+      "lt": "The King in the Mists: +30 Spirit. Įsijunk War Banner.",
+      "en": "The King in the Mists: +30 Spirit. Turn on War Banner."
+    },
+    "G2_2": {
+      "lt": "Balbala čia duoda Barya – su ja eik į Trial of the Sekhemas.",
+      "en": "Balbala gives a Barya here. Use it for the Trial of the Sekhemas."
+    },
+    "G2_13": {
+      "lt": "Pirmas ascendancy: Knight, Companion Damage → Esteemed Mentor. Iškart aprenk Squire senais savo šarvais.",
+      "en": "First ascendancy: Knight, Companion Damage → Esteemed Mentor. Dress the Squire in your old armour right away."
+    },
+    "G3_5": {
+      "lt": "Xyclucian duoda Ultimatum – su juo eisi į Trial of Chaos.",
+      "en": "Xyclucian gives an Ultimatum. It opens the Trial of Chaos."
+    },
+    "G3_7": {
+      "lt": "Ignagduk: +30 Spirit. Įjunk Herald of Ice šalia War Banner.",
+      "en": "Ignagduk: +30 Spirit. Turn on Herald of Ice next to War Banner."
+    },
+    "G3_10": {
+      "lt": "Antras ascendancy: Bannerlord, pasirink Karui Standard.",
+      "en": "Second ascendancy: Bannerlord, choose Karui Standard."
+    },
+    "G4_4_2": {
+      "lt": "Ngamahu's Test: imk +5 to Strength, jis atitenka ir Squire.",
+      "en": "Ngamahu's Test: take +5 to Strength, the Squire gets it too."
+    },
+    "G5_8_2": {
+      "lt": "The Blighted: +40 Spirit. Įjunk Overwhelming Presence.",
+      "en": "The Blighted: +40 Spirit. Turn on Overwhelming Presence."
+    }
+  },
+  "stages": [
+    {
+      "fromLevel": 1,
+      "toLevel": 21,
+      "title": {
+        "lt": "Act 1–2: Bloodied Blade ir Charged Slash",
+        "en": "Act 1–2: Bloodied Blade and Charged Slash"
+      },
+      "skills": [
+        {
+          "gem": "Charged Slash",
+          "supports": [
+            "Elemental Armament I",
+            "Lightning Attunement"
+          ],
+          "note": {
+            "lt": "Pagrindinis smūgis. Spausk, kai kardas pakeltas.",
+            "en": "Main hit. Press it when the sword is readied."
+          }
+        },
+        {
+          "gem": "Bloodied Blade",
+          "supports": [
+            "Rage I",
+            "Rapid Attacks I"
+          ],
+          "note": {
+            "lt": "Laikyk nuspaudęs: Ready Stance ir Rage.",
+            "en": "Hold it: Ready Stance and Rage."
+          }
+        },
+        {
+          "gem": "Engage",
+          "supports": [
+            "Rapid Attacks I"
+          ],
+          "note": {
+            "lt": "Bosams, po Parry arba su dviem Greentusk.",
+            "en": "For bosses, after a Parry or with two Greentusk."
+          }
+        },
+        {
+          "gem": "Intimidate",
+          "supports": [
+            "Tireless"
+          ],
+          "note": {
+            "lt": "Šūksnis prieš bosą.",
+            "en": "Warcry before a boss."
+          },
+          "fromLevel": 6
+        },
+        {
+          "gem": "War Banner",
+          "supports": [],
+          "note": {
+            "lt": "Reikia 30 Spirit iš Freythorn.",
+            "en": "Needs the 30 Spirit from Freythorn."
+          },
+          "fromLevel": 11
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Tavo kardas",
+            "en": "Your sword"
+          },
+          "want": {
+            "lt": "Dvirankis, kuo didesnė žala",
+            "en": "Two-handed, as much damage as you can get"
+          },
+          "note": "",
+          "item": "Two Hand Sword"
+        },
+        {
+          "slot": {
+            "lt": "Šarvai, šalmas",
+            "en": "Body armour, helmet"
+          },
+          "want": {
+            "lt": "Life ir atsparumai",
+            "en": "Life and resistances"
+          },
+          "note": {
+            "lt": "Senų neparduok: jais aprengsi Squire.",
+            "en": "Do not sell the old ones: the Squire will wear them."
+          },
+          "item": "Body Armour:str,Helmet:str"
+        },
+        {
+          "slot": {
+            "lt": "Batai",
+            "en": "Boots"
+          },
+          "want": {
+            "lt": "Movement Speed",
+            "en": "Movement Speed"
+          },
+          "note": "",
+          "item": "Boots:str"
+        }
+      ],
+      "notes": {
+        "lt": "Jei iškrenta Greentusk, pasilik: reikės dviejų, užsidėti galima nuo 10 lygio.",
+        "en": "If Greentusk drops, keep it: you need two, and you can wear them from level 10."
+      }
+    },
+    {
+      "fromLevel": 22,
+      "toLevel": 40,
+      "title": {
+        "lt": "Act 2–3: Squire prisijungia",
+        "en": "Act 2–3: the Squire joins"
+      },
+      "skills": [
+        {
+          "gem": "Charged Slash",
+          "supports": [
+            "Elemental Armament II",
+            "Magnified Area II",
+            "Elemental Penetration"
+          ],
+          "note": {
+            "lt": "Vis dar tavo pagrindinė žala.",
+            "en": "Still your main damage."
+          }
+        },
+        {
+          "gem": "Bloodied Blade",
+          "supports": [
+            "Rage I",
+            "Rapid Attacks I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Engage",
+          "supports": [
+            "Rapid Attacks I",
+            "Ancestral Advantage"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Summon Squire",
+          "supports": [],
+          "note": {
+            "lt": "Iš ascendancy. Skill'us ir jų support'us dėk į jo lizdus.",
+            "en": "From the ascendancy. Put skills and their supports into his sockets."
+          }
+        },
+        {
+          "gem": "Boneshatter",
+          "supports": [
+            "Brutality I",
+            "Rage I"
+          ],
+          "note": {
+            "lt": "Į Squire lizdus, su dvirankiu kūju. Prašo tik Strength.",
+            "en": "Goes into the Squire's sockets, with a two-handed mace. Only asks for Strength."
+          }
+        },
+        {
+          "gem": "Freezing Mark",
+          "supports": [
+            "Eternal Mark",
+            "Charged Mark"
+          ],
+          "note": {
+            "lt": "Bosams.",
+            "en": "For bosses."
+          }
+        },
+        {
+          "gem": "War Banner",
+          "supports": [
+            "Prolonged Duration I"
+          ],
+          "note": {
+            "lt": "Stiprina ir Squire.",
+            "en": "Boosts the Squire too."
+          }
+        },
+        {
+          "gem": "Herald of Ice",
+          "supports": [
+            "Magnified Area II",
+            "Elemental Armament II"
+          ],
+          "note": {
+            "lt": "Po antro +30 Spirit (The Azak Bog).",
+            "en": "After the second +30 Spirit (The Azak Bog)."
+          },
+          "fromLevel": 36
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Tavo kardas",
+            "en": "Your sword"
+          },
+          "want": {
+            "lt": "Dvirankis, didžiausia žala",
+            "en": "Two-handed, highest damage"
+          },
+          "note": "",
+          "item": "Two Hand Sword"
+        },
+        {
+          "slot": {
+            "lt": "Squire ginklas",
+            "en": "Squire weapon"
+          },
+          "want": {
+            "lt": "Dvirankis kūjis su didele fizine žala",
+            "en": "A two-handed mace with high physical damage"
+          },
+          "note": "",
+          "item": "Two Hand Mace"
+        },
+        {
+          "slot": {
+            "lt": "Squire šarvai",
+            "en": "Squire armour"
+          },
+          "want": {
+            "lt": "Tavo seni šarvai; būtinai batai su Movement Speed",
+            "en": "Your old armour; boots with Movement Speed are a must"
+          },
+          "note": {
+            "lt": "Ruetoo jam deda Leer Cast šalmą: duoda papildomos žalos.",
+            "en": "Ruetoo gives him the Leer Cast helmet for extra damage."
+          },
+          "item": "Helmet:str,Body Armour:str,Boots:str"
+        },
+        {
+          "slot": {
+            "lt": "Du Greentusk",
+            "en": "Two Greentusk"
+          },
+          "want": {
+            "lt": "Tik dėl efekto, skaičiai nesvarbūs",
+            "en": "For the effect only, the numbers do not matter"
+          },
+          "note": "",
+          "item": "One Hand Sword"
+        }
+      ],
+      "notes": {
+        "lt": "Squire visada vienu lygiu žemesnis už tave, todėl jo ginklas irgi turi būti lygiu žemesnis.",
+        "en": "The Squire is always one level below you, so his weapon has to be one level lower as well."
+      }
+    },
+    {
+      "fromLevel": 41,
+      "toLevel": 55,
+      "title": {
+        "lt": "Act 4–5: Eviscerate, kol renki daiktus",
+        "en": "Act 4–5: Eviscerate while you collect the gear"
+      },
+      "skills": [
+        {
+          "gem": "Eviscerate",
+          "supports": [
+            "Momentum",
+            "Close Combat II",
+            "Brutality II",
+            "Heavy Swing"
+          ],
+          "note": {
+            "lt": "1 set. Išleidžia Frenzy Charges pliūpsniu.",
+            "en": "Set 1. Spends your Frenzy Charges in one burst."
+          }
+        },
+        {
+          "gem": "Engage",
+          "supports": [
+            "Rapid Attacks II",
+            "Ancestral Advantage",
+            "Charge Profusion I"
+          ],
+          "note": {
+            "lt": "2 set, du Greentusk. Užpildo charges.",
+            "en": "Set 2, two Greentusk. Fills your charges."
+          }
+        },
+        {
+          "gem": "Freezing Mark",
+          "supports": [
+            "Eternal Mark",
+            "Charged Mark"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Summon Squire",
+          "supports": [],
+          "note": {
+            "lt": "Pradėk rinkti jam Irongrasp ir Crown of Eyes.",
+            "en": "Start collecting Irongrasp and Crown of Eyes for him."
+          }
+        },
+        {
+          "gem": "Boneshatter",
+          "supports": [
+            "Brutality II",
+            "Rage II"
+          ],
+          "note": {
+            "lt": "Squire lizduose.",
+            "en": "In the Squire's sockets."
+          }
+        },
+        {
+          "gem": "War Banner",
+          "supports": [
+            "Prolonged Duration II",
+            "Magnified Area I"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "Herald of Ice",
+          "supports": [
+            "Magnified Area II",
+            "Elemental Armament II"
+          ],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Tavo kardas",
+            "en": "Your sword"
+          },
+          "want": {
+            "lt": "Dvirankis, didžiausia fizinė žala",
+            "en": "Two-handed, highest physical damage"
+          },
+          "note": "",
+          "item": "Two Hand Sword"
+        },
+        {
+          "slot": {
+            "lt": "Du Greentusk",
+            "en": "Two Greentusk"
+          },
+          "want": {
+            "lt": "2 set, tik Engage",
+            "en": "Set 2, only for Engage"
+          },
+          "note": "",
+          "item": "One Hand Sword"
+        },
+        {
+          "slot": {
+            "lt": "Squire šarvai",
+            "en": "Squire armour"
+          },
+          "want": {
+            "lt": "Irongrasp (45) ir Crown of Eyes (45)",
+            "en": "Irongrasp (45) and Crown of Eyes (45)"
+          },
+          "note": {
+            "lt": "Irongrasp verčia Strength į spell žalą, Crown of Eyes ją pritaiko atakoms.",
+            "en": "Irongrasp turns Strength into spell damage, Crown of Eyes applies it to attacks."
+          },
+          "item": "Gloves:str_dex,Helmet:int"
+        },
+        {
+          "slot": {
+            "lt": "Tavo šarvai",
+            "en": "Your armour"
+          },
+          "want": {
+            "lt": "Life, Strength, atsparumai",
+            "en": "Life, Strength, resistances"
+          },
+          "note": "",
+          "item": "Body Armour:str"
+        }
+      ],
+      "notes": {
+        "lt": "Susirask quarterstaff su ugnies, šalčio ir žaibo žala – jo prireiks 56 lygyje.",
+        "en": "Find a quarterstaff with fire, cold and lightning damage. You need it at level 56."
+      }
+    },
+    {
+      "fromLevel": 56,
+      "toLevel": 69,
+      "title": {
+        "lt": "Act 5–6 ir pirmi žemėlapiai: perleidi kovą Squire",
+        "en": "Act 5–6 and first maps: the Squire takes over"
+      },
+      "skills": [
+        {
+          "gem": "Summon Squire",
+          "supports": [],
+          "note": {
+            "lt": "Penki lizdai: Whirling Assault, Tempest Bell ir trys support'ai.",
+            "en": "Five sockets: Whirling Assault, Tempest Bell and three supports."
+          }
+        },
+        {
+          "gem": "Whirling Assault",
+          "supports": [
+            "Rage III",
+            "Elemental Armament II"
+          ],
+          "note": {
+            "lt": "Squire lizduose, su quarterstaff. Puola viską aplink.",
+            "en": "In the Squire's sockets, with a quarterstaff. Hits everything around him."
+          }
+        },
+        {
+          "gem": "Tempest Bell",
+          "supports": [],
+          "note": {
+            "lt": "Squire lizduose. Varpas bosams: kiekvienas smūgis į jį siunčia bangą. Skirtingas skill'as dar prideda 20% žalos.",
+            "en": "In the Squire's sockets. A bell for bosses: every hit on it sends out a wave. A different skill also adds 20% damage."
+          }
+        },
+        {
+          "gem": "Holyflame Link",
+          "supports": [
+            "Rapid Casting II",
+            "Efficiency II"
+          ],
+          "note": {
+            "lt": "Iš The Hallowed Monarch šalmo. Squire gauna ugnies žalos nuo tavo life ir mažiau nukenčia.",
+            "en": "From The Hallowed Monarch helmet. The Squire gains fire damage from your life and takes less damage."
+          }
+        },
+        {
+          "gem": "Engage",
+          "supports": [
+            "Rapid Attacks II",
+            "Cold Exposure",
+            "Potent Exposure"
+          ],
+          "note": {
+            "lt": "Du Greentusk: uždeda Parried, ir Squire muša daug stipriau.",
+            "en": "Two Greentusk: applies Parried, and the Squire hits much harder."
+          }
+        },
+        {
+          "gem": "Freezing Mark",
+          "supports": [
+            "Eternal Mark",
+            "Charged Mark"
+          ],
+          "note": {
+            "lt": "Grąžina tave į pagrindinį weapon set'ą.",
+            "en": "Puts you back in your main weapon set."
+          }
+        },
+        {
+          "gem": "War Banner",
+          "supports": [
+            "Prolonged Duration II",
+            "Expanse"
+          ],
+          "note": {
+            "lt": "25% daugiau atakų žalos tau ir Squire.",
+            "en": "25% more attack damage for you and the Squire."
+          }
+        },
+        {
+          "gem": "Overwhelming Presence",
+          "supports": [],
+          "note": {
+            "lt": "30 Spirit. Priešus lengviau sušaldyti.",
+            "en": "30 Spirit. Makes enemies easier to freeze."
+          },
+          "fromLevel": 58
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Squire ginklas",
+            "en": "Squire weapon"
+          },
+          "want": {
+            "lt": "Quarterstaff su keliomis elementinėmis žalomis",
+            "en": "A quarterstaff with several elemental damage types"
+          },
+          "note": {
+            "lt": "Ruetoo: pigiau – runeforged Duality nuo 65 lygio.",
+            "en": "Ruetoo's cheaper option: a runeforged Duality from level 65."
+          },
+          "item": "Warstaff"
+        },
+        {
+          "slot": {
+            "lt": "Squire šarvai",
+            "en": "Squire armour"
+          },
+          "want": {
+            "lt": "Irongrasp, Crown of Eyes",
+            "en": "Irongrasp, Crown of Eyes"
+          },
+          "note": "",
+          "item": "Gloves:str_dex,Helmet:int"
+        },
+        {
+          "slot": {
+            "lt": "Tavo rankos",
+            "en": "Your hands"
+          },
+          "want": {
+            "lt": "Sceptre su Spirit ir skydas; kitas set'as – du Greentusk",
+            "en": "A sceptre for Spirit and a shield; two Greentusk in the other set"
+          },
+          "note": "",
+          "item": "Sceptre,TowerShield"
+        },
+        {
+          "slot": {
+            "lt": "Tavo šalmas",
+            "en": "Your helmet"
+          },
+          "want": {
+            "lt": "The Hallowed Monarch (54)",
+            "en": "The Hallowed Monarch (54)"
+          },
+          "note": "",
+          "item": "Helmet:str_int"
+        },
+        {
+          "slot": {
+            "lt": "Tavo šarvai, žiedai",
+            "en": "Your armour, rings"
+          },
+          "want": {
+            "lt": "Life, Strength, 75% atsparumai",
+            "en": "Life, Strength, 75% resistances"
+          },
+          "note": "",
+          "item": "Body Armour:str,Ring"
+        }
+      ],
+      "notes": {
+        "lt": "Nepereik, kol neturi Irongrasp, Crown of Eyes ir normalaus quarterstaff. Be jų Eviscerate bus stipresnis.",
+        "en": "Do not switch until you have Irongrasp, Crown of Eyes and a decent quarterstaff. Without them Eviscerate is stronger."
+      }
+    },
+    {
+      "fromLevel": 70,
+      "toLevel": 100,
+      "title": {
+        "lt": "Žemėlapiai: banner'iai ir aura",
+        "en": "Maps: banners and auras"
+      },
+      "skills": [
+        {
+          "gem": "Summon Squire",
+          "supports": [],
+          "note": {
+            "lt": "Penki lizdai: Whirling Assault, Tempest Bell ir trys support'ai.",
+            "en": "Five sockets: Whirling Assault, Tempest Bell and three supports."
+          }
+        },
+        {
+          "gem": "Whirling Assault",
+          "supports": [
+            "Rage III",
+            "Elemental Armament II",
+            "Magnified Area II"
+          ],
+          "note": {
+            "lt": "Squire lizduose. Turint pinigų Ruetoo vieną support'ą keičia į Vorana's Siege.",
+            "en": "In the Squire's sockets. With money to spend, Ruetoo swaps one support for Vorana's Siege."
+          }
+        },
+        {
+          "gem": "Tempest Bell",
+          "supports": [],
+          "note": {
+            "lt": "Squire lizduose.",
+            "en": "In the Squire's sockets."
+          }
+        },
+        {
+          "gem": "Holyflame Link",
+          "supports": [
+            "Efficiency II",
+            "Fire Mastery",
+            "Rapid Casting II"
+          ],
+          "note": {
+            "lt": "Pirmas dalykas kiekviename žemėlapyje.",
+            "en": "The first thing you do in every map."
+          }
+        },
+        {
+          "gem": "Enduring Legacy",
+          "supports": [],
+          "note": {
+            "lt": "Iš The Fallen Formation šarvų: banner'iai veikia nuolat, bet po 60 Spirit už kiekvieną. Pirma War Banner, tada Defiance, tada Dread.",
+            "en": "From The Fallen Formation body armour: banners stay on, at 60 Spirit each. War Banner first, then Defiance, then Dread."
+          }
+        },
+        {
+          "gem": "Engage",
+          "supports": [
+            "Rapid Attacks II",
+            "Potent Exposure",
+            "Lunar Bombardment"
+          ],
+          "note": {
+            "lt": "Tik bosams ir stipriems rare.",
+            "en": "Only for bosses and tough rares."
+          }
+        },
+        {
+          "gem": "Freezing Mark",
+          "supports": [
+            "Eternal Mark",
+            "Charged Mark",
+            "Prolonged Duration II",
+            "Efficiency II"
+          ],
+          "note": ""
+        },
+        {
+          "gem": "War Banner",
+          "supports": [
+            "Prolonged Duration II",
+            "Expanse"
+          ],
+          "note": {
+            "lt": "Kol neturi The Fallen Formation.",
+            "en": "Until you have The Fallen Formation."
+          }
+        },
+        {
+          "gem": "Blasphemy",
+          "supports": [
+            "Magnified Area II"
+          ],
+          "note": {
+            "lt": "Į jo lizdą dėk Elemental Weakness. 60 Spirit, todėl po pirmo banner'io.",
+            "en": "Put Elemental Weakness in its socket. Costs 60 Spirit, so it comes after your first banner."
+          }
+        },
+        {
+          "gem": "Overwhelming Presence",
+          "supports": [],
+          "note": ""
+        }
+      ],
+      "gear": [
+        {
+          "slot": {
+            "lt": "Squire ginklas",
+            "en": "Squire weapon"
+          },
+          "want": {
+            "lt": "Aukštas quarterstaff: elementinė žala, vėliau kritinis smūgis",
+            "en": "A high-level quarterstaff: elemental damage, later critical strikes"
+          },
+          "note": {
+            "lt": "Tai svarbiausias tavo pirkinys.",
+            "en": "This is your most important purchase."
+          },
+          "item": "Warstaff"
+        },
+        {
+          "slot": {
+            "lt": "Squire batai",
+            "en": "Squire boots"
+          },
+          "want": {
+            "lt": "Trampletoe arba Movement Speed",
+            "en": "Trampletoe or Movement Speed"
+          },
+          "note": "",
+          "item": "Boots"
+        },
+        {
+          "slot": {
+            "lt": "Tavo šarvai",
+            "en": "Your body armour"
+          },
+          "want": {
+            "lt": "The Fallen Formation (54): +60 Spirit ir Enduring Legacy",
+            "en": "The Fallen Formation (54): +60 Spirit and Enduring Legacy"
+          },
+          "note": "",
+          "item": "Body Armour:str_dex"
+        },
+        {
+          "slot": {
+            "lt": "Tavo rankos",
+            "en": "Your hands"
+          },
+          "want": {
+            "lt": "Sceptre su Spirit ir auros stiprumu, skydas su block",
+            "en": "A sceptre with Spirit and aura strength, a shield with block"
+          },
+          "note": "",
+          "item": "Sceptre,TowerShield"
+        },
+        {
+          "slot": {
+            "lt": "Amuletas, žiedai",
+            "en": "Amulet, rings"
+          },
+          "want": {
+            "lt": "Strength, life, atsparumai",
+            "en": "Strength, life, resistances"
+          },
+          "note": "",
+          "item": "Amulet,Ring"
+        }
+      ],
+      "notes": {
+        "lt": "Su Inspiring Leader banner'is duoda +25% elementinių atsparumų ir tau, ir Squire – gali atlaisvinti vietos ant daiktų.",
+        "en": "With Inspiring Leader your banner gives +25% elemental resistances to you and the Squire, which frees up room on your gear."
+      }
+    }
+  ],
+  "gameVersion": "1.0.0",
+  "tested": false,
+  "passives": [
+    "59915",
+    "7741",
+    "42500",
+    "59881",
+    "44605",
+    "28556",
+    "9941",
+    "53996",
+    "17686",
+    "43575",
+    "41512",
+    "54417",
+    "49657",
+    "63526",
+    "28370",
+    "14997",
+    "47856",
+    "32561",
+    "51825",
+    "47363",
+    "9164",
+    "25513",
+    "7628",
+    "41646",
+    "48670",
+    "51299",
+    "35265",
+    "62640",
+    "38501",
+    "24880",
+    "27108",
+    "13241",
+    "51921",
+    "36629",
+    "26532",
+    "41657",
+    "45992",
+    "17029",
+    "48635",
+    "21755",
+    "56608",
+    "54282",
+    "52125",
+    "2847",
+    "55802",
+    "58814",
+    "51048",
+    "30910",
+    "59647",
+    "8791",
+    "16489",
+    "10909",
+    "48401",
+    "61312",
+    "21280",
+    "28050",
+    "63888",
+    "35901",
+    "27500",
+    "26432",
+    "20766",
+    "32185",
+    "3665",
+    "52568",
+    "11825",
+    "54984",
+    "34015",
+    "24287",
+    "24786",
+    "12893",
+    "65167",
+    "712",
+    "17702",
+    "20952",
+    "28142",
+    "44684",
+    "5191",
+    "6530",
+    "1448",
+    "34201",
+    "24922",
+    "18923",
+    "8789",
+    "16938",
+    "29930",
+    "47088",
+    "34702",
+    "63246",
+    "33585",
+    "31903",
+    "37258",
+    "28304",
+    "21762",
+    "51561",
+    "62498",
+    "7716",
+    "11786",
+    "29447",
+    "18157",
+    "37612",
+    "13279",
+    "61657",
+    "17750",
+    "658",
+    "1861",
+    "38876",
+    "61490",
+    "10305",
+    "45586",
+    "14761",
+    "28175",
+    "48026",
+    "20842",
+    "4661",
+    "15182",
+    "18801",
+    "11752",
+    "57616",
+    "56388",
+    "60620",
+    "25482"
+  ],
+  "ascendancyPassives": [
+    "15395",
+    "52006",
+    "3731",
+    "36189",
+    "30474",
+    "52121",
+    "19198",
+    "60095"
+  ],
+  "passiveMilestones": [
+    {
+      "points": 5,
+      "id": "44605",
+      "name": "Guts and Glory"
+    },
+    {
+      "points": 11,
+      "id": "41512",
+      "name": "Heavy Weaponry"
+    },
+    {
+      "points": 20,
+      "id": "47363",
+      "name": "Colossal Weapon"
+    },
+    {
+      "points": 22,
+      "id": "25513",
+      "name": "Overwhelm"
+    },
+    {
+      "points": 31,
+      "id": "27108",
+      "name": "Mass Hysteria"
+    },
+    {
+      "points": 38,
+      "id": "17029",
+      "name": "Blade Catcher"
+    },
+    {
+      "points": 50,
+      "id": "8791",
+      "name": "Sturdy Ally"
+    },
+    {
+      "points": 64,
+      "id": "52568",
+      "name": "Bond of the Owl"
+    },
+    {
+      "points": 72,
+      "id": "712",
+      "name": "Bond of the Ape"
+    },
+    {
+      "points": 77,
+      "id": "5191",
+      "name": "Bond of the Wolf"
+    },
+    {
+      "points": 79,
+      "id": "1448",
+      "name": "Bond of the Cat"
+    },
+    {
+      "points": 86,
+      "id": "47088",
+      "name": "Sic 'Em"
+    },
+    {
+      "points": 89,
+      "id": "33585",
+      "name": "Unspoken Bond"
+    },
+    {
+      "points": 99,
+      "id": "18157",
+      "name": "Tempered Defences"
+    },
+    {
+      "points": 105,
+      "id": "1861",
+      "name": "Knight of Tarcus"
+    },
+    {
+      "points": 110,
+      "id": "14761",
+      "name": "Warlord Leader"
+    },
+    {
+      "points": 114,
+      "id": "4661",
+      "name": "Inspiring Leader"
+    },
+    {
+      "points": 119,
+      "id": "56388",
+      "name": "Reinforced Rallying"
+    },
+    {
+      "points": 121,
+      "id": "25482",
+      "name": "Beef"
+    }
+  ]
+}

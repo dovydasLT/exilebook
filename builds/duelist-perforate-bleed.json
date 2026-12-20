@@ -4,7 +4,7 @@
   "class": "Duelist",
   "ascendancy": "Master at Arms",
   "checkedOn": "2026-12-19",
-  "revision": 3,
+  "revision": 4,
   "style": "allround",
   "ratings": {
     "boss": 3,
@@ -14,8 +14,8 @@
     "budget": 5
   },
   "bossNote": {
-    "lt": "Perforate uždeda kraujavimą, jis pamažu tirpdo boso gyvybes, o Rending Dash nukanda likusį gabalą. mgn.gg rašo, kad P4wnyhof taip įveikė pinnacle bosą Kulemak, bet per kiek laiko – šaltinio neradau.",
-    "en": "Perforate makes the boss bleed, the bleed slowly melts its life and Rending Dash bites off another chunk. mgn.gg writes that P4wnyhof beat the pinnacle boss Kulemak this way, but I found no source for how long it took."
+    "lt": "Perforate uždeda kraujavimą, jis pamažu tirpdo boso gyvybes, o Rending Dash nukanda likusį gabalą. P4wnyhof savo puslapyje ir video rodo įveikęs pinnacle bosą Kulemak, bet per kiek laiko – nenurodyta.",
+    "en": "Perforate makes the boss bleed, the bleed slowly melts its life and Rending Dash bites off another chunk. P4wnyhof reports beating the pinnacle boss Kulemak this way on his page and in a video, but gives no kill time."
   },
   "summary": {
     "lt": "Vienas dvirankis kardas. Perforate uždeda kraujavimą, Rending Dash jį „suvalgo\" ir tuo pačiu pagydo. Nuo 14 lygio užtenka dviejų mygtukų, jokio unikalaus daikto nereikia.",
@@ -44,6 +44,10 @@
     }
   ],
   "weakPoints": [
+    {
+      "lt": "P4wnyhof pastebėjo bug'ą: Rending Dash trečiame weapon set'e kartais praranda žalą. Padeda išimti ir vėl įdėti support'ą arba nusiimti ir užsidėti kardą.",
+      "en": "P4wnyhof noticed a bug: Rending Dash sometimes loses damage in weapon set 3. Taking a support out and back in, or taking the sword off and on, fixes it."
+    },
     {
       "lt": "Viskas priklauso nuo kardo fizinės žalos. Pasenęs kardas = silpnas build'as; tikrink prekeivius kas kelis lygius.",
       "en": "Everything depends on the physical damage of your sword. An old sword means a weak build, so check vendors every few levels."
@@ -74,6 +78,14 @@
     }
   ],
   "credits": [
+    {
+      "who": "P4wnyhof",
+      "what": {
+        "lt": "kova su Kulemak",
+        "en": "the Kulemak fight"
+      },
+      "url": "https://www.youtube.com/watch?v=jxYL2MaJeAY"
+    },
     {
       "who": "P4wnyhof",
       "what": {

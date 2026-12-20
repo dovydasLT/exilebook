@@ -4,7 +4,7 @@
   "class": "Duelist",
   "ascendancy": "Master at Arms",
   "checkedOn": "2026-12-20",
-  "revision": 1,
+  "revision": 2,
   "style": "boss",
   "ratings": {
     "boss": 5,
@@ -14,8 +14,8 @@
     "budget": 3
   },
   "bossNote": {
-    "lt": "Engage užpildo Frenzy Charges, Eviscerate visas išleidžia vienu pliūpsniu. cArn_ įraše trijų bosų gyvybių juostos ištuštėja maždaug per 2–4 sekundes, bet jis žaidžia su dviem Greatsword ir Giant's Blood. Pinnacle boso nužudymo laiko šitam build'ui neradau.",
-    "en": "Engage fills your Frenzy Charges and Eviscerate spends them all in one burst. In cArn_'s video three boss life bars empty in roughly 2–4 seconds each, but he plays with two Greatswords and Giant's Blood. I found no pinnacle boss kill time for this build."
+    "lt": "Engage užpildo Frenzy Charges, Eviscerate visas išleidžia vienu pliūpsniu. cArn_ įraše trijų bosų gyvybių juostos ištuštėja maždaug per 2–4 sekundes, bet jis žaidžia su dviem Greatsword ir Giant's Blood. Vienas korėjietis kūrėjas video pavadinime rašo apie Arbiter of Divinity per 30 sekundžių, bet kokie jo daiktai – nežinau.",
+    "en": "Engage fills your Frenzy Charges and Eviscerate spends them all in one burst. In cArn_'s video three boss life bars empty in roughly 2–4 seconds each, but he plays with two Greatswords and Giant's Blood. A Korean creator's video title claims Arbiter of Divinity in 30 seconds, but I could not check the gear."
   },
   "summary": {
     "lt": "Pliūpsnio build'as bosams: Engage užpildo Frenzy Charges, Eviscerate jas visas iššauna į taikinį. Pagrindinis skill'as ateina tik 41 lygyje, iki tol muši su Charged Slash ir Perforate.",
@@ -49,8 +49,8 @@
       "en": "No Frenzy Charges, no Eviscerate. You gain no charges while it runs, so do not waste it on one weak enemy."
     },
     {
-      "lt": "Reikia dviejų Greentusk (unikalus vienarankis kardas, nuo 10 lygio). Be jų teks pačiam atmušti smūgį su Parry ir tik tada spausti Engage.",
-      "en": "You need two Greentusk (a unique one-handed sword, level 10). Without them you have to Parry a hit yourself before every Engage."
+      "lt": "Reikia bent vieno Greentusk antroje rankoje (unikalus vienarankis kardas, nuo 10 lygio); antras tik patogiau. Be jo teks pačiam atmušti smūgį su Parry ir tik tada spausti Engage.",
+      "en": "You need at least one Greentusk in the off hand (a unique one-handed sword, level 10); a second one is only more convenient. Without it you have to Parry a hit yourself before every Engage."
     },
     {
       "lt": "Eviscerate suryja daug manos. Mana leech ant pirštinių čia būtinas.",
@@ -74,6 +74,22 @@
     }
   ],
   "credits": [
+    {
+      "who": "FGKorbyn21",
+      "what": {
+        "lt": "kiek Greentusk iš tikro reikia, Whispers of the Damned vietoj Infernal Cry",
+        "en": "how many Greentusk you really need, Whispers of the Damned instead of Infernal Cry"
+      },
+      "url": "https://mobalytics.gg/poe-2/builds/fgkorbyn21-eviscerate-duelist"
+    },
+    {
+      "who": "YouTube, NmOYmonI5w0",
+      "what": {
+        "lt": "teiginys apie Arbiter of Divinity per 30 s",
+        "en": "the claim of Arbiter of Divinity in 30 s"
+      },
+      "url": "https://www.youtube.com/watch?v=NmOYmonI5w0"
+    },
     {
       "who": "cArn_",
       "what": {
@@ -314,8 +330,8 @@
         }
       ],
       "notes": {
-        "lt": "Jei iškrenta Greentusk, nemesk: nuo 10 lygio jį gali užsidėti, o prireiks dviejų.",
-        "en": "If Greentusk drops, keep it: you can wear it from level 10 and you need two."
+        "lt": "Jei iškrenta Greentusk, nemesk: nuo 10 lygio jį gali užsidėti, ir be jo Engage nesuksi.",
+        "en": "If Greentusk drops, keep it: you can wear it from level 10, and Engage depends on it."
       }
     },
     {
@@ -822,15 +838,15 @@
           }
         },
         {
-          "gem": "Infernal Cry",
+          "gem": "Whispers of the Damned",
           "supports": [
             "Raging Cry",
             "Echoing Cry",
             "Tireless"
           ],
           "note": {
-            "lt": "Šalia boso, prieš pat Eviscerate. Su Echoing Cry pirma reikia truputį nubėgti.",
-            "en": "Next to the boss, right before Eviscerate. With Echoing Cry you have to travel a bit first."
+            "lt": "Šalia boso, prieš pat Eviscerate: +49% žalos kaip Chaos, o cooldown 6 s (Infernal Cry – 8 s). Su Echoing Cry pirma reikia truputį nubėgti.",
+            "en": "Next to the boss, right before Eviscerate: 49% of damage as extra Chaos on a 6 s cooldown (Infernal Cry has 8 s). With Echoing Cry you have to travel a bit first."
           }
         },
         {

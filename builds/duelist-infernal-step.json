@@ -4,10 +4,10 @@
   "class": "Duelist",
   "ascendancy": "Master at Arms",
   "checkedOn": "2026-12-20",
-  "revision": 1,
+  "revision": 2,
   "style": "clear",
   "ratings": {
-    "boss": 4,
+    "boss": 3,
     "clear": 5,
     "safety": 4,
     "ease": 4,
@@ -45,6 +45,10 @@
   ],
   "weakPoints": [
     {
+      "lt": "Keli žaidėjai po Medieval Marty gidu rašo, kad prieš T15 bosus žalos ima trūkti. Video rezultatas – su jo daiktais, ne su pigiausiais.",
+      "en": "Several players commenting on Medieval Marty's guide say damage falls short on T15 bosses. The video shows his gear, not the cheapest one."
+    },
+    {
       "lt": "Be Oro's Sacrifice šito build'o nėra. Jei kardo dar neįperki, lik su Charged Slash: Drelvak su juo jau žaidė 10 tier žemėlapius.",
       "en": "There is no build without Oro's Sacrifice. If you cannot afford it yet, stay on Charged Slash: Drelvak was already playing tier 10 maps with it."
     },
@@ -57,8 +61,8 @@
       "en": "You cannot hold a second sword with Oro's Sacrifice, it turns Infernal Step off. A shield works in the off hand, but only with Giant's Blood."
     },
     {
-      "lt": "Kardas neturi fizinės žalos, todėl leech veikia tik su Vaal Artefacts. Iki trečio ascendancy saugok gyvybes flask'u.",
-      "en": "The sword has no physical damage, so leech only works with Vaal Artefacts. Until your third ascendancy, rely on your life flask."
+      "lt": "Kardas neturi fizinės žalos, todėl leech veikia su Vaal Artefacts; vienas žaidėjas mini ir šalmą Corona of the Red Sun. Iki trečio ascendancy saugok gyvybes flask'u.",
+      "en": "The sword has no physical damage, so leech needs Vaal Artefacts; one player also names the helmet Corona of the Red Sun. Until your third ascendancy, rely on your life flask."
     },
     {
       "lt": "Pirmas smūgis lėtas. Chill ar kitas sulėtinimas labai jaučiasi.",

@@ -24,12 +24,12 @@ export default {
   class: 'Duelist',
   ascendancy: 'Master at Arms',
   checkedOn: '2026-12-19',
-  revision: 3,
+  revision: 4,
   style: 'allround',
   ratings: { boss: 3, clear: 3, safety: 4, ease: 4, budget: 5 },
   bossNote: T(
-    'Perforate uždeda kraujavimą, jis pamažu tirpdo boso gyvybes, o Rending Dash nukanda likusį gabalą. mgn.gg rašo, kad P4wnyhof taip įveikė pinnacle bosą Kulemak, bet per kiek laiko – šaltinio neradau.',
-    'Perforate makes the boss bleed, the bleed slowly melts its life and Rending Dash bites off another chunk. mgn.gg writes that P4wnyhof beat the pinnacle boss Kulemak this way, but I found no source for how long it took.',
+    'Perforate uždeda kraujavimą, jis pamažu tirpdo boso gyvybes, o Rending Dash nukanda likusį gabalą. P4wnyhof savo puslapyje ir video rodo įveikęs pinnacle bosą Kulemak, bet per kiek laiko – nenurodyta.',
+    'Perforate makes the boss bleed, the bleed slowly melts its life and Rending Dash bites off another chunk. P4wnyhof reports beating the pinnacle boss Kulemak this way on his page and in a video, but gives no kill time.',
   ),
   summary:
     T('Vienas dvirankis kardas. Perforate uždeda kraujavimą, Rending Dash jį „suvalgo" ir tuo pačiu pagydo. Nuo 14 lygio užtenka dviejų mygtukų, jokio unikalaus daikto nereikia.', 'One two-handed sword. Perforate makes enemies bleed, Rending Dash "eats" the bleed and heals you. From level 14 two buttons are enough, and you need no unique item.'),
@@ -41,6 +41,7 @@ export default {
     T('Rending Dash ant boso spausk tik tada, kai jo gyvybių juostoje matosi tamsesnė dalis (Blood Loss).', 'Use Rending Dash on a boss only when you see a darker part on its life bar (Blood Loss).'),
   ],
   weakPoints: [
+    T('P4wnyhof pastebėjo bug\'ą: Rending Dash trečiame weapon set\'e kartais praranda žalą. Padeda išimti ir vėl įdėti support\'ą arba nusiimti ir užsidėti kardą.', 'P4wnyhof noticed a bug: Rending Dash sometimes loses damage in weapon set 3. Taking a support out and back in, or taking the sword off and on, fixes it.'),
     T('Viskas priklauso nuo kardo fizinės žalos. Pasenęs kardas = silpnas build\'as; tikrink prekeivius kas kelis lygius.', 'Everything depends on the physical damage of your sword. An old sword means a weak build, so check vendors every few levels.'),
     T('Mana: Perforate su 4–5 support\'ais brangus. Reikia vieno daikto su „Physical Attack Damage Leeched as Mana".', 'Mana: Perforate with 4–5 supports is expensive. You need one item with "Physical Attack Damage Leeched as Mana".'),
     T('Elementinė žala: armour nuo jos pats negina. Laiku paimk Tempered Defences ir prieš žemėlapius pakelk atsparumus iki 75%.', 'Elemental damage: armour alone does not protect you from it. Take Tempered Defences on time and get resistances to 75% before maps.'),
@@ -50,6 +51,7 @@ export default {
     T('Giant\'s Blood neimk su vienu kardu: jis trigubina ginklo reikalavimus.', 'Do not take Giant\'s Blood with a single sword: it triples the weapon requirements.'),
   ],
   credits: [
+    { who: 'P4wnyhof', what: T('kova su Kulemak', 'the Kulemak fight'), url: 'https://www.youtube.com/watch?v=jxYL2MaJeAY' },
     { who: 'P4wnyhof', what: T('Explosive Bleed Master at Arms idėja: Perforate + Rending Dash, Pit Fighter pirmas', 'the Explosive Bleed Master at Arms idea: Perforate + Rending Dash, Pit Fighter first'), url: 'https://mobalytics.gg/poe-2/profile/p4wnyhof/builds/1-0-explosive-bleed-master-at-arms-duelist' },
     { who: 'expcarry', what: T('lygių ribos ir dažnos klaidos', 'level breakpoints and common mistakes'), url: 'https://expcarry.com/poe-2-perforate-bleed-duelist-build' },
     { who: 'outputlag', what: T('Parry šaltiniai ir žinomos bėdos', 'where Parry comes from and known problems'), url: 'https://outputlag.com/guides/path-of-exile-2-duelist-leveling-guide-1-0/' },

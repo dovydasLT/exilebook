@@ -25,12 +25,12 @@ export default {
   class: 'Duelist',
   ascendancy: 'Master at Arms',
   checkedOn: '2026-12-20',
-  revision: 1,
+  revision: 2,
   style: 'boss',
   ratings: { boss: 5, clear: 4, safety: 3, ease: 2, budget: 3 },
   bossNote: T(
-    'Engage užpildo Frenzy Charges, Eviscerate visas išleidžia vienu pliūpsniu. cArn_ įraše trijų bosų gyvybių juostos ištuštėja maždaug per 2–4 sekundes, bet jis žaidžia su dviem Greatsword ir Giant\'s Blood. Pinnacle boso nužudymo laiko šitam build\'ui neradau.',
-    'Engage fills your Frenzy Charges and Eviscerate spends them all in one burst. In cArn_\'s video three boss life bars empty in roughly 2–4 seconds each, but he plays with two Greatswords and Giant\'s Blood. I found no pinnacle boss kill time for this build.',
+    'Engage užpildo Frenzy Charges, Eviscerate visas išleidžia vienu pliūpsniu. cArn_ įraše trijų bosų gyvybių juostos ištuštėja maždaug per 2–4 sekundes, bet jis žaidžia su dviem Greatsword ir Giant\'s Blood. Vienas korėjietis kūrėjas video pavadinime rašo apie Arbiter of Divinity per 30 sekundžių, bet kokie jo daiktai – nežinau.',
+    'Engage fills your Frenzy Charges and Eviscerate spends them all in one burst. In cArn_\'s video three boss life bars empty in roughly 2–4 seconds each, but he plays with two Greatswords and Giant\'s Blood. A Korean creator\'s video title claims Arbiter of Divinity in 30 seconds, but I could not check the gear.',
   ),
   summary: T(
     'Pliūpsnio build\'as bosams: Engage užpildo Frenzy Charges, Eviscerate jas visas iššauna į taikinį. Pagrindinis skill\'as ateina tik 41 lygyje, iki tol muši su Charged Slash ir Perforate.',
@@ -45,7 +45,7 @@ export default {
   ],
   weakPoints: [
     T('Be Frenzy Charges Eviscerate neveikia. Kol jis suka smūgius, naujų charges negauni – nešvaistyk vienam silpnam priešui.', 'No Frenzy Charges, no Eviscerate. You gain no charges while it runs, so do not waste it on one weak enemy.'),
-    T('Reikia dviejų Greentusk (unikalus vienarankis kardas, nuo 10 lygio). Be jų teks pačiam atmušti smūgį su Parry ir tik tada spausti Engage.', 'You need two Greentusk (a unique one-handed sword, level 10). Without them you have to Parry a hit yourself before every Engage.'),
+    T('Reikia bent vieno Greentusk antroje rankoje (unikalus vienarankis kardas, nuo 10 lygio); antras tik patogiau. Be jo teks pačiam atmušti smūgį su Parry ir tik tada spausti Engage.', 'You need at least one Greentusk in the off hand (a unique one-handed sword, level 10); a second one is only more convenient. Without it you have to Parry a hit yourself before every Engage.'),
     T('Eviscerate suryja daug manos. Mana leech ant pirštinių čia būtinas.', 'Eviscerate costs a lot of mana. Mana leech on your gloves is a must.'),
     T('Šuoliai įneša tave į patį būrį ir į pavojingas balas ant žemės.', 'The jumps carry you into the middle of the pack and into dangerous ground effects.'),
     T('Iki 41 lygio tai dar ne tas build\'as: kampanijos pirma pusė paprasta, ne greita.', 'Before level 41 this is not the real build yet: the first half of the campaign is ordinary, not fast.'),
@@ -53,6 +53,8 @@ export default {
     T('CyclonDefinitiv spėja, kad GGG gali pakeisti Greentusk. Pataisose iki 1.0.0c Hotfix 5 jis neminimas.', 'CyclonDefinitiv expects GGG may change Greentusk. Hotfixes up to 1.0.0c Hotfix 5 do not mention it.'),
   ],
   credits: [
+    { who: 'FGKorbyn21', what: T('kiek Greentusk iš tikro reikia, Whispers of the Damned vietoj Infernal Cry', 'how many Greentusk you really need, Whispers of the Damned instead of Infernal Cry'), url: 'https://mobalytics.gg/poe-2/builds/fgkorbyn21-eviscerate-duelist' },
+    { who: 'YouTube, NmOYmonI5w0', what: T('teiginys apie Arbiter of Divinity per 30 s', 'the claim of Arbiter of Divinity in 30 s'), url: 'https://www.youtube.com/watch?v=NmOYmonI5w0' },
     { who: 'cArn_', what: T('Eviscerate bosams: gem\'ai, rotacija, įrašas su bosų kovomis', 'Eviscerate for bosses: gems, rotation, footage of boss fights'), url: 'https://www.youtube.com/watch?v=9Uge4VCA2QY' },
     { who: 'Chrix (RaidDex)', what: T('kelias nuo 1 iki 100 lygio, pasyvų eilė, Greentusk paaiškinimas', 'the route from level 1 to 100, order of passives, how Greentusk works'), url: 'https://raiddex.com/en/path-of-exile-2/builds/eviscerate-master-at-arms' },
     { who: 'CyclonDefinitiv (KamiLabs)', what: T('Rending Dash gydymas prieš bosus, ascendancy', 'Rending Dash healing on bosses, ascendancy'), url: 'https://kami-labs.fr/en/path-of-exile-2/builds-path-of-exile-2/build-duelliste-eviscerate-master-at-arms-saison-1-0/' },
@@ -119,7 +121,7 @@ export default {
         G(T('Šarvai', 'Body armour'), T('Life ir atsparumai', 'Life and resistances')),
         G(T('Batai', 'Boots'), T('Movement Speed', 'Movement Speed')),
       ],
-      notes: T('Jei iškrenta Greentusk, nemesk: nuo 10 lygio jį gali užsidėti, o prireiks dviejų.', 'If Greentusk drops, keep it: you can wear it from level 10 and you need two.'),
+      notes: T('Jei iškrenta Greentusk, nemesk: nuo 10 lygio jį gali užsidėti, ir be jo Engage nesuksi.', 'If Greentusk drops, keep it: you can wear it from level 10, and Engage depends on it.'),
     },
     {
       fromLevel: 14, toLevel: 30, title: T('Act 2: Perforate bosams, pirmi Engage', 'Act 2: Perforate for bosses, first Engage'),
@@ -187,7 +189,7 @@ export default {
         S('Eviscerate', ['Heightened Charges', 'Close Combat II', 'Vampirism', 'Momentum', 'Rageforged II'], T('Su mažiau lizdų išmesk Rageforged II. Vampirism gydo ir tada, kai prie boso nėra ko žudyti.', 'With fewer sockets drop Rageforged II. Vampirism heals you even when there is nothing else to kill around the boss.')),
         S('Engage', ['Rapid Attacks II', 'Rage III', 'Ancestral Advantage', 'Mana Leech'], T('16 lygio gem\'ui Charge Profusion nebereikia.', 'At gem level 16 you no longer need Charge Profusion.')),
         S('Sandblast', ['Eroding Sands', 'Prolonged Duration II', 'Rage III'], T('Prieš bosą, jei Glory pilna: laužo armour, kol muši.', 'Before a boss if Glory is full: breaks armour while you hit.')),
-        S('Infernal Cry', ['Raging Cry', 'Echoing Cry', 'Tireless'], T('Šalia boso, prieš pat Eviscerate. Su Echoing Cry pirma reikia truputį nubėgti.', 'Next to the boss, right before Eviscerate. With Echoing Cry you have to travel a bit first.')),
+        S('Whispers of the Damned', ['Raging Cry', 'Echoing Cry', 'Tireless'], T('Šalia boso, prieš pat Eviscerate: +49% žalos kaip Chaos, o cooldown 6 s (Infernal Cry – 8 s). Su Echoing Cry pirma reikia truputį nubėgti.', 'Next to the boss, right before Eviscerate: 49% of damage as extra Chaos on a 6 s cooldown (Infernal Cry has 8 s). With Echoing Cry you have to travel a bit first.')),
         S('Rending Dash', ['Brutality II', 'Cooldown Recovery II'], T('Gydymas, kai bosas turi daug Blood Loss.', 'Healing when the boss has a lot of Blood Loss.')),
         S('War Banner', ['Prolonged Duration II', 'Magnified Area II'], ''),
         S('Herald of Blood', ['Magnified Area II', 'Brutality II'], ''),
