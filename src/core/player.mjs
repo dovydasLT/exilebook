@@ -24,12 +24,14 @@ export function applyEvent(player, event) {
  */
 export const replay = (events) => events.reduce(applyEvent, emptyPlayer());
 
-/** The build this character should use: its own choice if still valid, else the first of its class. */
+/** The build this character should use: its own choice if still valid, else the easiest of its class. */
 export function pickBuildId(character, builds) {
   if (!character) return null;
   const sameClass = builds.filter((b) => b.class === character.cls);
   if (sameClass.some((b) => b.id === character.buildId)) return character.buildId;
-  return sameClass[0]?.id ?? null;
+  // Nobody has chosen yet: start with the one that is simplest and cheapest to play.
+  const easy = (b) => (b.ratings?.ease ?? 0) + (b.ratings?.budget ?? 0);
+  return [...sameClass].sort((a, b) => easy(b) - easy(a))[0]?.id ?? null;
 }
 
 /** Mark a campaign reward done / not done for a character. */

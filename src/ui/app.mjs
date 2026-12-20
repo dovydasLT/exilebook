@@ -126,7 +126,7 @@ function App() {
             <p style=${{ marginTop: '14px' }}><button class="btn btn-danger" onClick=${actions.remove}>${t('Ištrinti build\'ą')}</button></p></div>`}
         ${page === 'build' && !build && html`
           <div class="blank"><h1>${t('Build\'ų dar nėra')}</h1>
-            <p class="muted">${t('Kairėje pasirink klasę ir spausk „Naujas build\'as" arba įklijuok draugo atsiųstą kodą.')}</p></div>`}
+            <p class="muted">${t('Kairėje pasirink klasę ir spausk „Naujas … build\'as" arba įklijuok draugo atsiųstą kodą.')}</p></div>`}
       </main>
       <${HoverLayer} data=${data} level=${character?.level ?? 1} />
       ${toast && html`<div class=${cx('toast', toast.bad && 'is-bad')} role="status">${toast.text}</div>`}
@@ -135,12 +135,14 @@ function App() {
 
 function Rail({ data, state, builds, errors, problemsOf, character, characterBuildId, selected, draft, onOpen, onNew, onImport, page, setPage }) {
   const classes = data.tree.classes.map((c) => c.name);
-  const [newClass, setNewClass] = useState(character?.cls && classes.includes(character.cls) ? character.cls : classes[0]);
+  const opened = builds.find((b) => b.id === selected)?.class ?? character?.cls;
+  const [picked, setPicked] = useState(null); // class chosen by hand; otherwise the one of the open build
+  useEffect(() => setPicked(null), [opened]);
+  const cls = picked ?? (classes.includes(opened) ? opened : classes[0]);
   const [adding, setAdding] = useState(false);
   const names = Object.keys(state.characters);
   const zone = state.player.areaName ?? data.areas[state.player.areaCode]?.name ?? null;
   const fits = character ? builds.filter((b) => b.class === character.cls) : [];
-  const groups = [...new Set(builds.map((b) => b.class))].sort();
   const shownDraft = draft && !builds.some((b) => b.id === draft.id) ? draft : null;
   const ascIdOf = (b) => data.tree.classes.find((c) => c.name === b.class)?.ascendancies.find((a) => a.name === b.ascendancy)?.id ?? null;
   const followed = character ? fitToCharacter(builds.find((b) => b.id === characterBuildId), character, data.tree) ?? null : null;
@@ -200,17 +202,21 @@ function Rail({ data, state, builds, errors, problemsOf, character, characterBui
         </div>
 
         <h2>${t('Build\'ai')}</h2>
-        ${groups.map((g) => html`
-          <div key=${g}>
-            ${builds.filter((b) => b.class === g).map((b) => html`
-              <button key=${b.id} class=${cx('bitem', selected === b.id && 'is-on')} onClick=${() => onOpen(b.id)}>
-                <${ClassArt} art=${data.art} cls=${b.class} ascId=${ascIdOf(b)} size=${38} />
-                <div class="bitem-text">
-                  <div class="bitem-name">${b.name}</div>
-                  <div class="bitem-meta">${[b.class, b.id === characterBuildId && t('seka {0}', character.name), (problemsOf.get(b.id)?.length ?? 0) > 0 && t('yra bėdų')].filter(Boolean).join(', ')}</div>
-                </div>
-              </button>`)}
-          </div>`)}
+        <div class="classes" role="group" aria-label=${t('Klasė')}>
+          ${classes.map((c) => html`
+            <button key=${c} class=${cx(c === cls && 'is-on')} title=${c} aria-label=${c} aria-pressed=${c === cls} onClick=${() => setPicked(c)}>
+              <${ClassArt} art=${data.art} cls=${c} size=${36} /></button>`)}
+        </div>
+        <p class="classes-name">${cls}</p>
+        ${builds.filter((b) => b.class === cls).sort((x, y) => (y.ratings?.boss ?? 0) - (x.ratings?.boss ?? 0)).map((b) => html`
+          <button key=${b.id} class=${cx('bitem', selected === b.id && 'is-on')} onClick=${() => onOpen(b.id)}>
+            <${ClassArt} art=${data.art} cls=${b.class} ascId=${ascIdOf(b)} size=${38} />
+            <div class="bitem-text">
+              <div class="bitem-name">${b.name}</div>
+              <div class="bitem-meta">${[b.ascendancy || b.class, b.id === characterBuildId && t('seka {0}', character.name), (problemsOf.get(b.id)?.length ?? 0) > 0 && t('yra bėdų')].filter(Boolean).join(', ')}</div>
+            </div>
+          </button>`)}
+        ${!builds.some((b) => b.class === cls) && html`<p class="muted classes-name">${t('{0} build\'o nėra', cls)}</p>`}
         ${shownDraft && html`
           <button class="bitem is-on">
             <${ClassArt} art=${data.art} cls=${shownDraft.class} ascId=${ascIdOf(shownDraft)} size=${38} />
@@ -219,10 +225,7 @@ function Rail({ data, state, builds, errors, problemsOf, character, characterBui
         ${errors.map((e) => html`<div class="sync is-bad" key=${e.file}><span class="dot" />${t('Failo {0} perskaityti nepavyko', e.file)}</div>`)}
 
         <div class="rail-actions">
-          <select style=${{ flex: 1, minWidth: '110px' }} value=${newClass} onChange=${(e) => setNewClass(e.target.value)} aria-label=${t('Naujo build\'o klasė')}>
-            ${classes.map((c) => html`<option value=${c}>${c}</option>`)}
-          </select>
-          <button class="btn" onClick=${() => onNew(newClass)}>${t('Naujas build\'as')}</button>
+          <button class="btn" onClick=${() => onNew(cls)}>${t('Naujas {0} build\'as', cls)}</button>
           <button class="btn btn-quiet" style=${{ flex: '1 0 100%' }} onClick=${onImport}>${t('Įklijuoti build\'o kodą')}</button>
         </div>
       </div>

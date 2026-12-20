@@ -429,3 +429,17 @@ input[type="checkbox"]:disabled { opacity: 0.4; cursor: default; }
 .lang button.is-on { background: var(--lift); color: var(--vellum); font-weight: 600; }
 .skill-pic, .gear-pic { cursor: help; border-radius: 10px; display: inline-block; }
 .credit a { color: var(--ash); cursor: pointer; text-decoration: underline; text-underline-offset: 2px; word-break: break-all; }
+
+/* ── class picker, support numbers, bug warnings ────── */
+.classes { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; }
+.classes button { justify-self: center; }
+.classes button { display: grid; place-items: center; padding: 3px; background: none; border: 0; border-radius: 50%; cursor: pointer; opacity: 0.55; }
+.classes button:hover { opacity: 1; }
+.classes button.is-on { opacity: 1; box-shadow: 0 0 0 2px var(--gilt); }
+.classes-name { padding: 10px 8px 4px; font-weight: 600; }
+.power { margin-top: 6px; font-size: 13px; color: #a9c4ee; }
+.bug { margin-top: 4px; padding: 10px 12px; border-radius: var(--r-m); background: var(--rust-deep); font-size: 13.5px; max-width: 66ch; }
+.bug b { font-weight: 600; color: #f0b3a5; }
+.picker-note { padding: 8px 16px; font-size: 13px; color: var(--ash); border-bottom: 1px solid var(--hair-soft); }
+.pick .lvl { display: grid; justify-items: end; }
+.gain-up { color: var(--verd); } .gain-down { color: var(--rust); }

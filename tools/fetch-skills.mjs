@@ -73,7 +73,7 @@ export function skillInfo(ids, skills) {
 
   if (main.is_support) {
     const g = main.support_gem ?? {};
-    info.sup = { allow: g.allowed_types ?? [], deny: g.excluded_types ?? [], mods: supportMods(main.stat_sets?.[0]?.static?.stats) };
+    info.sup = { allow: g.allowed_types ?? [], deny: g.excluded_types ?? [], mods: supportMods(main.stat_sets?.[0]?.static?.stats, tidy(Object.values(main.stat_sets?.[0]?.static?.stat_text ?? {}).join('; '))) };
   } else {
     info.parts = parts.map((p) => p.active_skill?.types ?? []).filter((t) => t.length);
     if (st.attack_speed_multiplier) info.speed = 100 + st.attack_speed_multiplier;
@@ -106,6 +106,7 @@ export function skillInfo(ids, skills) {
 
 // Damage numbers of supports, by the game's stat ids. `when` marks bonuses that need a condition in the fight.
 const MOD_RULES = [
+  ...['Fire', 'Cold', 'Lightning', 'Physical', 'Chaos'].map((k) => [new RegExp(`base_${k.toLowerCase()}_damage_%_to_gain_as`), 'gain', { need: [k] }]),
   [/damage_%_to_gain_as_\w+$|to_gain_as_\w+_with_attacks|%_damage_to_gain_as/, 'gain'],
   [/(attack|cast|skill)_speed_\+%_final/, 'speed'],
   [/poison_effect_\+%_final/, 'ailment', { only: 'Poison' }],
@@ -118,16 +119,25 @@ const MOD_RULES = [
   [/spell_damage_\+%_final/, 'more', { need: ['Spell'] }],
   [/area_damage_\+%_final/, 'more', { need: ['Area'] }],
   [/projectile_damage_\+%_final/, 'more', { need: ['Projectile'] }],
-  [/(melee|physical)_damage_\+%_final/, 'more', { need: ['Melee'] }],
+  [/fire_and_lightning_damage_\+%_final/, 'more', { any: ['Fire', 'Lightning'] }],
+  [/cold_and_lightning_damage_\+%_final/, 'more', { any: ['Cold', 'Lightning'] }],
+  [/(cold_and_fire|fire_and_cold)_damage_\+%_final/, 'more', { any: ['Cold', 'Fire'] }],
+  [/elemental_damage_\+%_final/, 'more', { any: ['Cold', 'Fire', 'Lightning'] }],
+  [/chaos_damage_\+%_final/, 'more', { need: ['Chaos'] }],
+  [/melee(_physical)?_damage_\+%_final/, 'more', { need: ['Melee'] }],
+  [/physical_damage_\+%_final/, 'more', { need: ['Physical'] }],
+  [/^(attack|cast)_speed_\+%$/, 'speed', { scale: 0.625 }], // "increased": worth less beside the ~60% a tree already gives
   [/minion_damage_\+%_final/, 'more', { need: ['Minion'] }],
   [/detonation_damage|trap_damage/, 'more', {}],
   [/(^|_)damage_\+%_final/, 'more'],
 ];
+// Supports that always ask something of the player, whatever their numbers say.
+const STRINGS = /require \d+ Combo|only be used|become usable after|nearby Minion|have a Cooldown|less and \d+% more|[Cc]onsume|cannot otherwise explode|Perfect Timing/;
 const CONDITION = /_if_|_when|_while|_vs_|per_|from_distance|with_momentum|up_to|perfect_timing|enraged|consum|against|empowered|command/;
 const NOT_DAMAGE = /stun|armour_break|minion_damage_taken|stat_damage|offering|randomise_lower|_max$|_cap$|steel_infusion_elemental|reload|pin_damage|shade|mimic|non_spectral|weapon_set_one/;
 
 /** @returns {{kind: string, v: number, when?: true, need?: string[], only?: string}[]} */
-export function supportMods(stats) {
+export function supportMods(stats, text = '') {
   const out = [];
   for (const { id, value, type } of stats ?? []) {
     if (type === 'implicit' || !value || NOT_DAMAGE.test(id)) continue;
@@ -135,7 +145,7 @@ export function supportMods(stats) {
     if (!rule) continue;
     const { scale = 1, ...extra } = rule[2] ?? {};
     const mod = { kind: rule[1], v: round(value * scale), ...extra };
-    if (CONDITION.test(id)) mod.when = true;
+    if (CONDITION.test(id) || (mod.v > 0 && STRINGS.test(text))) mod.when = true;
     out.push(mod);
   }
   return out;

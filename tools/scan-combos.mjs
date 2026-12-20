@@ -28,13 +28,13 @@ for (const g of gems) {
     if (v > base) { base = v; label = set.label ?? ''; }
   }
   if (!base) continue;
-  const best = bestSupports(s, skills, {});
+  const best = bestSupports(s, skills, { conditional: true });
   const plain = bestSupports(s, skills, { conditional: false });
-  rows[types.has('Attack') ? 'attack' : 'spell'].push({ name: g.name, weapon: g.weapon, attr: g.attr.join('/'), req: g.reqLevel, label, base, rate: Math.round(rate * 100) / 100, plain: base * rate * plain.multiplier, total: base * rate * best.multiplier, x: best.multiplier, sup: best.names });
+  rows[types.has('Attack') ? 'attack' : 'spell'].push({ name: g.name, weapon: g.weapon, attr: g.attr.join('/'), req: g.reqLevel, label, base, rate: Math.round(rate * 100) / 100, plain: base * rate * plain.multiplier, total: base * rate * best.multiplier, x: plain.multiplier, sup: plain.names });
 }
 for (const [kind, list] of Object.entries(rows)) {
   console.log(`\n== ${kind}, gem level ${level} ==`);
-  for (const r of list.sort((a, b) => b.total - a.total).slice(0, shown)) {
-    console.log(`${Math.round(r.total)} (no conditions ${Math.round(r.plain)}) | ${r.name} [${r.label}] ${r.weapon ?? r.attr} lvl${r.req} | ${Math.round(r.base)} × ${r.rate}/s × ${r.x.toFixed(2)} | ${r.sup.join(', ')}`);
+  for (const r of list.sort((a, b) => b.plain - a.plain).slice(0, shown)) {
+    console.log(`${Math.round(r.plain)} (if every condition is met ${Math.round(r.total)}) | ${r.name} [${r.label}] ${r.weapon ?? r.attr} lvl${r.req} | ${Math.round(r.base)} × ${r.rate}/s × ${r.x.toFixed(2)} | ${r.sup.join(', ')}`);
   }
 }

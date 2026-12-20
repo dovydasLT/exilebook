@@ -4,6 +4,7 @@ import { t } from '../../core/i18n.mjs';
 import { fitToCharacter } from '../../core/planner.mjs';
 import { routeState } from '../../core/player.mjs';
 import { hover } from '../hover.mjs';
+import { comboMultiplier } from '../../core/combo.mjs';
 import { VariantsTab } from './variants.mjs';
 import { html, useMemo, useState, cx } from '../lib.mjs';
 import { gemsOfStage } from '../../core/build.mjs';
@@ -123,6 +124,8 @@ function Overview({ build, editing, set, problems }) {
           ? html`<label class="muted">${t('Trumpai, kas tai per build\'as')}</label>
                  <textarea rows="3" value=${build.summary ?? ''} onInput=${(e) => set({ summary: e.target.value })} />`
           : html`<p class="lede">${build.summary || t('Aprašymo dar nėra.')}</p>`}
+
+        ${build.bugNote && !editing && html`<div class="bug"><b>${t('Remiasi bug\'u')}</b><p>${build.bugNote}</p></div>`}
 
         <section class="sec">
           <h2>${t('Kaip žaisti')}</h2>
@@ -287,6 +290,7 @@ function Stages({ build, editing, set, data, character }) {
                     onChange=${(e) => { const v = Number(e.target.value); const { fromLevel, ...rest } = s; setStage({ skills: stage.skills.map((x, n) => (n === k ? (v ? { ...rest, fromLevel: v } : rest) : x)) }); }} />
                 </div>`
               : s.note && html`<p class="skill-note">${s.note}</p>`}
+            <${Power} skill=${data.skills?.[s.gem]} supports=${s.supports.map((n) => data.skills?.[n]).filter(Boolean)} />
             </div>
           </div>`)}
         ${editing && html`<button class="btn" style=${{ marginTop: '12px' }} onClick=${() => setPicker({ kind: 'skill' })}>${t('+ Skill\'as')}</button>`}
@@ -308,10 +312,22 @@ function Stages({ build, editing, set, data, character }) {
       </section>
     </div>
 
-    ${picker && html`<${GemPicker} gems=${data.gems} art=${data.art} kind=${picker.kind}
+    ${picker && html`<${GemPicker} gems=${data.gems} skills=${data.skills} forSkill=${picker.kind === 'support' ? stage.skills[picker.skillIndex].gem : null} art=${data.art} kind=${picker.kind}
       title=${picker.kind === 'skill' ? t('Pridėti skill\'ą') : `Support: ${stage.skills[picker.skillIndex].gem}`}
       taken=${picker.kind === 'skill' ? stage.skills.map((s) => s.gem) : stage.skills[picker.skillIndex].supports}
       onPick=${pickGem} onClose=${() => setPicker(null)} />`}`;
+}
+
+/** What the supports multiply the skill's damage by, from the game's numbers. Silent when they add no damage. */
+function Power({ skill, supports }) {
+  if (!skill?.parts || !supports.length) return null;
+  const x = (opts) => comboMultiplier(skill, supports, opts);
+  const [sure, best] = [x({ conditional: false }), x({})];
+  const ailment = skill.ailments?.length ? x({ ailment: true }) : null;
+  if (Math.abs(best - 1) < 0.02 && (!ailment || Math.abs(ailment - 1) < 0.02)) return null;
+  const n = (v) => `×${v.toFixed(2)}`;
+  return html`<p class="power" title=${t('Tik gem\'ų daugikliai iš žaidimo failų: be daiktų, pasyvų, crit ir penetration.')}>
+    ${t('Support\'ai kartu: {0} žalos', n(sure))}${best > sure + 0.02 ? `, ${t('iki {0} įvykdžius jų sąlygas', n(best))}` : ''}${ailment && Math.abs(ailment - best) > 0.02 && ailment > 1.02 ? `. ${t('{0} žalai: {1}', skill.ailments.join(' / '), n(ailment))}` : ''}</p>`;
 }
 
 /** One line of gear advice with the game's picture of the item, and the base that fits the level. */

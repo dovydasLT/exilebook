@@ -33,6 +33,7 @@ export function VariantsTab({ build, builds, data, tracker, onOpen, onFollow }) 
             <p>${b.summary}</p>
             ${b.ratings && html`<div class="scores">${ratingNames().map(([k, label]) => html`<${Score} label=${label} value=${b.ratings[k]} />`)}</div>`}
             ${b.bossNote && html`<div class="variant-boss"><b>${t('Prieš bosus')}</b><p>${b.bossNote}</p></div>`}
+            ${b.bugNote && html`<div class="bug"><b>${t('Remiasi bug\'u')}</b><p>${b.bugNote}</p></div>`}
             ${fit !== null && html`<p class="variant-fit">${t('Tinka {1} iš {2} taškų, kuriuos {0} jau paėmė.', tracker.name, fit, mainTaken.length)}${fit < mainTaken.length ? ` ${t('Kitus ({0}) tektų grąžinti už auksą.', mainTaken.length - fit)}` : ''}</p>`}
             <div class="variant-acts">
               ${tracker && (mine

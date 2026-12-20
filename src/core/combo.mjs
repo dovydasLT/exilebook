@@ -40,6 +40,7 @@ export function comboMultiplier(skill, supports, { conditional = true, ailment =
     for (const m of s?.sup?.mods ?? []) {
       if (m.when && !conditional) continue;
       if (m.need && !m.need.every((t) => types.has(t))) continue;
+      if (m.any && !m.any.some((t) => types.has(t))) continue;
       if (m.kind === 'more') more *= 1 + m.v / 100;
       else if (m.kind === 'hit') { if (!ailment) more *= 1 + m.v / 100; }
       else if (m.kind === 'ailment') { if (ailment && (!m.only || types.has(m.only) || skill.ailments?.includes(m.only))) more *= 1 + m.v / 100; }

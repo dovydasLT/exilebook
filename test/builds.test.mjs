@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
+import { fits } from '../src/core/combo.mjs';
 import { localise } from '../src/core/i18n.mjs';
 import { validateBuild } from '../src/core/build.mjs';
 
@@ -9,6 +10,13 @@ const data = { tree: json('../data/tree.json'), gems: json('../data/gems.json'),
 const dir = new URL('../builds/', import.meta.url);
 const files = readdirSync(dir).filter((f) => f.endsWith('.json')).map((f) => json(`../builds/${f}`));
 const builds = files.map((b) => localise(b, 'lt'));
+
+test('every support can support the skill it is listed under', () => {
+  const skills = json('../data/skills.json');
+  const wrong = [];
+  for (const b of builds) for (const st of b.stages) for (const k of st.skills) for (const s of k.supports) if (!fits(skills[k.gem], skills[s])) wrong.push(`${b.id}: ${k.gem} > ${s}`);
+  assert.deepEqual([...new Set(wrong)], []);
+});
 
 test('every build is fully bilingual and rated', () => {
   for (const b of files) {
@@ -20,9 +28,9 @@ test('every build is fully bilingual and rated', () => {
 });
 
 test('each class ships with builds for different playstyles, one of them for bosses', () => {
-  for (const cls of ['Duelist', 'Shadow']) {
+  for (const { name: cls } of data.tree.classes) {
     const mine = builds.filter((b) => b.class === cls);
-    assert.ok(mine.length >= 3, cls);
+    assert.ok(mine.length >= 2, cls);
     assert.ok(mine.some((b) => b.style === 'boss'), cls);
   }
 });

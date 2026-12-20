@@ -45,7 +45,7 @@ export const EN = {
   'Šio build\'o klasės „{0}" žaidimo duomenyse nėra, todėl jo parodyti negaliu.': 'This build\'s class, "{0}", is not in the game data, so it cannot be shown.',
   'Ištrinti build\'ą': 'Delete build',
   'Build\'ų dar nėra': 'No builds yet',
-  'Kairėje pasirink klasę ir spausk „Naujas build\'as" arba įklijuok draugo atsiųstą kodą.': 'Pick a class on the left and press New build, or paste a code from a friend.',
+  'Kairėje pasirink klasę ir spausk „Naujas … build\'as" arba įklijuok draugo atsiųstą kodą.': 'Pick a class on the left and press New build, or paste a code from a friend.',
   'Path of Exile 2 build\'ai, žaidimo versija {0}': 'Path of Exile 2 builds, game version {0}',
   'Veikėjas': 'Character',
   'lygis': 'level',
@@ -64,8 +64,6 @@ export const EN = {
   'seka {0}': 'followed by {0}',
   'yra bėdų': 'has problems',
   'dar neišsaugotas': 'not saved yet',
-  'Naujo build\'o klasė': 'Class of the new build',
-  'Naujas build\'as': 'New build',
   'Įklijuoti build\'o kodą': 'Paste build code',
   'Slėpti overlay': 'Hide overlay',
   'Rodyti overlay': 'Show overlay',
@@ -233,6 +231,15 @@ export const EN = {
   'Pastaba': 'Note',
   'Dabar': 'Now',
   'Kita': 'Next',
+
+  // numbers of support gems, bug warnings
+  'Support\'ai kartu: {0} žalos': 'Supports together: {0} damage',
+  'iki {0} įvykdžius jų sąlygas': 'up to {0} when their conditions are met',
+  '{0} žalai: {1}': '{0} damage: {1}',
+  'Tik gem\'ų daugikliai iš žaidimo failų: be daiktų, pasyvų, crit ir penetration.': 'Only gem multipliers from the game files: no gear, passives, crit or penetration.',
+  'Rodomi tik {0} tinkantys. Procentai – kiek žalos pridėtų prie jau įdėtų support\'ų.': 'Only supports that fit {0}. Percentages are the damage added on top of the supports already there.',
+  'iki {0} su sąlyga': 'up to {0}, conditional',
+  'Remiasi bug\'u': 'Relies on a bug',
 
   // variants
   'Bosų žudikas': 'Boss killer',
