@@ -38,3 +38,9 @@ test('the best set never holds two tiers of one support, and beats a worse set',
   assert.equal(new Set(family).size, family.length);
   assert.ok(best.multiplier >= x('Perforate', ['Brutality II', 'Heft'], { conditional: false }));
 });
+
+test('minion skills take supports for what their minions do; a support is found even when a skill shares its name', () => {
+  assert.equal(fits(skills['Ravenous Swarm'], skills['Brutality II']), true);
+  assert.equal(fits(skills['Ravenous Swarm'], skills['Considered Casting']), false);
+  assert.equal(fits(skills.Fireball, skills.Unleash), true);
+});

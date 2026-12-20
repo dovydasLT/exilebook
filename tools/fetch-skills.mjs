@@ -76,6 +76,8 @@ export function skillInfo(ids, skills) {
     info.sup = { allow: g.allowed_types ?? [], deny: g.excluded_types ?? [], mods: supportMods(main.stat_sets?.[0]?.static?.stats, tidy(Object.values(main.stat_sets?.[0]?.static?.stat_text ?? {}).join('; '))) };
   } else {
     info.parts = parts.map((p) => p.active_skill?.types ?? []).filter((t) => t.length);
+    const minion = [...new Set(parts.flatMap((p) => p.active_skill?.minion_types ?? []))];
+    if (minion.length) info.minion = minion; // what its minions do: supports for that reach them through the skill
     if (st.attack_speed_multiplier) info.speed = 100 + st.attack_speed_multiplier;
     const text = JSON.stringify(parts.map((p) => p.stat_sets?.map((x) => x.static?.stat_text)));
     info.ailments = [['Poison', /Poison/], ['Bleeding', /Bleeding/], ['Ignite', /Ignite/]].filter(([, re]) => re.test(text)).map(([n]) => n);
@@ -157,12 +159,14 @@ async function main() {
   const byName = new Map();
   for (const g of Object.values(skillGems)) {
     const name = g.base_item?.display_name;
-    if (name && (!byName.has(name) || g.base_item.release_state === 'released')) byName.set(name, g);
+    // A support and a skill can share a name ("Unleash"), so the kind is part of the key.
+    const key = `${g.gem_type === 'support' ? 'support' : 'skill'}|${name}`;
+    if (name && (!byName.has(key) || g.base_item.release_state === 'released')) byName.set(key, g);
   }
   const out = {};
   for (const g of gems) {
-    const info = skillInfo(byName.get(g.name)?.grants_skills ?? [], skills);
-    if (info?.sup && byName.get(g.name)?.is_lineage) info.sup.lineage = true;
+    const info = skillInfo(byName.get(`${g.kind}|${g.name}`)?.grants_skills ?? [], skills);
+    if (info?.sup && byName.get(`${g.kind}|${g.name}`)?.is_lineage) info.sup.lineage = true;
     if (info) out[g.name] = info;
   }
   await writeFile(new URL('data/skills.json', ROOT), JSON.stringify(out));

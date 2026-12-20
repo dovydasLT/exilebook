@@ -14,12 +14,18 @@ export function matches(expr, types) {
   return stack.some(Boolean);
 }
 
-/** Does this support do anything on this skill? (info = entries of data/skills.json) */
+/**
+ * Can this support go into this skill? (entries of data/skills.json)
+ * A minion skill also accepts what suits its minions; a meta gem passes its supports on to the skill socketed in it,
+ * which we do not know here, so anything is allowed there.
+ */
 export function fits(skill, support) {
   if (!support?.sup) return false;
+  const { allow, deny } = support.sup;
   return (skill?.parts ?? []).some((list) => {
     const types = new Set(list);
-    return (!support.sup.allow?.length || matches(support.sup.allow, types)) && !matches(support.sup.deny, types);
+    if (types.has('Meta')) return true;
+    return (!allow?.length || matches(allow, new Set([...list, ...(skill.minion ?? [])]))) && !matches(deny, types);
   });
 }
 
@@ -32,7 +38,7 @@ export const family = (name) => name.replace(/ (I|II|III|IV|V)$/, '');
  * @param {{conditional?: boolean, ailment?: boolean}} [opts] conditional: count "only when…" bonuses; ailment: the damage is poison, bleed or ignite
  */
 export function comboMultiplier(skill, supports, { conditional = true, ailment = false } = {}) {
-  const types = new Set((skill?.parts ?? []).flat());
+  const types = new Set([...(skill?.parts ?? []).flat(), ...(skill?.minion ?? [])]);
   let more = 1;
   let gain = 0;
   let speed = 1;
