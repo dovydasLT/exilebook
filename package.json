@@ -12,6 +12,7 @@
     "art": "node tools/fetch-art.mjs",
     "skills": "node tools/fetch-skills.mjs",
     "builds": "node tools/make-build.mjs",
+    "world": "node tools/make-world.mjs",
     "exe": "electron-builder --win --publish never"
   },
   "dependencies": {

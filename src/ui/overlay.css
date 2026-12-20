@@ -81,3 +81,15 @@ h2, p, ul { margin: 0; padding: 0; list-style: none; }
 input[type="checkbox"] { appearance: none; flex: none; width: 17px; height: 17px; margin: 1px 0 0; border-radius: 50%; border: 1.5px solid var(--ash); display: inline-grid; place-items: center; cursor: pointer; }
 input[type="checkbox"]:checked { background: var(--gilt); border-color: var(--gilt); }
 input[type="checkbox"]:checked::after { content: ""; width: 7px; height: 4px; border: 2px solid #17140c; border-top: 0; border-right: 0; transform: translateY(-1px) rotate(-45deg); }
+
+/* map */
+.minimap { display: block; margin: 0 0 4px; }
+.minimap line { stroke: rgba(255, 255, 255, 0.22); stroke-width: 1.2; }
+.minimap line.is-next { stroke: var(--verd); stroke-width: 2.2; stroke-dasharray: 4 3; }
+.minimap .dot { fill: #6b7079; }
+.minimap .dot.is-seen { fill: #c9c3b4; }
+.minimap .dot.is-loot { fill: var(--gilt); }
+.minimap .dot.is-next { fill: var(--verd); }
+.minimap .you { fill: none; stroke: var(--vellum); stroke-width: 1.6; }
+.minimap .goal { fill: none; stroke: var(--verd); stroke-width: 1.8; }
+.goto h2 { color: var(--verd); margin-bottom: 2px; }

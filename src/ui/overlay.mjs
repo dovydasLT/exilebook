@@ -4,11 +4,14 @@
 import { localise, setLang, t } from '../core/i18n.mjs';
 import { hover, HoverLayer } from './hover.mjs';
 import { html, render, useEffect, useMemo, useState, cx } from './lib.mjs';
+import { placeOf, reached, spotsOf, whereToGo } from '../core/atlas.mjs';
+import { MiniMap, marksOf, wayText } from './map.mjs';
+import { toggleSpot } from './views/atlas.mjs';
 import { adviceFor } from '../core/advice.mjs';
 import { progressFor, toggleGem, gemKey } from '../core/progress.mjs';
 import { normaliseBuild } from '../core/build.mjs';
 import { fitToCharacter } from '../core/planner.mjs';
-import { pickBuildId, stepTaken, toggleReward } from '../core/player.mjs';
+import { pickBuildId, stepTaken } from '../core/player.mjs';
 import { ClassArt, NodeBadge, GemIcon, ItemIcon, Meter } from './art.mjs';
 import { weaponNow } from './views/progress.mjs';
 
@@ -30,7 +33,7 @@ function Overlay() {
 
   const lang = state?.lang;
   setLang(lang);
-  const data = useMemo(() => raw && { ...raw, campaign: localise(raw.campaign, lang) }, [raw, lang]);
+  const data = useMemo(() => raw && { ...raw, campaign: localise(raw.campaign, lang), loot: localise(raw.loot, lang) }, [raw, lang]);
   const builds = useMemo(() => rawBuilds.map((b) => normaliseBuild(localise(b, lang))), [rawBuilds, lang]);
 
   const character = state?.activeCharacter ? { name: state.activeCharacter, ...state.characters[state.activeCharacter] } : null;
@@ -77,22 +80,22 @@ function Overlay() {
   }
   const progress = progressFor(build, character, data, player.areaCode);
 
-  const tick = (reward) => {
-    const next = toggleReward(character, reward);
-    api.patchCharacter(character.name, { doneRewards: next.doneRewards });
-  };
   const step = (d) => api.patchCharacter(character.name, { taken: stepTaken(character, build.passives, d) });
   const tickGem = (key) => api.patchCharacter(character.name, { gems: toggleGem(character, key).gems });
-  const { stage, nextPassives, rewardsHere, rewardsMissedSoFar, areaNote, newGems } = advice;
+  const { stage, nextPassives, areaNote, newGems } = advice;
+  const go = whereToGo(data, character, player.areaCode);
+  const spots = spotsOf(data, character);
+  const place = (c) => data.world.zones[placeOf(data.world, c)]?.name ?? c;
+  const has = (spot) => api.patchCharacter(character.name, toggleSpot(character, spot));
   const gem = (name) => data.gems.find((g) => g.name === name);
   const needs = new Map(data.gems.map((g) => [g.name, g.reqLevel ?? 1]));
   const from = (s) => s.fromLevel ?? needs.get(s.gem) ?? 1;
   const usable = stage ? stage.skills.filter((s) => from(s) <= character.level) : [];
   const later = stage ? stage.skills.filter((s) => from(s) > character.level).sort((a, b) => from(a) - from(b)) : [];
-  const choice = (r) => (r.options && build.rewardChoices?.[r.id] !== undefined ? r.options[build.rewardChoices[r.id]] : null);
   const owned = new Set(character.gems ?? []);
   const weapon = weaponNow(stage, character.level, art);
-  const [first, ...rest] = nextPassives;
+  const [first, ...others] = nextPassives;
+  const rest = others.slice(0, 2);
 
   return frame(html`
     ${who(html`
@@ -101,14 +104,25 @@ function Overlay() {
         <span>${t('{0} / {1} taškų', progress.passives.done, progress.passives.total)}</span>
       </div>`)}
 
-    ${(rewardsHere.length > 0 || areaNote) && html`
+    <div class="block">
+      <${MiniMap} world=${data.world} here=${go.here} visited=${reached(data.world, character.visited)} marks=${marksOf(data.world, spots, placeOf, character.level)} way=${go.target?.way ?? null} />
+      ${go.target && html`
+        <div class="goto"><h2>${t('Kur eiti dabar')}</h2>
+          <div class="gain">${place(go.target.spot.zone)}: ${go.target.spot.what}</div>
+          <div class="how">${wayText(data.world, go.target.way)}</div>
+          ${live && go.target.spot.once && html`<p class="acts"><button class="btn" onClick=${() => has(go.target.spot)}>${t('Jau turiu')}</button></p>`}
+        </div>`}
+    </div>
+
+    ${(go.inZone.length > 0 || areaNote || go.hint) && html`
       <div class="block here">
         <h2>${t('Šioje zonoje')}</h2>
-        ${rewardsHere.map((r) => html`
-          <div class="reward" key=${r.id}>
-            ${live && html`<input type="checkbox" onChange=${() => tick(r)} aria-label=${t('Padaryta')} />`}
-            <div><div class="gain">${r.reward}${choice(r) ? `, ${t('rinkis {0}', choice(r))}` : ''}</div><div class="how">${r.what}</div></div>
+        ${go.inZone.slice(0, 3).map((s) => html`
+          <div class="reward" key=${s.id}>
+            ${live && s.once && html`<input type="checkbox" onChange=${() => has(s)} aria-label=${t('Padaryta')} />`}
+            <div><div class="gain">${s.what}</div><div class="how">${s.how}</div></div>
           </div>`)}
+        ${go.hint && html`<p class="note">${go.hint.text}</p>`}
         ${areaNote && html`<p class="note">${areaNote}</p>`}
       </div>`}
 
@@ -151,12 +165,6 @@ function Overlay() {
         <${ItemIcon} item=${weapon.now} box=${44} />
         <div><h2>${t('Ginklo bazė')}</h2><div><b>${weapon.now.name}</b></div>
           ${weapon.next && html`<div class="sub">${t('Kita bazė')}: ${weapon.next.name}, ${t('nuo {0} lygio', weapon.next.level)}</div>`}</div>
-      </div>`}
-
-    ${rewardsMissedSoFar.length > 0 && html`
-      <div class="block">
-        <p class="missed">${t('Palikta atlygių: {0}', rewardsMissedSoFar.length)}</p>
-        <p class="sub">${rewardsMissedSoFar.slice(0, 3).map((r) => `${r.reward} (${r.area})`).join('; ')}${rewardsMissedSoFar.length > 3 ? '…' : ''}</p>
       </div>`}
   `);
 }

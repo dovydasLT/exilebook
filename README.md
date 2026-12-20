@@ -18,7 +18,7 @@ The game must run in Windowed Fullscreen for the overlay to be visible.
 
 ## After a game patch
 
-    npm run data && npm run art && npm run skills && npm run builds
+    npm run data && npm run art && npm run skills && npm run world && npm run builds
 
 Builds are written in `builds/src/*.mjs`; `npm run builds` works out the passive route and checks every gem, support and passive against the game data.
 

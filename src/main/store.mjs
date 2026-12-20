@@ -12,7 +12,7 @@ export const DEFAULT_SETTINGS = {
     toggleMouse: 'Alt+M',
   },
   overlay: { visible: true, corner: 'top-left', scale: 1, opacity: 0.92 },
-  characters: {}, // name -> { cls, level, buildId, taken, questPoints, doneRewards, gems, ascDone, visited }
+  characters: {}, // name -> { cls, level, buildId, taken, questPoints, doneRewards, lootDone, gems, ascDone, visited }
   activeCharacter: null,
   lang: 'lt',
   logAt: null, // time of the last log line already counted; null = read the whole log again

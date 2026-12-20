@@ -5,7 +5,7 @@
 import { noteVisit } from './progress.mjs';
 
 export const freshCharacter = (cls, level, buildId = null) => ({
-  cls, level, buildId, taken: [], questPoints: 0, doneRewards: [], gems: [], ascDone: 0, visited: [],
+  cls, level, buildId, taken: [], questPoints: 0, doneRewards: [], lootDone: [], gems: [], ascDone: 0, visited: [],
 });
 
 /** log key ("two_handed14") -> node id in our tree */

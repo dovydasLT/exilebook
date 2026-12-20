@@ -1,6 +1,8 @@
 // Main window: the rail (character, build list) and whichever build or settings page is open.
 
 import { getLang, LANGS, localise, setLang, t } from '../core/i18n.mjs';
+import { placeOf, whereToGo } from '../core/atlas.mjs';
+import { AtlasView } from './views/atlas.mjs';
 import { HoverLayer } from './hover.mjs';
 import { html, render, useEffect, useMemo, useState, cx } from './lib.mjs';
 import { newBuild, normaliseBuild as normalise, validateBuild } from '../core/build.mjs';
@@ -40,7 +42,7 @@ function App() {
 
   setLang(state?.lang);
   const lang = state?.lang;
-  const data = useMemo(() => raw && { ...raw, campaign: localise(raw.campaign, lang) }, [raw, lang]);
+  const data = useMemo(() => raw && { ...raw, campaign: localise(raw.campaign, lang), loot: localise(raw.loot, lang) }, [raw, lang]);
   useEffect(() => { document.documentElement.lang = lang ?? 'lt'; }, [lang]);
   const builds = useMemo(() => lib.builds.map((b) => normalise(localise(b, lang))), [lib, lang]);
   const problemsOf = useMemo(() => {
@@ -116,6 +118,7 @@ function App() {
             <p><b>${t('Kad overlay matytųsi virš žaidimo,')}</b> ${t('žaidime įjunk „Windowed Fullscreen" (Options → Graphics). Tikras Fullscreen uždengia visus kitus langus. Vaizdas ir greitis nuo to nesikeičia.')}</p>
             <button class="btn" onClick=${() => api.patchSettings({ seenFullscreenHint: true })}>${t('Supratau')}</button>
           </div>`}
+        ${page === 'atlas' && html`<${AtlasView} data=${data} character=${character} areaCode=${state.player.areaCode} />`}
         ${page === 'settings' && html`<${SettingsView} state=${state} />`}
         ${page === 'build' && build && knownClass && html`
           <${BuildView} key=${build.id} build=${build} editing=${editing} onChange=${setDraft} problems=${problems} data=${data}
@@ -147,6 +150,7 @@ function Rail({ data, state, builds, errors, problemsOf, character, characterBui
   const ascIdOf = (b) => data.tree.classes.find((c) => c.name === b.class)?.ascendancies.find((a) => a.name === b.ascendancy)?.id ?? null;
   const followed = character ? fitToCharacter(builds.find((b) => b.id === characterBuildId), character, data.tree) ?? null : null;
   const done = followed ? routeState(followed.passives, character.taken).done : [];
+  const target = character ? whereToGo(data, character, state.player.areaCode).target : null;
   const syncedAt = state.syncedAt ? new Date(state.syncedAt).toLocaleTimeString(getLang() === 'en' ? 'en-GB' : 'lt-LT', { hour: '2-digit', minute: '2-digit' }) : null;
 
   return html`
@@ -189,6 +193,11 @@ function Rail({ data, state, builds, errors, problemsOf, character, characterBui
             </div>
           </div>` : html`
           <div class="hero"><p class="muted">${t('Veikėjo dar nematau. Įeik į žaidimą ir pakelk lygį arba pridėk veikėją ranka.')}</p></div>`}
+
+        <button class=${cx('btn atlas-btn', page === 'atlas' && 'is-on')} onClick=${() => setPage(page === 'atlas' ? 'build' : 'atlas')}>
+          <b>${t('Žemėlapis ir loot\'as')}</b>
+          ${target && html`<small>${t('Dabar: {0}', data.world.zones[placeOf(data.world, target.spot.zone)].name)}</small>`}
+        </button>
 
         <div class=${cx('sync', !state.logFound && 'is-bad')} title=${t('Lygį, zoną ir pasyvus programa skaito iš žaidimo žurnalo Client.txt. Tas pats rodoma ir overlay.')}>
           <span class="dot" />${state.logFound

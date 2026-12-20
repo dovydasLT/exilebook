@@ -234,6 +234,7 @@ function registerIpc() {
     if (typeof patch.buildId === 'string' || patch.buildId === null) clean.buildId = patch.buildId;
     if (Array.isArray(patch.taken)) clean.taken = [...new Set(patch.taken.map(String))].filter((id) => data.tree.nodes[id]);
     if (Number.isInteger(patch.level)) clean.level = Math.min(100, Math.max(1, patch.level));
+    if (Array.isArray(patch.lootDone)) clean.lootDone = [...new Set(patch.lootDone.map(String))];
     if (Array.isArray(patch.doneRewards)) clean.doneRewards = patch.doneRewards.map(String);
     if (Array.isArray(patch.gems)) clean.gems = [...new Set(patch.gems.map(String))].slice(0, 400);
     if (Number.isInteger(patch.ascDone)) clean.ascDone = Math.min(8, Math.max(0, patch.ascDone));
@@ -321,6 +322,8 @@ if (!app.requestSingleInstanceLock()) {
       campaign: readData('campaign', { acts: [], rewards: [], steps: [] }),
       art: readData('art', { tree: null, gems: {}, items: {} }),
       skills: readData('skills', {}),
+      world: readData('world', { zones: {}, alias: {} }),
+      loot: readData('loot', { loot: [], hints: {}, advice: [] }),
     };
     logContext = { keys: passiveKeys(data.tree), tree: data.tree, areas: data.areas, campaign: data.campaign };
     setLang(store.getSettings().lang);
